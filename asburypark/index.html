@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Asbury Park · walk the town (prototype)</title>
+<meta name="description" content="A 3D map of Asbury Park, New Jersey that you can walk: the boardwalk, the beach, downtown, and the shops, restaurants, galleries and music venues along the way. Prototype.">
+<meta name="theme-color" content="#fbfaf6">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="vendor/fonts/archivo.css">
+<link rel="canonical" href="https://artalivestudio.com/asburypark/">
+<script>window.ASBURY_GAMES = "https://blindbenfilms.github.io/FOXgate8/";</script>   <!-- the games are played from the FOXgate8 site -->
+<script type="importmap">{ "imports": { "three": "./vendor/three/three.module.js" } }</script>
+<style>
+  :root { --ink:#141312; --paper:#fbfaf6; --soft:#ece9e1; --accent:#ec3013; --sea:#2f93bb; --font:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif; --sat:env(safe-area-inset-top,0px); --sab:env(safe-area-inset-bottom,0px); --sal:env(safe-area-inset-left,0px); --sar:env(safe-area-inset-right,0px); }
+  * { box-sizing:border-box; }
+  html { font-size:16px; } html.big { font-size:19px; }
+  html,body { margin:0; height:100%; background:#bfe0f3; color:var(--ink); font-family:var(--font); overflow:hidden; -webkit-user-select:none; user-select:none; touch-action:none; -webkit-tap-highlight-color:transparent; }
+  #c { position:fixed; inset:0; width:100%; height:100%; display:block; outline:none; }
+  button, input { font-family:var(--font); border-radius:0; color:var(--ink); }
+  button { cursor:pointer; text-align:left; }
+  :focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+  [hidden] { display:none !important; }
+  .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .box { background:var(--paper); border:2px solid var(--ink); }
+  .btn { min-height:48px; padding:0 16px; display:inline-flex; align-items:center; gap:8px; background:var(--paper); border:2px solid var(--ink); font-weight:800; font-size:.86rem; letter-spacing:.07em; text-transform:uppercase; text-decoration:none; color:var(--ink); }
+  .btn.red { background:var(--accent); color:#fff; } .btn.ink { background:var(--ink); color:#fff; } .btn:active { transform:translateY(1px); }
+  .kick { font-size:.68rem; font-weight:800; letter-spacing:.14em; text-transform:uppercase; }
+  h1,h2,h3,p { margin:0; }
+
+  /* where am I (top left) */
+  #loc { position:fixed; left:calc(10px + var(--sal)); top:calc(10px + var(--sat)); z-index:12; padding:7px 12px 8px; max-width:min(62vw,340px); border-left:8px solid var(--accent); }
+  #loc b { display:block; font-size:1rem; font-weight:800; letter-spacing:.05em; text-transform:uppercase; line-height:1.1; }
+  #loc span { display:block; font-size:.74rem; font-weight:600; margin-top:2px; }
+  #menuBtn { position:fixed; right:calc(10px + var(--sar)); top:calc(10px + var(--sat)); z-index:12; width:52px; min-height:52px; padding:0; justify-content:center; font-size:1.35rem; }
+
+  /* controls */
+  #stick { position:fixed; left:calc(20px + var(--sal)); bottom:calc(24px + var(--sab)); width:128px; height:128px; z-index:11; border:2px solid var(--ink); background:rgba(251,250,246,.55); touch-action:none; display:none; }
+  #stick i { position:absolute; left:50%; top:50%; width:58px; height:58px; margin:-29px 0 0 -29px; background:var(--ink); border:2px solid #fff; }
+  #stick::before, #stick::after { content:""; position:absolute; background:rgba(20,19,18,.25); } #stick::before { left:50%; top:8px; bottom:8px; width:2px; margin-left:-1px; } #stick::after { top:50%; left:8px; right:8px; height:2px; margin-top:-1px; }
+  body.touch.walk #stick { display:block; }
+  #side { position:fixed; right:calc(10px + var(--sar)); bottom:calc(24px + var(--sab) + var(--lift, 0px)); z-index:21; display:flex; flex-direction:column; gap:10px; align-items:flex-end; }
+  #side .btn { min-width:104px; min-height:54px; justify-content:center; text-align:center; }
+  body.intro #side { display:none; }
+  #act { display:none; } #act.on { display:inline-flex; } body.lifted #nearBtn, body.lifted #act { display:none; }
+  #keys { position:fixed; left:14px; bottom:14px; z-index:11; padding:8px 12px; font-size:.74rem; font-weight:600; display:none; } body.walk:not(.touch) #keys { display:block; }
+  #keys kbd { font-family:var(--font); font-weight:800; border:2px solid var(--ink); padding:0 5px; margin:0 1px; background:#fff; }
+
+  /* pins */
+  #pins { position:fixed; inset:0; z-index:8; pointer-events:none; overflow:hidden; }
+  .pin { position:absolute; left:0; top:0; margin:-40px 0 0 -17px; padding:0; border:0; background:none; display:flex; align-items:flex-start; pointer-events:auto; will-change:transform; }
+  .pin .sq { position:relative; width:34px; height:34px; border:2px solid #fff; box-shadow:0 0 0 2px var(--ink); display:grid; place-items:center; flex:none; transform:scale(var(--k,1)); transform-origin:50% 100%; transition:transform .25s ease-out; }
+  .pin .sq::after { content:""; position:absolute; left:50%; top:100%; margin:3px 0 0 -6px; border:6px solid transparent; border-top:8px solid var(--ink); border-bottom:0; }
+  .pin svg { width:18px; height:18px; fill:#fff; display:block; }
+  .pin .lab { margin:3px 0 0 7px; padding:3px 8px 4px; background:var(--paper); border:2px solid var(--ink); font-weight:800; font-size:.74rem; letter-spacing:.03em; white-space:nowrap; line-height:1.15; text-transform:uppercase; }
+  .pin .lab small { display:block; font-weight:600; font-size:.66rem; letter-spacing:0; text-transform:none; }
+  .pin .lab { max-width:min(320px, 64vw); overflow:hidden; text-overflow:ellipsis; } body.walk .pin .lab { max-width:min(300px, 42vw); white-space:normal; overflow-wrap:anywhere; } .pin.flip { flex-direction:row-reverse; } .pin.flip .lab { margin:3px 7px 0 0; }
+  .pin.nolab .lab { display:none; } .pin.sel .sq { box-shadow:0 0 0 2px var(--ink), 0 0 0 6px var(--accent); } .pin.sel .lab { background:var(--ink); color:#fff; }
+  .pin.game .sq { background:var(--ink); border-color:#ffd43b; transform:scale(calc(var(--k,1) * .82)); } .pin.shy { visibility:hidden; } .pin.tiny { margin:-9px 0 0 -9px; } .pin.tiny .sq { width:14px; height:14px; transform:none; border-width:2px; box-shadow:0 0 0 1px var(--ink); } .pin.tiny .sq::after, .pin.tiny svg { display:none; }
+  /* walking: a pin fades in as it comes into sight, and the one within reach (the one the red button offers) pulses */
+  .pin { animation:pinIn .2s ease-out; } @keyframes pinIn { from { opacity:0; } to { opacity:1; } }
+  .pin.reach .sq::before { content:""; position:absolute; inset:-7px; border:3px solid var(--accent); animation:pinRing 1.15s ease-out infinite; pointer-events:none; }
+  @keyframes pinRing { from { transform:scale(.85); opacity:1; } to { transform:scale(1.75); opacity:0; } }
+  .pin.reach .lab { border-color:var(--accent); } .pin.reach .lab small { font-weight:800; color:var(--accent); }
+  @media (prefers-reduced-motion: reduce) { .pin { animation:none; } .pin .sq { transition:none; } .pin.reach .sq::before { animation:none; } }
+  #me { position:absolute; left:0; top:0; width:22px; height:22px; margin:-11px 0 0 -11px; background:var(--accent); border:3px solid #fff; box-shadow:0 0 0 2px var(--ink); display:none; transform-origin:50% 50%; }
+  #me::after { content:"YOU"; position:absolute; left:50%; top:-22px; transform:translateX(-50%); font-size:.62rem; font-weight:800; letter-spacing:.1em; background:var(--ink); color:#fff; padding:1px 5px; }
+  #here { position:absolute; left:0; top:0; width:18px; height:18px; margin:-9px 0 0 -9px; background:#1f6fd6; border:3px solid #fff; box-shadow:0 0 0 2px var(--ink), 0 0 0 10px rgba(31,111,214,.25); display:none; }
+
+  /* the map bar */
+  #mapbar { position:fixed; left:0; right:0; top:calc(72px + var(--sat)); z-index:12; display:none; gap:8px; padding:0 calc(10px + var(--sar)) 0 calc(10px + var(--sal)); overflow-x:auto; touch-action:pan-x; scrollbar-width:none; } #mapbar::-webkit-scrollbar { display:none; }
+  body.map #mapbar { display:flex; }
+  .chip { flex:none; min-height:44px; padding:0 12px 0 10px; display:inline-flex; align-items:center; gap:8px; background:var(--paper); border:2px solid var(--ink); font-weight:800; font-size:.74rem; letter-spacing:.06em; text-transform:uppercase; }
+  .chip i { width:14px; height:14px; flex:none; border:2px solid var(--ink); } .chip[aria-pressed="true"] { background:var(--ink); color:#fff; } .chip[aria-pressed="true"] i { border-color:#fff; }
+
+  /* sheets: the place card, near me */
+  .sheet { position:fixed; z-index:20; left:calc(10px + var(--sal)); right:calc(10px + var(--sar)); max-width:470px; padding:14px 16px 16px; display:none; max-height:calc(100% - 150px - var(--sat) - var(--sab)); overflow:auto; touch-action:pan-y; -webkit-user-select:text; user-select:text; }
+  .sheet.on { display:block; }
+  body.walk .sheet { top:calc(72px + var(--sat)); } body.map .sheet, body.intro .sheet { bottom:calc(14px + var(--sab)); }
+  .sheet h2 { font-size:1.32rem; font-weight:800; line-height:1.08; letter-spacing:.01em; text-transform:uppercase; margin:6px 44px 6px 0; }
+  .sheet .x { position:absolute; right:8px; top:8px; width:44px; min-height:44px; padding:0; justify-content:center; font-size:1.1rem; border:0; background:none; }
+  .tag { display:inline-flex; align-items:center; gap:6px; font-size:.68rem; font-weight:800; letter-spacing:.12em; text-transform:uppercase; } .tag i { width:12px; height:12px; border:2px solid var(--ink); }
+  .stat { display:inline-block; margin-left:10px; margin-right:46px; padding:1px 7px; border:2px solid var(--ink); font-size:.66rem; font-weight:800; letter-spacing:.08em; text-transform:uppercase; } .stat.open { background:#d8f0dc; } .stat.check { background:#fff1b8; } .stat.closed { background:var(--soft); }
+  .sheet p { font-size:.95rem; line-height:1.4; } .sheet .addr { font-weight:600; font-size:.84rem; margin-top:6px; } .sheet .note { font-size:.8rem; margin-top:6px; padding-top:6px; border-top:2px solid var(--ink); }
+  .row { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+  #ideaIn { flex:1 1 180px; min-height:48px; border:2px solid var(--ink); background:#fff; padding:0 12px; font-size:1rem; font-weight:600; -webkit-user-select:text; user-select:text; }
+  #ideaList { list-style:none; padding:0; margin:12px 0 0; } #ideaList li { border-top:2px solid var(--ink); padding:8px 0; font-size:.92rem; line-height:1.3; } #ideaList b { display:block; font-size:.62rem; letter-spacing:.14em; text-transform:uppercase; }
+  #nearList { list-style:none; padding:0; margin:8px 0 0; } #nearList li { border-top:2px solid var(--ink); } #nearList button { width:100%; min-height:52px; padding:6px 0; border:0; background:none; display:flex; align-items:center; gap:10px; font-size:.92rem; font-weight:800; text-transform:uppercase; letter-spacing:.02em; }
+  #nearList i { width:16px; height:16px; flex:none; border:2px solid var(--ink); } #nearList em { font-style:normal; font-weight:800; font-size:.62rem; letter-spacing:.08em; border:2px solid var(--ink); padding:1px 5px; margin-left:6px; vertical-align:2px; white-space:nowrap; } #nearList small { margin-left:auto; text-align:right; font-weight:600; font-size:.76rem; text-transform:none; letter-spacing:0; white-space:nowrap; }
+
+  /* the drawer: menu + the list of places */
+  .drawer { position:fixed; z-index:60; top:0; right:0; bottom:0; width:min(390px,94vw); padding:calc(14px + var(--sat)) calc(16px + var(--sar)) calc(16px + var(--sab)) 16px; border-width:0 0 0 2px; display:none; overflow:auto; touch-action:pan-y; }
+  .drawer.on { display:block; }
+  .drawer h2 { font-size:1.5rem; font-weight:800; text-transform:uppercase; letter-spacing:.01em; margin:2px 50px 12px 0; line-height:1.05; }
+  .drawer .x { position:absolute; right:calc(8px + var(--sar)); top:calc(8px + var(--sat)); width:48px; min-height:48px; padding:0; justify-content:center; font-size:1.2rem; }
+  .menu button.item { width:100%; min-height:56px; padding:8px 0; border:0; border-top:2px solid var(--ink); background:none; font-weight:800; font-size:1rem; letter-spacing:.04em; text-transform:uppercase; display:flex; justify-content:space-between; align-items:center; gap:10px; } .menu button.item small { font-weight:600; font-size:.74rem; letter-spacing:0; text-transform:none; text-align:right; }
+  .menu .fine { border-top:2px solid var(--ink); padding-top:10px; margin-top:0; font-size:.78rem; line-height:1.45; } .menu .fine a { color:var(--ink); font-weight:800; }
+  #q { width:100%; min-height:48px; border:2px solid var(--ink); background:#fff; padding:0 12px; font-size:1rem; font-weight:600; margin-bottom:6px; -webkit-user-select:text; user-select:text; }
+  #pass .lead { font-size:.92rem; line-height:1.4; margin-bottom:12px; } #passBar { height:16px; border:2px solid var(--ink); margin:0 0 8px; } #passBar i { display:block; height:100%; width:0; background:var(--accent); }
+  #reward { border:2px solid var(--ink); padding:10px 12px 12px; margin:0 0 16px; font-size:.86rem; line-height:1.4; } #reward b { display:block; font-size:1.02rem; font-weight:800; text-transform:uppercase; letter-spacing:.02em; margin-bottom:2px; } #reward.won { background:var(--ink); color:#fff; } #reward .code { display:block; width:max-content; max-width:100%; margin:8px 0 6px; padding:3px 8px; border:2px dashed currentColor; font-weight:800; font-size:.74rem; letter-spacing:.1em; }
+  #stamps { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; } #stamps button { min-height:92px; border:2px solid var(--ink); background:none; padding:7px 8px 8px; display:flex; flex-direction:column; justify-content:space-between; align-items:flex-start; text-align:left; font-weight:800; font-size:.72rem; text-transform:uppercase; letter-spacing:.03em; line-height:1.15; } #stamps button.got { background:var(--accent); color:#fff; } #stamps .mk { font-size:1.25rem; line-height:1; } #stamps small { display:block; margin-top:3px; font-weight:600; font-size:.68rem; text-transform:none; letter-spacing:0; }
+  #places h3 { font-size:.72rem; font-weight:800; letter-spacing:.14em; text-transform:uppercase; padding:14px 0 6px; display:flex; align-items:center; gap:8px; } #places h3 i { width:14px; height:14px; border:2px solid var(--ink); }
+  #places button { width:100%; border:0; border-top:2px solid var(--ink); background:none; padding:9px 0 10px; min-height:52px; display:block; } #places button b { display:block; font-size:.96rem; font-weight:800; text-transform:uppercase; letter-spacing:.02em; } #places button span { display:block; font-size:.8rem; font-weight:400; line-height:1.3; margin-top:2px; }
+  .help li { margin:0 0 8px; font-size:.92rem; line-height:1.4; } .help ul { padding-left:18px; margin:0 0 14px; }
+
+  /* start */
+  #intro { position:fixed; z-index:50; left:calc(12px + var(--sal)); bottom:calc(16px + var(--sab)); width:min(430px, calc(100% - 24px - var(--sal) - var(--sar))); padding:16px 18px 18px; border-left:10px solid var(--accent); }
+  #intro h1 { font-size:2.5rem; line-height:.92; font-weight:800; letter-spacing:-.01em; text-transform:uppercase; margin:6px 0 8px; }
+  #intro p { font-size:.98rem; line-height:1.38; } #intro .fine { font-size:.72rem; margin-top:12px; line-height:1.4; } #intro .count { font-weight:800; font-size:.76rem; letter-spacing:.08em; text-transform:uppercase; margin-top:8px; }
+  #load { position:fixed; inset:0; z-index:60; background:var(--paper); display:grid; place-items:center; text-align:left; } #load div { border-left:10px solid var(--accent); padding:4px 0 4px 14px; } #load b { display:block; font-size:1.9rem; font-weight:800; text-transform:uppercase; line-height:1; } #load span { font-size:.84rem; font-weight:600; }
+
+  /* a game, played in a panel */
+  #game { position:fixed; inset:0; z-index:70; background:#0b0a12; display:none; flex-direction:column; } #game.on { display:flex; }
+  #gameBar { display:flex; align-items:center; gap:10px; padding:calc(6px + var(--sat)) calc(8px + var(--sar)) 6px calc(12px + var(--sal)); background:var(--paper); border-bottom:2px solid var(--ink); }
+  #gameBar b { font-size:.95rem; font-weight:800; text-transform:uppercase; letter-spacing:.04em; } #gameBar span { font-size:.72rem; font-weight:600; display:block; } #gameBar div { flex:1; min-width:0; }
+  #game iframe { flex:1; border:0; width:100%; background:#0b0a12; }
+  #toast { position:fixed; left:50%; bottom:calc(96px + var(--sab)); transform:translateX(-50%); z-index:80; padding:10px 14px; font-weight:800; font-size:.84rem; letter-spacing:.04em; background:var(--ink); color:#fff; border:2px solid #fff; display:none; max-width:86vw; text-align:center; }
+  #fade { position:fixed; inset:0; z-index:45; background:var(--paper); opacity:0; pointer-events:none; transition:opacity .18s linear; } #fade.on { opacity:1; }
+  @media (max-height:480px) { #intro h1 { font-size:1.9rem; } #intro { padding:10px 14px 12px; } .sheet { max-height:calc(100% - 90px); max-width:400px; } body.walk .sheet, body.map .sheet { left:auto; right:calc(10px + var(--sar)); top:calc(10px + var(--sat)); bottom:auto; width:min(46vw,400px); max-width:none; max-height:calc(100% - 20px - var(--sat) - var(--sab)); } body.carded #menuBtn, body.carded #side, body.carded #mapbar { display:none; } #stick { width:112px; height:112px; bottom:calc(14px + var(--sab)); } #side { bottom:calc(12px + var(--sab)); gap:6px; } #side .btn { min-height:48px; } #mapbar { top:calc(10px + var(--sat)); left:min(350px,48vw); right:70px; } }
+  @media (prefers-reduced-motion:reduce) { #fade { transition:none; } }
+</style>
+</head>
+<body class="intro">
+<canvas id="c" tabindex="0" aria-label="A 3D view of Asbury Park. Use the arrow keys or W A S D to walk, M for the map, N to hear what is near you."></canvas>
+<div id="pins" aria-label="Places"><div id="me" aria-hidden="true"></div><div id="here" aria-hidden="true"></div></div>
+
+<div id="loc" class="box" role="status" aria-live="off"><b id="locA">Asbury Park</b><span id="locB">New Jersey</span></div>
+<button id="menuBtn" class="btn" aria-label="Menu" aria-haspopup="dialog">☰</button>
+<nav id="mapbar" aria-label="Show on the map"></nav>
+
+<div id="stick" aria-hidden="true"><i></i></div>
+<div id="keys" class="box" aria-hidden="true"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> walk · <kbd>Shift</kbd> run · drag to look · <kbd>M</kbd> map · <kbd>N</kbd> near me · <kbd>E</kbd> do</div>
+<div id="side">
+  <button id="act" class="btn red"></button>
+  <button id="nearBtn" class="btn">Near me</button>
+  <button id="mapBtn" class="btn ink">Map</button>
+</div>
+
+<section id="card" class="sheet box" role="dialog" aria-labelledby="cardName">
+  <button class="x btn" id="cardX" aria-label="Close">✕</button>
+  <span class="tag"><i id="cardSw"></i><span id="cardCat"></span></span><span id="cardStat" class="stat"></span>
+  <h2 id="cardName"></h2>
+  <p id="cardWhat"></p>
+  <p class="addr" id="cardAddr"></p>
+  <p class="note" id="cardNote"></p>
+  <div class="row" id="cardRow"></div>
+</section>
+<section id="near" class="sheet box" role="dialog" aria-labelledby="nearH">
+  <button class="x btn" id="nearX" aria-label="Close">✕</button>
+  <span class="kick">Near you</span>
+  <h2 id="nearH">What's around</h2>
+  <ul id="nearList"></ul>
+  <div class="row"><button class="btn" id="nearSay">Read it to me</button></div>
+</section>
+
+<section id="ideas" class="sheet box" role="dialog" aria-labelledby="ideasH">
+  <button class="x btn" id="ideasX" aria-label="Close">✕</button>
+  <span class="kick" id="ideasK">Idea board</span>
+  <h2 id="ideasH">What would you do in this building?</h2>
+  <p>Dream it up. A just-for-fun community contest with a new round every month — not a real plan for the building.</p>
+  <label class="sr" for="ideaIn">Your idea, in a few words</label>
+  <div class="row"><input id="ideaIn" maxlength="120" placeholder="Your idea, in a few words" autocomplete="off"><button class="btn red" id="ideaGo">Add my idea</button></div>
+  <ul id="ideaList"></ul>
+  <p class="note">In this prototype your idea is kept on this device only. In the real thing, ideas would be gathered for a monthly vote.</p>
+</section>
+
+<aside id="menu" class="drawer box menu" role="dialog" aria-labelledby="menuH">
+  <button class="x btn" data-close aria-label="Close menu">✕</button>
+  <span class="kick">Asbury Park · prototype</span>
+  <h2 id="menuH">Menu</h2>
+  <button class="item" id="mList">All places <small>a list you can search</small></button>
+  <button class="item" id="mMap">The map <small>pins for every place</small></button>
+  <button class="item" id="mPass">My stamps <small id="mPassS">play a game, get a stamp</small></button>
+  <button class="item" id="mStart">Back to the boardwalk <small>start again at 3rd Ave</small></button>
+  <button class="item" id="mHere">Where am I? <small>use my phone's location</small></button>
+  <button class="item" id="mSound" aria-pressed="true">Sound <small id="mSoundS">on</small></button>
+  <button class="item" id="mFox" aria-pressed="false">Walk as the fox <small id="mFoxS">off</small></button>
+  <button class="item" id="mBig" aria-pressed="false">Bigger text <small id="mBigS">off</small></button>
+  <button class="item" id="mRich" aria-pressed="true">Shadows and fine detail <small id="mRichS">on</small></button>
+  <button class="item" id="mVoice" aria-pressed="false">Read street names aloud <small id="mVoiceS">off</small></button>
+  <button class="item" id="mHelp">How to get around <small>walk, look, map</small></button>
+  <p class="fine"><b>A first prototype.</b> The streets, lakes, beach and building outlines are real map data: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>, ODbL. The boardwalk landmarks are built by hand from what the buildings look like; downtown fronts follow the real buildings where they could be looked up; the rest of town is simple blocks for now, and business names are in plain lettering. The closed landmarks are shown in their prime. Places were checked in November 2026 — call ahead before you travel. The games come from the FOXGATE collection.<br><br>Made by the Blind Canvas Project.</p>
+</aside>
+<aside id="list" class="drawer box" role="dialog" aria-labelledby="listH">
+  <button class="x btn" data-close aria-label="Close the list">✕</button>
+  <span class="kick" id="listK">63 places</span>
+  <h2 id="listH">All places</h2>
+  <label class="sr" for="q">Search places</label><input id="q" type="search" placeholder="Search: pizza, music, gallery…" autocomplete="off">
+  <div id="places"></div>
+</aside>
+<aside id="pass" class="drawer box" role="dialog" aria-labelledby="passH">
+  <button class="x btn" data-close aria-label="Close my stamps">✕</button>
+  <span class="kick" id="passK">0 games played</span>
+  <h2 id="passH">Boardwalk pass</h2>
+  <p class="lead">Play a game, get a stamp. A sponsor's prize or discount would unlock right here.</p>
+  <div id="passBar" role="img" aria-label="0 of 5 stamps"><i></i></div>
+  <div id="reward"></div>
+  <div id="stamps"></div>
+</aside>
+<aside id="help" class="drawer box help" role="dialog" aria-labelledby="helpH">
+  <button class="x btn" data-close aria-label="Close help">✕</button>
+  <span class="kick">How to get around</span>
+  <h2 id="helpH">Walk, look, find</h2>
+  <ul>
+    <li><b>On a phone:</b> push the square pad (bottom left) to walk. Drag anywhere else to look around. Pinch to move the camera in and out.</li>
+    <li><b>On a computer:</b> W A S D or the arrow keys walk, Shift runs, drag the mouse to look, the wheel zooms.</li>
+    <li><b>MAP</b> lifts you above the town. Drag to move, pinch or scroll to zoom, tap a pin to read about a place, then GO THERE.</li>
+    <li><b>NEAR ME</b> lists the closest places with how far and which way, and can read them aloud.</li>
+    <li><b>Listen:</b> the ocean is always on the side the water is on, and it gets louder as you get closer. The carousel plays when you are near it.</li>
+    <li>Signs on the buildings and the tags floating above them are the real places on the list. Tap a tag for details.</li>
+    <li>Yellow-edged pins are games. Walk up to one and press PLAY. Every game you play earns a stamp: MY STAMPS in the menu keeps count.</li>
+  </ul>
+  <button class="btn red" data-close>Got it</button>
+</aside>
+
+<section id="intro" class="box" role="dialog" aria-labelledby="introH">
+  <span class="kick">New Jersey · a walkable 3D map · prototype</span>
+  <h1 id="introH">Asbury Park</h1>
+  <p>Walk the boardwalk, the beach and downtown. See what's around you, find a place, and play along the way.</p>
+  <p class="count" id="introN"></p>
+  <div class="row"><button class="btn red" id="goWalk">Walk the boardwalk</button><button class="btn" id="goMap">Open the map</button><button class="btn" id="goHere">Start where I am</button></div>
+  <p class="fine">A first prototype. Map data © OpenStreetMap contributors. Boardwalk and downtown follow the real buildings; the rest is simple blocks for now.</p>
+</section>
+
+<div id="game" role="dialog" aria-labelledby="gameName"><div id="gameBar"><div><b id="gameName"></b><span id="gameBy"></span></div><button class="btn red" id="gameX">Back to Asbury</button></div><iframe id="gameFrame" title="Game" allow="autoplay; fullscreen; gamepad"></iframe></div>
+<div id="toast" role="status"></div>
+<div id="fade"></div>
+<div id="live" class="sr" aria-live="polite"></div>
+<div id="load"><div><b>Asbury Park</b><span id="loadS">Laying out the streets…</span></div></div>
+<script type="module" src="asbury/main.js"></script>
+</body>
+</html>
