@@ -18,7 +18,8 @@ import { CIVIC_AT, civicSprites, civicRecipes } from './civic.js';
 export const inDowntown = (cu, cv) => cu < -60 && cv < -330 && cu > -700;
 // buildings away from downtown that hold a place on the map's list: each has a recipe below (a point inside its map outline)
 const OUT = [[257, 450], [-55, 842], [300, 76], [-385, 456], [-510, -170], [-448, 662], [-615, 550], [-450, -268], [-500, -279], [-503, -271], [-503, -262], [-503, -253], [-509, -235], [-452, -170], [-452, -48], [-452, -66], [390, 680], [425, -70], [-459, 30], [-455, 75], [-458, 153], [-455, 190], [-451, 300], [-509, 154], [-509, 195], [-504, 213], [-501, 222], [-510, 272], [-500, 334], [-505, 385], [-500, 400], [-509, 425], [-506, 455], [-290, -330], [-117, -266], [-270, -70], [-517, 659], [-510, 707], [-452, 696], [-445, 792], ...CIVIC_AT];   // (CIVIC_AT: the public buildings in civic.js)
-export const claimFootprint = (cu, cv, pts) => inDowntown(cu, cv) || (!!pts && OUT.some(([u, v]) => inPoly(u, v, pts)));
+const smallOut = pts => { let a = 0; for (let i = 0, n = pts.length; i < n; i += 2) a += pts[i] * pts[(i + 3) % n] - pts[(i + 2) % n] * pts[i + 1]; return Math.abs(a) / 2 < 420; };   // (a house-sized outline)
+export const claimFootprint = (cu, cv, pts) => (inDowntown(cu, cv) && !(cu < -598 && pts && smallOut(pts))) || (!!pts && OUT.some(([u, v]) => inPoly(u, v, pts)));   // west of the tracks the small outlines are houses: the town builds those, with porches and roofs
 
 const rgb = h => { const c = new THREE.Color(h); return [c.r, c.g, c.b]; }, mul = (c, k) => [Math.min(1, c[0] * k), Math.min(1, c[1] * k), Math.min(1, c[2] * k)];
 const lerp = (a, b, t) => a + (b - a) * t, Z2 = [0, 0], WHITE = [1, 1, 1];
@@ -321,6 +322,16 @@ export function buildDowntown({ town, places = [] }) {
     { at: [-445, 792], face: [-1, 0], wall: 'stucco', col: '#cdbb9a', fl: 0, top: 1.6, cornice: 'none', pent: { col: '#6a4f3a', out: 0.9, drop: 1.5 }, crest: 'tri', crestW: 0.3, crestH: 1.2, sfCol: '#3a2f28', shops: 4 },   // 1500 Main (Mak on Main Liquors): a low row under a brown shingle roof with a small gable
     // --- the long row of shops beside the tracks, 100 Memorial Drive (OpenStreetMap calls this building the train station; street picture of Dec 2022) ---
     { at: [-590, -720], face: [-1, 0], free: true, col: '#b08a66', g: 3.6, fl: 0, top: 2.0, cornice: 'none', pent: { col: '#6a4a36', out: 0.9, drop: 1.9 }, sf: 'modern', sfCol: '#2a2d31', pier: '#c9b08a', fascia: '#e9e4d6', shops: 10, extra: (F, L, K) => { if (F.W < 40) return; for (let i = 0; i <= 10; i++) { const d = clamp(i * F.W / 10, 0.2, F.W - 0.2); ledge(F, d - 0.2, d + 0.2, 0, L.h + 0.15, 1.05, rgb('#c9b08a')); } } },   // one storey under a brown shingle roof, a tan fin between each pair of shops
+    // --- Bond Street, second pass (street pictures seen 1 Dec 2026, some unsharp): the small buildings that still had a made-up look. West side fronts look east ---
+    { at: [-383, -592], face: [1, 0], col: '#8d4a3a', trim: '#d9d9d6', sash: '#f1f1ee', g: 4.0, fl: 3, fh: 3.1, bays: 3, floors: [{ win: '22' }, { win: 'steel' }, { win: 'steel' }], cornice: 'coping', cornCol: '#3a3d42', sf: 'modern', sfCol: '#8f9296', fascia: '#8f9296', shops: 1 },   // 206 Bond: a new four-storey infill, grey at the street, brick above
+    { at: [-383, -582], face: [1, 0], col: '#b99468', trim: '#e6dcc4', fl: 2, bays: 3, win: '11', cornice: 'bracket', cornCol: '#cdbb95', sfCol: '#2a2d31', fascia: '#e2b93b', shops: 1 },   // 208 Bond (Bond Street Bar): three storeys of buff brick, a yellow sign band
+    { at: [-385, -503], face: [1, 0], wall: 'stucco', col: '#eeeeea', fl: 0, top: 1.8, cornice: 'coping', sf: 'modern', sfCol: '#8d4a3a', pier: '#8d4a3a', fascia: '#eeeeea', shops: 2 },   // 311 Bond: one storey, a white top over brick and big windows
+    { at: [-387, -404], face: [1, 0], wall: 'stucco', col: '#e6dcc0', trim: '#f1ead6', fl: 1, bays: 3, win: '11', cornice: 'coping', sf: 'modern', sfCol: '#3a3f44', shops: 2 },   // 419 Bond (Pasta Volo): cream stucco, two storeys
+    { at: [-386, -393], face: [1, 0], col: '#8a5a45', trim: '#e9e2d0', fl: 1, bays: 4, win: '11', cornice: 'brick', sf: 'none', base: 0.3, gWin: 'w11', doorAt: 0.25 },   // 421 Bond: brown brick, two storeys
+    { at: [-356, -393], face: [-1, 0], col: '#3a3c40', trim: '#2a2d31', sash: '#23262a', fl: 1, bays: 2, win: '22', cornice: 'coping', cornCol: '#2a2d31', sf: 'none', base: 0, gWin: 'w22', doorAt: 0.6, doorW: 3.0 },   // across the street: a dark two-storey box with a wide door
+    { at: [-387, -355], face: [1, 0], wall: 'clap', col: '#f1f0ec', trim: '#ffffff', fl: 1, bays: 2, win: '11', cornice: 'none', crest: 'tri', crestW: 1, crestH: 2.4, sf: 'none', base: 0.5, gWin: 'w11', doorAt: 0.5 },   // 501 Bond: a white gabled house
+    { at: [-386, -341], face: [1, 0], wall: 'clap', col: '#d9cfb8', trim: '#f4f1e8', fl: 1, bays: 3, win: '11', cornice: 'metal', sf: 'none', base: 0.5, gWin: 'w11', doorAt: 0.5 },   // (blurred in the street picture: a plain house of a neutral colour)
+    { at: [-386, -331], face: [1, 0], col: '#9a4a3c', trim: '#f4f1e8', sash: '#f4f1e8', g: 4.2, fl: 0, top: 1.0, cornice: 'metal', cornCol: '#f4f1e8', sf: 'none', base: 0.4, gWin: 'w11', doorAt: 0.6 },   // 507 Bond: low red brick with white windows and a white doorway
     // --- two schools and the Salvation Army (street pictures of Oct 2025; names and pins from Google Maps) ---
     { at: [-290, -330], free: true, col: '#9a4a3c', trim: '#e0d8c4', sash: '#3a3f44', g: 4.0, fl: 2, fh: 3.8, top: 1.0, bayW: 4.6, win: '22', per: 2, belt: [0, 1, 2], cornice: 'coping', cornCol: '#e0d8c4', sf: 'none', base: 1.0, baseCol: '#d9cfb6', gWin: 'w22', extra: marshallFront },   // Thurgood Marshall Elementary School, 600 Monroe Avenue: three storeys of red brick with cream bands
     { at: [-117, -266], free: true, col: '#8f4a3a', trim: '#d9d2c2', sash: '#e6e2d8', g: 3.8, fl: 4, fh: 3.3, top: 1.0, bayW: 3.3, win: '11', cornice: 'coping', sf: 'none', base: 0.9, baseCol: '#cfc8b8', gWin: 'w11', doorAt: 0.5 },   // Hope Academy Charter School, 601 Grand Avenue: five storeys of red brick
@@ -462,7 +473,7 @@ export function buildDowntown({ town, places = [] }) {
   town.claimed.forEach((f, i) => { const inside = q => inPoly(q[0], q[1], f.pts), mid = [(f.bb[0] + f.bb[2]) / 2, (f.bb[1] + f.bb[3]) / 2], R = RECIPES.find(r => inside(r.at)); town.release(f);
     if (R && !used.has(R)) { used.add(R); raise(R, f.pts); return; }
     if (R || RECIPES.some(r => (r.also && r.also.some(inside)) || (outlineOf(r) && inPoly(mid[0], mid[1], outlineOf(r))))) return;   // swallowed by a recipe's own outline
-    building(f.pts, autoLook(f, i)); });
+    building(f.pts, { ...autoLook(f, i), auto: 1 })   /* (auto: 1 marks a building with no recipe of its own, for the checking tools) */; });
   for (const R of RECIPES) if (!used.has(R)) { if (outlineOf(R)) raise(R, null); else console.warn('ASBURY downtown: no map outline at', R.at); }
 
   // ---------- the streets themselves: trees and lamps at the kerb of the shopping streets, a band of brick pavers along Cookman ----------

@@ -15,7 +15,8 @@ export const SUN = [0.557, 0.616, 0.557];                          // toward the
 export const SEA_Y = -1.35;
 
 // ---------- small helpers ----------
-const rnd = (seed => () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; })(20261129);
+const dice = seed => () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+let rnd = dice(20261129);   // (let: a few houses borrow their own dice for a moment, see putUp below)
 const lerp = (a, b, t) => a + (b - a) * t, clamp = (x, a, b) => Math.max(a, Math.min(b, x)), smooth = t => { t = clamp(t, 0, 1); return t * t * (3 - 2 * t); };
 export function canvasTex(w, h, draw, opt = {}) { const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d'), w, h); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.wrapS = t.wrapT = opt.clamp ? THREE.ClampToEdgeWrapping : THREE.RepeatWrapping; t.anisotropy = opt.aniso || 4; return t; }
 function speckle(base, dots, n = 900, size = 128) { return canvasTex(size, size, (g, w, h) => { g.fillStyle = base; g.fillRect(0, 0, w, h); for (let i = 0; i < n; i++) { g.fillStyle = dots[(Math.random() * dots.length) | 0]; const s = 1 + Math.random() * 2; g.fillRect(Math.random() * w, Math.random() * h, s, s); } }); }
@@ -165,8 +166,9 @@ export function buildTown({ skip = () => false, claim = null } = {}) {   // clai
   const hex = h => { const c = new THREE.Color(h); return [c.r, c.g, c.b]; }, pick = a => a[(rnd() * a.length) | 0], AWNINGS = ['#b9281a', '#1f4f8f', '#2f6b5e', '#23272c', '#c98a1b', '#7a2d5e', '#0f6f86', '#e9dcc2'];
   const TALL = [[392, 302, 58, 'modern'], [257, 450, 27, 'brick'], [386, 650, 31, 'brick'], [428, -68, 15, 'modern'], [400, 993, 62, 'modern'], [300, 76, 7, 'brick'], [247, 404, 9, 'brick']];   // known ones: [u, v, height, look]
   const SCRAP = { house: new Soup(), brick: new Soup(), modern: new Soup(), store: new Soup() }, SCRAPR = new Soup();   // a claimed outline (see CLAIM) is still worked through here, into these throw-away piles: that keeps every random choice for the REST of the town exactly as it was before the kit existed
-  ORDER.forEach(f => { const WL = f.ghost ? SCRAP : WALL, RF = f.ghost ? SCRAPR : ROOF, ob = f.ghost ? {} : f.ob, pts = f.pts, bb = f.bb, cu = (bb[0] + bb[2]) / 2, cv = (bb[1] + bb[3]) / 2, area = f.area;
-    const downtown = cu < -60 && cv < -330 && cu > -700, front = cu > 322, isRect = pts.length === 8; let style = downtown ? 'brick' : front ? 'modern' : area > 700 ? 'brick' : 'house', h = f.h || 0;
+  // west = 1: worked through as before, into the throw-away piles (so the dice fall as they always did) · west = 2: built for real, as a house, on dice of its own
+  const putUp = (f, west) => { const ghost = f.ghost || west === 1, WL = ghost ? SCRAP : WALL, RF = ghost ? SCRAPR : ROOF, ob = ghost ? {} : f.ob, pts = f.pts, bb = f.bb, cu = (bb[0] + bb[2]) / 2, cv = (bb[1] + bb[3]) / 2, area = f.area;
+    const downtown = cu < -60 && cv < -330 && cu > -700 && west !== 2, front = cu > 322, isRect = pts.length === 8; let style = downtown ? 'brick' : front ? 'modern' : area > 700 ? 'brick' : 'house', h = f.h || 0;
     if (!h) h = style === 'house' ? 5.6 + rnd() * 3.2 : downtown ? 8 + Math.floor(rnd() * 3) * 3.2 : area > 2500 ? 13 : area > 900 ? 10 : 6.5 + rnd() * 3;
     for (const [tu, tv, th, ts] of TALL) if (inPoly(tu, tv, pts)) { h = th; style = ts; }
     ob.h = h;
@@ -202,7 +204,9 @@ export function buildTown({ skip = () => false, claim = null } = {}) {   // clai
         // things on the roof: air handlers and stair heads, so the skyline is not a row of lids
         for (let k = area > 1500 ? 3 : area > 600 ? 2 : area > 220 ? 1 : 0, tries = 0; k > 0 && tries < 14; tries++) { const w2 = 0.9 + rnd() * 1.1, d2 = 0.8 + rnd() * 0.8, x = lerp(bb[0], bb[2], 0.15 + rnd() * 0.7), y = lerp(bb[1], bb[3], 0.15 + rnd() * 0.7), hh = 1 + rnd() * 1.6; if (![[-w2, -d2], [w2, -d2], [w2, d2], [-w2, d2]].every(([dx, dy]) => inPoly(x + dx * 1.6, y + dy * 1.6, pts))) continue; k--;
           const g0 = hex(pick(['#9aa0a6', '#7d8388', '#b8b2a7', '#6f7377'])), g1 = g0.map(v => v * 0.8), q = [[x - w2, y - d2], [x + w2, y - d2], [x + w2, y + d2], [x - w2, y + d2]]; for (let i = 0; i < 4; i++) { const a = q[i], b = q[(i + 1) % 4]; RF.quad(P3(a[0], a[1], h), P3(b[0], b[1], h), P3(b[0], b[1], h + hh), P3(a[0], a[1], h + hh), z2, z2, z2, z2, i % 2 ? g0 : g1); } RF.quad(P3(q[0][0], q[0][1], h + hh), P3(q[1][0], q[1][1], h + hh), P3(q[2][0], q[2][1], h + hh), P3(q[3][0], q[3][1], h + hh), z2, z2, z2, z2, g0); } } } 
-    if (!f.ghost && style === 'house') HOUSES.push({ pts, bb, h, area, wall: wc, roofC: rc, roof: roofInfo, ob }); });
+    if (!ghost && style === 'house') HOUSES.push({ pts, bb, h, area, wall: wc, roofC: rc, roof: roofInfo, ob }); };
+  // west of the tracks, the house-sized outlines inside the downtown box are houses, not shops (1 Dec 2026)
+  ORDER.forEach(f => { const cu = (f.bb[0] + f.bb[2]) / 2, cv = (f.bb[1] + f.bb[3]) / 2; if (!f.ghost && cu < -598 && cu > -700 && cv < -330 && f.area < 420) { putUp(f, 1); const keep = rnd; rnd = dice(((Math.round(cu * 7) * 73856093) ^ (Math.round(cv * 7) * 19349663)) >>> 0); putUp(f, 2); rnd = keep; } else putUp(f); });
   const win = (wall, frame, glass, sill) => canvasTex(128, 128, (g, w, h) => { g.fillStyle = wall; g.fillRect(0, 0, w, h); if (sill) { g.fillStyle = sill; for (let y = 8; y < h; y += 12) g.fillRect(0, y, w, 1); } g.fillStyle = frame; g.fillRect(34, 26, 60, 72); g.fillStyle = glass; g.fillRect(39, 31, 50, 62); g.fillStyle = frame; g.fillRect(62, 31, 4, 62); g.fillRect(39, 59, 50, 4); g.fillStyle = 'rgba(255,255,255,.28)'; g.fillRect(41, 33, 18, 24); });
   const TEX = { house: win('#e9e7e2', '#ffffff', '#5b7890', 'rgba(0,0,0,.07)'),   // (the wall a shade under white, so the white window trim shows on a painted house)
     brick: canvasTex(128, 128, (g, w, h) => { g.fillStyle = '#f2ece6'; g.fillRect(0, 0, w, h); g.fillStyle = 'rgba(0,0,0,.09)'; for (let y = 0; y < h; y += 8) { g.fillRect(0, y, w, 1); for (let x = (y / 8) % 2 ? 0 : 8; x < w; x += 16) g.fillRect(x, y, 1, 8); } g.fillStyle = '#e9e2d6'; g.fillRect(36, 28, 56, 70); g.fillStyle = '#44586b'; g.fillRect(40, 32, 48, 62); g.fillStyle = '#e9e2d6'; g.fillRect(62, 32, 3, 62); g.fillStyle = 'rgba(255,255,255,.25)'; g.fillRect(42, 34, 18, 22); }),

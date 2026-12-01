@@ -10,7 +10,7 @@
 const Z2 = [0, 0], SLATE = '#4b525b', CLAY = '#b4553c', COPPER = '#5d9a86', WHITE = '#f1ede3', DARK = '#3a3d42', COURSE = 3.4;
 
 // points inside the map outlines of the public buildings that stand away from downtown (downtown.js claims those outlines)
-export const CIVIC_AT = [[-451, -90], [-118, -41], [-135, -72], [-57, 41.5], [-126, 205], [97, -38], [-262, 277], [-24.5, -152.5], [-50, -183], [-49, 397.5], [-393, 165]];
+export const CIVIC_AT = [[-451, -90], [-118, -41], [-135, -72], [-57, 41.5], [-126, 205], [97, -38], [-262, 277], [-24.5, -152.5], [-50, -183], [-49, 397.5], [-393, 165], [-691, -517]];
 
 // ---------- pictures added to the downtown sheet: pointed windows and doors, an engine-house door, belfry slats, a round window ----------
 export function civicSprites({ sprite, FR, FR2 }) {
@@ -134,11 +134,22 @@ function municipal(K) { const BR = '#9a7355', BAND = '#d9d2c2', DK = '#2a2d31', 
   K.building(K.box(-551, -532.1, -534, -515.9), { free: true, rearLook: false, wall: 'brick', col: BR, trim: BAND, sash: DK, sf: 'none', g: 5.0, fl: 0, top: 0.5, cornice: 'coping', cornCol: DARK, base: 0.4, baseCol: '#7d5d45', gWin: 'wSteel', bayW: 3.3, doorAt: 0.5, doorW: 2.4, doorCol: '#8a8f94', signY: 3.75, noUnits: true });
   lot(K, -526.6, -574, -491.5, -489.5, [-521, -509.5, -506.5, -495]); K.block(-504.4, -525.4, -501.6, -522.6, 0, 0.1, K.rgb('#8fae6f')); flagpole(K, -503, -524, 11, [0, -1]); }
 
-// The train station (NJ Transit, the James J. Howard Transportation Center), by the tracks at the foot of Cookman Avenue. NOT checked against
-// a picture: a low building of the same brown brick as the Municipal Complex, a shelter roof along the street side and the track side.
-function station(K) { const DK = K.rgb(DARK);
-  K.building(K.box(-558, -646, -537, -615), { free: true, rearLook: false, wall: 'brick', col: '#9a7355', trim: '#d9d2c2', sash: '#2a2d31', sf: 'none', g: 4.6, fl: 0, top: 0.7, cornice: 'coping', cornCol: DARK, base: 0.5, baseCol: '#7d5d45', gWin: 'wSteel', bayW: 4.2, noUnits: true, signY: 4.17, signOut: [2.66, 1, 0],
-    extra: F => { const s = sideOf(F); if (s !== 'E' && s !== 'W') return; K.ledge(F, -0.4, F.W + 0.4, 3.9, 4.15, 2.6, DK); for (let i = 0; i <= 4; i++) { const d = 1.2 + i * (F.W - 2.4) / 4; K.ledge(F, d - 0.09, d + 0.09, 0, 3.9, 0.18, DK, 2.3, null, 'tb'); } K.spr(F, 'door2', F.W / 2 - 1.1, F.W / 2 + 1.1, 0, 2.6, 0.07, K.rgb('#8a8f94')); } }); }
+// The train station (NJ Transit, the James J. Howard Transportation Center, opened 1985), east of the tracks at the foot of Cookman Avenue, just south of
+// City Hall. Checked on 1 Dec 2026 against an air picture and a written description with photographs (subwaynut.com): a brick building whose flat roof
+// floats on a band of high windows; a short covered walk to the New York-bound platform beside it; two high side platforms, the east one roofed along
+// its southern half; small shelters over the stairs of the tunnel under the tracks. Not seen from the street: colours of the steel and the roof are a guess.
+function station(K) { const CONC = K.rgb('#b9b5aa'), ST = K.rgb('#3d4a4c'), YEL = K.rgb('#e2b93b'), GL = K.rgb('#8fa3ad'), u0 = -558, v0 = -646, u1 = -537, v1 = -615, yW = 4.2, yG = 5.4;
+  K.building(K.box(u0, v0, u1, v1), { free: true, rearLook: false, wall: 'brick', col: '#9a6a52', trim: '#d9d2c2', sash: '#2a2d31', sf: 'none', g: yW, fl: 0, top: 0, par: 0, cornice: 'none', base: 0.5, baseCol: '#7d5d45', gWin: 'wSteel', bayW: 4.2, noUnits: true, signY: 2.45,
+    extra: F => { const s = sideOf(F); if (s === 'E' || s === 'W') K.spr(F, 'door2', F.W / 2 - 1.1, F.W / 2 + 1.1, 0, 2.6, 0.07, K.rgb('#8a8f94')); } });
+  const q = [[u0 + 0.3, v0 + 0.3], [u1 - 0.3, v0 + 0.3], [u1 - 0.3, v1 - 0.3], [u0 + 0.3, v1 - 0.3]];   // the band of high windows, then the roof that sails out over the walls
+  for (let i = 0; i < 4; i++) { const F = K.frame(q[i], q[(i + 1) % 4]), n = Math.round(F.W / 2.4), w = F.W / n; K.rect(K.S.plain, F, 0, F.W, yW, yG, 0, K.rgb('#2f3d47')); for (let j = 0; j < n; j++) K.spr(F, 'wPane', j * w + 0.1, (j + 1) * w - 0.1, yW + 0.08, yG - 0.08, 0.03, K.rgb('#7f97a5')); }
+  K.block(u0 - 1.1, v0 - 1.1, u1 + 1.1, v1 + 1.1, yG, yG + 0.42, K.rgb('#d9d6cc'));
+  const PE = [-569.6, -722, -565.4, -612], PW = [-582.9, -722, -578.9, -612];   // the two platforms (the rails run at u = -572.5 and -576)
+  for (const [P, edge] of [[PE, PE[0]], [PW, PW[2] - 0.45]]) { K.block(P[0], P[1], P[2], P[3], 0, 1.2, CONC); K.block(edge, P[1], edge + 0.45, P[3], 1.2, 1.23, YEL); K.town.addObstacle(K.box(P[0], P[1], P[2], P[3]), 'h', 1.2);
+    const a = P[0] + 0.4, b = P[2] - 0.4; K.block(a, -622, b, -616.5, 1.2, 3.8, GL); K.block(a - 0.25, -622.25, b + 0.25, -616.25, 3.8, 4.0, ST); }   // (a shelter over the tunnel stairs on each)
+  K.block(PE[0] - 0.3, -722, PE[2] + 0.5, -662, 4.3, 4.5, ST); for (let v = -719; v <= -664; v += 9) K.block(-567.62, v - 0.12, -567.38, v + 0.12, 1.2, 4.3, ST);   // the roof over the southern half of the east platform
+  K.block(PE[2], -632.6, u0, -628.4, 3.0, 3.18, ST); for (const v of [-632.5, -628.7]) K.block(-561.9, v, -561.7, v + 0.2, 0, 3.0, ST);   // the covered walk from the building to the platform
+  for (let k = 0; k < 3; k++) K.block(PE[2], -633, PE[2] + 0.9 * (3 - k), -628, 0, 0.3 * (k + 1), CONC); }
 
 // ---------- the places of worship ----------
 // Trinity Church (Episcopal), 503 Asbury Ave at Grand Ave: grey stone, a square tower with red doors toward Asbury Avenue, the nave's gable

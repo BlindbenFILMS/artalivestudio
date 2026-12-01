@@ -108,7 +108,7 @@ export const PLACES = [
   P('asbury-ale-house', 'Asbury Ale House', 'bar', 'Downtown', '531 Cookman Ave', 'American food and beer', 'check', -208.1, -495.5, { lite: true }),
   P('asbury-social', 'Asbury Social', 'food', 'Downtown', '527 Lake Ave', 'Restaurant', 'check', -180, -583.4, { lite: true }),
   P('boho-hair-salon', 'Boho Hair Salon', 'shop', 'Downtown', '621 Lake Ave', 'Hair salon', 'check', -286, -657.7, { lite: true }),
-  P('bond-street-bar', 'Bond Street Bar', 'bar', 'Downtown', '208 Bond St', 'Bar', 'check', -361.4, -579.1, { lite: true }),
+  P('bond-street-bar', 'Bond Street Bar', 'bar', 'Downtown', '208 Bond St', 'Bar', 'check', -378, -582, { lite: true }),
   P('chop-chop-bang-bang', 'Chop Chop Bang Bang', 'shop', 'Downtown', '408 Emory St', 'Hair salon', 'check', -220.3, -411, { lite: true }),
   P('confections-of-a-rockstar', 'Confections of a Rockstar', 'cafe', 'Downtown', '550 Cookman Ave #104', 'Bake shop', 'check', -154.5, -515, { lite: true }),
   P('cookman-creamery', 'Cookman Creamery', 'cafe', 'Downtown', '711 Cookman Ave', 'Ice cream', 'check', -402, -614.4, { lite: true }),
@@ -240,6 +240,7 @@ export const PLACES = [
   P('board-of-education', 'Asbury Park Board of Education', 'civic', 'Main St & west', '910 4th Ave', 'Offices of the city school district', 'check', -659, 332, { lite: true, sign: 'Board of Education' }),
   P('center-in-asbury-park', 'The Center in Asbury Park', 'civic', 'Main St & west', '806 3rd Ave', 'Non-profit: housing and meals', 'check', -548, 212, { lite: true }),
   P('culinary-education-center', 'Culinary Education Center', 'civic', 'Main St & west', '101 Drury Ln', 'County vocational school for cooking', 'check', -700, 722, { lite: true }),
+  P('asbury-park-no-1-kitchen', 'Asbury Park No. 1 Kitchen', 'food', 'Main St & west', '100 Memorial Dr', 'Chinese take-out in the row of shops by the tracks', 'check', -596, -699, { lite: true, sign: 'No. 1 Kitchen' }),
   P('islander-caribbean', 'Islander Caribbean Restaurant', 'food', 'Main St & west', '100 Memorial Dr', 'Caribbean restaurant in the row of shops by the tracks', 'check', -596, -726.5, { lite: true }),
   // ---- places of worship (each has a board on a post on its lawn, as the real ones do) ----
   P('trinity-church', 'Trinity Church', 'worship', 'The avenues', '503 Asbury Ave', 'Episcopal church of grey stone at Grand Avenue, with a square tower and red doors', 'open', -125, -106.5, { nosign: true, turn: [0, -1], board: 4.8 }),
