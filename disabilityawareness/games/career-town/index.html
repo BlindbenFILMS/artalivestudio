@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html><head>
+<html lang="en"><head>
 <meta charset="utf-8">
 <title>Career Town · Art Alive Studios</title>
 <link rel="icon" href="../../../favicon.png">
 <script>window.__resources = {};</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="assets/runtime.js"></script>
+<script src="assets/a11y.js" defer></script>
 </head>
 <body>
 
@@ -237,13 +238,13 @@
 </style>
 </helmet>
 
-<div style="min-height:100vh; display:flex; flex-direction:column; align-items:center; padding:0 16px 48px;">
+<div role="main" style="min-height:100vh; display:flex; flex-direction:column; align-items:center; padding:0 16px 48px;">
 
   <!-- LOADING -->
   <sc-if value="{{ loading }}" hint-placeholder-val="{{ true }}">
     <div style="min-height:100vh; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:18px;">
       <div style="width:52px; height:52px; border:6px solid #EADBBE; border-top-color:#E65A3C; border-radius:50%; animation:ctSpin 1s linear infinite;"></div>
-      <div style="font-family:'Patrick Hand',cursive; font-size:28px; color:#7A746A;">Loading Career Town…</div>
+      <div style="font-family:'Patrick Hand',cursive; font-size:28px; color:#5F5950;">Loading Career Town…</div>
     </div>
   </sc-if>
 
@@ -254,8 +255,8 @@
       <img src="assets/logo.jpg" alt="ABLE ART Gallery logo" style="width:100%; height:100%; object-fit:contain; display:block;">
     </div>
     <div style="flex:1; min-width:160px;">
-      <div style="font-family:'Patrick Hand',cursive; font-size:22px; line-height:1; color:#2B2A26;">Career Town</div>
-      <div style="font-size:13px; font-weight:700; color:#7A746A;">{{ greeting }}</div>
+      <div role="heading" aria-level="1" style="font-family:'Patrick Hand',cursive; font-size:22px; line-height:1; color:#2B2A26;">Career Town</div>
+      <div style="font-size:13px; font-weight:700; color:#5F5950;">{{ greeting }}</div>
     </div>
     <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
       <div style="display:flex; align-items:center; gap:5px; padding:6px 10px; background:#FFF3D1; border:3px solid #2B2A26; border-radius:11px; font-weight:800; font-size:15px;">
@@ -280,7 +281,7 @@
     </sc-for>
   </div>
 
-  <div style="margin-top:14px; font-size:15px; font-weight:700; color:#7A746A; text-align:center;">
+  <div style="margin-top:14px; font-size:15px; font-weight:700; color:#5F5950; text-align:center;">
     <span style="display:inline-block; width:13px; height:13px; background:#E65A3C; border:2px solid #2B2A26; border-radius:50%; vertical-align:-1px;"></span>
     Ready to explore &nbsp;·&nbsp;
     <span style="display:inline-block; width:13px; height:13px; background:#5AA66A; border:2px solid #2B2A26; border-radius:50%; vertical-align:-1px;"></span>
@@ -298,7 +299,7 @@
   <!-- WELCOME / NAME -->
   <sc-if value="{{ askName }}" hint-placeholder-val="">
     <div style="position:fixed; inset:0; z-index:70; background:rgba(43,42,38,.6); display:flex; align-items:center; justify-content:center; padding:18px;">
-      <div style="width:100%; max-width:460px; background:#FFFBF2; border:4px solid #2B2A26; border-radius:26px; box-shadow:0 12px 0 #2B2A26; padding:30px 26px 28px; text-align:center; animation:ctPop .3s ease;">
+      <div role="dialog" aria-modal="true" aria-label="Welcome to Career Town" style="width:100%; max-width:460px; background:#FFFBF2; border:4px solid #2B2A26; border-radius:26px; box-shadow:0 12px 0 #2B2A26; padding:30px 26px 28px; text-align:center; animation:ctPop .3s ease;">
         <div style="width:74px; height:74px; margin:0 auto 6px; border-radius:50%; background:#FFD24A; border:3px solid #2B2A26; position:relative; animation:ctFloat 3.5s ease-in-out infinite;">
           <span style="position:absolute; left:20px; top:27px; width:9px; height:9px; background:#2B2A26; border-radius:50%;"></span>
           <span style="position:absolute; right:20px; top:27px; width:9px; height:9px; background:#2B2A26; border-radius:50%;"></span>
@@ -315,7 +316,7 @@
   <!-- PROGRESS PANEL -->
   <sc-if value="{{ showProgress }}" hint-placeholder-val="">
     <div onclick="{{ closeProgress }}" style="position:fixed; inset:0; z-index:50; background:rgba(43,42,38,.55); display:flex; align-items:flex-start; justify-content:center; padding:18px; overflow:auto;">
-      <div onclick="{{ stop }}" style="width:100%; max-width:580px; margin:auto; background:#FFFBF2; border:4px solid #2B2A26; border-radius:24px; box-shadow:0 10px 0 #2B2A26; padding:24px; animation:ctPop .25s ease;">
+      <div role="dialog" aria-modal="true" aria-label="{{ progressTitle }}" onclick="{{ stop }}" style="width:100%; max-width:580px; margin:auto; background:#FFFBF2; border:4px solid #2B2A26; border-radius:24px; box-shadow:0 10px 0 #2B2A26; padding:24px; animation:ctPop .25s ease;">
         <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:14px;">
           <div style="font-family:'Patrick Hand',cursive; font-size:30px;">{{ progressTitle }}</div>
           <button type="button" onclick="{{ closeProgress }}" aria-label="Close" style="width:42px; height:42px; flex:none; border-radius:50%; border:3px solid #2B2A26; background:#fff; font-size:22px; font-weight:800; cursor:pointer; font-family:inherit;" style-hover="background:#FFE0E0;">✕</button>
@@ -323,14 +324,14 @@
         <div style="display:flex; gap:12px; margin-bottom:16px; flex-wrap:wrap;">
           <div style="flex:1; min-width:120px; padding:14px; background:#FFF3D1; border:3px solid #2B2A26; border-radius:16px; text-align:center;">
             <div style="font-size:30px; font-weight:800;">🪙 {{ coins }}</div>
-            <div style="font-size:14px; font-weight:700; color:#7A746A;">Career Coins</div>
+            <div style="font-size:14px; font-weight:700; color:#5F5950;">Career Coins</div>
           </div>
           <div style="flex:1; min-width:120px; padding:14px; background:#FFE0E0; border:3px solid #2B2A26; border-radius:16px; text-align:center;">
             <div style="font-size:30px; font-weight:800;">🏅 {{ badgeCount }}</div>
-            <div style="font-size:14px; font-weight:700; color:#7A746A;">Job Badges</div>
+            <div style="font-size:14px; font-weight:700; color:#5F5950;">Job Badges</div>
           </div>
         </div>
-        <div style="font-size:15px; font-weight:800; color:#7A746A; margin-bottom:6px;">Town progress: {{ badgeCount }} of {{ totalCount }} jobs mastered</div>
+        <div style="font-size:15px; font-weight:800; color:#5F5950; margin-bottom:6px;">Town progress: {{ badgeCount }} of {{ totalCount }} jobs mastered</div>
         <div style="height:18px; background:#EDE3CC; border:3px solid #2B2A26; border-radius:999px; overflow:hidden; margin-bottom:18px;">
           <div style="{{ progressBarStyle }}"></div>
         </div>
@@ -340,7 +341,7 @@
               <span style="font-size:24px; line-height:1;">{{ p.icon }}</span>
               <span style="flex:1; text-align:left; line-height:1.1;">
                 <span style="display:block; font-weight:800; font-size:14px;">{{ p.job }}</span>
-                <span style="display:block; font-size:12px; font-weight:700; color:#7A746A;">{{ p.status }}</span>
+                <span style="display:block; font-size:12px; font-weight:700; color:#5F5950;">{{ p.status }}</span>
               </span>
               <sc-if value="{{ p.earned }}" hint-placeholder-val=""><span style="font-size:18px;">{{ p.icon }}</span></sc-if>
             </button>
@@ -354,7 +355,7 @@
   <!-- BUILDING MODAL -->
   <sc-if value="{{ sel }}" hint-placeholder-val="">
     <div onclick="{{ close }}" style="position:fixed; inset:0; z-index:40; background:rgba(43,42,38,.55); display:flex; align-items:flex-start; justify-content:center; padding:18px; overflow:auto;">
-      <div onclick="{{ stop }}" style="width:100%; max-width:620px; margin:auto; background:#FFFBF2; border:4px solid #2B2A26; border-radius:26px; box-shadow:0 12px 0 #2B2A26; overflow:hidden; animation:ctPop .25s ease;">
+      <div role="dialog" aria-modal="true" aria-label="{{ sel.name }}" onclick="{{ stop }}" style="width:100%; max-width:620px; margin:auto; background:#FFFBF2; border:4px solid #2B2A26; border-radius:26px; box-shadow:0 12px 0 #2B2A26; overflow:hidden; animation:ctPop .25s ease;">
 
         <div style="{{ sel.headerStyle }}">
           <div style="display:flex; align-items:center; gap:14px;">
@@ -370,12 +371,12 @@
         <!-- INTRO COVER -->
         <sc-if value="{{ sel.showIntro }}" hint-placeholder-val="">
           <div style="padding:22px 24px 26px; text-align:center; animation:ctSlideUp .25s ease;">
-            <div style="font-size:13px; font-weight:800; letter-spacing:.14em; color:#7A746A;">EMPLOYEE TRAINING</div>
+            <div style="font-size:13px; font-weight:800; letter-spacing:.14em; color:#5F5950;">EMPLOYEE TRAINING</div>
             <div style="font-family:'Patrick Hand',cursive; font-size:34px; line-height:1.05; margin-top:4px;">Become a {{ sel.job }}!</div>
             <div style="font-size:17px; font-weight:700; color:#5C564C; max-width:430px; margin:8px auto 0;">Complete these 5 steps to earn your {{ sel.job }} badge.</div>
             <button type="button" onclick="{{ startTraining }}" data-no-tick="1" style="margin:18px auto 6px; display:block; width:100%; max-width:390px; padding:16px; background:#FFD24A; border:3px solid #2B2A26; border-radius:16px; box-shadow:0 5px 0 #2B2A26; font-family:inherit; font-weight:800; font-size:20px; cursor:pointer;" style-hover="filter:brightness(.97);" style-active="transform:translateY(3px); box-shadow:0 2px 0 #2B2A26;">▶ {{ sel.intro.startLabel }}</button>
-            <div style="font-size:16px; font-weight:800; color:#7A746A;">{{ sel.intro.doneLabel }}</div>
-            <div style="margin-top:18px; font-size:14px; font-weight:800; letter-spacing:.05em; color:#7A746A; text-align:left; max-width:390px; margin-left:auto; margin-right:auto;">YOUR 5 STEPS</div>
+            <div style="font-size:16px; font-weight:800; color:#5F5950;">{{ sel.intro.doneLabel }}</div>
+            <div style="margin-top:18px; font-size:14px; font-weight:800; letter-spacing:.05em; color:#5F5950; text-align:left; max-width:390px; margin-left:auto; margin-right:auto;">YOUR 5 STEPS</div>
             <div style="display:flex; flex-direction:column; gap:9px; margin:8px auto 0; max-width:390px; text-align:left;">
               <sc-for list="{{ sel.intro.steps }}" as="st" hint-placeholder-count="5">
                 <div style="{{ st.style }}">
@@ -407,7 +408,7 @@
           <sc-if value="{{ isLearn }}" hint-placeholder-val="">
             <div style="animation:ctSlideUp .25s ease;">
               <div style="font-size:19px; font-weight:800; line-height:1.4; margin-bottom:14px;">{{ sel.learn.what }}</div>
-              <div style="font-weight:800; font-size:16px; color:#7A746A; margin-bottom:8px;">What you do:</div>
+              <div style="font-weight:800; font-size:16px; color:#5F5950; margin-bottom:8px;">What you do:</div>
               <div style="display:flex; flex-direction:column; gap:8px; margin-bottom:16px;">
                 <sc-for list="{{ sel.learn.does }}" as="d" hint-placeholder-count="3">
                   <div style="display:flex; gap:10px; align-items:flex-start; padding:11px 14px; background:#FFF3D1; border:2px solid #2B2A26; border-radius:13px; font-size:17px; font-weight:700;">
@@ -415,7 +416,7 @@
                   </div>
                 </sc-for>
               </div>
-              <div style="font-weight:800; font-size:16px; color:#7A746A; margin-bottom:8px;">Skills you use:</div>
+              <div style="font-weight:800; font-size:16px; color:#5F5950; margin-bottom:8px;">Skills you use:</div>
               <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:16px;">
                 <sc-for list="{{ sel.learn.skills }}" as="s" hint-placeholder-count="3">
                   <span style="padding:7px 14px; background:#D9EAD3; border:2px solid #2B2A26; border-radius:999px; font-weight:800; font-size:15px;">{{ s }}</span>
@@ -436,7 +437,7 @@
               </div>
               <div style="text-align:center; padding:28px 18px; background:#FFF3D1; border:3px solid #2B2A26; border-radius:18px; min-height:200px; display:flex; flex-direction:column; align-items:center; justify-content:center;">
                 <div style="font-size:70px; line-height:1; animation:ctPop .3s ease;" key="{{ dap.step }}">{{ dap.icon }}</div>
-                <div style="font-size:15px; font-weight:800; color:#7A746A; margin-top:14px; letter-spacing:.04em;">{{ dap.label }}</div>
+                <div style="font-size:15px; font-weight:800; color:#5F5950; margin-top:14px; letter-spacing:.04em;">{{ dap.label }}</div>
                 <div style="font-size:22px; font-weight:800; line-height:1.35; margin-top:6px; max-width:440px;">{{ dap.text }}</div>
               </div>
               <div style="display:flex; gap:10px; margin-top:16px;">
@@ -468,7 +469,7 @@
           <!-- QUIZ -->
           <sc-if value="{{ isQuiz }}" hint-placeholder-val="">
             <div style="animation:ctSlideUp .25s ease;">
-              <div style="font-size:14px; font-weight:800; color:#7A746A; letter-spacing:.05em; margin-bottom:6px;">QUESTION {{ quiz.num }} OF {{ quiz.total }}</div>
+              <div style="font-size:14px; font-weight:800; color:#5F5950; letter-spacing:.05em; margin-bottom:6px;">QUESTION {{ quiz.num }} OF {{ quiz.total }}</div>
               <div style="font-size:22px; font-weight:800; line-height:1.35; margin-bottom:16px;">{{ quiz.q }}</div>
               <div style="display:flex; flex-direction:column; gap:10px;">
                 <sc-for list="{{ quiz.options }}" as="o" hint-placeholder-count="3">
@@ -510,7 +511,7 @@
                         <span style="font-size:26px;">{{ it.icon }}</span><span style="font-size:13px; font-weight:800;">{{ it.label }}</span>
                       </button>
                     </sc-for>
-                    <sc-if value="{{ game.allPicked }}" hint-placeholder-val=""><span style="font-size:15px; font-weight:700; color:#7A746A; align-self:center;">All items placed!</span></sc-if>
+                    <sc-if value="{{ game.allPicked }}" hint-placeholder-val=""><span style="font-size:15px; font-weight:700; color:#5F5950; align-self:center;">All items placed!</span></sc-if>
                   </div>
                   <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:10px;">
                     <sc-for list="{{ game.bins }}" as="bin" hint-placeholder-count="3">
@@ -536,7 +537,7 @@
                         <span style="font-size:24px;">{{ t.icon }}</span><span style="font-size:12px; font-weight:800;">{{ t.label }}</span><span style="font-size:11px; font-weight:800; color:#C0392B;">tap to remove</span>
                       </button>
                     </sc-for>
-                    <sc-if value="{{ game.trayEmpty }}" hint-placeholder-val="{{ true }}"><span style="font-size:15px; font-weight:700; color:#7A746A; align-self:center;">Tap items below to add them</span></sc-if>
+                    <sc-if value="{{ game.trayEmpty }}" hint-placeholder-val="{{ true }}"><span style="font-size:15px; font-weight:700; color:#5F5950; align-self:center;">Tap items below to add them</span></sc-if>
                   </div>
                   <div style="display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin-bottom:14px;">
                     <sc-for list="{{ game.options }}" as="o" hint-placeholder-count="6">
@@ -557,9 +558,9 @@
                         <span style="font-size:24px;">{{ s.icon }}</span><span style="font-size:12px; font-weight:800;">{{ s.label }}</span>
                       </div>
                     </sc-for>
-                    <sc-if value="{{ game.seqEmpty }}" hint-placeholder-val="{{ true }}"><span style="font-size:15px; font-weight:700; color:#7A746A; align-self:center;">Your steps will line up here</span></sc-if>
+                    <sc-if value="{{ game.seqEmpty }}" hint-placeholder-val="{{ true }}"><span style="font-size:15px; font-weight:700; color:#5F5950; align-self:center;">Your steps will line up here</span></sc-if>
                   </div>
-                  <div style="font-size:15px; font-weight:800; color:#7A746A; margin-bottom:8px;">Tap the next step:</div>
+                  <div style="font-size:15px; font-weight:800; color:#5F5950; margin-bottom:8px;">Tap the next step:</div>
                   <div style="display:flex; flex-wrap:wrap; gap:10px; justify-content:center;">
                     <sc-for list="{{ game.seqPool }}" as="s" hint-placeholder-count="4">
                       <button type="button" onclick="{{ s.onClick }}" style="{{ s.style }}" style-hover="filter:brightness(.97);">
@@ -628,7 +629,7 @@
                   </div>
                   <div style="flex:1; padding:13px 16px; background:#E6F0FA; border:3px solid #2B2A26; border-radius:4px 16px 16px 16px; font-size:19px; font-weight:800; line-height:1.35;">{{ iv.q }}</div>
                 </div>
-                <div style="font-size:14px; font-weight:800; color:#7A746A; margin-bottom:8px;">Pick your answer:</div>
+                <div style="font-size:14px; font-weight:800; color:#5F5950; margin-bottom:8px;">Pick your answer:</div>
                 <div style="display:flex; flex-direction:column; gap:10px;">
                   <sc-for list="{{ iv.options }}" as="o" hint-placeholder-count="2">
                     <button type="button" onclick="{{ o.onClick }}" style="{{ o.style }}" style-hover="filter:brightness(.98);">{{ o.text }}</button>
@@ -652,7 +653,7 @@
               <span style="font-size:19px;">🎓</span><span>{{ levelLabel }}</span>
             </button>
           </div>
-          <div style="font-size:15px; font-weight:800; color:#7A746A;">{{ sel.progressLabel }}</div>
+          <div style="font-size:15px; font-weight:800; color:#5F5950;">{{ sel.progressLabel }}</div>
         </div>
         </sc-if>
 
@@ -663,12 +664,12 @@
   <!-- CELEBRATION -->
   <sc-if value="{{ celebrate }}" hint-placeholder-val="">
     <div onclick="{{ closeCelebrate }}" style="position:fixed; inset:0; z-index:80; background:rgba(43,42,38,.7); display:flex; align-items:center; justify-content:center; padding:18px; overflow:hidden;">
-      <div onclick="{{ stop }}" style="position:relative; width:100%; max-width:460px; background:#FFFBF2; border:4px solid #2B2A26; border-radius:26px; box-shadow:0 12px 0 #2B2A26; padding:30px 26px 28px; text-align:center; animation:ctPop .35s ease;">
+      <div role="dialog" aria-modal="true" aria-label="Badge earned" onclick="{{ stop }}" style="position:relative; width:100%; max-width:460px; background:#FFFBF2; border:4px solid #2B2A26; border-radius:26px; box-shadow:0 12px 0 #2B2A26; padding:30px 26px 28px; text-align:center; animation:ctPop .35s ease;">
         <span style="position:absolute; top:-12px; left:22px; font-size:26px; animation:ctFloat 2.2s ease-in-out infinite;">🎉</span>
         <span style="position:absolute; top:-16px; right:28px; font-size:26px; animation:ctFloat 2.6s ease-in-out infinite;">✨</span>
         <span style="position:absolute; top:46px; left:-8px; font-size:22px; animation:ctFloat 3s ease-in-out infinite;">🎊</span>
         <span style="position:absolute; top:58px; right:-6px; font-size:22px; animation:ctFloat 2.4s ease-in-out infinite;">⭐</span>
-        <div style="font-size:13px; font-weight:800; letter-spacing:.16em; color:#7A746A;">BADGE EARNED</div>
+        <div style="font-size:13px; font-weight:800; letter-spacing:.16em; color:#5F5950;">BADGE EARNED</div>
         <div style="width:128px; height:128px; margin:14px auto 0; position:relative; animation:ctFloat 3s ease-in-out infinite;">
           <div style="position:absolute; inset:0; border-radius:50%; background:{{ celebrate.color }}; border:5px solid #2B2A26; display:flex; align-items:center; justify-content:center; font-size:58px; box-shadow:0 6px 0 #2B2A26;">{{ celebrate.icon }}</div>
           <span style="position:absolute; bottom:-8px; right:2px; font-size:38px;">🏅</span>
@@ -1011,7 +1012,7 @@ class Component extends DCLogic {
       hint = g.multi ? 'Tap all the right ones, then press Check!' : 'Tap the right one!';
     }
     out.hint = hint;
-    out.hintStyle = 'font-size:15px; font-weight:700; color:' + (G.wrong ? '#C0392B' : '#7A746A') + '; margin-bottom:12px;';
+    out.hintStyle = 'font-size:15px; font-weight:700; color:' + (G.wrong ? '#C0392B' : '#5F5950') + '; margin-bottom:12px;';
     return out;
   }
 }

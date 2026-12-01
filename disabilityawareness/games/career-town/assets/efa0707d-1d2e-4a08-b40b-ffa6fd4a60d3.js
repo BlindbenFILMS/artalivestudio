@@ -93,7 +93,7 @@
     var s = this;
     var files = { city: 'assets/snd-city.mp3', fun: 'assets/snd-fun.mp3', market: 'assets/snd-market.mp3' };
     this._loadP = Promise.all(Object.keys(files).map(function (k) {
-      return fetch(files[k]).then(function (r) { return r.arrayBuffer(); }).then(function (ab) {
+      return fetch(files[k]).then(function (r) { if (!r.ok) throw new Error('missing'); return r.arrayBuffer(); }).then(function (ab) {
         return new Promise(function (res, rej) { s.ctx.decodeAudioData(ab, function (b) { s.buffers[k] = b; res(); }, function (e) { rej(e); }); });
       }).catch(function (e) {});
     }));

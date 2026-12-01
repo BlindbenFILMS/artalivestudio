@@ -23,6 +23,14 @@ The old Vimeo links stopped working (Vimeo answers 403), so every puzzle now pla
 
 ## Career Town
 `games/career-town/` is the unpacked version of `Career Town (deploy).html`: the same game in normal files (2 MB instead of one 10 MB file), with React served from this site.
+- The city background sounds (`assets/snd-city.mp3`, `snd-fun.mp3`, `snd-market.mp3`) were never part of the Claude Design export, so the game skips them. Drop the three files into `games/career-town/assets/` and they will play.
+
+## Accessibility
+Every page and game passes an automated WCAG 2.2 AA check (axe), and every game can be played with the keyboard alone or with a screen reader:
+- Puzzles and trivia: `games/game-a11y.js` adds keyboard play, spoken names for every tile and square, spoken results and focus that follows the game. Tiles are named by the part of the painting they show ("the top left piece").
+- Wheel of Awareness: `games/wheel/a11y.js` reads out the wheel, the spin, the phrase so far and every guess; typing a letter on the keyboard guesses it.
+- Career Town: `games/career-town/assets/a11y.js` moves focus into each pop-up, keeps Tab inside it, and Escape closes it.
+- Small grey labels in the games were brightened to 4.5:1 contrast.
 
 ## Interim links to update later
 - "Join now" ($1/month) and "Shop merch" still go to the Wix store pages. Swap in Stripe payment links before Wix is cancelled.

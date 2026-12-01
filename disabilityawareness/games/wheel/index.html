@@ -10,26 +10,38 @@
 <link rel="icon" href="../../../favicon.png">
 <style>
 body{margin:0;min-height:100vh;background:#050a1a;color:#f5f5f5;font-family:system-ui,sans-serif}
-.back-link{position:fixed;left:12px;top:12px;z-index:1;color:#eab308}
 noscript p{padding:24px}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.aw-overlay button:focus-visible{outline:3px solid #eab308;outline-offset:3px}
+.aw-overlay .aw-board-top{padding-right:40px}
+.aw-overlay .aw-close{color:rgba(245,245,245,0.75)}
+/* brighter small labels: 4.5:1 contrast on the wheel's blue */
+.aw-overlay .aw-intro-sub{color:rgba(245,245,245,0.7)}
+.aw-overlay .aw-total-score,.aw-overlay .aw-tip-num,.aw-overlay .aw-solved-score-lbl{color:rgba(245,245,245,0.68)}
+.aw-overlay .aw-tip-nav button,.aw-overlay .aw-reveal-ans-btn,.aw-overlay .aw-close-btn,.aw-overlay .aw-reveal-next{color:rgba(245,245,245,0.75)}
+.aw-overlay .aw-score-pill{color:rgba(245,245,245,0.78)}
+.aw-overlay .aw-board-tip{color:rgba(245,245,245,0.72)}
+.aw-overlay .aw-board-tip em{color:rgba(245,245,245,0.8)}
+.aw-overlay .aw-tip-side-lbl,.aw-overlay .aw-board-tip strong{color:rgba(234,179,8,0.9)}
+/* wheel.js adds its own styles after this block, so these phone rules carry an extra .aw-overlay to win */
 @media (max-width:700px){
-  .aw-box{max-height:100vh;height:100vh;width:100vw;border-radius:0}
-  .aw-spin{flex-direction:column;overflow-y:auto}
-  .aw-spin-left{flex:0 0 auto;padding-top:44px}
-  .aw-spin-right{width:auto;border-left:0;border-top:1px solid rgba(255,255,255,0.07)}
-  .aw-board-content{overflow-y:auto}
-  .aw-key{width:34px;height:40px}
+  .aw-overlay .aw-box{max-height:100vh;height:100vh;width:100vw;border-radius:0}
+  .aw-overlay .aw-spin{flex-direction:column;overflow-y:auto}
+  .aw-overlay .aw-spin-left{flex:0 0 auto;padding-top:44px}
+  .aw-overlay .aw-spin-right{width:auto;border-left:0;border-top:1px solid rgba(255,255,255,0.07)}
+  .aw-overlay .aw-board-content{overflow-y:auto}
+  .aw-overlay .aw-key{width:34px;height:40px}
 }
 </style>
 </head>
 <body>
-<a class="back-link" href="../">All games</a>
 <noscript><p>The Wheel of Awareness needs JavaScript turned on. <a href="../" style="color:#eab308">Back to all games</a></p></noscript>
 <script>
 // Stand-in for the 3D engine the Able City version runs inside
 var pc = { createScript: function () { function S() {} S.attributes = { add: function (k, o) { S.prototype[k] = o['default']; } }; return S; } };
 </script>
 <script src="wheel.js"></script>
+<script src="a11y.js"></script>
 <script>
 (function () {
   var w = new AbleWheel();
@@ -37,6 +49,7 @@ var pc = { createScript: function () { function S() {} S.attributes = { add: fun
   w.entity = { getPosition: function () { return { x: 0, y: 0, z: 0 }; } };
   w.initialize();
   if (w._hint) w._hint.style.display = 'none';
+  if (window.wheelA11y) window.wheelA11y(w);
   w._close = function () { location.href = '../#wheel'; };
   w._open();
   setInterval(function () { w.update(1); }, 1000);
