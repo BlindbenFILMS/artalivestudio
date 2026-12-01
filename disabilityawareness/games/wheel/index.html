@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wheel of Awareness · Art Alive Studios</title>
+<meta name="description" content="Spin the Disability Wheel of Awareness, guess the phrase and pick up an ally tip on every spin. A free game from Able Art Alliance.">
+<meta property="og:image" content="https://artalivestudio.com/disabilityawareness/assets/img/game-wheel.jpg">
+<meta name="theme-color" content="#050a1a">
+<link rel="icon" href="../../../favicon.png">
+<style>
+body{margin:0;min-height:100vh;background:#050a1a;color:#f5f5f5;font-family:system-ui,sans-serif}
+.back-link{position:fixed;left:12px;top:12px;z-index:1;color:#eab308}
+noscript p{padding:24px}
+@media (max-width:700px){
+  .aw-box{max-height:100vh;height:100vh;width:100vw;border-radius:0}
+  .aw-spin{flex-direction:column;overflow-y:auto}
+  .aw-spin-left{flex:0 0 auto;padding-top:44px}
+  .aw-spin-right{width:auto;border-left:0;border-top:1px solid rgba(255,255,255,0.07)}
+  .aw-board-content{overflow-y:auto}
+  .aw-key{width:34px;height:40px}
+}
+</style>
+</head>
+<body>
+<a class="back-link" href="../">All games</a>
+<noscript><p>The Wheel of Awareness needs JavaScript turned on. <a href="../" style="color:#eab308">Back to all games</a></p></noscript>
+<script>
+// Stand-in for the 3D engine the Able City version runs inside
+var pc = { createScript: function () { function S() {} S.attributes = { add: function (k, o) { S.prototype[k] = o['default']; } }; return S; } };
+</script>
+<script src="wheel.js"></script>
+<script>
+(function () {
+  var w = new AbleWheel();
+  w.app = { keyboard: null, fire: function () {}, root: { findByName: function () { return null; }, findByTag: function () { return []; } } };
+  w.entity = { getPosition: function () { return { x: 0, y: 0, z: 0 }; } };
+  w.initialize();
+  if (w._hint) w._hint.style.display = 'none';
+  w._close = function () { location.href = '../#wheel'; };
+  w._open();
+  setInterval(function () { w.update(1); }, 1000);
+})();
+</script>
+</body>
+</html>

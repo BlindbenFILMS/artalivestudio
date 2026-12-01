@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Art Alive Studios//Disability Awareness 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Art Alive Studios 2027
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:breakfast-by-the-blind-2027@artalivestudio.com
+DTSTAMP:20261201T200000Z
+SUMMARY:Breakfast by the Blind
+DTSTART;TZID=America/New_York:20270121T070000
+DTEND;TZID=America/New_York:20270121T090000
+RRULE:FREQ=MONTHLY;BYDAY=3TH;COUNT=12
+LOCATION:415 Bond St\, Asbury Park\, NJ 07712
+DESCRIPTION:Blind chefs and influencers flip the hotcakes. $5. RSVP: bfox@oraclinical.com or 732-917-1775.
+URL:https://artalivestudio.com/disabilityawareness/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:first-friday-2027@artalivestudio.com
+DTSTAMP:20261201T200000Z
+SUMMARY:First Friday Disability ABILITY Celebration
+DTSTART;TZID=America/New_York:20270205T173000
+DTEND;TZID=America/New_York:20270205T200000
+RRULE:FREQ=MONTHLY;BYDAY=1FR;COUNT=11
+LOCATION:415 Bond St\, Asbury Park\, NJ 07712
+DESCRIPTION:Happy Hour speakers\, Local Business Bingo and Local Business Owner Karaoke. RSVP: bfox@oraclinical.com or 732-917-1775.
+URL:https://artalivestudio.com/disabilityawareness/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:dining-in-the-dark-valentines-2027@artalivestudio.com
+DTSTAMP:20261201T200000Z
+SUMMARY:Dining in the Dark: A Real Blind Date
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+LOCATION:415 Bond St\, Asbury Park\, NJ 07712
+DESCRIPTION:Dinner in total darkness served by blind hosts\, live music by the blind\, then the Lights On Art Social. Time and tickets to be announced.
+URL:https://artalivestudio.com/disabilityawareness/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:beach-day-2027@artalivestudio.com
+DTSTAMP:20261201T200000Z
+SUMMARY:ALL Able & ART Asbury Park Beach Day
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+LOCATION:Asbury Park boardwalk and beach\, Asbury Park\, NJ
+DESCRIPTION:Accessible beach games\, an Art Walk on the boardwalk and art towels on the sand. Details to be announced.
+URL:https://artalivestudio.com/disabilityawareness/events/
+END:VEVENT
+BEGIN:VEVENT
+UID:dining-in-the-dark-halloween-2027@artalivestudio.com
+DTSTAMP:20261201T200000Z
+SUMMARY:Dining in the Dark: Halloween Edition
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+LOCATION:415 Bond St\, Asbury Park\, NJ 07712
+DESCRIPTION:Dinner in total darkness served by blind hosts. Costumes encouraged. Time and tickets to be announced.
+URL:https://artalivestudio.com/disabilityawareness/events/
+END:VEVENT
+END:VCALENDAR

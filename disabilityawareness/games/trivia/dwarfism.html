@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dwarfism Awareness — Jeopardy</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html,body{width:100%;height:100%;overflow:hidden;background:#050a1a;font-family:'DM Sans',sans-serif;color:#f5f5f5;}
+#bg{position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(30,60,120,0.5),transparent 70%),
+             radial-gradient(ellipse 50% 40% at 80% 80%,rgba(234,179,8,0.07),transparent 60%);}
+
+/* ── STAGE ── */
+#stage-wrap{position:fixed;inset:0;z-index:2;pointer-events:none;}
+#stage{width:420px;height:680px;position:absolute;top:0;left:0;transform-origin:0 0;pointer-events:none;}
+#stage.land{width:760px;height:440px;}
+
+.screen{position:absolute;inset:0;display:none;flex-direction:column;pointer-events:none;}
+.screen.active{display:flex;pointer-events:auto;animation:fadeIn 0.32s ease forwards;}
+@keyframes fadeIn{from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:translateY(0);}}
+@keyframes pop{0%{transform:scale(1);}40%{transform:scale(1.18);}100%{transform:scale(1);}}
+@keyframes shake{0%,100%{transform:translateX(0);}20%,60%{transform:translateX(-6px);}40%,80%{transform:translateX(6px);}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(234,179,8,0.4);}50%{box-shadow:0 0 0 12px rgba(234,179,8,0);}}
+
+/* ══ INTRO ══ */
+#s-intro{align-items:center;justify-content:center;gap:14px;text-align:center;padding:32px 28px;}
+.intro-tag{font-size:10px;letter-spacing:0.22em;text-transform:uppercase;
+  color:#f5f5f5;border:1px solid rgba(245,245,245,0.3);border-radius:20px;padding:5px 16px;}
+.intro-title{font-family:'Playfair Display',serif;font-size:44px;font-weight:900;color:#eab308;line-height:1.0;}
+.intro-sub{font-family:'Playfair Display',serif;font-size:18px;font-style:italic;color:rgba(245,245,245,0.55);}
+.intro-tip{max-width:360px;background:rgba(234,179,8,0.06);border:1px solid rgba(234,179,8,0.22);
+  border-radius:12px;padding:12px 16px;display:flex;align-items:flex-start;gap:10px;text-align:left;}
+.tip-label{font-size:9px;letter-spacing:0.16em;text-transform:uppercase;color:#f5f5f5;margin-bottom:3px;font-weight:600;}
+.tip-text{font-size:12px;color:#f5f5f5;line-height:1.65;}
+.tip-text strong{color:#eab308;font-weight:600;}
+.intro-desc{font-size:13px;color:rgba(245,245,245,0.6);line-height:1.7;max-width:340px;}
+.play-btn{font-family:'DM Sans',sans-serif;font-size:16px;font-weight:700;
+  background:#eab308;color:#0a0800;border:none;border-radius:50px;
+  padding:14px 52px;cursor:pointer;letter-spacing:0.04em;
+  box-shadow:0 0 32px rgba(234,179,8,0.3);
+  animation:pulse 2s ease-in-out infinite;
+  transition:transform 0.18s;}
+.play-btn:hover{transform:translateY(-2px);}
+
+/* ══ BOARD ══ */
+#s-board{padding:10px 12px 8px;display:flex;flex-direction:column;gap:8px;}
+.board-header{display:flex;align-items:center;justify-content:space-between;}
+.board-title{font-family:'Playfair Display',serif;font-size:14px;font-style:italic;color:rgba(245,245,245,0.45);}
+.score-wrap{display:flex;align-items:center;gap:6px;}
+.score-label{font-size:10px;letter-spacing:0.12em;text-transform:uppercase;color:rgba(245,245,245,0.35);}
+.score-value{font-family:'DM Sans',sans-serif;font-size:20px;font-weight:700;color:#eab308;min-width:60px;text-align:right;}
+
+.board-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;flex:1;}
+.cat-header{background:linear-gradient(135deg,#1a3a8a,#0d2260);
+  border:1px solid rgba(100,140,255,0.3);border-radius:10px;
+  padding:8px 10px;text-align:center;
+  font-size:14px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;
+  color:#7eb8ff;line-height:1.25;
+  display:flex;align-items:center;justify-content:center;min-height:58px;}
+.cell{border-radius:10px;min-height:100px;display:flex;align-items:center;justify-content:center;
+  cursor:pointer;position:relative;overflow:hidden;
+  transition:transform 0.15s,box-shadow 0.15s,opacity 0.2s;}
+.cell-inner{font-family:'Playfair Display',serif;font-size:32px;font-weight:900;
+  color:#eab308;text-shadow:0 2px 10px rgba(234,179,8,0.5);}
+.cell.available{background:linear-gradient(145deg,#0f2770,#1a3a8a);
+  border:1px solid rgba(100,140,255,0.25);}
+.cell.available:active{transform:scale(0.95);}
+.cell.available:hover{transform:translateY(-4px) scale(1.04);
+  box-shadow:0 10px 36px rgba(234,179,8,0.45),0 0 0 2px rgba(234,179,8,0.6);
+  border-color:rgba(234,179,8,0.9);background:linear-gradient(145deg,#1a3a8a,#2a55cc);}
+.cell.available:hover .cell-inner{color:#fde68a;text-shadow:0 0 20px rgba(234,179,8,0.8);}
+.cell.used{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.05);cursor:default;}
+.cell.used .cell-inner{opacity:0;}
+.cell.won{background:rgba(52,211,153,0.12);border-color:rgba(52,211,153,0.35);}
+.cell.lost{background:rgba(239,68,68,0.1);border-color:rgba(239,68,68,0.25);}
+.cell-tick{position:absolute;font-size:22px;opacity:0.6;}
+
+/* ══ QUESTION OVERLAY ══ */
+#q-overlay{position:absolute;inset:0;z-index:20;display:none;flex-direction:column;
+  align-items:stretch;justify-content:center;
+  background:rgba(5,10,26,0.97);padding:16px;gap:10px;}
+#q-overlay.show{display:flex;animation:fadeIn 0.22s ease forwards;}
+.q-cat{font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:rgba(100,140,255,0.8);}
+.q-pts{font-family:'Playfair Display',serif;font-size:48px;font-weight:900;color:#eab308;
+  text-shadow:0 0 24px rgba(234,179,8,0.5);line-height:1;}
+.q-text{font-size:16px;color:#f5f5f5;text-align:center;line-height:1.65;
+  background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);
+  border-radius:12px;padding:16px 18px;width:100%;}
+.answers{display:flex;flex-direction:column;gap:8px;width:100%;}
+.ans-btn{font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;
+  background:rgba(20,50,130,0.5);color:#f5f5f5;
+  border:1px solid rgba(100,140,255,0.28);border-radius:10px;
+  padding:13px 16px;cursor:pointer;text-align:left;line-height:1.4;width:100%;
+  transition:background 0.14s,border-color 0.14s,transform 0.1s;}
+.ans-btn:active{transform:scale(0.98);}
+.ans-btn:hover:not(:disabled){background:rgba(26,58,138,0.9);border-color:rgba(234,179,8,0.5);}
+.ans-btn.correct{background:rgba(52,211,153,0.2);border-color:rgba(52,211,153,0.7);
+  color:#6ee7b7;animation:pop 0.4s ease forwards;}
+.ans-btn.wrong{background:rgba(239,68,68,0.15);border-color:rgba(239,68,68,0.5);
+  color:#fca5a5;animation:shake 0.4s ease forwards;}
+.ans-btn.reveal{background:rgba(52,211,153,0.15);border-color:rgba(52,211,153,0.5);color:#6ee7b7;}
+.ans-btn:disabled{cursor:default;}
+.q-fact{font-size:12px;color:rgba(245,245,245,0.6);text-align:center;line-height:1.6;
+  background:rgba(234,179,8,0.05);border:1px solid rgba(234,179,8,0.15);
+  border-radius:8px;padding:10px 14px;width:100%;display:none;}
+.q-fact.show{display:block;animation:fadeIn 0.3s ease forwards;}
+.q-left{display:flex;flex-direction:column;gap:10px;}
+.q-right{display:flex;flex-direction:column;gap:8px;}
+.q-continue{font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;
+  background:none;color:rgba(245,245,245,0.55);
+  border:1px solid rgba(255,255,255,0.18);border-radius:50px;
+  padding:10px 28px;cursor:pointer;display:none;
+  transition:background 0.15s,color 0.15s;}
+.q-continue.show{display:block;}
+.q-continue:hover{background:rgba(255,255,255,0.08);color:#f5f5f5;}
+
+/* ══ COMPLETE ══ */
+#s-complete{align-items:center;justify-content:center;gap:14px;text-align:center;padding:36px 28px;}
+.fin-title{font-family:'Playfair Display',serif;font-size:40px;font-weight:900;color:#eab308;line-height:1.1;}
+.fin-score{font-family:'Playfair Display',serif;font-size:72px;font-weight:900;
+  background:linear-gradient(135deg,#eab308,#fde68a);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1;}
+.fin-msg{font-size:14px;color:rgba(245,245,245,0.62);max-width:340px;line-height:1.7;}
+.fin-btns{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;}
+.replay-btn{font-family:'DM Sans',sans-serif;font-size:14px;font-weight:600;
+  background:#eab308;color:#0a0800;border:none;border-radius:50px;
+  padding:12px 34px;cursor:pointer;transition:transform 0.18s;}
+.replay-btn:hover{transform:translateY(-2px);}
+.more-btn{font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;
+  background:none;color:#f5f5f5;border:1px solid rgba(255,255,255,0.25);
+  border-radius:50px;padding:12px 24px;cursor:pointer;text-decoration:none;
+  transition:background 0.18s;}
+.more-btn:hover{background:rgba(255,255,255,0.08);}
+
+/* ══ LANDSCAPE OVERRIDES ══ */
+#stage.land #s-board{padding:8px 14px 6px;gap:6px;}
+#stage.land .board-header{margin-bottom:4px;}
+#stage.land .board-title{font-size:13px;}
+#stage.land .score-value{font-size:18px;}
+
+/* Board grid: 3 cols × 4 rows → landscape: wider cells, shorter height */
+#stage.land .board-grid{grid-template-columns:repeat(3,1fr);gap:5px;}
+#stage.land .cat-header{min-height:44px;font-size:13px;padding:6px 10px;}
+#stage.land .cell{min-height:76px;}
+#stage.land .cell-inner{font-size:28px;}
+
+/* Question overlay: left=question, right=answers */
+#stage.land #q-overlay{flex-direction:row;align-items:stretch;padding:14px 16px;gap:14px;}
+#stage.land .q-card{flex-direction:row;gap:14px;align-items:stretch;max-width:100%;}
+#stage.land .q-left{display:flex;flex-direction:column;gap:8px;flex:1;justify-content:center;}
+#stage.land .q-right{display:flex;flex-direction:column;gap:7px;flex:1;justify-content:center;}
+#stage.land .q-text{font-size:15px;padding:14px 16px;}
+#stage.land .answers{display:flex;flex-direction:column;gap:7px;width:100%;}
+#stage.land .ans-btn{font-size:13px;padding:11px 14px;}
+#stage.land .q-fact{font-size:11px;padding:8px 12px;}
+#stage.land .q-continue{padding:8px 24px;font-size:13px;}
+#stage.land .q-pts{font-size:36px;}
+#stage.land .q-cat{font-size:10px;}
+
+/* Complete screen landscape */
+#stage.land #s-complete{gap:10px;padding:24px 40px;}
+#stage.land .fin-title{font-size:34px;}
+#stage.land .fin-score{font-size:56px;}
+#stage.land .fin-msg{font-size:13px;}
+</style>
+</head>
+<body>
+<div id="bg"></div>
+<div id="stage-wrap"><div id="stage">
+
+<!-- INTRO -->
+<div class="screen active" id="s-intro">
+  <span class="intro-tag">Able Art Alliance — Dwarfism Gallery</span>
+  <h1 class="intro-title">Dwarfism Awareness</h1>
+  <p class="intro-sub">Jeopardy Challenge</p>
+  <div class="intro-tip">
+    <span style="font-size:15px;flex-shrink:0;margin-top:1px;">👁</span>
+    <div>
+      <p class="tip-label">Dwarfism Awareness</p>
+      <p class="tip-text">There are over <strong>200 medical conditions</strong> that cause dwarfism. The most common — achondroplasia — affects 1 in 25,000 births. Most people with dwarfism are born to <strong>average-height parents</strong> and live full, active lives.</p>
+    </div>
+  </div>
+  <p class="intro-desc">3 categories · 3 levels each · 9 questions. Pick any square to begin!</p>
+  <button class="play-btn" id="playBtn">Let's Play ▶</button>
+</div>
+
+<!-- BOARD -->
+<div class="screen" id="s-board">
+  <div class="board-header">
+    <span class="board-title">Dwarfism Awareness Jeopardy</span>
+    <div class="score-wrap">
+      <span class="score-label">Score</span>
+      <span class="score-value" id="scoreVal">0</span>
+    </div>
+  </div>
+  <div class="board-grid" id="boardGrid"></div>
+
+  <!-- Question overlay -->
+  <div id="q-overlay">
+    <div class="q-left">
+      <div class="q-cat" id="qCat"></div>
+      <div class="q-pts" id="qPts"></div>
+      <div class="q-text" id="qText"></div>
+      <div class="q-fact" id="qFact"></div>
+      <button class="q-continue" id="qContinue">Back to Board →</button>
+    </div>
+    <div class="q-right">
+      <div class="answers" id="qAnswers"></div>
+    </div>
+  </div>
+</div>
+
+<!-- COMPLETE -->
+<div class="screen" id="s-complete">
+  <p class="fin-title">Challenge Complete!</p>
+  <p style="font-size:11px;color:rgba(245,245,245,0.4);letter-spacing:0.12em;text-transform:uppercase;">Final Score</p>
+  <p class="fin-score" id="finalScore">0</p>
+  <p class="fin-msg" id="finMsg"></p>
+  <div class="fin-btns">
+    <button class="replay-btn" id="replayBtn">Play Again ↺</button>
+    <a class="more-btn" href="../#trivia">More Games</a>
+  </div>
+</div>
+
+</div></div>
+
+<script>
+/* ── SCALE ── */
+var stageEl = document.getElementById('stage');
+function isLand(){ return window.innerWidth > window.innerHeight; }
+function scaleStage(){
+  var land = isLand();
+  var W = land ? 760 : 420;
+  var H = land ? 440 : 680;
+  stageEl.style.width  = W + 'px';
+  stageEl.style.height = H + 'px';
+  if(land){ stageEl.classList.add('land'); }
+  else     { stageEl.classList.remove('land'); }
+  var s  = Math.min(window.innerWidth/W, window.innerHeight/H);
+  var tx = (window.innerWidth  - W*s)/2;
+  var ty = (window.innerHeight - H*s)/2;
+  stageEl.style.transform = 'translate('+tx+'px,'+ty+'px) scale('+s+')';
+}
+scaleStage();
+window.addEventListener('resize', function(){ scaleStage(); buildBoard(); });
+window.addEventListener('orientationchange', function(){ setTimeout(function(){ scaleStage(); buildBoard(); },150); });
+
+/* ── AUDIO ── */
+var actx = null;
+function au(){ if(!actx) actx = new(window.AudioContext||window.webkitAudioContext)(); }
+function tone(freq, dur, type, vol){
+  try{
+    au();
+    if(actx.state==='suspended') actx.resume();
+    var o = actx.createOscillator();
+    var g = actx.createGain();
+    o.connect(g); g.connect(actx.destination);
+    o.type = type||'sine';
+    o.frequency.value = freq;
+    g.gain.setValueAtTime(vol||0.12, actx.currentTime);
+    g.gain.exponentialRampToValueAtTime(0.0001, actx.currentTime+dur);
+    o.start(); o.stop(actx.currentTime+dur);
+  }catch(e){}
+}
+function sndSelect(){
+  // Satisfying board click — rising two-tone
+  tone(440, 0.06, 'sine', 0.1);
+  setTimeout(function(){ tone(660, 0.1, 'sine', 0.08); }, 60);
+}
+function sndCorrect(){
+  // Cheerful ascending fanfare
+  [523, 659, 784, 1047].forEach(function(f,i){
+    setTimeout(function(){ tone(f, 0.18, 'sine', 0.1); }, i*80);
+  });
+}
+function sndWrong(){
+  // Descending wah-wah
+  tone(300, 0.18, 'sawtooth', 0.07);
+  setTimeout(function(){ tone(220, 0.22, 'sawtooth', 0.06); }, 160);
+}
+function sndReveal(){
+  // Soft shimmer for fact reveal
+  tone(880, 0.08, 'sine', 0.05);
+  setTimeout(function(){ tone(1100, 0.12, 'sine', 0.04); }, 80);
+}
+function sndComplete(){
+  // Big win fanfare
+  [523,659,784,1047,1319].forEach(function(f,i){
+    setTimeout(function(){ tone(f, 0.25, 'sine', 0.12); }, i*100);
+  });
+}
+function sndTick(){
+  // Board select click
+  tone(800, 0.04, 'square', 0.04);
+}
+
+/* ── DATA ── */
+var CATS = ['LITTLE<br>PEOPLE','DWARFISM<br>FAQs','ADVOCACY<br>&amp; TOOLS'];
+var PTS  = [100, 200, 300];
+
+var QUESTIONS = [
+  {cat:0,pts:100,
+   q:'This actor, comedian, and producer with dwarfism starred in \"Bad Santa\" and \"Billy Madison\" and is one of Hollywood\'s most versatile performers',
+   a:['Warwick Davis','Peter Dinklage','Tony Cox','Martin Klebba'],correct:1,
+   fact:'Peter Dinklage won four Emmy Awards for Game of Thrones. He has been outspoken about refusing demeaning roles and about the need for genuine representation of little people in film.'},
+  {cat:0,pts:200,
+   q:'This British actor with dwarfism played Willow Ufgood, Filius Flitwick, and Marvin the Paranoid Android across a legendary film and TV career',
+   a:['Jason Acuna','Verne Troyer','Warwick Davis','Martin Klebba'],correct:2,
+   fact:'Warwick Davis has appeared in Star Wars, Harry Potter, Willow, and The Chronicles of Narnia. He founded Willow Management to represent actors with dwarfism.'},
+  {cat:0,pts:300,
+   q:'This legendary 19th-century showman with dwarfism became one of the most famous entertainers in America under P.T. Barnum\'s circus',
+   a:['Tom Thumb (Charles Sherwood Stratton)','Colonel Routh Goshen','Admiral Dot','Lucia Zarate'],correct:0,
+   fact:'Tom Thumb stood 25 inches tall and became an international celebrity, performing for Queen Victoria and President Lincoln. He married Lavinia Warren, also a little person, in 1863.'},
+  {cat:1,pts:100,
+   q:'What is the most common form of dwarfism, accounting for about 70% of all cases?',
+   a:['Spondyloepiphyseal Dysplasia','Turner Syndrome','Achondroplasia','Hypopituitary Dwarfism'],correct:2,
+   fact:'Achondroplasia is caused by a mutation in the FGFR3 gene that affects cartilage-to-bone conversion. It results in shorter limbs with average-size torso and head.'},
+  {cat:1,pts:200,
+   q:'What height is typically used to define \"short stature\" qualifying as dwarfism in medical contexts?',
+   a:['Under 5 feet','Under 4 feet 10 inches','Under 4 feet 4 inches (4\'4\")','Under 4 feet'],correct:2,
+   fact:'The medical definition is 4 feet 10 inches (147 cm) or shorter in adulthood. However, many in the community prefer the social/identity term \"little person\" over medical terminology.'},
+  {cat:1,pts:300,
+   q:'What percentage of people with achondroplasia are born to parents who are both average height?',
+   a:['About 20%','About 50%','About 80%','About 95%'],correct:3,
+   fact:'Approximately 80% of achondroplasia cases result from a spontaneous (de novo) genetic mutation. This means most little people are born to average-height parents with no family history.'},
+  {cat:2,pts:100,
+   q:'What organization, founded in 1957, is the oldest and largest dwarfism support and advocacy organization in the United States?',
+   a:['Dwarf Athletic Association','Little People of America (LPA)','Short Stature Foundation','Restricted Growth Association'],correct:1,
+   fact:'Little People of America (LPA) provides community, resources, and advocacy for people of short stature and their families. They host annual national conferences and chapter events.'},
+  {cat:2,pts:200,
+   q:'What term, considered respectful by most in the community, is preferred over \"dwarf\" or \"midget\" when referring to people of short stature?',
+   a:['Small person','Vertically challenged','Little person','Miniature adult'],correct:2,
+   fact:'\"Little person\" is widely accepted in the community. \"Midget\" is considered a slur by most little people. \"Dwarf\" is acceptable in medical contexts but many prefer \"little person\" socially.'},
+  {cat:2,pts:300,
+   q:'The FDA approved a first-ever drug treatment for achondroplasia in 2021. What was the milestone significance?',
+   a:['It cures dwarfism completely','Vosoritide — the first drug to increase growth in children with achondroplasia','It prevents the genetic mutation','It treats pain associated with dwarfism'],correct:1,
+   fact:'Vosoritide (brand name Voxzogo) was approved in 2021 and can increase growth velocity in children with achondroplasia. It sparked debate in the community about identity vs. medical treatment.'},
+];
+
+/* ── STATE ── */
+var score = 0;
+var used = {};
+var answered = 0;
+var curQ = null;
+
+/* ── SHOW SCREEN ── */
+function show(id){
+  document.querySelectorAll('.screen').forEach(function(s){ s.classList.remove('active'); });
+  document.getElementById(id).classList.add('active');
+}
+
+function fmt(n){
+  if(n < 0) return '-' + Math.abs(n);
+  return '' + n;
+}
+
+/* ── BUILD BOARD ── */
+function buildBoard(){
+  var g = document.getElementById('boardGrid');
+  g.innerHTML = '';
+  // Headers
+  CATS.forEach(function(c){
+    var h = document.createElement('div');
+    h.className = 'cat-header';
+    h.innerHTML = c;
+    g.appendChild(h);
+  });
+  // Cells
+  for(var row=0; row<3; row++){
+    for(var col=0; col<3; col++){
+      var key = col+'-'+row;
+      var state = used[key] || 'available';
+      var cell = document.createElement('div');
+      cell.className = 'cell ' + (state==='available' ? 'available' : 'used ' + (state==='won'?'won':'lost'));
+      var inner = document.createElement('div');
+      inner.className = 'cell-inner';
+      inner.textContent = PTS[row];
+      cell.appendChild(inner);
+      if(state !== 'available'){
+        var tick = document.createElement('div');
+        tick.className = 'cell-tick';
+        tick.textContent = state==='won' ? '✓' : '✗';
+        cell.appendChild(tick);
+      }
+      if(state === 'available'){
+        (function(c2,r2){ cell.addEventListener('click', function(){ sndSelect(); openQ(c2,r2); }); })(col,row);
+      }
+      g.appendChild(cell);
+    }
+  }
+  document.getElementById('scoreVal').textContent = fmt(score);
+}
+
+/* ── OPEN QUESTION ── */
+function openQ(col, row){
+  var q = QUESTIONS.filter(function(x){ return x.cat===col && x.pts===PTS[row]; })[0];
+  if(!q) return;
+  curQ = {col:col, row:row, q:q};
+
+  document.getElementById('qCat').textContent = CATS[col];
+  document.getElementById('qPts').textContent = PTS[row];
+  document.getElementById('qText').textContent = q.q;
+  document.getElementById('qFact').textContent = '💡  ' + q.fact;
+  document.getElementById('qFact').classList.remove('show');
+  document.getElementById('qContinue').classList.remove('show');
+
+  var answersEl = document.getElementById('qAnswers');
+  answersEl.innerHTML = '';
+  var labels = ['A','B','C','D'];
+  q.a.forEach(function(ans,i){
+    var btn = document.createElement('button');
+    btn.className = 'ans-btn';
+    btn.textContent = labels[i] + ')  ' + ans;
+    btn.addEventListener('click', function(){ handleAnswer(i); });
+    answersEl.appendChild(btn);
+  });
+
+  document.getElementById('q-overlay').classList.add('show');
+}
+
+/* ── HANDLE ANSWER ── */
+function handleAnswer(chosen){
+  var q = curQ.q;
+  var key = curQ.col+'-'+curQ.row;
+  var btns = document.querySelectorAll('.ans-btn');
+  btns.forEach(function(b){ b.disabled = true; });
+
+  var ok = (chosen === q.correct);
+
+  btns.forEach(function(b,i){
+    if(i === q.correct) b.classList.add('reveal');
+    if(i === chosen && ok)  b.classList.add('correct');
+    if(i === chosen && !ok) b.classList.add('wrong');
+  });
+
+  if(ok){
+    score += q.pts;
+    used[key] = 'won';
+    sndCorrect();
+  } else {
+    score -= Math.floor(q.pts/2);
+    used[key] = 'lost';
+    sndWrong();
+  }
+  document.getElementById('scoreVal').textContent = fmt(score);
+  answered++;
+
+  setTimeout(function(){
+    sndReveal();
+    document.getElementById('qFact').classList.add('show');
+    document.getElementById('qContinue').classList.add('show');
+  }, 600);
+}
+
+/* ── CONTINUE ── */
+document.getElementById('qContinue').addEventListener('click', function(){
+  sndTick();
+  document.getElementById('q-overlay').classList.remove('show');
+  buildBoard();
+  if(answered === 9) setTimeout(function(){ sndComplete(); show('s-complete'); showResult(); }, 400);
+});
+
+/* ── RESULT ── */
+function showResult(){
+  document.getElementById('finalScore').textContent = fmt(score);
+  var max = 600;
+  var pct = score / max;
+  var msg = '';
+  if(pct >= 0.85)      msg = 'Outstanding! You are a true blindness awareness champion. The community thanks you. 🌟';
+  else if(pct >= 0.65) msg = 'Excellent work! Your knowledge makes a real difference to the community. 👁';
+  else if(pct >= 0.4)  msg = 'Great effort! Every question builds a more aware and inclusive world. 💛';
+  else                  msg = 'Thank you for playing and learning. Awareness starts with curiosity — keep exploring! 🎯';
+  document.getElementById('finMsg').textContent = msg;
+}
+
+/* ── REPLAY ── */
+document.getElementById('replayBtn').addEventListener('click', function(){
+  sndSelect();
+  score = 0; used = {}; answered = 0; curQ = null;
+  buildBoard();
+  show('s-board');
+});
+
+/* ── START ── */
+document.getElementById('playBtn').addEventListener('click', function(){
+  sndSelect();
+  buildBoard();
+  show('s-board');
+});
+
+window.addEventListener('load', function(){
+  setTimeout(scaleStage, 80);
+  setTimeout(scaleStage, 250);
+});
+</script>
+</body>
+</html>
