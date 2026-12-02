@@ -1,5 +1,5 @@
 /* Fonts are served from this site (no Google Fonts request): Archivo and Atkinson Hyperlegible, SIL Open Font License, see fonts/ */
-@font-face{font-family:"Archivo"; font-style:normal; font-weight:100 900; font-stretch:62% 125%; font-display:swap; src:url(fonts/archivo-var.woff2) format("woff2")}
+@font-face{font-family:"Archivo"; font-style:normal; font-weight:700 900; font-stretch:100% 125%; font-display:swap; src:url(fonts/archivo-var.woff2) format("woff2")}
 @font-face{font-family:"Atkinson Hyperlegible"; font-style:normal; font-weight:400; font-display:swap; src:url(fonts/atkinson-400.woff2) format("woff2")}
 @font-face{font-family:"Atkinson Hyperlegible"; font-style:normal; font-weight:700; font-display:swap; src:url(fonts/atkinson-700.woff2) format("woff2")}
 @font-face{font-family:"Atkinson Hyperlegible"; font-style:italic; font-weight:400; font-display:swap; src:url(fonts/atkinson-400-italic.woff2) format("woff2")}
@@ -228,6 +228,23 @@ picture{display:contents}
 .btn-dark:hover{background:#262E3B}
 /* Display type: the wide Archivo of the main Art Alive site */
 h1, h2, h3{font-stretch:112%; text-wrap:balance}
+/* Finishing touches: dark native controls and scrollbars, brand selection, crisp light-on-dark text */
+:root{color-scheme:dark; accent-color:var(--acc)}
+::selection{background:var(--sky); color:var(--ink)}
+body{-webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale}
+a, button, summary{-webkit-tap-highlight-color:rgba(109,193,255,.22)}
+.gallery-banner:focus-visible{outline:3px solid var(--ink); outline-offset:-7px; border-radius:0}
+/* Links inside reading text: a sky underline says "this goes somewhere" */
+main :is(p, li, td) a:not(.btn):not(.chip){text-decoration-color:var(--sky); text-decoration-thickness:1.5px; text-underline-offset:.2em}
+main :is(p, li, td) a:not(.btn):not(.chip):hover{color:var(--sky); text-decoration-thickness:2px}
+main .callout-acc p a:not(.btn), main .callout-acc p a:not(.btn):hover{color:var(--ink); text-decoration-color:var(--ink)}
+/* Calendar headings in sentence case like every other label */
+.cal th{font-size:16px; letter-spacing:0; text-transform:none; color:var(--sky)}
+/* Membership: the tall Founding Friend card on the right, the two short offers stacked on the left, so no card is mostly empty */
+@media (min-width:960px){
+  .offers{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr); grid-template-areas:"join friend" "merch friend"; gap:24px}
+  .offers > .callout-acc{grid-area:join} .offers > .card{grid-area:friend} .offers > #merch{grid-area:merch}
+}
 p, li{text-wrap:pretty}
 .h1{font-size:clamp(36px,5vw,62px); font-stretch:120%; letter-spacing:-.01em; line-height:1.0}
 .h1.h1-long{font-size:clamp(30px,4vw,44px); font-stretch:108%; line-height:1.1}
@@ -271,6 +288,15 @@ a[href^="tel:"], .nowrap{white-space:nowrap}
 .crumbs [aria-current]{color:var(--text)}
 /* Braille signature (decorative, aria-hidden) */
 .braille{display:block; flex:none}
+/* The one entrance on the site: the dots under the home headline press up one cell at a time, like embossing */
+@media (prefers-reduced-motion:no-preference){
+  .js .braille-line.reveal .braille circle{transform-box:fill-box; transform-origin:center}
+  .js .braille-line.reveal .braille .on{animation:emboss .46s cubic-bezier(.34,1.56,.64,1) calc(var(--i) * 90ms + 300ms) both}
+  .js .braille-line.reveal .braille .off{animation:dot-in .3s ease-out calc(var(--i) * 90ms + 200ms) both}
+  .js .braille-line.reveal > span{animation:dot-in .5s ease-out 1.5s both}
+}
+@keyframes emboss{from{transform:scale(0); opacity:0} 60%{opacity:1} to{transform:scale(1); opacity:1}}
+@keyframes dot-in{from{opacity:0} to{opacity:1}}
 .braille .on{fill:var(--paint)}
 .braille .off{fill:none; stroke:#4A5465; stroke-width:1.2}
 .braille-line{display:flex; flex-wrap:wrap; align-items:center; gap:10px 16px}
@@ -279,7 +305,13 @@ a[href^="tel:"], .nowrap{white-space:nowrap}
 /* Guides read like an article: no boxes, a rule above each item, numbers where the content is numbered */
 .guide .guide-items{column-gap:48px; row-gap:32px}
 .guide .guide-items > .tip{background:transparent; border:0; border-top:2px solid var(--line); border-radius:0; padding:18px 0 0}
-.guide .guide-items .tip h4 .num{color:var(--sky); margin-right:12px; font-stretch:100%}
+.guide .guide-items .tip h4 .num{color:var(--sky); margin-right:6px; font-stretch:100%}
+.article h3 .num{color:var(--sky); margin-right:6px; font-stretch:100%}
+/* Opening quote marks hang outside the text, so the words line up instead of the punctuation */
+.quote p{text-indent:-.5em}
+.tip blockquote{text-indent:-.4em}
+/* Calmer hovers: the border color answers the pointer, nothing jumps */
+a.card:hover, .banner-link:hover img{transform:none}
 .section-head .h2 + .lead{margin-top:6px}
 /* "On this page" row on the Learn pages: links, so sky rules instead of boxes */
 .overview{gap:28px 40px}

@@ -167,7 +167,8 @@ AbleWheel.prototype._injectStyles = function () {
     var s = document.createElement('style');
     s.id = 'able-wheel-styles';
     s.textContent = [
-        "@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600;700&display=swap');",
+        // The website serves these fonts itself (games-fonts.css); other hosts still get them from Google Fonts.
+        (document.querySelector('link[href*="games-fonts.css"]') ? '' : "@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600;700&display=swap');"),
         '.aw-overlay{position:fixed;inset:0;z-index:2147483647;display:none;',
         '  align-items:center;justify-content:center;',
         '  background:rgba(0,0,0,0.93);backdrop-filter:blur(10px);}',
