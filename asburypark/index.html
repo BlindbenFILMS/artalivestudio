@@ -34,8 +34,8 @@
   #menuBtn { position:fixed; right:calc(10px + var(--sar)); top:calc(10px + var(--sat)); z-index:12; width:52px; min-height:52px; padding:0; justify-content:center; font-size:1.35rem; }
 
   /* controls */
-  #stick { position:fixed; left:calc(20px + var(--sal)); bottom:calc(24px + var(--sab)); width:128px; height:128px; z-index:11; border:2px solid var(--ink); background:rgba(251,250,246,.55); touch-action:none; display:none; }
-  #stick i { position:absolute; left:50%; top:50%; width:58px; height:58px; margin:-29px 0 0 -29px; background:var(--ink); border:2px solid #fff; }
+  #stick { position:fixed; left:calc(20px + var(--sal)); bottom:calc(24px + var(--sab)); width:128px; height:128px; z-index:11; border:2px solid var(--ink); border-radius:50%; background:rgba(251,250,246,.55); touch-action:none; display:none; }
+  #stick i { position:absolute; left:50%; top:50%; width:58px; height:58px; margin:-29px 0 0 -29px; background:var(--ink); border:2px solid #fff; border-radius:50%; }
   #stick::before, #stick::after { content:""; position:absolute; background:rgba(20,19,18,.25); } #stick::before { left:50%; top:8px; bottom:8px; width:2px; margin-left:-1px; } #stick::after { top:50%; left:8px; right:8px; height:2px; margin-top:-1px; }
   body.touch.walk #stick { display:block; }
   #side { position:fixed; right:calc(10px + var(--sar)); bottom:calc(24px + var(--sab) + var(--lift, 0px)); z-index:21; display:flex; flex-direction:column; gap:10px; align-items:flex-end; }
