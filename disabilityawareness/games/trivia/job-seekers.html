@@ -165,6 +165,15 @@ html,body{width:100%;height:100%;overflow:hidden;background:#050a1a;font-family:
 #stage.land .fin-title{font-size:34px;}
 #stage.land .fin-score{font-size:56px;}
 #stage.land .fin-msg{font-size:13px;}
+
+/* Easier reading on phones (site refresh, December 2026): the upright layout is shrunk to fit a phone,
+   so the intro's smallest text gets a little bigger, and the facts you learn get brighter */
+#stage:not(.land) .intro-tag{font-size:11px;}
+#stage:not(.land) .tip-label{font-size:11px;}
+#stage:not(.land) .tip-text{font-size:14px;}
+#stage:not(.land) .intro-desc{font-size:15px;}
+.intro-desc{color:rgba(245,245,245,0.78);}
+.q-fact{color:rgba(245,245,245,0.8);}
 </style>
 <style>/* brighter small labels: 4.5:1 contrast */.board-title,.score-label{color:rgba(245,245,245,0.62)}#s-board:not(.active){display:none}#s-complete .fin-title+p{color:rgba(245,245,245,0.62)!important}</style>
 </head>

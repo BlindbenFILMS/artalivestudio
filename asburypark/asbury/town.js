@@ -368,5 +368,6 @@ export function buildTown({ skip = () => false, claim = null } = {}) {   // clai
     for (const k of Object.keys(into.W)) if (into.W[k].p.length) { const m = new THREE.Mesh(into.W[k].geo(), new THREE.MeshLambertMaterial({ map: TEX[k], vertexColors: true })); m.frustumCulled = false; m.matrixAutoUpdate = false; g.add(m); }
     if (into.R.p.length) { const m = new THREE.Mesh(faceSun(into.R).geo(), new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide })); m.frustumCulled = false; m.matrixAutoUpdate = false; g.add(m); }
     group.add(g); return list.length; };
-  return { nameAt, lateHouses, umbrellas: UMB, stalls: [], parkPaths: PARK_PATHS, parkRounds: PARK_ROUNDS, finish, group, obstacles, near, addObstacle, addFlat, addDeck, claimed: CLAIM, release, lakes, inLake, streets, ways, onWay, onRoad, streetAt, railGaps, groundY, bwCentre, bwEdge, shore, blocked, clearance, tick, names, trees: TREES, houses: HOUSES };
+  const onFlat = (u, v) => flats.some(f => u >= f[0] && u <= f[2] && v >= f[1] && v <= f[3]);   // on a paved floor (a plaza, a building's floor you can walk in)
+  return { nameAt, lateHouses, onFlat, umbrellas: UMB, stalls: [], parkPaths: PARK_PATHS, parkRounds: PARK_ROUNDS, finish, group, obstacles, near, addObstacle, addFlat, addDeck, claimed: CLAIM, release, lakes, inLake, streets, ways, onWay, onRoad, streetAt, railGaps, groundY, bwCentre, bwEdge, shore, blocked, clearance, tick, names, trees: TREES, houses: HOUSES };
 }

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Page not found · Art Alive</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#15191f">
+<!-- GitHub Pages shows this page for any address that does not exist, at that address, so every link here starts with / -->
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112..125,600..900&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="/site.css">
+<style>
+.nf{width:min(560px,100%);display:flex;flex-direction:column;gap:16px;padding:clamp(24px,4vw,40px);border-radius:20px;background:var(--wall);border:1px solid var(--line)}
+.nf h1{font-size:clamp(30px,5vw,44px)}
+.nf .fine{margin:0;color:var(--muted)}
+.nf ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:2px}
+.nf li a{display:block;padding:12px 0;border-top:1px solid var(--line);font-weight:700}
+.nf li:first-child a{border-top:0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="brand" href="/" aria-label="Art Alive home"><img src="/art-alive-mark.png" alt=""><img class="wm" src="/art-alive-wordmark.png" alt="Art Alive"></a>
+    <div class="top-act"><a class="btn small acct-btn" href="/login.html?new=1" aria-label="Create a free account" style="color:#14100c;text-decoration:none">Create account</a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button></div>
+    <nav id="nav" aria-label="Main">
+      <ul class="util"><li><a href="/gallery.html">Gallery</a></li><li><a href="/how-to.html">How to</a></li><li><a href="/plans.html">Plans</a></li><li><a href="/about.html">About</a></li></ul>
+      <ul class="aud"><li><a href="/for-creators.html">For Creators</a></li><li><a href="/for-galleries.html">For Galleries</a></li><li><a href="/for-businesses.html">For Businesses</a></li><li><a href="/for-everyone.html">For Everyone</a></li><li><a href="/games/index.html">Game Maker</a></li><li><a class="studio" href="/studio/index.html">Creator Studio</a></li></ul>
+    </nav>
+  </header>
+  <main class="wrap" id="main">
+    <section class="auth">
+      <div class="nf">
+        <span class="eyebrow">Page not found</span>
+        <h1>We can’t find that page</h1>
+        <p class="fine">The link may be old or mistyped. One of these will get you back on track.</p>
+        <ul>
+          <li><a href="/">Art Alive: point your phone and watch art come alive</a></li>
+          <li><a href="/disabilityawareness/">Disability awareness games, guides and events</a></li>
+          <li><a href="/bcpgallery">Blind Canvas Project 3D gallery</a></li>
+          <li><a href="/contact.html">Contact us</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="row"><img src="/art-alive-mark.png" alt=""><ul class="foot-links"><li><a href="/for-creators.html">For Creators</a></li><li><a href="/for-galleries.html">For Galleries</a></li><li><a href="/for-businesses.html">For Businesses</a></li><li><a href="/for-everyone.html">For Everyone</a></li><li><a href="/studio/index.html">Creator Studio</a></li><li><a href="/games/index.html">Game Maker</a></li><li><a href="/gallery.html">Gallery</a></li><li><a href="/how-to.html">How to make one</a></li><li><a href="/plans.html">Plans and pricing</a></li><li><a href="/about.html">About</a></li><li><a href="/contact.html">Contact</a></li><li><a href="/presskit.html">Press kit</a></li><li><a href="/privacy.html">Privacy</a></li></ul></div>
+    <span>Art Alive is made by the <a href="https://blindcanvasproject.com/" target="_blank" rel="noopener">Blind Canvas Project</a> and Able Art Alliance.</span>
+  </footer>
+</div>
+<script src="/site-config.js"></script><script src="/site.js"></script>
+<script>
+(function(){const b=document.querySelector('.menu-btn'),n=document.getElementById('nav');if(!b)return;
+b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Close':'Menu';});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&n.classList.contains('open')){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.textContent='Menu';b.focus();}});})();
+</script>
+</body>
+</html>

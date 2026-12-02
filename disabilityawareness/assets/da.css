@@ -71,6 +71,7 @@ p{margin:0}
   .site-nav li{border-top:1px solid var(--line)}
   .site-nav li:last-child{border-top:0; padding-top:14px}
   .site-nav a:not(.btn){display:block; padding:14px 4px; font-size:19px}
+  .site-nav a[aria-current="page"]:not(.btn){box-shadow:inset 4px 0 0 var(--acc); padding-left:16px}
   .site-nav .btn{width:100%}
 }
 
@@ -241,10 +242,18 @@ main .callout-acc p a:not(.btn), main .callout-acc p a:not(.btn):hover{color:var
 /* Calendar headings in sentence case like every other label */
 .cal th{font-size:16px; letter-spacing:0; text-transform:none; color:var(--sky)}
 /* Membership: the tall Founding Friend card on the right, the two short offers stacked on the left, so no card is mostly empty */
-@media (min-width:960px){
+@media (min-width:640px){
   .offers{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr); grid-template-areas:"join friend" "merch friend"; gap:24px}
   .offers > .callout-acc{grid-area:join} .offers > .card{grid-area:friend} .offers > #merch{grid-area:merch}
 }
+/* Card rows never leave one card alone on the last line: four-card rows go 1, 2, then 4 across; three-card rows go 1, then 3 */
+.grid-4{grid-template-columns:1fr}
+@media (min-width:560px){ .grid-4{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (min-width:1120px){ .grid-4{grid-template-columns:repeat(4,minmax(0,1fr))} }
+.grid-3, .overview{grid-template-columns:1fr}
+@media (min-width:640px){ .overview.blog-list{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (min-width:900px){ .grid-3, .overview, .overview.blog-list{grid-template-columns:repeat(3,minmax(0,1fr))} }
+@media (min-width:900px) and (max-width:1119px){ .grid-3 .btn{font-size:15px; padding-inline:14px} }
 p, li{text-wrap:pretty}
 .h1{font-size:clamp(36px,5vw,62px); font-stretch:120%; letter-spacing:-.01em; line-height:1.0}
 .h1.h1-long{font-size:clamp(30px,4vw,44px); font-stretch:108%; line-height:1.1}
@@ -297,6 +306,7 @@ a[href^="tel:"], .nowrap{white-space:nowrap}
 }
 @keyframes emboss{from{transform:scale(0); opacity:0} 60%{opacity:1} to{transform:scale(1); opacity:1}}
 @keyframes dot-in{from{opacity:0} to{opacity:1}}
+.braille{max-width:100%; height:auto; min-width:0; flex-shrink:1}
 .braille .on{fill:var(--paint)}
 .braille .off{fill:none; stroke:#4A5465; stroke-width:1.2}
 .braille-line{display:flex; flex-wrap:wrap; align-items:center; gap:10px 16px}

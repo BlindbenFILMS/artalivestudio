@@ -57,7 +57,7 @@ export const PLACES = [
   P('lili', 'Lili Oceanfront', 'food', 'Boardwalk', '800 Ocean Ave N', 'Coastal Mediterranean on the ocean', 'open', 492, -96, { est: true }),
   P('palmetto', 'Palmetto Kitchen + Bar', 'food', 'Boardwalk', '1000 Ocean Ave', 'Lowcountry Southern food', 'open', 497, 160, {}),
   P('low-dive', 'Low Dive', 'bar', 'Boardwalk', '1000 Ocean Ave', 'Boardwalk bar with free local live music', 'check', 497, 180, { note: 'Latest source is from 2023' }),
-  P('roastery', 'Asbury Park Roastery', 'cafe', 'Boardwalk', '1300 Ocean Ave (Convention Hall)', "Coffee inside Convention Hall's arcade", 'check', 499, 566, { note: 'Most of Convention Hall is closed', at: [506, 560] }),
+  P('roastery', 'Offshore Coffee Co.', 'cafe', 'Boardwalk', '1300 Ocean Ave (Convention Hall)', "Coffee in Convention Hall's Grand Arcade, where Asbury Park Roastery was until December 2024", 'check', 499, 566, { note: 'Most of Convention Hall is closed', at: [506, 560] }),   // (the id stays: landmarks.js sets its sign by it)
   P('talulas', "Talula's", 'food', 'Downtown', '550 Cookman Ave #108', 'Sourdough pizza with local ingredients', 'open', -175, -539),
   P('taka', 'Taka', 'food', 'Downtown', '660 Cookman Ave', 'Japanese: sushi and karaage', 'open', -353, -633),
   P('cross-and-orange', 'Cross & Orange', 'food', 'Downtown', '508 Cookman Ave', 'American gastropub', 'open', -106, -473),
@@ -173,7 +173,6 @@ export const PLACES = [
   P('bettys-icebox', "Betty's Icebox", 'cafe', 'Boardwalk', 'Boardwalk at Convention Hall', 'Ice cream', 'check', 482.5, 503, { lite: true, nosign: true }),
   P('carla-gizzi-at-the-beach', 'Carla Gizzi at the beach', 'shop', 'Boardwalk', '1300 Ocean Ave N', 'Gift shop in the Grand Arcade', 'check', 474, 526, { lite: true, nosign: true }),
   P('shucked-by-local-130-seafood', 'Shucked by Local 130 Seafood', 'food', 'Boardwalk', '1300 Ocean Ave N', 'Seafood in the Grand Arcade', 'check', 474, 543, { lite: true, nosign: true }),
-  P('offshore-coffee-co', 'Offshore Coffee Co.', 'cafe', 'Boardwalk', '1300 Ocean Ave N', 'Coffee in the Grand Arcade', 'check', 487, 540, { lite: true, nosign: true }),
   P('wanderlust-land-and-sea', 'Wanderlust Land & Sea', 'shop', 'Boardwalk', '1300 Ocean Ave N', 'Clothing in the Grand Arcade', 'check', 487, 530, { lite: true, nosign: true }),
   P('fun-house-boardwalk', 'Fun House Boardwalk', 'shop', 'Boardwalk', '1300 Ocean Ave N', 'T-shirts in the Grand Arcade', 'check', 487, 552, { lite: true, nosign: true }),
   P('berkeley-oceanfront-hotel', 'Berkeley Oceanfront Hotel', 'hotel', 'Boardwalk', '1401 Ocean Ave N', 'Grand old hotel facing the ocean at Sunset Avenue', 'check', 441, 648, { lite: true }),
@@ -190,7 +189,7 @@ export const PLACES = [
   P('jalapenos-supermarket', 'Jalapenos Supermarket', 'shop', 'Main St & west', '806 1st Ave', 'Supermarket', 'check', -529, -17, { lite: true }),
   P('encanto-col', 'Encanto Col', 'cafe', 'Main St & west', '806 1st Ave', 'Coffee shop', 'check', -536, -12, { lite: true }),
   P('lucys-salon-unisex', "Lucy's Salon Unisex", 'shop', 'Main St & west', '803 2nd Ave', 'Hair salon', 'check', -510, 150, { lite: true }),
-  P('asbury-park-roastery-2nd-avenue', 'Asbury Park Roastery, 2nd Avenue', 'cafe', 'Main St & west', '803 2nd Ave', 'Coffee roaster and cafe', 'check', -516, 146, { lite: true, sign: 'AP Roastery' }),
+  P('asbury-park-roastery-2nd-avenue', 'Asbury Park Roastery', 'cafe', 'Main St & west', '803 2nd Ave', 'Coffee roaster and cafe', 'check', -516, 146, { lite: true, sign: 'AP Roastery' }),
   P('pizza-plus', 'Pizza Plus', 'food', 'Main St & west', '900 Main St', 'Pizza and fried chicken', 'check', -463, 30, { lite: true }),
   // ---- Main Street, block by block (names, kinds and pins from Google Maps, 1 Dec 2026; lite = an everyday storefront: a small dot on the far map) ----
   P('second-life-bikes', 'Second Life Bikes', 'shop', 'Main St & west', '21 Main St', 'Bicycle shop', 'check', -497, -753.5, { lite: true }),

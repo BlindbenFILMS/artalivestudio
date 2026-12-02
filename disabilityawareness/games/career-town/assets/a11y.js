@@ -57,4 +57,11 @@
     if (e.shiftKey) { if (i <= 0) { e.preventDefault(); put(list[list.length - 1]); } }
     else if (i === -1 || i === list.length - 1) { e.preventDefault(); put(list[0]); }
   }, true);
+
+  /* Devices set to reduce motion get the still map picture instead of the moving one */
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var isMap = function (v) { return v && v.tagName === 'VIDEO' && /map\.mp4/.test(v.currentSrc || v.getAttribute('src') || ''); };
+    d.addEventListener('play', function (e) { if (isMap(e.target)) e.target.pause(); }, true);   // media events reach the page while capturing
+    addEventListener('load', function () { [].forEach.call(d.querySelectorAll('video'), function (v) { if (isMap(v)) v.pause(); }); });
+  }
 })();
