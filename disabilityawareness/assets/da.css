@@ -122,6 +122,18 @@ a.card:hover{border-color:var(--acc); color:var(--text); transform:translateY(-2
 .film-soon span{font-family:var(--head); font-weight:800; font-size:18px; background:var(--acc); color:var(--ink); padding:8px 16px; border-radius:999px}
 .film.missing .film-soon{display:flex}
 .film figcaption{font-size:16px; color:var(--muted)}
+.chapters{border:1px solid var(--line); border-radius:var(--r-md); background:var(--surf)}
+.chapters summary{cursor:pointer; padding:14px 18px; font-family:var(--head); font-weight:800; font-size:18px; list-style:none; display:flex; align-items:baseline; gap:10px; flex-wrap:wrap}
+.chapters summary::-webkit-details-marker{display:none}
+.chapters summary::before{content:"\25B8"; color:var(--acc)}
+.chapters[open] summary::before{content:"\25BE"}
+.chapters .ch-count{font-family:var(--body); font-weight:400; font-size:16px; color:var(--muted)}
+.chapters ol{list-style:none; margin:0; padding:0 8px 10px; max-height:360px; overflow-y:auto}
+.chapters button{width:100%; display:flex; gap:12px; align-items:baseline; text-align:left; background:none; border:0; border-radius:12px; color:var(--text); font:inherit; font-size:17px; line-height:1.35; padding:9px 10px; cursor:pointer}
+.chapters button:hover{background:rgba(255,255,255,.07)}
+.chapters .ch-t{flex:0 0 3.4em; color:var(--acc); font-weight:700; font-variant-numeric:tabular-nums}
+.chapters button[aria-current="true"]{background:rgba(253,186,116,.14)}
+.chapters button[aria-current="true"] span + span{font-weight:700}
 
 /* events */
 .event-meta{font-family:var(--head); font-weight:800; font-size:15px; letter-spacing:.06em; color:var(--acc)}

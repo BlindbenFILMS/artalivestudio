@@ -10,12 +10,13 @@ The Able Art Alliance branch of Art Alive Studios. Plain HTML pages, no build st
 - `press/` the December 2, 2026 press release
 - Shared look: `assets/da.css`, small scripts: `assets/da.js`, pictures: `assets/img/`, films: `assets/video/`
 
-## Adding the two films that are still missing
-The pages already point to these files. Until they exist, the page shows "Film premieres soon" / "Film coming soon".
-- `assets/video/able-artists.mp4` (home page): *Able Artists Gallery* documentary
-- `assets/video/job-seekers.mp4` (job seekers page): *Able Tips for Job Seekers*
+## Films
+All four films have burned-in captions and live in `assets/video/`:
+- `able-artists.mp4` (home page): *Able Artists Gallery* documentary, 5 min, 720p
+- `able-community.mp4` (community page), `business-training.mp4` (business page)
+- `job-seekers.mp4` (job seekers page): *Able Tips for Job Seekers*, 30 min. It is squeezed to 97 MB to stay just under GitHub's 100 MB limit per file. The chapter list under it comes from the film's title cards (`JOB_CHAPTERS` in the build script), and `#t=513` at the end of the page address starts the film at that second.
 
-Export from Premiere as H.264 MP4, 1280×720, about 2 Mbps (keep each file under 100 MB, GitHub's limit), name it exactly as above, drop it in `assets/video/`, and push.
+To replace a film, export from Premiere as H.264 MP4, 1280×720, keep it under 100 MB, use the same name, and push. If a film is ever missing, its page shows "Film coming soon".
 
 ## Puzzle story videos
 The old Vimeo links stopped working (Vimeo answers 403), so every puzzle now plays its clip from `assets/video/puzzles/<puzzle>.mp4` (compressed copies of the animated art in `Ability ART ALLIANCE/ART originals`, and of the 3D gallery's clips for the four blindness puzzles).

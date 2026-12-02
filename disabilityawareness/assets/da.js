@@ -32,6 +32,37 @@
     if (v.hasAttribute('autoplay') && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { v.pause(); }
   });
 
+  // Film chapters: jump to a topic, and mark the topic that is playing
+  function seek(v, t) {
+    if (v.readyState >= 1) { v.currentTime = t; return; }
+    v.addEventListener('loadedmetadata', function once() { v.removeEventListener('loadedmetadata', once); v.currentTime = t; });
+    v.load();
+  }
+  document.querySelectorAll('.film .chapters').forEach(function (box) {
+    var v = box.closest('.film').querySelector('video');
+    var btns = [].slice.call(box.querySelectorAll('button[data-t]'));
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        seek(v, +b.dataset.t);
+        var p = v.play(); if (p && p.catch) p.catch(function () {});
+      });
+    });
+    v.addEventListener('timeupdate', function () {
+      var cur = null;
+      btns.forEach(function (b) { if (v.currentTime + 0.5 >= +b.dataset.t) cur = b; });
+      btns.forEach(function (b) { if (b === cur) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
+    });
+  });
+  // Link to a moment in the page's film: /learn/job-seekers/#t=513
+  function jumpFromHash() {
+    var at = /^#t=(\d+)$/.exec(location.hash), v = document.querySelector('.film video');
+    if (!at || !v) return;
+    seek(v, +at[1]);
+    v.closest('.film').scrollIntoView({ block: 'center' });
+  }
+  jumpFromHash();
+  window.addEventListener('hashchange', jumpFromHash);
+
   // Games: filter by topic (?topic=blindness)
   var bar = document.querySelector('[data-topic-filter]');
   if (bar) {
