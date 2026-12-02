@@ -27,8 +27,9 @@
     function missing() { fig.classList.add('missing'); v.removeAttribute('controls'); v.setAttribute('tabindex', '-1'); }
     if (src) src.addEventListener('error', missing);
     v.addEventListener('error', missing);
-    // the error may already have happened before this script ran
-    if (v.networkState === 3) missing();
+    // The error may already have happened before this script ran. networkState is also 3 for a moment
+    // before the browser starts loading a good file, so look again a second later before giving up.
+    if (v.networkState === 3) setTimeout(function () { if (v.networkState === 3 && v.readyState === 0) missing(); }, 1000);
     if (v.hasAttribute('autoplay') && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { v.pause(); }
   });
 

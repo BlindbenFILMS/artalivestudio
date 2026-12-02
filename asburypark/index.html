@@ -3,10 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
-<title>Asbury Park · walk the town (prototype)</title>
-<meta name="description" content="A 3D map of Asbury Park, New Jersey that you can walk: the boardwalk, the beach, downtown, and the shops, restaurants, galleries and music venues along the way. Prototype.">
+<title>Asbury Park · walk the town in 3D</title>
+<meta name="description" content="A 3D map of Asbury Park, New Jersey that you can walk: the boardwalk, the beach, downtown, and the shops, restaurants, galleries and music venues along the way.">
 <meta name="theme-color" content="#fbfaf6">
-<meta name="robots" content="noindex">
 <link rel="stylesheet" href="vendor/fonts/archivo.css">
 <link rel="canonical" href="https://artalivestudio.com/asburypark/">
 <script>window.ASBURY_GAMES = "https://blindbenfilms.github.io/FOXgate8/";</script>   <!-- the games are played from the FOXgate8 site -->
@@ -161,12 +160,12 @@
   <label class="sr" for="ideaIn">Your idea, in a few words</label>
   <div class="row"><input id="ideaIn" maxlength="120" placeholder="Your idea, in a few words" autocomplete="off"><button class="btn red" id="ideaGo">Add my idea</button></div>
   <ul id="ideaList"></ul>
-  <p class="note">In this prototype your idea is kept on this device only. In the real thing, ideas would be gathered for a monthly vote.</p>
+  <p class="note">For now your idea is kept on this device only. Gathering everyone's ideas for a monthly vote comes later.</p>
 </section>
 
 <aside id="menu" class="drawer box menu" role="dialog" aria-labelledby="menuH">
   <button class="x btn" data-close aria-label="Close menu">✕</button>
-  <span class="kick">Asbury Park · prototype</span>
+  <span class="kick">Asbury Park · New Jersey</span>
   <h2 id="menuH">Menu</h2>
   <button class="item" id="mList">All places <small>a list you can search</small></button>
   <button class="item" id="mMap">The map <small>pins for every place</small></button>
@@ -179,7 +178,7 @@
   <button class="item" id="mRich" aria-pressed="true">Shadows and fine detail <small id="mRichS">on</small></button>
   <button class="item" id="mVoice" aria-pressed="false">Read street names aloud <small id="mVoiceS">off</small></button>
   <button class="item" id="mHelp">How to get around <small>walk, look, map</small></button>
-  <p class="fine"><b>A first prototype.</b> The streets, lakes, beach and building outlines are real map data: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>, ODbL. The boardwalk landmarks are built by hand from what the buildings look like; downtown fronts follow the real buildings where they could be looked up; the rest of town is simple blocks for now, and business names are in plain lettering. The closed landmarks are shown in their prime. Places were checked in November 2026 — call ahead before you travel. The games come from the FOXGATE collection.<br><br>Made by the Blind Canvas Project.</p>
+  <p class="fine">The streets, lakes, beach and building outlines are real map data: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>, ODbL. The boardwalk landmarks are built by hand from what the buildings look like; downtown and Main Street follow the real buildings where they could be looked up; the rest of town is simpler for now, and business names are in plain lettering. The closed landmarks are shown in their prime. Places were checked from November to December 2026 — call ahead before you travel. The games come from the FOXGATE collection.<br><br>Made by the Blind Canvas Project.</p>
 </aside>
 <aside id="list" class="drawer box" role="dialog" aria-labelledby="listH">
   <button class="x btn" data-close aria-label="Close the list">✕</button>
@@ -214,12 +213,12 @@
 </aside>
 
 <section id="intro" class="box" role="dialog" aria-labelledby="introH">
-  <span class="kick">New Jersey · a walkable 3D map · prototype</span>
+  <span class="kick">New Jersey · a walkable 3D map</span>
   <h1 id="introH">Asbury Park</h1>
   <p>Walk the boardwalk, the beach and downtown. See what's around you, find a place, and play along the way.</p>
   <p class="count" id="introN"></p>
   <div class="row"><button class="btn red" id="goWalk">Walk the boardwalk</button><button class="btn" id="goMap">Open the map</button><button class="btn" id="goHere">Start where I am</button></div>
-  <p class="fine">A first prototype. Map data © OpenStreetMap contributors. Boardwalk and downtown follow the real buildings; the rest is simple blocks for now.</p>
+  <p class="fine">Map data © OpenStreetMap contributors. The boardwalk, downtown and Main Street follow the real buildings; the rest of town is simpler for now.</p>
 </section>
 
 <div id="game" role="dialog" aria-labelledby="gameName"><div id="gameBar"><div><b id="gameName"></b><span id="gameBy"></span></div><button class="btn red" id="gameX">Back to Asbury</button></div><iframe id="gameFrame" title="Game" allow="autoplay; fullscreen; gamepad"></iframe></div>

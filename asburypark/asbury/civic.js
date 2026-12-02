@@ -66,10 +66,11 @@ function portico(K, F, d0, d1, out, n, yF, yT, o = {}) { const col = o.col || WH
 // a cross on a gable or a spire (its arm runs along u, or along v)
 const cross = (K, cu, cv, y, h, col, alongU = true) => { const c = K.rgb(col), a = h * 0.3, ya = y + h * 0.62; K.block(cu - 0.08, cv - 0.08, cu + 0.08, cv + 0.08, y, y + h, c); if (alongU) K.block(cu - a, cv - 0.08, cu + a, cv + 0.08, ya, ya + 0.16, c); else K.block(cu - 0.08, cv - a, cu + 0.08, cv + a, ya, ya + 0.16, c); };
 // a plain striped flag flying from (u, v) toward dir, its top edge at y
-function flag(K, u, v, y, dir) { const F = K.frame([u, v], [u + dir[0] * 2.3, v + dir[1] * 2.3]), R = K.rgb('#b3261e'), Wt = K.rgb('#f4f1ea'), B = K.rgb('#27397a'), sh = 1.4 / 7; for (let i = 0; i < 7; i++) K.rect(K.S.plain, F, 0, 2.3, y - (i + 1) * sh, y - i * sh, 0, i % 2 ? Wt : R); for (const o of [0.02, -0.02]) K.rect(K.S.plain, F, 0, 0.95, y - 4 * sh, y, o, B); }
+function flag(K, u, v, y, dir) { const F = K.frame([u, v], [u + dir[0] * 2.3, v + dir[1] * 2.3]), R = K.rgb('#b3261e'), Wt = K.rgb('#f4f1ea'), B = K.rgb('#27397a'), sh = 1.4 / 7, cut = [0, 0.38, 0.76, 0.95, 1.34, 1.82, 2.3], fl = K.S.flag || K.S.plain;   /* (fl: the cloth that moves in the wind; the texture's x runs from the pole, 0, to the free edge, 1) */
+  for (let i = 0; i < 7; i++) for (let j = 0; j + 1 < cut.length; j++) { if (i < 4 && cut[j + 1] <= 0.95) continue; K.rect(fl, F, cut[j], cut[j + 1], y - (i + 1) * sh, y - i * sh, 0, i % 2 ? Wt : R, 2.3, 0); } for (let j = 0; j + 1 < cut.length && cut[j + 1] <= 0.95; j++) K.rect(fl, F, cut[j], cut[j + 1], y - 4 * sh, y, 0, B, 2.3, 0); }
 function flagpole(K, u, v, h, dir = [1, 0]) { K.block(u - 0.07, v - 0.07, u + 0.07, v + 0.07, 0, h, K.rgb('#c9ccd0')); K.block(u - 0.3, v - 0.3, u + 0.3, v + 0.3, 0, 0.3, K.rgb('#a8a296')); flag(K, u, v, h - 0.15, dir); K.town.addObstacle([u - 0.3, v - 0.3, u + 0.3, v - 0.3, u + 0.3, v + 0.3, u - 0.3, v + 0.3], 'f', 3); }
 // a car park: a sheet of asphalt with rows of painted stalls (rows = the u of each row's middle; stalls lie side by side along v)
-function lot(K, u0, v0, u1, v1, rows) { K.block(u0, v0, u1, v1, 0, 0.05, K.rgb('#5d5f62')); const W = K.rgb('#e9e7df'), y = 0.062; for (const u of rows) for (let v = v0 + 2; v <= v1 - 1.9; v += 2.6) K.flat(K.P3(u - 2.5, v - 0.06, y), K.P3(u + 2.5, v - 0.06, y), K.P3(u + 2.5, v + 0.06, y), K.P3(u - 2.5, v + 0.06, y), W); }
+function lot(K, u0, v0, u1, v1, rows) { K.block(u0, v0, u1, v1, 0, 0.05, K.rgb('#5d5f62')); const W = K.rgb('#e9e7df'), y = 0.062; for (const u of rows) for (let v = v0 + 2; v <= v1 - 1.9; v += 2.6) { K.flat(K.P3(u - 2.5, v - 0.06, y), K.P3(u + 2.5, v - 0.06, y), K.P3(u + 2.5, v + 0.06, y), K.P3(u - 2.5, v + 0.06, y), W); if (K.town.stalls && v + 2.6 <= v1 - 1.9) K.town.stalls.push([u, v + 1.3]); } }   // (town.stalls: where cars.js may park a car)
 // a steeple on a roof: square stages one on another ([half-width, height, colour, picture on its four faces]), then a spire [half-width, height, colour, sides]
 function steeple(K, cu, cv, y, stages, sp) { for (const [half, h, col, pic] of stages) { const c = K.rgb(col); K.block(cu - half, cv - half, cu + half, cv + half, y, y + h, c); K.block(cu - half - 0.12, cv - half - 0.12, cu + half + 0.12, cv + half + 0.12, y + h - 0.16, y + h, c);
     if (pic) { const q = [[cu - half, cv - half], [cu + half, cv - half], [cu + half, cv + half], [cu - half, cv + half]]; for (let i = 0; i < 4; i++) { const F = K.frame(q[i], q[(i + 1) % 4]); K.spr(F, pic, F.W / 2 - half * 0.42, F.W / 2 + half * 0.42, y + h * 0.16, y + h * 0.88, 0.03, K.WHITE); } } y += h; }
@@ -149,7 +150,9 @@ function station(K) { const CONC = K.rgb('#b9b5aa'), ST = K.rgb('#3d4a4c'), YEL 
     const a = P[0] + 0.4, b = P[2] - 0.4; K.block(a, -622, b, -616.5, 1.2, 3.8, GL); K.block(a - 0.25, -622.25, b + 0.25, -616.25, 3.8, 4.0, ST); }   // (a shelter over the tunnel stairs on each)
   K.block(PE[0] - 0.3, -722, PE[2] + 0.5, -662, 4.3, 4.5, ST); for (let v = -719; v <= -664; v += 9) K.block(-567.62, v - 0.12, -567.38, v + 0.12, 1.2, 4.3, ST);   // the roof over the southern half of the east platform
   K.block(PE[2], -632.6, u0, -628.4, 3.0, 3.18, ST); for (const v of [-632.5, -628.7]) K.block(-561.9, v, -561.7, v + 0.2, 0, 3.0, ST);   // the covered walk from the building to the platform
-  for (let k = 0; k < 3; k++) K.block(PE[2], -633, PE[2] + 0.9 * (3 - k), -628, 0, 0.3 * (k + 1), CONC); }
+  for (let k = 0; k < 3; k++) K.block(PE[2], -633, PE[2] + 0.9 * (3 - k), -628, 0, 0.3 * (k + 1), CONC);
+  // the bus shelter across the drive, at the end of the walk from Main Street: a glass back, a thin dark roof on four posts, a bench (its shape is a guess: only its place is from the air view)
+  { const a = -521.6, b = -519.4, c = -664, d = -659; K.block(b - 0.08, c, b, d, 0.25, 2.3, GL); K.block(a - 0.2, c - 0.2, b + 0.2, d + 0.2, 2.4, 2.52, ST); for (const [u, v] of [[a, c], [a, d - 0.1], [b - 0.1, c], [b - 0.1, d - 0.1]]) K.block(u, v, u + 0.1, v + 0.1, 0, 2.4, ST, false); K.block(b - 0.7, c + 0.6, b - 0.25, d - 0.6, 0.4, 0.5, K.rgb('#a77b4f')); K.town.addObstacle(K.box(b - 0.8, c, b, d), 'f', 2.5); } }
 
 // ---------- the places of worship ----------
 // Trinity Church (Episcopal), 503 Asbury Ave at Grand Ave: grey stone, a square tower with red doors toward Asbury Avenue, the nave's gable
@@ -252,6 +255,12 @@ function bethel(K) { const TN = '#c9a877', LT = '#efe6d2', lt = K.rgb(LT), E = 7
   hall(K, { box: [-758, -617, -742, -586], wall: 'brick', col: TN, trim: LT, eave: E, rise: 4.2, ridge: 'v', ends: 'gg', roofCol: '#5a4f48', over: 0.4, base: 0.7, baseCol: '#a88a5f',
     deco: { S: F => { const c = F.W / 2; K.spr(F, 'doorArch', c - 1.1, c + 1.1, 0.5, 3.9, 0.08, K.rgb('#6a2a22')); K.spr(F, 'wRound', c - 1.2, c + 1.2, E + 0.4, E + 2.8, 0.05, lt); for (const d of [2.6, F.W - 2.6]) K.spr(F, 'wArch', d - 0.6, d + 0.6, 2.0, 5.2, 0.05, lt); steps(K, F, c - 1.8, c + 1.8, 3, 0, '#bdb39a', 0.167); },
       E: F => row(K, F, 'wArch', 6, 1.2, 2.2, 5.6, lt, 2), W: F => row(K, F, 'wArch', 6, 1.2, 2.2, 5.6, lt, 2) } }); }
+// St. Stephen AME Zion Church, Springwood Ave at Prospect Ave (at the map's south-west corner): a steep brown roof that comes almost down to the ground, its brick gable toward Springwood Avenue,
+// and a low flat-roofed brick wing with a cream band on the Prospect Avenue side. (Seen only unsharp, in two street pictures; the cross on the gable is a guess.)
+function stStephen(K) { const BR = '#7a4a38', lt = K.rgb('#e9e2cf');
+  hall(K, { box: [-768, -822, -750, -801], wall: 'brick', col: BR, trim: '#d9d0bd', eave: 2.4, rise: 8.2, ridge: 'v', ends: 'gg', roofCol: '#6a4a38', over: 0.5,
+    deco: { S: F => { const c = F.W / 2; K.spr(F, 'door2', c - 1.0, c + 1.0, 0, 2.5, 0.08, K.rgb('#5a3a2a')); K.ledge(F, c - 0.12, c + 0.12, 3.6, 7.6, 0.12, lt); K.ledge(F, c - 0.95, c + 0.95, 6.1, 6.34, 0.12, lt); } } });
+  K.building(K.box(-774, -800, -752, -779), { free: true, wall: 'brick', col: BR, trim: '#5a3a2a', g: 3.0, fl: 0, top: 1.5, cornice: 'coping', cornCol: '#5a3a2a', sf: 'none', noUnits: true, extra: (F, L) => { K.ledge(F, 0, F.W, 3.0, 4.2, 0.06, K.rgb('#e3d6a8'), 0, null, 'e'); if (F.n[0] > 0.7) K.spr(F, 'door2', F.W / 2 - 0.95, F.W / 2 + 0.95, 0, 2.5, 0.08, K.rgb('#5a3a2a')); } }); }
 // Friendship Baptist Church, 929 Mattison Ave: a white gabled church with steps up to its door.
 function friendship(K) { const lt = K.rgb('#ffffff'), E = 6.2;
   hall(K, { box: [-698.5, -530, -684.5, -504.5], wall: 'clap', col: '#f1efe8', trim: '#ffffff', eave: E, rise: 3.8, ridge: 'v', ends: 'gg', roofCol: '#5d5f63', over: 0.4, base: 0.9, baseCol: '#b9b2a4',
@@ -263,4 +272,4 @@ export const civicRecipes = () => [
   { at: [-541, -540], make: municipal }, { at: [-548, -630], make: station }, { at: [-524, -419], make: postOffice }, { at: [-451, -90], make: fireHouse }, { at: [-118, -41], make: library },
   { at: [-135, -72], make: trinity }, { at: [-57, 41.5], make: methodist }, { at: [-126, 205], make: firstBaptist }, { at: [97, -38], make: atonement }, { at: [-262, 277], make: unitedFellowship },
   { at: [-24.5, -152.5], make: frenchBaptist }, { at: [-50, -183], make: laSenda }, { at: [-49, 397.5], make: cathedralAssembly }, { at: [-393, 165], make: holySpirit },
-  { at: [-750, -602], rect: [-758, -617, -742, -586], make: bethel }, { at: [-691, -517], make: friendship } ];
+  { at: [-750, -602], rect: [-758, -617, -742, -586], make: bethel }, { at: [-759, -811], rect: [-768, -822, -750, -801], make: stStephen }, { at: [-691, -517], make: friendship } ];

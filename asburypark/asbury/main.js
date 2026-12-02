@@ -1,4 +1,4 @@
-// ASBURY PARK · walk the town + the tourist map (prototype, 29 Nov 2026). Page: ../asbury.html
+// ASBURY PARK · walk the town + the tourist map (begun 29 Nov 2026). Page: ../asbury.html
 // The town (town.js) is built from real map data; the places (places.js) come from the "Asbury Park Map Places" sheet.
 // Two views of the SAME 3D town: WALK (a visitor on the ground, a follow camera) and MAP (lifted above it, pins you can tap).
 // Deep links: asbury.html?at=<place id> starts you at that place with its card open · ?map=1 opens on the map · ?fox=1 walks as the gallery fox.
@@ -13,6 +13,10 @@ import { buildDowntown, claimFootprint } from './downtown.js';
 import { plantTrees, asburyTrees } from './trees.js';
 import { buildProps } from './props.js';
 import { buildHouses } from './houses.js';
+import { fillGaps } from './fill.js';
+import { parkCars } from './cars.js';
+import { putUpPoles } from './poles.js';
+import { startTraffic } from './traffic.js';
 import { GAMES, placeGames } from './games.js';
 import { buildLife } from './life.js';
 import { makeSound } from './sound.js';
@@ -41,7 +45,7 @@ const sun = new THREE.DirectionalLight(0xfff0d2, 2.3), SUN = new THREE.Vector3(.
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = touch ? THREE.PCFShadowMap : THREE.PCFSoftShadowMap; renderer.shadowMap.autoUpdate = false; sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048);
 const shAt = { x: 1e9, z: 1e9, r: 1 }; let rich = true, slowT = 0, slowN = 0;
 // Shadows and the soft layers on the ground can be switched off (menu), and switch themselves off once if a phone cannot keep up.
-function setRich(on, quiet) { rich = on; sun.castShadow = on; if (forest) forest.rich(on); if (props) props.rich(on); for (const n of ['shade', 'mottle', 'contact']) { const o = scene.getObjectByName(n); if (o) o.visible = on; } if (on) shadows(true); store.set('rich', on ? '1' : '0'); const b = $('mRich'); b.setAttribute('aria-pressed', on); $('mRichS').textContent = on ? 'on' : 'off'; if (!quiet) toast(on ? 'Shadows and fine detail on.' : 'Shadows and fine detail off: lighter work for this device.', 3200); }
+function setRich(on, quiet) { rich = on; sun.castShadow = on; if (forest) forest.rich(on); if (props) props.rich(on); if (cars) cars.rich(on); for (const n of ['shade', 'mottle', 'contact']) { const o = scene.getObjectByName(n); if (o) o.visible = on; } if (on) shadows(true); store.set('rich', on ? '1' : '0'); const b = $('mRich'); b.setAttribute('aria-pressed', on); $('mRichS').textContent = on ? 'on' : 'off'; if (!quiet) toast(on ? 'Shadows and fine detail on.' : 'Shadows and fine detail off: lighter work for this device.', 3200); }
 const glow = (() => { const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d'), gr = g.createRadialGradient(64, 64, 2, 64, 64, 64); gr.addColorStop(0, 'rgba(255,253,240,1)'); gr.addColorStop(0.1, 'rgba(255,247,216,.9)'); gr.addColorStop(0.38, 'rgba(255,241,200,.22)'); gr.addColorStop(1, 'rgba(255,241,200,0)'); g.fillStyle = gr; g.fillRect(0, 0, 128, 128);
   const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(c), transparent: true, depthWrite: false, fog: false })); s.scale.setScalar(560); s.renderOrder = -99; scene.add(s); return s; })();   // the sun itself, a soft bright disc in the sky
 function shadows(force) { if (!rich) return; let x, z, r; if (free) { x = free.l[0]; z = free.l[2]; r = clamp(Math.hypot(free.p[0] - x, free.p[1], free.p[2] - z) * 1.5, 110, 1400); } else if (mode === 'walk') { x = pos.x; z = pos.z; r = 110; } else if (mode === 'map') { x = mapv.u; z = -mapv.v; r = clamp(mapv.d * 0.95, 260, 1400); } else { x = 516; z = -512; r = 430; }
@@ -53,7 +57,7 @@ function resize() { const w = innerWidth, h = innerHeight; renderer.setSize(w, h
 addEventListener('resize', () => { resize(); lift(); }); addEventListener('orientationchange', () => setTimeout(() => { resize(); lift(); }, 250)); resize();
 
 // ---------- the town ----------
-let town, marks, downtown, forest, props, houses, letters, life, me, pins = [], mode = 'intro', T = 0, frame = 0, paused = false; const times = {};
+let nCorners = 0, poles, fill, traffic, town, marks, downtown, forest, props, houses, cars, letters, life, me, pins = [], mode = 'intro', T = 0, frame = 0, paused = false; const times = {};
 const pos = new THREE.Vector3(509, 0, -292); let yaw = Math.PI, speed = 0, wade = 0;
 const cam = { yaw: Math.PI, pitch: 0.17, dist: touch ? 7.4 : 6.6, d: 6.6, lastLook: -9 }, mapv = { u: 400, v: 250, d: 800, tilt: 1.08 };
 const START = { u: 509, v: 292, yaw: Math.PI };   // the boardwalk at 3rd Avenue, looking up toward Convention Hall
@@ -65,7 +69,7 @@ async function boot() {
   let t0 = performance.now(); town = buildTown({ skip: skipFootprint, claim: claimFootprint }); scene.add(town.group); times.town = Math.round(performance.now() - t0); $('loadS').textContent = 'Putting up the signs…';
   await new Promise(r => setTimeout(r, 20));
   t0 = performance.now(); letters = makeLetters(); marks = buildLandmarks({ town, letters, byId }); scene.add(marks.group); downtown = buildDowntown({ town, places: PLACES }); scene.add(downtown.group); forest = plantTrees(asburyTrees(town.trees, downtown.trees), { touch }); scene.add(forest.group); forest.rich(rich); life = buildLife({ town }); scene.add(life.group);
-  scene.add(placeSigns({ town, letters, places: PLACES, cats: CATS })); scene.add(placeGames({ town, letters, games: GAMES })); houses = buildHouses({ town }); scene.add(houses.group); props = buildProps({ town, places: PLACES, kerb: downtown.kerb, yards: houses.yards, touch }); scene.add(props.group); props.rich(rich); marks.zones.push(...props.zones); streetNames(); scene.add(letters.finish()); town.finish();
+  scene.add(placeSigns({ town, letters, places: PLACES, cats: CATS })); scene.add(placeGames({ town, letters, games: GAMES })); let t1 = performance.now(); fill = fillGaps({ town }); times.fill = Math.round(performance.now() - t1); t1 = performance.now(); houses = buildHouses({ town }); scene.add(houses.group); times.houses = Math.round(performance.now() - t1); props = buildProps({ town, places: PLACES, kerb: downtown.kerb, yards: houses.yards, touch }); scene.add(props.group); props.rich(rich); poles = putUpPoles({ town, drives: houses.drives }); scene.add(poles.group); t1 = performance.now(); cars = parkCars({ town, drives: houses.drives, places: PLACES, touch }); scene.add(cars.group); times.cars = Math.round(performance.now() - t1); t1 = performance.now(); life.addWalkers(); times.walkers = Math.round(performance.now() - t1); t1 = performance.now(); traffic = startTraffic({ town }); scene.add(traffic.group); times.traffic = Math.round(performance.now() - t1); marks.zones.push(...props.zones); streetNames(); nCorners = cornerSigns(); scene.add(letters.finish()); town.finish();
   scene.traverse(o => { if (!o.isMesh || o.isInstancedMesh && o.userData.moving) return; let top = o; while (top.parent && top.parent !== scene) top = top.parent; if (top === life.group || o.userData.moving) return; const m = o.material; if (o.renderOrder !== 0 || m.transparent || !m.isMeshLambertMaterial) return; o.receiveShadow = true; o.castShadow = !o.userData.ground; });   // everything that stands still casts a shadow and takes one
   times.rest = Math.round(performance.now() - t0);
   me = makeVisitor(); scene.add(me.group);
@@ -73,16 +77,31 @@ async function boot() {
   const at = byId[Q.get('at')], atGame = !at && GAMES.find(g => g.id === Q.get('at')); $('load').style.display = 'none';   // a link can open at a place or at a game
   if (at) { $('intro').style.display = 'none'; setMode('walk', true); goTo(at, true); }
   else if (atGame && (atGame.spot || byId[atGame.at])) { $('intro').style.display = 'none'; setMode('walk', true); if (atGame.spot) goTo({ n: atGame.n, arrive: atGame.arrive, face: atGame.spot }, true, () => openGameCard(atGame)); else goTo(byId[atGame.at], true); } else if (Q.get('map')) { $('intro').style.display = 'none'; spawn(START.u, START.v, START.yaw); setMode('map', true); } else if (Q.get('walk')) { $('intro').style.display = 'none'; spawn(START.u, START.v, START.yaw); setMode('walk', true); } else spawn(START.u, START.v, START.yaw);
-  window.ASBURY = { times, town, downtown, forest, props, houses, letters, scene, camera, pos, cam, mapv, PLACES, goTo, setMode, spawn, openCard, renderer, marks, get snd() { return snd; }, get mode() { return mode; }, set free(v) { free = v; }, get T() { return T; }, sim(code, secs) { keys[code] = true; for (let i = 0; i < secs * 30; i++) { T += 1 / 30; step(1 / 30); } keys[code] = false; slow(); } };   // for testing
+  window.ASBURY = { times, town, downtown, forest, props, houses, get cars() { return cars; }, get corners() { return nCorners; }, get poles() { return poles; }, get fill() { return fill; }, get life() { return life; }, get traffic() { return traffic; }, letters, scene, camera, pos, cam, mapv, PLACES, goTo, setMode, spawn, openCard, renderer, marks, get snd() { return snd; }, get mode() { return mode; }, set free(v) { free = v; }, get T() { return T; }, set held(v) { held = v; }, film(dt) { tickFrame(dt); }, sim(code, secs) { keys[code] = true; for (let i = 0; i < secs * 30; i++) { T += 1 / 30; step(1 / 30); } keys[code] = false; slow(); } };   // for testing
   requestAnimationFrame(loop);
 }
 // the gallery's fox, if someone asks for it (?fox=1): the same kit the gallery uses
 async function foxAvatar() { const { gameFox } = await import('../gamefox/game-fox.js'); const GF = await gameFox({ THREE, scene, root: new URL('../gamefox/game/', import.meta.url).href, gallery: new URL('../', import.meta.url).href }); const fox = GF.make(GF.firstLook('m')); fox.scale.setScalar(0.56); return { group: fox, tick: (dt, sp) => GF.tick(fox, dt, sp / 0.56) }; }
+// green street-name signs at the corners: where two named streets cross or meet, a pole on one corner with a blade for each street, lettered on both sides
+const ABBR = [[/ Avenue$/, ' Ave'], [/ Street$/, ' St'], [/ Drive$/, ' Dr'], [/ Place$/, ' Pl'], [/ Terrace$/, ' Ter'], [/ Lane$/, ' Ln'], [/ Road$/, ' Rd'], [/ Boulevard$/, ' Blvd'], [/ Way$/, ' Way']];
+function cornerSigns() { const S = town.streets.filter(s => s.name && !(s.fresh && s.bare) && s.pts && s.pts.length >= 4 && !/Boardwalk|Pathway/.test(s.name)), hits = [], short = n => ABBR.reduce((t, [a, b]) => t.replace(a, b), n).toUpperCase();
+  const segs = []; S.forEach((s, si) => { const p = s.pts; for (let i = 0; i + 3 < p.length; i += 2) { const dx = p[i + 2] - p[i], dy = p[i + 3] - p[i + 1], L = Math.hypot(dx, dy); if (L < 1) continue; const ex = dx / L * 3, ey = dy / L * 3; segs.push({ si, a: [p[i] - ex, p[i + 1] - ey], b: [p[i + 2] + ex, p[i + 3] + ey], t: [dx / L, dy / L] }); } });   // each piece stretched 3 m at both ends, so that a street that ends at another still meets it
+  for (let i = 0; i < segs.length; i++) for (let j = i + 1; j < segs.length; j++) { const A = segs[i], B = segs[j], sa = S[A.si], sb = S[B.si]; if (sa.name === sb.name || Math.abs(A.t[0] * B.t[0] + A.t[1] * B.t[1]) > 0.85) continue;
+    const d1 = [A.b[0] - A.a[0], A.b[1] - A.a[1]], d2 = [B.b[0] - B.a[0], B.b[1] - B.a[1]], den = d1[0] * d2[1] - d1[1] * d2[0]; if (Math.abs(den) < 1e-6) continue; const qx = B.a[0] - A.a[0], qy = B.a[1] - A.a[1], ta = (qx * d2[1] - qy * d2[0]) / den, tb = (qx * d1[1] - qy * d1[0]) / den; if (ta < 0 || ta > 1 || tb < 0 || tb > 1) continue;
+    const x = A.a[0] + d1[0] * ta, y = A.a[1] + d1[1] * ta; if (x < BOUNDS.u0 + 5 || x > 470 || y < BOUNDS.v0 + 5 || y > BOUNDS.v1 - 5 || hits.some(h => Math.hypot(h.x - x, h.y - y) < 14)) continue; hits.push({ x, y, A, B, sa, sb }); }
+  const pole = [], M = new THREE.Matrix4(); for (const h of hits) { const { A, B, sa, sb } = h, nA = [-A.t[1], A.t[0]], nB = [-B.t[1], B.t[0]], oA = sa.half + Math.min(1.3, sa.side * 0.45), oB = sb.half + Math.min(1.3, sb.side * 0.45);
+    let at = null; for (const [ka, kb] of [[1, 1], [-1, 1], [-1, -1], [1, -1]]) { const u = h.x + nA[0] * ka * oA + nB[0] * kb * oB, v = h.y + nA[1] * ka * oA + nB[1] * kb * oB; if (town.onRoad(u, v, 0.2) || town.blocked(u, v, 1.3) || town.inLake(u, v) || !walkable(u, v) || v > 1124 || v < -771 || u < -761) continue; at = [u, v]; break; }   /* (1.3 m from anything else, so that nobody is ever caught between the pole and a bench or a tree) */ if (!at) continue;
+    const [u, v] = at, gy = town.groundY(u, v), o = { bg: '#1f6a43', fg: '#ffffff', border: false, pad: 6, track: 2, small: true, both: true, off: 0.0, maxW: 2.2 };
+    letters.board(short(sa.name), [u + A.t[0] * 0.05, v + A.t[1] * 0.05], nA, gy + 3.05, 0.34, o); letters.board(short(sb.name), [u, v], nB, gy + 2.64, 0.34, o);   /* each blade lies along its own street, one above the other */
+    M.makeTranslation(u, gy, -v); pole.push(M.clone()); const ob = town.addObstacle([u - 0.12, v - 0.12, u + 0.12, v - 0.12, u + 0.12, v + 0.12, u - 0.12, v + 0.12], 'f', 3.4); ob.prop = true; }
+  if (pole.length) { const m = new THREE.InstancedMesh(new THREE.CylinderGeometry(0.05, 0.05, 3.45, 6).translate(0, 1.72, 0), new THREE.MeshLambertMaterial({ color: 0x5b6066 }), pole.length); pole.forEach((x, i) => m.setMatrixAt(i, x)); m.frustumCulled = false; m.name = 'corner-poles'; scene.add(m); }
+  return pole.length; }
 // street names painted flat on the roadway (the map view reads them; on foot they sit under your feet)
 function streetNames() { const done = new Map(); for (const s of town.streets) { if (!s.name || s.half < 4.4) continue; const p = s.pts; let L = 0; for (let i = 0; i + 3 < p.length; i += 2) L += Math.hypot(p[i + 2] - p[i], p[i + 3] - p[i + 1]); if (L < 140) continue; const every = 230, n = Math.max(1, Math.floor(L / every)); let acc = 0, next = L / n / 2;
     for (let i = 0; i + 3 < p.length; i += 2) { const dx = p[i + 2] - p[i], dy = p[i + 3] - p[i + 1], l = Math.hypot(dx, dy); while (next < acc + l) { const t = (next - acc) / l, u = p[i] + dx * t, v = p[i + 1] + dy * t; next += L / n; if (u < BOUNDS.u0 || u > 480 || v < BOUNDS.v0 || v > BOUNDS.v1) continue; const k = s.name + Math.round(u / 120) + '_' + Math.round(v / 120); if (done.has(k)) continue; done.set(k, 1);
           let du = dx, dv = dy; if (Math.abs(du) > Math.abs(dv) ? du < 0 : dv < 0) { du = -du; dv = -dv; }   // read left to right, or bottom to top
-          letters.decal(s.name.toUpperCase(), [u, v], [du, dv], Math.min(2.6, s.half * 0.42), { bg: '#63666c', fg: '#ffffff', border: false, pad: 6, track: 3, small: true }); } acc += l; } } }
+          letters.decal(town.nameAt(s.name, u).toUpperCase(), [u, v], [du, dv], Math.min(2.6, s.half * 0.42), { bg: '#63666c', fg: '#ffffff', border: false, pad: 6, track: 3, small: true }); } acc += l; } }
+  { const s = town.streetAt(-534, -752, 12); if (s && s.name === 'Springwood Avenue') { let du = s.tu, dv = s.tv; if (Math.abs(du) > Math.abs(dv) ? du < 0 : dv < 0) { du = -du; dv = -dv; } letters.decal('SPRINGWOOD AVENUE', [s.u, s.v], [du, dv], Math.min(2.6, s.half * 0.42), { bg: '#63666c', fg: '#ffffff', border: false, pad: 6, track: 3, small: true }); } } }   // the short stretch of Springwood Avenue on the map, west of Main Street, falls between the labels above
 
 // ---------- getting about ----------
 const nearIdx = [];
@@ -130,7 +149,8 @@ function pose(dt) {
   if (Math.abs(viewWant - viewShift) > 0.002 || Math.abs(sideWant - sideShift) > 0.002) { const k = Math.min(1, dt * 7); viewShift += (viewWant - viewShift) * k; sideShift += (sideWant - sideShift) * k; if (Math.abs(viewWant - viewShift) <= 0.002) viewShift = viewWant; if (Math.abs(sideWant - sideShift) <= 0.002) sideShift = sideWant; resize(); }
   dummy.position.copy(tp); dummy.lookAt(tl); tq.copy(dummy.quaternion);
   if (tween.on) { tween.t += dt / tween.dur; const k = ease(clamp(tween.t, 0, 1)); camera.position.lerpVectors(tween.p, tp, k); camera.quaternion.slerpQuaternions(tween.q, tq, k); if (tween.t >= 1) tween.on = false; } else { camera.position.copy(tp); camera.quaternion.copy(tq); }
-  const far = mode === 'walk' ? 1500 : mode === 'map' ? mapv.d * 5 + 2500 : 2600, nearF = mode === 'walk' ? 260 : mode === 'map' ? mapv.d * 1.6 : 500; scene.fog.near += (nearF - scene.fog.near) * Math.min(1, dt * 4); scene.fog.far += (far - scene.fog.far) * Math.min(1, dt * 4); }
+  const far = mode === 'walk' ? 1500 : mode === 'map' ? mapv.d * 5 + 2500 : 2600, nearF = mode === 'walk' ? 260 : mode === 'map' ? mapv.d * 1.6 : 500; scene.fog.near += (nearF - scene.fog.near) * Math.min(1, dt * 4); scene.fog.far += (far - scene.fog.far) * Math.min(1, dt * 4);
+  const nr = Math.max(0.4, (camera.position.y - 90) * 0.8); if (Math.abs(nr - camera.near) > camera.near * 0.05 + 0.01) { camera.near = nr; camera.updateProjectionMatrix(); } }   // high up (the map) nothing can be nearer than the camera's height less the tallest roof: pushing the near plane out keeps the ground layers (the sea under the beach, the paint on the roads) from flickering through each other far off
 function setMode(m, snap) { if (m === mode) return; if (!snap) { tween.on = true; tween.t = 0; tween.dur = 0.85; tween.p.copy(camera.position); tween.q.copy(camera.quaternion); }
   if (m === 'map') { mapv.u = clamp(pos.x, BOUNDS.u0, 640); mapv.v = clamp(-pos.z + (camera.aspect < 0.8 ? 60 : 30), BOUNDS.v0, BOUNDS.v1); mapv.d = clamp(mapv.d, 380, 900); }
   mode = m; body.className = body.className.replace(/\b(intro|walk|map)\b/g, '').trim() + ' ' + m; $('mapBtn').textContent = m === 'map' ? 'Walk' : 'Map'; $('mapBtn').setAttribute('aria-label', m === 'map' ? 'Back to walking' : 'Open the map'); closeNear(); lift(); where(true); canvas.focus({ preventScroll: true }); }
@@ -311,8 +331,10 @@ function addIdea() { const el = $('ideaIn'), t = el.value.trim().slice(0, 120); 
 
 // ---------- every frame ----------
 let last = performance.now();
-function loop(now) { requestAnimationFrame(loop); snd.frame(); const dt = Math.min(0.1, (now - last) / 1000); last = now; if (paused) return; T += dt; frame++;
+function loop(now) { requestAnimationFrame(loop); snd.frame(); const dt = Math.min(0.1, (now - last) / 1000); last = now; if (paused || held) return; tickFrame(dt); }
+let held = false;   // (testing, filming) ASBURY.held = true stops the clock; ASBURY.film(dt) then moves the town on by dt and draws one picture
+function tickFrame(dt) { T += dt; frame++;
   if (rich && mode === 'walk' && !navigator.webdriver && frame > 90 && slowN < 150) { slowT += dt; if (++slowN === 150 && slowT / 150 > 0.045) setRich(false); }   // under about 22 pictures a second: drop the shadows
-  step(dt); pose(dt); shadows(); glow.position.copy(camera.position).addScaledVector(SUN, 1300); town.tick(T); marks.tick(T, dt); life.tick(T, dt, mode, pos.x, -pos.z); forest.tick(camera); props.tick(camera);
+  step(dt); pose(dt); shadows(); glow.position.copy(camera.position).addScaledVector(SUN, 1300); town.tick(T); marks.tick(T, dt); life.tick(T, dt, mode, pos.x, -pos.z, camera); forest.tick(camera); props.tick(camera); cars.tick(camera); traffic.tick(dt, camera, pos.x, -pos.z);
   if (frame % 4 === 0) { const u = mode === 'map' ? mapv.u : pos.x, v = mode === 'map' ? mapv.v : -pos.z, c = marks.carouselAt; snd.tick({ shoreDist: mode === 'intro' ? 60 : Math.max(0, town.shore(v) - u) + (mode === 'map' ? mapv.d * 0.25 : 0), oceanPan: mode === 'walk' ? -Math.cos(cam.yaw) : 0.5, carouselDist: mode === 'walk' ? Math.hypot(u - c.u, v - c.v) : 999 }); } renderer.render(scene, camera); updatePins(); if (frame % 12 === 0) slow(); }
 boot().catch(e => { console.error(e); $('loadS').textContent = 'Something went wrong while building the town: ' + e.message; });

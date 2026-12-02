@@ -4,11 +4,17 @@ The Able Art Alliance branch of Art Alive Studios. Plain HTML pages, no build st
 
 ## Pages
 - `index.html` home
-- `learn/community/`, `learn/businesses/`, `learn/job-seekers/` the three Learn guides
+- `learn/community/`, `learn/businesses/`, `learn/job-seekers/` the three Learn guides. They carry the full text of the old ableartalliance.com guide pages (job checklist, interview tips, new job, awareness tips, strengths, ways to help, team building workshop, HR training, art show)
+- `blog/` the eight posts from the old ableartalliance.com blog, one page each (`blog/<post>/`)
 - `games/` games hub, with `puzzles/` (22), `trivia/` (10), `wheel/` (Wheel of Awareness) and `career-town/`
 - `events/` 2027 events, plus `events/art-alive-studios-2027.ics` (add-to-calendar file)
 - `press/` the December 2, 2026 press release
+- `terms/` membership terms: $1/month membership, Founding Friend ($100 once or monthly), cancelling, refunds. Every page's footer links to it and to the site-wide privacy policy (`../privacy.html`, which also covers memberships and this site)
 - Shared look: `assets/da.css`, small scripts: `assets/da.js`, pictures: `assets/img/`, films: `assets/video/`
+- Fonts are served from this site, not Google: `assets/fonts/` (Archivo and Atkinson Hyperlegible, with their SIL Open Font License files). Headings use one variable Archivo file, `archivo-var.woff2`, set wide to match the main Art Alive site. The older `archivo-700.woff2`, `archivo-800.woff2` and `archivo-900.woff2` are no longer used and can be deleted
+- Look and feel (December 2026): deep navy `#151920` with the colors of the Art Alive mark. Orange buttons are for taking part (join, book, play), sky blue `#6DC1FF` is for finding your way (labels, the 3D gallery bar, links to sections), and the painted orange `#FF5D2F` and violet `#A98BFF` mark the three ways in on the home page. Labels are in sentence case. The braille dots under the home headline and in the footer spell “see play feel” and “art alive”. They are decoration, so screen readers skip them along with their small captions. The rules live at the end of `assets/da.css` under “Design refresh”
+- Every photo in `assets/img/` has WebP copies next to it (`name.webp` and a smaller `name-640.webp` or `name-480.webp`). Pages offer those first and fall back to the `.jpg`. If you replace a photo, make new WebP copies too, or ask Claude to
+- Guides, blog posts and terms print as clean black-on-white pages
 
 ## Films
 All four films have burned-in captions and live in `assets/video/`:
@@ -34,7 +40,8 @@ Every page and game passes an automated WCAG 2.2 AA check (axe), and every game 
 - Small grey labels in the games were brightened to 4.5:1 contrast.
 
 ## Interim links to update later
-- "Join now" ($1/month) and "Shop merch" still go to the Wix store pages. Swap in Stripe payment links before Wix is cancelled.
+- "Join now" ($1/month) and "Shop merch" still go to the Wix store pages, and "Become a Founding Friend" opens an email. Swap in the live Stripe payment links once the Stripe account is activated.
+- When Stripe is live: add a "Manage your membership" link (the Stripe members' portal), and in `terms/` replace "Cancelling online from this site is coming soon" with that link. Keep Stripe's email receipts on, because the terms promise one for every payment.
 - Puzzle "Buy This Art" buttons inside `games/puzzles/*.html` also point to Wix product pages.
 
 Contact on every page: bfox@oraclinical.com · 732-917-1775.

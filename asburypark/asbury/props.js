@@ -13,7 +13,7 @@
 // one small mesh that is always drawn, so the map still shows them from above.
 //   const props = buildProps({ town, places, kerb: downtown.kerb, touch });   scene.add(props.group);   every frame: props.tick(camera);
 import * as THREE from '../vendor/three/three.module.js';
-import { LAKES, PARKS } from './town-data.js';
+import { LAKES, PARKS, ROADS } from './town-data.js';
 import { kit } from './trees.js';
 
 const col = new THREE.Color(), M = new THREE.Matrix4(), Qn = new THREE.Quaternion(), Eu = new THREE.Euler(), V3 = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z);
@@ -33,6 +33,8 @@ function cafeSet() { const L = [];   // the bistro table and its two chairs
 function bench() { const L = [];   // three seat slats, two back slats leaning back, dark ends
   for (let k = 0; k < 3; k++) piece(L, B(1.6, 0.05, 0.13), k === 1 ? '#9d7248' : WOOD, 0, 0.46, -0.16 + k * 0.16); for (let k = 0; k < 2; k++) piece(L, B(1.6, 0.12, 0.04), WOOD, 0, 0.72 + k * 0.17, -0.27 - k * 0.03, -0.18);
   for (const ox of [-0.7, 0.7]) { piece(L, B(0.06, 0.44, 0.42), INK, ox, 0.24, 0); piece(L, B(0.06, 0.5, 0.05), INK, ox, 0.72, -0.28, -0.18); } return kit.merge(L); }
+function lamp() { const L = [];   // a park lamp: a dark post on a wider foot, a pale lantern under a small dark cap
+  piece(L, Cy(0.09, 0.13, 0.55, 6, true), INK, 0, 0.275, 0); piece(L, Cy(0.045, 0.06, 2.95, 5, true), INK, 0, 2.02, 0); piece(L, Cy(0.2, 0.12, 0.44, 6), '#fff0c2', 0, 3.72, 0); piece(L, Cy(0.03, 0.25, 0.17, 6), INK, 0, 4.02, 0); return kit.merge(L); }
 function bin() { const L = []; piece(L, Cy(0.26, 0.24, 0.85, 8, true), INK, 0, 0.43, 0); piece(L, Cy(0.28, 0.28, 0.07, 8), '#46524b', 0, 0.89, 0); return kit.merge(L); }
 function planter() { const L = [], w = 1.5, d = 0.62;   // a stone box with a darker kerb, soil, three shrubs (the game's leaf blobs) and a few flower heads
   piece(L, B(w, 0.55, d), STONE, 0, 0.275, 0); piece(L, B(w + 0.12, 0.07, d + 0.12), STONED, 0, 0.58, 0); piece(L, B(w - 0.22, 0.03, d - 0.22), SOIL, 0, 0.625, 0);
@@ -79,7 +81,7 @@ function parasol(list, x, y, z, [a, b], turn) { piece(list, Cy(0.022, 0.022, 2.3
 
 export function buildProps({ town, places = [], kerb = [], yards = [], touch = false }) {
   const group = new THREE.Group(); group.name = 'props';
-  const items = { set: [], bench: [], bin: [], planter: [], rack: [], shrub: [], hydrangea: [] }, shades = [], X = new THREE.Vector3();
+  const items = { set: [], bench: [], bin: [], planter: [], rack: [], shrub: [], hydrangea: [], lamp: [] }, shades = [], X = new THREE.Vector3();
   // set one down: at (u, v) in the town frame, facing (nu, nv). half = [along, across] in metres: what the visitor walks round (nothing if left out)
   const put = (kind, u, v, nu, nv, half, s = 1, turn = 0) => { const y = town.groundY(u, v), ry = Math.atan2(nu, -nv) + turn; items[kind].push({ x: u, z: -v, on: false, m: new THREE.Matrix4().compose(V3(u, y, -v), Qn.setFromEuler(Eu.set(0, ry, 0)), V3(s, s, s)) });
     if (half) { const tu = -nv, tv = nu, [a, b] = half; town.addObstacle([u + tu * a, v + tv * a, u + nu * b + tu * 0.07, v + nv * b + tv * 0.07, u - tu * a, v - tv * a, u - nu * b - tu * 0.07, v - nv * b - tv * 0.07], 'f', 1).prop = kind; } return y; };   // (a diamond, a little lopsided, not a box: a visitor who walks straight into it slides round it and is never held)
@@ -113,6 +115,19 @@ export function buildProps({ town, places = [], kerb = [], yards = [], touch = f
     for (let i = 0; i < p.length; i += 2) { const j = (i + 2) % p.length, dx = p[j] - p[i], dy = p[j + 1] - p[i + 1], L = Math.hypot(dx, dy); if (L < 0.5) continue;
       for (; run < L; run += 40) { const qu = p[i] + dx * run / L, qv = p[i + 1] + dy * run / L; let nu = -dy / L, nv = dx / L; if (!inPoly(qu + nu * 2.6, qv + nv * 2.6, p)) { nu = -nu; nv = -nv; } if (!inPoly(qu + nu * 2.6, qv + nv * 2.6, p)) continue; for (const d of [2.6, 4.2, 5.8, 7.4]) if (seat(qu + nu * d, qv + nv * d, nu, nv)) break; }
       run -= L; } }
+
+  // ---------- along the paths through the parks: a lamp every 30 m, two on one side and then two on the other, and a bench across the path from every second lamp, looking onto the path ----------
+  // (the paths: the ones town.js lays through five parks, and the map's own footpaths wherever they run through a park. Not the bridges, not the sidewalks.)
+  { const inPark = (u, v) => PARKS.some(p => inPoly(u, v, p)), runs = (town.parkPaths || []).map(q => [q[0], q.slice(1)]); for (const r of ROADS) if (r[1] === 'ff' && r[2].length >= 4) runs.push([1.6, r[2]]);
+    let k = 0;
+    for (const [half, p] of runs) { let d0 = 9;
+      for (let i = 0; i + 3 < p.length; i += 2) { const dx = p[i + 2] - p[i], dy = p[i + 3] - p[i + 1], L = Math.hypot(dx, dy); if (L < 1) continue; const tx = dx / L, ty = dy / L;
+        for (; d0 < L; d0 += 15, k++) { const cu = p[i] + tx * d0, cv = p[i + 1] + ty * d0; if (!inTown(cu, cv) || !inPark(cu, cv)) continue; const sd = k % 8 < 4 ? 1 : -1, nu = -ty * sd, nv = tx * sd;
+          if (k % 2 === 0) { const u = cu + nu * (half + 0.8), v = cv + nv * (half + 0.8); if (room(u, v, 0.7) && !town.onWay(u, v, 0.25)) put('lamp', u, v, -nu, -nv, [0.2, 0.2]); }
+          else if (k % 4 === 1) seat(cu - nu * (half + 1.0), cv - nv * (half + 1.0), nu, nv); }
+        d0 -= L; } }
+    for (const [a, b, r] of town.parkRounds || []) { let n = 0;   // and up to four benches round each paved circle, between the paths, looking in
+      for (let j = 0; j < 12 && n < 4; j++) { const an = j * Math.PI / 6 + 0.26, nu = Math.cos(an), nv = Math.sin(an), u = a + nu * (r + 1.1), v = b + nv * (r + 1.1); if (town.onWay(u, v, 1.0)) continue; if (seat(u, v, -nu, -nv)) { n++; j++; } } } }
 
   // ---------- Wesley Lake: the swan boats and their dock ----------
   // Pedal boats shaped like swans are hired out on the Asbury Park shore of the lake, on Lake Avenue between Grand Avenue and Heck Street (swan boats have been on this lake since 1889).
@@ -153,7 +168,7 @@ export function buildProps({ town, places = [], kerb = [], yards = [], touch = f
   for (const y of yards) put(y.kind === 'hydrangea' ? 'hydrangea' : 'shrub', y.u, y.v, y.nu, y.nv, null, y.s || 1, kit.hash(y.u, 6, y.v) * 6.28);
 
   // ---------- make it drawable ----------
-  const mat = new THREE.MeshLambertMaterial({ vertexColors: true }), GEO = { set: cafeSet, bench, bin, planter, rack, shrub, hydrangea }, sets = [];
+  const mat = new THREE.MeshLambertMaterial({ vertexColors: true }), GEO = { set: cafeSet, bench, bin, planter, rack, shrub, hydrangea, lamp }, sets = [];
   for (const k in items) { const T = items[k]; if (!T.length) continue; const im = new THREE.InstancedMesh(GEO[k](), mat, T.length); im.name = 'props-' + k; im.count = 0; im.frustumCulled = false; im.matrixAutoUpdate = false; group.add(im); sets.push({ T, im }); }
   if (shades.length) { const m = new THREE.Mesh(kit.merge(shades), new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide })); m.name = 'props-parasols'; m.matrixAutoUpdate = false; group.add(m); }
   if (harbour.length) { const m = new THREE.Mesh(kit.merge(harbour), mat); m.name = 'props-swan-boats'; m.matrixAutoUpdate = false; group.add(m); }   // the dock and the boats tied to it: one mesh that stands still

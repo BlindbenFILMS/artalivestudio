@@ -1,3 +1,8 @@
+/* Fonts are served from this site (no Google Fonts request): Archivo and Atkinson Hyperlegible, SIL Open Font License, see fonts/ */
+@font-face{font-family:"Archivo"; font-style:normal; font-weight:100 900; font-stretch:62% 125%; font-display:swap; src:url(fonts/archivo-var.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible"; font-style:normal; font-weight:400; font-display:swap; src:url(fonts/atkinson-400.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible"; font-style:normal; font-weight:700; font-display:swap; src:url(fonts/atkinson-700.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible"; font-style:italic; font-weight:400; font-display:swap; src:url(fonts/atkinson-400-italic.woff2) format("woff2")}
 /* Art Alive Studios · Able Art Alliance — Disability Awareness site */
 :root{
   --bg:#0B0B0B; --surf:#1A1A1A; --line:#3A3A3A; --text:#FFFFFF; --muted:#D4CFC5; --acc:#FDBA74; --ink:#000000;
@@ -187,3 +192,122 @@ a.card:hover{border-color:var(--acc); color:var(--text); transform:translateY(-2
 
 @media (prefers-reduced-motion:reduce){*{transition:none !important; scroll-behavior:auto !important}}
 @media (max-width:600px){ body{font-size:18px} .gallery-banner span.inner{font-size:16px; padding:10px 18px} .brand img{height:44px} .brand-name{font-size:17px} .nav-row{column-gap:12px} }
+
+/* Full-text guides on the Learn pages (text carried over from the old ableartalliance.com guide pages) */
+.guide{display:flex; flex-direction:column; gap:44px}
+.guide-group{display:flex; flex-direction:column; gap:16px}
+.guide-group > p{margin:0; max-width:820px; font-size:18px; line-height:1.6; color:var(--muted)}
+.guide-items{display:grid; gap:18px; grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.tip h4{margin:0; font-family:var(--head); font-weight:800; font-size:20px; line-height:1.25; color:var(--text)}
+.tip p{margin:0; font-size:17px; line-height:1.62; color:var(--muted)}
+.tip p a, .guide-group > p a{color:var(--text)}
+.tip strong{color:var(--text)}
+.tip blockquote{margin:0; padding:2px 0 2px 16px; border-left:3px solid var(--acc); font-size:18px; line-height:1.6; color:var(--text)}
+.guide-foot{display:flex; flex-wrap:wrap; align-items:center; gap:16px 24px; margin-top:36px}
+.guide-close{margin:0; max-width:760px; font-family:var(--head); font-weight:800; font-size:clamp(20px,2.2vw,24px); line-height:1.3; color:var(--text)}
+.guide + .offer-foot{margin-top:32px}
+.section-head .lead strong{color:var(--text)}
+.overview{display:grid; gap:18px; grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.tip.ov{position:relative; gap:10px}
+.tip.ov:hover{border-color:var(--acc)}
+.ov-t{font-family:var(--head); font-weight:800; font-size:22px; line-height:1.2; color:var(--text); text-decoration:none}
+.ov-t::after{content:""; position:absolute; inset:0; border-radius:inherit}
+.ov-go{margin-top:auto; font-family:var(--head); font-weight:800; font-size:15px; color:var(--acc)}
+.guide-items.one{grid-template-columns:1fr; max-width:820px}
+.guide-items.pairs{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.article h3{margin:0; font-family:var(--head); font-weight:800; font-size:22px; line-height:1.25; color:var(--text)}
+.blog-list{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.blog-list .tag{align-self:flex-start}
+picture{display:contents}
+
+/* ============ Design refresh (Dec 2026) ============
+   Palette from the Art Alive mark: the ink-navy tile, the painted A's orange stroke and sky-blue bar, the frame's violet.
+   Orange = take part (join, book, play). Sky = find your way (labels, links to explore). */
+:root{--bg:#151920; --surf:#1C222C; --line:#313A49; --muted:#C9CED6; --ink:#151920; --sky:#6DC1FF; --paint:#FF5D2F; --violet:#A98BFF}
+.site-header{background:rgba(21,25,32,.96)}
+.btn-dark:hover{background:#262E3B}
+/* Display type: the wide Archivo of the main Art Alive site */
+h1, h2, h3{font-stretch:112%; text-wrap:balance}
+p, li{text-wrap:pretty}
+.h1{font-size:clamp(36px,5vw,62px); font-stretch:120%; letter-spacing:-.01em; line-height:1.0}
+.h1.h1-long{font-size:clamp(30px,4vw,44px); font-stretch:108%; line-height:1.1}
+a[href^="tel:"], .nowrap{white-space:nowrap}
+.callout.split{flex-direction:row; gap:clamp(28px,4vw,56px)}
+.press-points{border-top:2px solid var(--line); padding-top:16px; margin-top:4px}
+.split .hero-copy{flex:1.15 1 460px}
+.split .hero-film{flex:1 1 440px}
+.h2{font-stretch:118%; letter-spacing:-.005em}
+.brand-name{font-stretch:115%; letter-spacing:.02em}
+@media (max-width:600px){ .brand-name{font-stretch:100%} .menu-toggle{padding:10px 16px} }
+@media (max-width:400px){ .brand img{height:40px} .brand-text{line-height:1.15} .brand-name{font-size:15.5px} .brand-sub{font-size:11px; letter-spacing:.1em} }
+@media (max-width:350px){ .nav-row{column-gap:8px} .brand{gap:10px} .brand img{height:36px} .brand-name{font-size:13.5px} .brand-sub{font-size:10px} .menu-toggle{padding:8px 12px; font-size:16px} .gallery-banner span.inner{font-size:15px; padding:10px 12px} }
+/* Labels: sentence case, no tracking */
+.kicker{font-size:17px; letter-spacing:0; text-transform:none; color:var(--sky)}
+.tag{font-size:15px; letter-spacing:0; text-transform:none; color:var(--sky)}
+.event-meta{letter-spacing:0; color:var(--sky)}
+.foot-grid h2{font-size:18px; letter-spacing:0; text-transform:none; color:var(--text); font-stretch:112%}
+.foot-links{display:inline-flex; flex-wrap:wrap; gap:6px 20px}
+/* 3D gallery bar: explore, so sky */
+.gallery-banner{background:var(--sky); color:var(--ink)}
+.gallery-banner:hover{background:#9AD5FF; color:var(--ink)}
+.gallery-banner span.inner{padding:10px 32px; font-size:17px}
+.gallery-banner strong{letter-spacing:0; font-weight:800}
+@media (max-width:600px){ .gb-more{display:none} }
+/* Three ways in: type, not boxes; each pillar carries a color of the mark's frame */
+.ways{display:grid; grid-template-columns:1fr; gap:0}
+.way{display:flex; flex-direction:column; gap:10px; padding:22px 32px 30px 0; border-top:4px solid var(--way); text-decoration:none; color:var(--text)}
+.way:nth-child(1){--way:var(--paint)} .way:nth-child(2){--way:var(--sky)} .way:nth-child(3){--way:var(--violet)}
+.way h3{font-size:clamp(24px,2.5vw,30px); font-stretch:118%}
+.way p{margin:0; font-size:18px; color:var(--muted)}
+.way:hover h3{text-decoration:underline; text-decoration-thickness:3px; text-decoration-color:var(--way); text-underline-offset:7px}
+@media (min-width:960px){ .ways{grid-template-columns:repeat(3,1fr)} .way + .way{border-left:1px solid var(--line); padding-left:32px} }
+.path-list a:hover{color:var(--acc)}
+/* Breadcrumbs replace the back links */
+.crumbs{margin-bottom:18px}
+.crumbs ol{list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; align-items:center; font-size:16px; color:var(--muted)}
+.crumbs li + li::before{content:"/"; content:"/" / ""; margin:0 10px; color:#7A8494}
+.crumbs a{color:var(--muted); text-decoration:none}
+.crumbs a:hover{color:var(--text); text-decoration:underline}
+.crumbs [aria-current]{color:var(--text)}
+/* Braille signature (decorative, aria-hidden) */
+.braille{display:block; flex:none}
+.braille .on{fill:var(--paint)}
+.braille .off{fill:none; stroke:#4A5465; stroke-width:1.2}
+.braille-line{display:flex; flex-wrap:wrap; align-items:center; gap:10px 16px}
+.braille-line span{font-size:15px; color:var(--muted)}
+.foot-braille{display:flex; flex-wrap:wrap; align-items:center; gap:10px 16px; padding-block:0 30px; font-size:14px; color:var(--muted)}
+/* Guides read like an article: no boxes, a rule above each item, numbers where the content is numbered */
+.guide .guide-items{column-gap:48px; row-gap:32px}
+.guide .guide-items > .tip{background:transparent; border:0; border-top:2px solid var(--line); border-radius:0; padding:18px 0 0}
+.guide .guide-items .tip h4 .num{color:var(--sky); margin-right:12px; font-stretch:100%}
+.section-head .h2 + .lead{margin-top:6px}
+/* "On this page" row on the Learn pages: links, so sky rules instead of boxes */
+.overview{gap:28px 40px}
+.overview .tip.ov{background:transparent; border:0; border-top:3px solid var(--sky); border-radius:0; padding:16px 0 0}
+.overview .tip.ov p{color:var(--muted)}
+.overview .tip.ov:hover .ov-t, .overview .ov-t:focus-visible{text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:5px; text-decoration-color:var(--sky)}
+
+/* Print: guides, blog posts and terms print as clean black-on-white pages */
+@media print{
+  @page{margin:16mm 14mm}
+  *{background:transparent !important; color:#000 !important; box-shadow:none !important; text-shadow:none !important}
+  body{font-size:12pt; line-height:1.45}
+  .skip, .site-header, aside, .site-footer, .film, .chapters, video, .chips, .btn, .row, .offer-foot, .overview, .callout, .back, picture, img, #meeting, .ov-go, .menu-toggle, .resources{display:none !important}
+  .section, .section-tight, .alt{padding:0 !important; border:0 !important; margin:0 0 14pt !important}
+  .wrap{max-width:none !important; padding:0 !important}
+  .split{display:block !important}
+  .h1{font-size:24pt !important} .h2, .article h2.sub{font-size:17pt !important} .h3, .article h3{font-size:13.5pt !important}
+  h1, h2, h3, h4{break-after:avoid; page-break-after:avoid}
+  .section-head{margin-bottom:10pt !important; max-width:none !important}
+  .lead, .article p, .article ul, .tip p, .tip ul, .guide-group > p{font-size:11.5pt !important}
+  .kicker{font-size:9pt !important}
+  .guide{gap:14pt !important} .guide-items{display:block !important}
+  .tip{border:1px solid #888 !important; border-radius:6pt !important; padding:8pt 10pt !important; margin:0 0 8pt !important; break-inside:avoid; page-break-inside:avoid}
+  .tip h4{font-size:12pt !important}
+  .guide-foot{margin-top:10pt !important} .guide-close{font-size:13pt !important}
+  .article a[href^="http"]::after{content:" (" attr(href) ")"; font-size:9.5pt; word-break:break-all}
+  a{text-decoration:underline}
+  main::after{content:"Able Art Alliance · Art Alive Studios · artalivestudio.com/disabilityawareness · 732-917-1775"; display:block; margin-top:18pt; padding-top:8pt; border-top:1px solid #888; font-size:9.5pt}
+}
+.topic-read{margin:-4px 0 14px; font-size:17px; color:var(--muted)}
+.topic-read a{color:var(--text)}
