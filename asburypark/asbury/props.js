@@ -75,6 +75,12 @@ function swanGeo(c) { if (SWANS[c]) return SWANS[c]; const body = new THREE.Colo
   for (const [r, dx] of [[rows[0], -1], [rows[rows.length - 1], 1]]) { const m = [r[0][0], (r[0][1] + r[2][1]) / 2, 0]; r.forEach((a, j) => tri(W, m, a, r[(j + 1) % r.length], [dx, 0, 0])); }   // (and the two ends of the hull, closed)
   piece(L, solid(W), body, 0, 0, 0); piece(L, B(0.44, 0.1, 1), SEAT, -0.5, 0.33, 0); piece(L, B(0.08, 0.36, 1), SEAT, -0.76, 0.55, 0, 0, 0, 0.12);                   // the wings, and the bench for two
   return SWANS[c] = kit.merge(L); }
+// a fire hydrant: the plain red post hydrant of an American street, its caps white. y = up from the sidewalk; the big outlet faces +z (the street)
+export function hydrantGeo() { const L = [], RED = '#b8261f', CAP = '#ecebe6';
+  piece(L, Cy(0.16, 0.16, 0.06, 8), RED, 0, 0.03, 0); piece(L, Cy(0.11, 0.12, 0.5, 8, true), RED, 0, 0.31, 0); piece(L, Cy(0.14, 0.14, 0.05, 8), RED, 0, 0.58, 0); piece(L, Cy(0.05, 0.125, 0.12, 8), RED, 0, 0.665, 0); piece(L, Cy(0.032, 0.032, 0.05, 5), CAP, 0, 0.75, 0);   // flange, barrel, rim, bonnet, the nut on top
+  for (const s of [-1, 1]) { piece(L, Cy(0.042, 0.042, 0.1, 6, true), RED, s * 0.15, 0.43, 0, 0, 0, Math.PI / 2); piece(L, Cy(0.052, 0.052, 0.04, 6), CAP, s * 0.21, 0.43, 0, 0, 0, Math.PI / 2); }   // the two hose outlets and their caps
+  piece(L, Cy(0.062, 0.062, 0.09, 6, true), RED, 0, 0.38, 0.15, Math.PI / 2, 0, 0); piece(L, Cy(0.072, 0.072, 0.04, 6), CAP, 0, 0.38, 0.21, Math.PI / 2, 0, 0);   // the big pumper outlet toward the street, and its cap
+  return kit.merge(L); }
 // a parasol, built in place (they are all one mesh): a thin pole and a canopy of eight gores in two colours
 function parasol(list, x, y, z, [a, b], turn) { piece(list, Cy(0.022, 0.022, 2.3, 5, true), POLE, x, y + 1.15, z);
   piece(list, new THREE.ConeGeometry(1.15, 0.42, 8, 1, true), (px, py, pz) => (Math.floor((Math.atan2(pz, px) + Math.PI) / (Math.PI / 4) + 0.001) % 2 ? b : a), x, y + 2.42, z, 0, turn, 0); }
@@ -186,7 +192,10 @@ export function buildProps({ town, places = [], kerb = [], yards = [], touch = f
       for (const t of s.T) if (t.on) s.im.setMatrixAt(n++, t.m); s.im.count = n; if (n) { const a = s.im.instanceMatrix; a.clearUpdateRanges(); a.addUpdateRange(0, n * 16); a.needsUpdate = true; } }
     again = false; }
   const tris = () => { let t = 0; for (const s of sets) t += s.im.count * s.im.geometry.attributes.position.count / 3; return Math.round(t); };
-  return { group, tick, zones, dock, count: Object.fromEntries(Object.entries(items).map(([k, T]) => [k, T.length]).concat([['parasol', shades.length / 2], ['swan', swans]])),
-    rich(on) { R = on ? R0 : 45; again = true; },   // lighter work for a phone that cannot keep up: the small pieces only close by
+  // a swan boat to ride (main.js steers it), and where the boats out on the water are now, so it can keep clear of them
+  const swan = dock && { boat: () => { const m = new THREE.Mesh(swanGeo('#f2d24a'), mat); m.name = 'swan-ride'; m.matrixAutoUpdate = false; m.userData.moving = true; return m; }, others: () => fleet.map(b => [b.mesh.matrix.elements[12], -b.mesh.matrix.elements[14]]) };
+  return { group, tick, zones, dock, swan, count: Object.fromEntries(Object.entries(items).map(([k, T]) => [k, T.length]).concat([['parasol', shades.length / 2], ['swan', swans]])),
+    rich(on) { R = on ? R0 : 45; again = true; },
+    more(name, geo, T) { if (!T.length) return; const im = new THREE.InstancedMesh(geo, mat, T.length); im.name = 'props-' + name; im.count = 0; im.frustumCulled = false; im.matrixAutoUpdate = false; group.add(im); sets.push({ T, im }); again = true; },   // furniture placed later (main.js: the hydrants), each { x, z, m }   // lighter work for a phone that cannot keep up: the small pieces only close by
     stats() { return { shown: Object.fromEntries(sets.map(s => [s.im.name.slice(6), s.im.count])), triangles: tris() }; } };
 }

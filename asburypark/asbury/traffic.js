@@ -9,7 +9,7 @@
 import * as THREE from '../vendor/three/three.module.js';
 import { carParts, PAINT } from './cars.js';
 
-const ROADS = ['Main Street', 'Ocean Avenue', 'Grand Avenue', 'Memorial Drive', 'Kingsley Street', 'Asbury Avenue', 'Bangs Avenue', 'Sunset Avenue', 'Deal Lake Drive', 'Cookman Avenue', 'Monroe Avenue', '1st Avenue', '4th Avenue'];
+export const ROADS = ['Main Street', 'Ocean Avenue', 'Grand Avenue', 'Memorial Drive', 'Kingsley Street', 'Asbury Avenue', 'Bangs Avenue', 'Sunset Avenue', 'Deal Lake Drive', 'Cookman Avenue', 'Monroe Avenue', '1st Avenue', '4th Avenue'];
 const STEP = 2, GAP = 7.5, HIDE = 150;
 const spot = (x, y, k = 0) => { const q = Math.sin(x * 12.9898 + y * 78.233 + k * 37.719) * 43758.5453; return q - Math.floor(q); };
 const KINDS = [carParts(4.6, 1.82, 0.34, 0.98, [-1.25, 0.95, -0.95, 0.5, 1.44, 0.18]), carParts(4.0, 1.76, 0.32, 0.98, [-1.85, 0.75, -1.75, 0.3, 1.48, 0.16]), carParts(4.8, 1.92, 0.42, 1.12, [-2.15, 1.05, -2.05, 0.75, 1.78, 0.14])];
@@ -88,6 +88,6 @@ export function startTraffic({ town, canStand = () => true }) {
       const [u, v] = at(ln, c.s), [bu, bv] = at(ln, c.s - 2), [fu, fv] = at(ln, c.s + 2); c.u = u; c.v = v; c.yaw = Math.atan2(fv - bv, fu - bu); }
     for (const { list, body, dark } of meshes) { list.forEach((c, j) => { Q.setFromAxisAngle(Y, c.yaw); M.compose(P3.set(c.u, 0, -c.v), Q, one); body.setMatrixAt(j, M); dark.setMatrixAt(j, M); }); body.instanceMatrix.needsUpdate = dark.instanceMatrix.needsUpdate = true; } }
   const nearest = (x, z) => { let best = 1e9, bx = 0, bz = 0; for (const c of cars) { const dx = c.u - x, dz = -c.v - z, d = dx * dx + dz * dz; if (d < best) { best = d; bx = dx; bz = dz; } } return [Math.sqrt(best), bx, bz]; };   // the moving car nearest a point (world x, z): [distance, dx, dz]
-  const lightNear = (u, v, max = 45) => { let best = null, bd = max; for (const o of lit) { const d = Math.hypot(o.x.u - u, o.x.v - v); if (d < bd) { bd = d; best = o; } } if (!best) return null; const [a, b] = best.x.roads; return { d: bd, u: best.x.u, v: best.x.v, roads: [chains[a].name, chains[b].name], states: [phase(best.x, a, clock), phase(best.x, b, clock)] }; };   // the nearest crossing with a light, and what it shows each road now
+  const lightNear = (u, v, max = 45) => { let best = null, bd = max; for (const o of lit) { const d = Math.hypot(o.x.u - u, o.x.v - v); if (d < bd) { bd = d; best = o; } } if (!best) return null; const [a, b] = best.x.roads; const t = (clock + best.x.off) % CYCLE; return { d: bd, u: best.x.u, v: best.x.v, roads: [chains[a].name, chains[b].name], states: [phase(best.x, a, clock), phase(best.x, b, clock)], dirs: [best.x.ta, best.x.tb], walk: [t < 6, t >= 13 && t < 19] }; };   // walk: the first 6 s of a road's green, when people may start to walk beside it (across the other)   // the nearest crossing with a light, and what it shows each road now
   return { group, tick, nearest, lightNear, lights: lit.length, count: cars.length, lanes: lanes.length, crossings: crossings.length, _dbg: { cars, lanes, chains, crossings, lit } };   // (_dbg: for the tests)
 }

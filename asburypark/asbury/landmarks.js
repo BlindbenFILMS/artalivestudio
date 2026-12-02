@@ -8,6 +8,7 @@
 import * as THREE from '../vendor/three/three.module.js';
 import { mergeGeometries } from '../vendor/three/addons/BufferGeometryUtils.js';
 import { Soup, P3, canvasTex, inPoly, faceSun, windy } from './town.js';
+const STILL = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;   // someone who has asked their device for less motion: the splash park's water stands still
 
 const HERO = [[481, 544], [507, 544], [550, 545], [480, -168], [485, -70], [488, 180], [488, 303], [488, 426], [488.5, 465], [427, 79], [427, 462], [247, 404]];
 export const skipFootprint = (cu, cv, pts) => HERO.some(([u, v]) => inPoly(u, v, pts));
@@ -191,13 +192,22 @@ export function buildLandmarks({ town, letters, byId = {} }) {
     set('asbury-lanes', { spot: { u: 247.5, v: 381.3, y: 8.6 }, face: { u: 247.5, v: 362 } }); }   // you arrive across 4th Avenue, where the whole front reads
 
   // ---------- the splash park: a summer water play area for children on the plaza between Ocean Avenue and the boardwalk, north of 2nd Avenue (its rings of circles from the air view, Dec 2026) ----------
-  { const cu = 486, cv = 119, y = 0.04, PAD = rgb('#9fd0e6'), RING = rgb('#2f7fb8'), DOT = rgb('#4ea6d8'), POST = rgb('#17a7a0'), CAP = rgb('#f2c21a'), ARCH = rgb('#d6218f');
+  let spray = null; { const cu = 486, cv = 119, y = 0.04, PAD = rgb('#9fd0e6'), RING = rgb('#2f7fb8'), DOT = rgb('#4ea6d8'), POST = rgb('#17a7a0'), CAP = rgb('#f2c21a'), ARCH = rgb('#d6218f');
     const disc = (u, v, r, h, col, n = 28) => fan(S.plain, u, v, circle(u, v, r, n), h, h, () => col), pole = (u, v, r, y0, y1, col) => { const ring = circle(u, v, r, 8); ring.forEach((a, i) => wall(S.plain, a, ring[(i + 1) % 8], y0, y1, col)); disc(u, v, r, y1, col, 8); };
     disc(cu, cv, 9.3, y, RING, 44); disc(cu, cv, 8.7, y + 0.01, PAD, 44); disc(cu, cv, 3.3, y + 0.02, DOT); disc(cu, cv, 2.7, y + 0.03, PAD);
     for (let k = 0; k < 6; k++) { const a = 0.3 + k / 6 * Math.PI * 2, u = cu + Math.cos(a) * 6.1, v = cv + Math.sin(a) * 6.1; disc(u, v, 1.15, y + 0.02, k % 2 ? DOT : RING, 18); if (k % 2 === 0) { pole(u, v, 0.09, y, 1.25, POST); disc(u, v, 0.26, 1.25, CAP, 12); } }   /* a little spray post on every second circle */
     pole(cu, cv, 0.16, y, 2.5, POST); fan(S.plain, cu, cv, circle(cu, cv, 1.7, 20), 2.35, 2.75, () => CAP); disc(cu, cv, 1.7, 2.35, CAP, 20); rectOb(cu - 0.3, cv - 0.3, cu + 0.3, cv + 0.3, 'f', 2.75);   /* the mushroom in the middle, that rains on whoever stands under it */
     for (const [au, av, du, dv] of [[cu - 4.6, cv + 3.4, 0.6, 0.8], [cu + 4.6, cv - 3.4, 0.6, 0.8]]) { const R = 1.9, N = 12; for (let i = 0; i < N; i++) { const t0 = i / N * Math.PI, t1 = (i + 1) / N * Math.PI, pa = [au + du * R * Math.cos(t0), av + dv * R * Math.cos(t0)], pb = [au + du * R * Math.cos(t1), av + dv * R * Math.cos(t1)], ya = y + R * 1.2 * Math.sin(t0), yb = y + R * 1.2 * Math.sin(t1), w = 0.11;
-      S.plain.quad(P3(pa[0] - dv * w, pa[1] + du * w, ya), P3(pa[0] + dv * w, pa[1] - du * w, ya), P3(pb[0] + dv * w, pb[1] - du * w, yb), P3(pb[0] - dv * w, pb[1] + du * w, yb), [0, 0], [1, 0], [1, 1], [0, 1], ARCH); S.plain.quad(P3(pa[0], pa[1], ya - w), P3(pb[0], pb[1], yb - w), P3(pb[0], pb[1], yb + w), P3(pa[0], pa[1], ya + w), [0, 0], [1, 0], [1, 1], [0, 1], ARCH); } } }   // two hoops to run through
+      S.plain.quad(P3(pa[0] - dv * w, pa[1] + du * w, ya), P3(pa[0] + dv * w, pa[1] - du * w, ya), P3(pb[0] + dv * w, pb[1] - du * w, yb), P3(pb[0] - dv * w, pb[1] + du * w, yb), [0, 0], [1, 0], [1, 1], [0, 1], ARCH); S.plain.quad(P3(pa[0], pa[1], ya - w), P3(pb[0], pb[1], yb - w), P3(pb[0], pb[1], yb + w), P3(pa[0], pa[1], ya + w), [0, 0], [1, 0], [1, 1], [0, 1], ARCH); } }   // two hoops to run through
+    // the water: arcs from the three spray posts toward the middle, and drops raining off the mushroom's rim. Each drop flies on its own clock (vel, ph, life) in the shader, so nothing is moved by hand
+    const O = [], V = [], PH = [], LF = []; let q = 1; const r = () => (q = (q * 16807) % 2147483647) / 2147483647;   /* (its own little dice, never the town's) */
+    for (let k = 0; k < 6; k += 2) { const a = 0.3 + k / 6 * Math.PI * 2, u = cu + Math.cos(a) * 6.1, v = cv + Math.sin(a) * 6.1; for (let i = 0; i < 70; i++) { const h = 1.8 + r() * 0.8, j = (r() - 0.5) * 0.35, vy = 3.1 + r() * 0.7; O.push(u, 1.3, -v); V.push(-Math.cos(a + j) * h, vy, Math.sin(a + j) * h); PH.push(r() * 2); LF.push((vy + Math.sqrt(vy * vy + 25.5)) / 9.8); } }
+    for (let i = 0; i < 90; i++) { const a = r() * Math.PI * 2, rr = 1.55 + r() * 0.12; O.push(cu + Math.cos(a) * rr, 2.33, -(cv + Math.sin(a) * rr)); V.push(Math.cos(a) * 0.25, -0.3 - r() * 0.4, -Math.sin(a) * 0.25); PH.push(r() * 2); LF.push(0.62); }
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(O, 3)); g.setAttribute('vel', new THREE.Float32BufferAttribute(V, 3)); g.setAttribute('ph', new THREE.Float32BufferAttribute(PH, 1)); g.setAttribute('life', new THREE.Float32BufferAttribute(LF, 1));
+    spray = new THREE.Points(g, new THREE.ShaderMaterial({ uniforms: { uT: { value: 0 } }, transparent: true, depthWrite: false,
+      vertexShader: 'uniform float uT; attribute vec3 vel; attribute float ph; attribute float life; varying float vA; void main() { float t = mod(uT + ph, life); vec3 p = position + vel * t + vec3(0.0, -4.9 * t * t, 0.0); vec4 mv = modelViewMatrix * vec4(p, 1.0); gl_Position = projectionMatrix * mv; gl_PointSize = clamp(260.0 / -mv.z, 1.5, 14.0); vA = 1.0 - 0.6 * t / life; }',
+      fragmentShader: 'varying float vA; void main() { float d = length(gl_PointCoord - 0.5); if (d > 0.5) discard; gl_FragColor = vec4(0.86, 0.95, 1.0, (0.5 - d) * 1.5 * vA); }' }));
+    g.boundingSphere = new THREE.Sphere(new THREE.Vector3(cu, 1.5, -cv), 10); spray.name = 'splash-water'; spray.renderOrder = 2; group.add(spray); }
 
   // ---------- the 8th Avenue jetty: a line of rocks out into the water ----------
   { const v = 996, e = town.bwEdge(v), u0 = e + 52, u1 = town.shore(v) + 15, rocks = []; for (let u = u0; u < u1; u += 1.5) for (const s of [-1.7, 0, 1.7]) rocks.push([u + Math.random(), v + s + (Math.random() - 0.5), 0.9 + Math.random() * 0.8]);
@@ -235,5 +245,5 @@ export function buildLandmarks({ town, letters, byId = {} }) {
   const zoneAt = (u, v) => { for (const z of zones) if (z.t(u, v)) return z; return null; };
   const ideaAt = (u, v) => { for (const s of ideaSpots) if (Math.hypot(u - s.u, v - s.v) < s.r) return s.id; return null; };
   const rideAt = (u, v) => { const d = Math.hypot(u - CR.u, v - CR.v); return d < 11.6 && d > 8; };
-  return { group, zones, zoneAt, ideaAt, rideAt, seat: (T, i) => carousel.seat(T, i), carouselAt: CR, tick(T, dt) { if (carousel) carousel.tick(T, dt); } };
+  return { group, zones, zoneAt, ideaAt, rideAt, seat: (T, i) => carousel.seat(T, i), carouselAt: CR, tick(T, dt) { if (carousel) carousel.tick(T, dt); if (spray && !STILL) spray.material.uniforms.uT.value = T; } };
 }
