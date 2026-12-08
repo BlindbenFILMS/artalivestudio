@@ -324,7 +324,8 @@ async function round() {
 // THE SCORE AND THE TOP SCORES. After a round a card shows the score, asks once for a name, and lists the top ten with their
 // places. Everyone who plays from this link is on the same list (scores.js; a link ending ?board=some-name has a list of its
 // own). The base of the globe says TOP SCORES and takes turns through the first five names; a tap on it then opens the list.
-const scores = createScores({ board: new URLSearchParams(location.search).get('board') || 'snowman' });
+// (8 Dec) a fresh, empty top-scores list for the launch at Ora's company-wide meeting: the testers' scores stay on the old list, 'snowman'
+const scores = createScores({ board: new URLSearchParams(location.search).get('board') || 'blizzard-blitz' });
 const fmt = n => Math.round(n).toLocaleString('en-US');
 let boardNow = null, cardOpen = false, cardTimer = 0, plateTimer = 0, plateFrom = 0, cardResult = null, waiting = null, lastFocus = null, cardAt = 0, cheered = true;   // (cardResult: the round the card is showing, if it is showing one)
 const plateNames = () => { const list = mem.word ? [mem.word] : []; if (boardNow && boardNow.top.length) { list.push('TOP SCORES'); for (const r of boardNow.top.slice(0, 5)) list.push(r.place + '. ' + r.name + '  ' + fmt(r.score)); } return list.length ? list : ''; };
