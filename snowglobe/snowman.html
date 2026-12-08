@@ -205,7 +205,7 @@ body.playing .top,body.playing .bar,body.playing .lowrow,body.playing .toptop{op
 <h2 class="hh">Happy Holidays</h2>
 <p class="fam">To our colleagues, partners and friends&nbsp;&mdash;</p>
 <div class="rule" aria-hidden="true"><span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M12 2l-2 2M12 2l2 2M12 22l-2-2M12 22l2-2"/></svg><span></span></div>
-<p class="inv">thank you for a remarkable year. Please enjoy a little winter fun from all of&nbsp;us.</p>
+<p class="inv">Thank you for a remarkable year. Please enjoy a little winter fun from all of&nbsp;us.</p>
 </div>
 <button type="button" id="start" disabled>Loading…</button>
 <p id="goTip" class="sr">Shake your phone, or swipe across the globe, to swirl the snow. Press Play the game to play: catch snowflakes to build the snowman and letters to spell Happy Holidays. Slide him with a finger or the arrow buttons, and press Jump to hop over branches and campfires.</p>
@@ -278,7 +278,9 @@ function lowRoom() { const b = $('bar'), h = b && !b.hidden ? b.getBoundingClien
 // A second after the globe opens he says his hello, his mouth moving with the words. Nothing stops him: not a shake, and not
 // the game, which begins as soon as the snow settles whether he has finished or not (he goes on speaking through the zoom).
 // ("Record your voice", a line of the visitor's own for him to say, was taken off the page: rec and mine are left empty. See the README.)
-line = figure ? createLine(hello) : null;
+// (8 Dec) Ben, before the launch at Ora's company-wide meeting: no recorded hello as the globe opens. HELLO = true brings it back.
+const HELLO = false;
+line = figure && HELLO ? createLine(hello) : null;
 const rec = null;
 if (figure) figure.talk = () => (mine && mine.speaking ? mine.mouth() : line ? line.mouth() : 0);
 let armed = false, auto = false, started = false, stormNow = false;
