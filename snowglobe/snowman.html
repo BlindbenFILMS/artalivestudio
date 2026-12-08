@@ -429,9 +429,17 @@ $('start').onclick = async () => { if (starting) return; starting = true; try { 
 $('shake').onclick = () => g.shake();
 document.addEventListener('selectstart', e => { const t = e.target && (e.target.closest ? e.target : e.target.parentElement); if (!(t && t.closest && t.closest('input,textarea'))) e.preventDefault(); });   // (25 Nov) no selecting words while playing (see the style sheet)
 // (24 Nov, evening) upright only: a phone turned sideways sees "Please turn your phone upright", and a round being played waits until it is upright again
-const sideways = matchMedia('(orientation: landscape) and (max-height: 520px) and (pointer: coarse)');
-const upright = () => { const on = sideways.matches; if ($('turn').hidden === !on) return; $('turn').hidden = !on; try { if (game) game.paused = on; } catch (e) {} if (on) say('Please turn your phone upright.'); };
-try { sideways.addEventListener('change', upright); } catch (e) { try { sideways.addListener(upright); } catch (e2) {} } addEventListener('resize', upright); upright();
+// (8 Dec) a tester tapped the name box for the top scores, the iPhone's keyboard came up, and the page, short and wide above the
+// keyboard, was taken for a phone turned sideways: the cover hid the name box. So the phone's own turning is asked now (not the
+// shape of the page), and never while a box is being typed in.
+const phone = matchMedia('(pointer: coarse)');
+const turned = () => { try { if (screen.orientation && screen.orientation.type) return screen.orientation.type.indexOf('landscape') === 0; } catch (e) {}
+  const a = typeof window.orientation === 'number' ? window.orientation : null; return a === null ? innerWidth > innerHeight : Math.abs(a) === 90; };
+const typing = () => { const el = document.activeElement; return !!(el && (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA')); };
+const upright = () => { const small = Math.min(screen.width || 9999, screen.height || 9999) <= 520;
+  const on = phone.matches && small && turned() && !typing(); if ($('turn').hidden === !on) return; $('turn').hidden = !on; try { if (game) game.paused = on; } catch (e) {} if (on) say('Please turn your phone upright.'); };
+try { screen.orientation.addEventListener('change', upright); } catch (e) {} addEventListener('orientationchange', () => setTimeout(upright, 150)); addEventListener('resize', upright);
+document.addEventListener('focusin', upright); document.addEventListener('focusout', () => setTimeout(upright, 300)); upright();
 $('play').onclick = () => { if (started && game && !game.playing && !cardOpen) round(); };   // the only way into the game
 if (!game) $('play').hidden = true;
 // Sound off: the notes, the recorded sounds and his voice all stop (he stops in the middle of a word). Sound on: they are back; and if
