@@ -90,8 +90,20 @@ export function createSounds({ base = new URL('./sounds/', import.meta.url).href
   function ready() { if (!AC) return; prepare();
     for (const f of names) if (!decoding[f]) decoding[f] = bytes[f].then(b => b && new Promise(ok => { try { AC.decodeAudioData(b, ok, () => ok(null)); } catch (e) { ok(null); } }))
       .then(buf => { if (buf) { bufs[f] = buf; loaded++; } }).catch(() => {}); }
+  // (8 Dec) Ben: on his iPhone the sound worked in Safari but never came on in Chrome. Chrome on an iPhone runs inside an app, where
+  // the phone treats web sound as background sound (silenced by the ring/silent switch and easily paused) unless the page also
+  // plays a real sound file. So the tap that allows sound now also plays a quarter of a second of silence through a sound file,
+  // asks for "playback" sound where the browser offers that, and later taps wake the sound on their release (touchend, click),
+  // which is when an iPhone counts a tap, as well as on the press.
+  const HUSH = 'data:audio/wav;base64,UklGRvQHAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YdAHAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgA==';
+  let hush = null;
+  function wake() {
+    try { if (navigator.audioSession && navigator.audioSession.type !== 'playback') navigator.audioSession.type = 'playback'; } catch (e) {}
+    try { if (!hush) { hush = new Audio(HUSH); hush.setAttribute('playsinline', ''); hush.preload = 'auto'; } hush.currentTime = 0; const p = hush.play(); if (p && p.catch) p.catch(() => {}); } catch (e) {}
+  }
   function unlock() {
     try {
+      wake();
       if (!AC) { const C = window.AudioContext || window.webkitAudioContext; if (!C) return; AC = new C(); OUT = AC.createGain(); OUT.gain.value = on ? 1 : 0; OUT.connect(AC.destination); }
       if (AC.state !== 'running' && !document.hidden) { const p = AC.resume(); if (p && p.catch) p.catch(() => {}); }
       ready();
@@ -188,7 +200,8 @@ export function createSounds({ base = new URL('./sounds/', import.meta.url).href
   // A page that is put away (another tab, the phone locked) goes quiet, and carries on when it is back. And if the phone itself
   // has stopped the sound (a call, say), the next touch starts it again.
   document.addEventListener('visibilitychange', () => { if (!AC) return; try { const p = document.hidden ? AC.suspend() : AC.resume(); if (p && p.catch) p.catch(() => {}); } catch (e) {} });
-  addEventListener('pointerdown', () => { if (AC && AC.state !== 'running' && !document.hidden) try { const p = AC.resume(); if (p && p.catch) p.catch(() => {}); } catch (e) {} }, { capture: true, passive: true });
+  const nudge = () => { if (AC && AC.state !== 'running' && !document.hidden) try { wake(); const p = AC.resume(); if (p && p.catch) p.catch(() => {}); } catch (e) {} };
+  for (const ev of ['pointerdown', 'touchend', 'click', 'keydown']) addEventListener(ev, nudge, { capture: true, passive: true });
 
   return {
     prepare, unlock, play, loop, engine,
