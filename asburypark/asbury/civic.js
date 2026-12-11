@@ -10,7 +10,7 @@
 const Z2 = [0, 0], SLATE = '#4b525b', CLAY = '#b4553c', COPPER = '#5d9a86', WHITE = '#f1ede3', DARK = '#3a3d42', COURSE = 3.4;
 
 // points inside the map outlines of the public buildings that stand away from downtown (downtown.js claims those outlines)
-export const CIVIC_AT = [[-451, -90], [-118, -41], [-135, -72], [-57, 41.5], [-126, 205], [97, -38], [-262, 277], [-24.5, -152.5], [-50, -183], [-49, 397.5], [-393, 165], [-691, -517]];
+export const CIVIC_AT = [[-451, -90], [-118, -41], [-135, -72], [-57, 41.5], [-126, 205], [97, -38], [-262, 277], [-24.5, -152.5], [-50, -183], [-49, 397.5], [-393, 165], [-691, -517], [-712, -185], [-719, -650], [72, 26], [-215, -165], [179.5, 905], [100.2, -720.6], [178.8, -653.5]];   // (the last two: step 5f, Ocean Grove)
 
 // ---------- pictures added to the downtown sheet: pointed windows and doors, an engine-house door, belfry slats, a round window ----------
 export function civicSprites({ sprite, FR, FR2 }) {
@@ -79,7 +79,7 @@ function steeple(K, cu, cv, y, stages, sp) { for (const [half, h, col, pic] of s
 // one rectangular part of a building: four walls from the kit, a pitched roof (rise > 0) or a flat one, and what goes on each wall.
 // o.all(F, L, K, side) runs on every wall, o.deco[side](F, L, K) on one; o.roofUp(L, K) stands things on the roof.
 function hall(K, o) { const [u0, v0, u1, v1] = o.box, wall = o.wall || 'brick', top = o.top || 0;
-  return K.building(K.box(u0, v0, u1, v1), { free: true, rearLook: false, sf: 'none', fl: 0, g: o.eave, top, par: o.par ?? 0, cornice: o.cornice || 'none', cornCol: o.cornCol, noUnits: true, wall, col: o.col, trim: o.trim || WHITE, sash: o.sash, base: o.base || 0, baseCol: o.baseCol, roof: o.flat || '#8f9296', signY: o.signY,
+  return K.building(K.box(u0, v0, u1, v1), { free: true, rearLook: false, sf: 'none', fl: 0, g: o.eave, top, par: o.par ?? 0, cornice: o.cornice || 'none', cornCol: o.cornCol, noUnits: true, wall, col: o.col, trim: o.trim || WHITE, sash: o.sash, base: o.base || 0, baseCol: o.baseCol, roof: o.flat || '#8f9296', signY: o.signY, signOut: o.signOut,
     extra: (F, L) => { const s = sideOf(F); if (o.all) o.all(F, L, K, s); if (o.deco && o.deco[s]) o.deco[s](F, L, K); },
     roofExtra: (pts, L) => { if (o.rise) roof(K, o.roofBox || o.box, o.eave + top, o.rise, o.ridge, o.roofCol || SLATE, { ends: o.ends, over: o.over, wall, wallCol: o.col, gab: o.gab }); if (o.roofUp) o.roofUp(L, K); } }); }
 // a square tower: corner buttresses, slatted belfry openings near the top, then battlements or a spire
@@ -267,9 +267,93 @@ function friendship(K) { const lt = K.rgb('#ffffff'), E = 6.2;
     deco: { S: F => { const c = F.W / 2; K.spr(F, 'doorArch', c - 1.0, c + 1.0, 0.9, 4.0, 0.08, K.rgb('#7a2a26')); K.spr(F, 'wRound', c - 1.0, c + 1.0, E + 0.3, E + 2.3, 0.05, lt); steps(K, F, c - 1.7, c + 1.7, 5, 0, '#bdb39a', 0.18); },
       E: F => row(K, F, 'wArch', 5, 1.1, 2.0, 5.0, lt, 2), W: F => row(K, F, 'wArch', 5, 1.1, 2.0, 5.0, lt, 2) } }); }
 
+// ---------- three that look like houses (10 Dec 2026; Street View Oct 2025, shapes and colours only) ----------
+// a window with dark shutters either side
+const shut = (K, F, c, y0, y1, w, tint, sh) => { K.spr(F, 'w11p', c - w / 2, c + w / 2, y0, y1, 0.05, tint); for (const e of [-1, 1]) K.rect(K.S.plain, F, c + e * (w / 2 + 0.06) - (e > 0 ? 0 : 0.42), c + e * (w / 2 + 0.06) + (e > 0 ? 0.42 : 0), y0, y1, 0.06, sh); };
+// The Community Affairs & Resource Center, 913 Sewall Ave: a two-storey house of beige siding under a hipped roof, a lower wing to the east, the door toward Sewall Avenue.
+function communityAffairs(K) { const BE = '#e3d5b8', lt = K.rgb('#ffffff');
+  hall(K, { box: [-720, -192, -710, -177.5], signY: 3.25, wall: 'clap', col: BE, trim: '#ffffff', eave: 6.0, rise: 2.6, ridge: 'v', ends: 'hh', roofCol: '#5d5f63', over: 0.45, base: 0.6, baseCol: '#a39a8a',
+    all: (F, L, K2, s) => { const n = Math.max(1, Math.round(F.W / 3.4)); row(K, F, 'w11p', n, 1.0, 1.2, 2.6, lt, 0.8); row(K, F, 'w11p', n, 1.0, 3.9, 5.3, lt, 0.8); },
+    deco: { S: F => { const c = F.W / 2; K.spr(F, 'door1', c - 0.55, c + 0.55, 0.6, 2.8, 0.08, K.rgb('#5a3a2a')); K.ledge(F, c - 1.4, c + 1.4, 3.0, 3.2, 1.2, lt); steps(K, F, c - 1.1, c + 1.1, 3, 0, '#bdb7aa', 0.2); } } });
+  hall(K, { box: [-710, -192, -704.5, -180], wall: 'clap', col: BE, trim: '#ffffff', eave: 3.4, rise: 1.6, ridge: 'u', ends: 'oh', roofCol: '#5d5f63', over: 0.4, base: 0.5, baseCol: '#a39a8a',
+    all: (F, L, K2, s) => { if (F.W > 4) row(K, F, 'w11p', Math.round(F.W / 3), 0.9, 1.1, 2.5, lt, 0.6); } }); }
+// Mahja Temple No. 47, 930 Cookman Ave: a white two-and-a-half-storey building, its gable toward Cookman Avenue, a porch across the front with white posts and rails, black shutters, two white chimneys.
+function mahjaTemple(K) { const lt = K.rgb('#ffffff'), sh = K.rgb('#26282b'), E = 6.2;
+  hall(K, { box: [-725.5, -659.5, -713, -640], signY: 3.75, signOut: [2.85, 0, 1], wall: 'clap', col: '#f2f0ea', trim: '#ffffff', eave: E, rise: 4.2, ridge: 'v', ends: 'gg', roofCol: '#4a4d52', over: 0.45, base: 0.9, baseCol: '#b9b2a4',
+    all: (F, L, K2, s) => { const n = Math.max(2, Math.round(F.W / 3.2)); for (let i = 0; i < n; i++) { const c = 0.9 + (i + 0.5) * (F.W - 1.8) / n; if (!(s === 'N' && Math.abs(c - F.W / 2) < 1.2)) shut(K, F, c, 1.6, 3.2, 1.0, lt, sh); shut(K, F, c, 4.0, 5.6, 1.0, lt, sh); } },
+    deco: { N: F => { const c = F.W / 2; K.spr(F, 'door1', c - 0.6, c + 0.6, 0.9, 3.2, 0.08, K.rgb('#26282b')); K.spr(F, 'w11p', c - 0.5, c + 0.5, E + 0.6, E + 2.0, 0.05, lt); portico(K, F, 0.4, F.W - 0.4, 2.6, 4, 0.9, 3.7, { col: '#ffffff', r: 0.14, floor: '#d9d6cf' });
+      for (const [d0, d1] of [[0.4, c - 0.9], [c + 0.9, F.W - 0.4]]) { K.ledge(F, d0, d1, 1.75, 1.85, 0.08, lt, 2.4); for (let d = d0 + 0.15; d < d1; d += 0.22) K.ledge(F, d - 0.025, d + 0.025, 0.9, 1.75, 0.05, lt, 2.4); } steps(K, F, c - 0.9, c + 0.9, 5, 2.6, '#cfcac0', 0.18); } },
+    roofUp: () => { for (const v of [-654, -645.5]) K.block(-715.5, v - 0.4, -714.7, v + 0.4, E + 1.0, E + 5.2, K.rgb('#f2f0ea')); } }); }
+// 309 1st Ave: a brown-shingled bungalow with cream trim, its roof sloping toward the street with a gabled dormer, and a front porch on brick piers. (A Google listing puts St. James Memorial Episcopal Church here; the building is a house, so the listing wants checking.)
+function bungalow309(K) { const BR = '#7a5a44', CR = K.rgb('#efe6cf'), RF = '#5a4a40', E = 3.4, BK = K.rgb('#9a4a3a');
+  hall(K, { box: [65.5, 17.5, 78, 34], wall: 'clap', col: BR, trim: '#efe6cf', eave: E, rise: 3.6, ridge: 'u', ends: 'gg', roofCol: RF, over: 0.6, base: 0.7, baseCol: '#8a7a6a',
+    all: (F, L, K2, s) => { if (s === 'S') return; const n = Math.max(1, Math.round(F.W / 3.6)); row(K, F, 'w11p', n, 1.0, 1.1, 2.7, CR, 1.0); },
+    deco: { S: F => { const c = F.W / 2; K.spr(F, 'door1', c - 0.55, c + 0.55, 0.7, 2.9, 0.08, K.rgb('#efe6cf')); for (const d of [2.2, F.W - 2.2]) K.spr(F, 'w22', d - 0.9, d + 0.9, 1.1, 2.7, 0.05, CR);
+      K.ledge(F, 0.2, F.W - 0.2, 0, 0.7, 2.6, K.rgb('#a8a296')); for (const d of [0.6, F.W - 0.6]) K.ledge(F, d - 0.3, d + 0.3, 0.7, 2.9, 0.6, BK, 2.0); K.ledge(F, 0.1, F.W - 0.1, 2.9, 3.25, 2.75, CR); steps(K, F, c - 0.8, c + 0.8, 3, 2.6, '#bdb7aa', 0.23); } },
+    roofUp: () => { const u0 = 69.5, u1 = 74, v0 = 18.1, v1 = 21.5, y = E + 0.8; K.block(u0, v0, u1, v0 + 0.15, y - 0.8, y + 1.4, K.rgb(BR)); K.spr(K.frame([u0, v0], [u1, v0]), 'w22', 0.9, u1 - u0 - 0.9, y - 0.3, y + 1.0, 0.05, CR); roof(K, [u0 - 0.2, v0, u1 + 0.2, v1], y + 1.4, 1.3, 'v', RF, { ends: 'go', over: 0.25, wall: 'clap', wallCol: BR }); K.block(76.2, 27, 77.1, 27.9, E + 1.5, E + 5.0, BK); } }); }
+
+// El Rey Rosticeria, 708 Emory St (Street View Sep 2025): a small two-storey building of red-brown brick, its gable to the street, an orange-red awning over the shop window, a white side door.
+function elRey(K) { const W = K.rgb('#f4f1ea');
+  hall(K, { box: [-223, -168.5, -207, -161.5], col: '#8e4a38', trim: '#f4f1ea', eave: 6.0, rise: 2.6, ridge: 'u', ends: 'gg', roofCol: '#4a4d52', over: 0.35, base: 0.4, baseCol: '#6e3a30',
+    all: (F, L, K2, s) => { if (s !== 'W' && F.W > 10) row(K, F, 'w11p', 3, 0.9, 3.7, 5.1, W, 1.5); },
+    deco: { W: F => { K.spr(F, 'door1', 0.4, 1.4, 0, 2.4, 0.08, W); K.rect(K.S.plain, F, 1.8, F.W - 0.3, 0.4, 2.9, 0.04, K.rgb('#2b2f33')); K.spr(F, 'sfC', 2.0, F.W - 0.5, 0.5, 2.8, 0.06, K.rgb('#e8eef0')); K.awning(F, 1.6, F.W - 0.1, 3.4, 1.4, K.rgb('#d9531e')); row(K, F, 'w11p', 2, 0.9, 3.9, 5.3, W, 1.2); K.spr(F, 'w11p', F.W / 2 - 0.4, F.W / 2 + 0.4, 6.6, 7.6, 0.05, W); } } }); }
+// The Asbury Inn, 305 7th Ave (Street View, blurred and from across the street): a white three-storey house with a porch along the front under a pitched roof.
+function asburyInn(K) { const W = K.rgb('#ffffff');
+  hall(K, { box: [172.5, 891.5, 186.5, 920.5], signY: 3.45, signOut: [2.55, 0, -1], wall: 'clap', col: '#f3f2ee', trim: '#ffffff', eave: 9.2, rise: 3.6, ridge: 'v', ends: 'gg', roofCol: '#5d6066', over: 0.45, base: 0.7, baseCol: '#b9b4aa',
+    all: (F, L, K2, s) => { const n = Math.max(2, Math.round(F.W / 3.2)); for (const y of [1.3, 4.4, 7.4]) row(K, F, 'w11p', n, 1.0, y, y + 1.5, W, 0.9); },
+    deco: { S: F => { const c = F.W / 2; K.spr(F, 'door1', c - 0.55, c + 0.55, 0.7, 2.9, 0.08, W); portico(K, F, 0.4, F.W - 0.4, 2.4, 4, 0.7, 3.4, { col: '#ffffff', r: 0.14, floor: '#d9d6cf' }); steps(K, F, c - 0.9, c + 0.9, 4, 2.4, '#cfcac0', 0.18); K.spr(F, 'w11p', c - 0.5, c + 0.5, 9.8, 11.2, 0.05, W); } } }); }
+
+// ---------- Ocean Grove's camp meeting grounds round the Great Auditorium (step 5f, 11 Dec 2026; Street View Oct 2025 and the camp meeting association's walking tour; shapes and colours only) ----------
+// a low roof over any outline: every eave rises to one point in the middle, pushed out by over (returns the middle)
+function fanRoof(K, pts, y, rise, col, over = 0.45) { const n = pts.length / 2; let cu = 0, cv = 0; for (let i = 0; i < n; i++) { cu += pts[2 * i] / n; cv += pts[2 * i + 1] / n; }
+  const c = K.rgb(col), top = K.P3(cu, cv, y + rise), out = (u, v) => { const du = u - cu, dv = v - cv, d = Math.hypot(du, dv) || 1; return K.P3(u + du / d * over, v + dv / d * over, y - 0.1); };
+  for (let i = 0; i < n; i++) { const j = (i + 1) % n; K.S.plain.tri(out(pts[2 * i], pts[2 * i + 1]), out(pts[2 * j], pts[2 * j + 1]), top, Z2, Z2, Z2, i % 2 ? c : K.mul(c, 0.93)); } return [cu, cv]; }
+// The Bishop Janes Tabernacle (1877), the oldest house of worship in Ocean Grove: eight white wooden walls with tall pointed windows all round, an arched door to each path, a low roof with a lantern of windows in the middle (cut in a decade later, for air)
+function bishopJanes(K) { const c = 6, u0 = 90, u1 = 110.5, v0 = -731, v1 = -705, oct = [u0 + c, v0, u1 - c, v0, u1, v0 + c, u1, v1 - c, u1 - c, v1, u0 + c, v1, u0, v1 - c, u0, v0 + c], eave = 4.4, W = K.rgb('#f6f4ee'), glass = K.rgb('#dfe7ea');
+  K.building(oct, { free: true, rearLook: false, sf: 'none', fl: 0, g: eave, top: 0, par: 0, cornice: 'none', noUnits: true, wall: 'clap', col: '#f6f4ee', trim: '#ffffff', base: 0.45, baseCol: '#c9c4b8', roof: '#bdbab2', signY: 3.2,
+    extra: (F, L) => { if (F.W < 3) return; const s = sideOf(F), door = (s === 'S' || s === 'E') && F.W > 8, n = Math.max(1, Math.round(F.W / 3.4)); row(K, F, 'wGoth', n, 1.05, 0.8, 3.6, glass, 0.5, door ? (i, m) => i === (m >> 1) : null); if (door) { const m = F.W / 2; K.spr(F, 'doorArch', m - 0.95, m + 0.95, 0, 3.0, 0.08, W); } },
+    roofExtra: () => { const [cu, cv] = fanRoof(K, oct, eave, 2.6, '#bdbab2', 0.55), r = 3.2; drum(K, cu, cv, r, eave + 1.5, eave + 2.9, '#4a5560', 8); drum(K, cu, cv, r + 0.05, eave + 2.9, eave + 3.25, '#f6f4ee', 8); spire(K, cu, cv, r + 0.5, eave + 3.25, 1.3, '#bdbab2', 8); } }); }
+// The Auditorium Pavilion (first the Jerusalem Pavilion, where a model of old Jerusalem stood): open on every side, brown timber posts and beams on a concrete floor, a brown shingled roof with a small second roof on top. You can walk in under it.
+function pavilion(K, pts) { const us = [], vs = []; for (let i = 0; i < pts.length; i += 2) { us.push(pts[i]); vs.push(pts[i + 1]); } const u0 = Math.min(...us), u1 = Math.max(...us), v0 = Math.min(...vs), v1 = Math.max(...vs), y = 3.4, B = K.rgb('#7d4a33'), R = '#6e5a47';
+  K.block(u0, v0, u1, v1, 0, 0.15, K.rgb('#c9c4b8'));
+  const nu = Math.max(2, Math.round((u1 - u0) / 3.6)), nv = Math.max(2, Math.round((v1 - v0) / 3.6)), post = (u, v) => K.block(u - 0.16, v - 0.16, u + 0.16, v + 0.16, 0.15, y, B);
+  for (let i = 0; i <= nu; i++) for (const v of [v0 + 0.3, v1 - 0.3]) post(u0 + 0.3 + i * (u1 - u0 - 0.6) / nu, v);
+  for (let j = 1; j < nv; j++) for (const u of [u0 + 0.3, u1 - 0.3]) post(u, v0 + 0.3 + j * (v1 - v0 - 0.6) / nv);
+  K.block(u0 + 0.1, v0 + 0.1, u1 - 0.1, v0 + 0.5, y - 0.35, y, B); K.block(u0 + 0.1, v1 - 0.5, u1 - 0.1, v1 - 0.1, y - 0.35, y, B); K.block(u0 + 0.1, v0 + 0.5, u0 + 0.5, v1 - 0.5, y - 0.35, y, B); K.block(u1 - 0.5, v0 + 0.5, u1 - 0.1, v1 - 0.5, y - 0.35, y, B);
+  const [cu, cv] = fanRoof(K, [u0, v0, u1, v0, u1, v1, u0, v1], y, 3.4, R, 0.9), s = 3.2, up = y + 3.4 * 0.62; K.block(cu - s, cv - s, cu + s, cv + s, up - 0.2, up + 0.9, B, false); fanRoof(K, [cu - s, cv - s, cu + s, cv - s, cu + s, cv + s, cu - s, cv + s], up + 0.9, 1.4, R, 0.5); }
+// The Youth Temple (1999), where the Young People's Temple of 1887 stood until it burned in 1975: cream clapboard with dark red trim, three pairs of green doors to Pilgrim Pathway under a row of upstairs windows, pointed arches at the north end, a square corner tower (it also holds public restrooms). The map had no outline: placed from the air view.
+function youthTemple(K) { const G = K.rgb('#2f6b45'), W = K.rgb('#f7f1e1'), R = K.rgb('#7a2e24');
+  hall(K, { box: [168, -735, 196, -704], wall: 'clap', col: '#efe2bd', trim: '#7a2e24', eave: 7.0, rise: 3.0, ridge: 'v', ends: 'hh', roofCol: '#5f6368', over: 0.5, base: 0.5, baseCol: '#7a2e24', signY: 3.0,
+    all: (F, L, K2, s) => { const n = Math.max(2, Math.round(F.W / 3.4)); row(K, F, 'w11', n, 1.1, 4.3, 5.9, W, 0.8); if (s !== 'W') row(K, F, 'w11', n, 1.1, 1.0, 2.6, W, 0.8); K.ledge(F, -0.05, F.W + 0.05, 3.55, 3.75, 0.12, R); },
+    deco: { W: F => { for (const t of [0.45, 0.62, 0.79]) { const c = F.W * t; K.spr(F, 'door2', c - 1.0, c + 1.0, 0, 2.7, 0.08, G); } for (let i = 0; i < 3; i++) { const a = 0.6 + i * 2.6; K.spr(F, 'arcade', a, a + 2.4, 0, 3.4, 0.05, W); } } } });
+  tower(K, { box: [167.6, -735.4, 172.6, -730.4], h: 11.5, wall: 'clap', col: '#efe2bd', trim: '#7a2e24', base: 0.5, baseCol: '#7a2e24', spire: 3.6, spireCol: '#5f6368', mid: false }); }
+
+// Tent City (step 6, 11 Dec 2026): the camp meeting's tents, in rows round the Great Auditorium as they have stood since the 1870s (114 of them today). Each is a white canvas room on a wooden
+// platform with a narrow porch in front under a striped awning, joined to a small wooden cabin behind it that holds the kitchen and the bathroom; families rent them from May to September.
+// The rows were read off the air view (Dec 2026), the ones the map leaves room for (a few stand where the town drew pavement): [along 'u' or 'v', from, to, the front (where the porch ends),
+// the way it faces (+1 or -1), how many, the depth of the canvas room with its porch, the depth of the cabin, 1 = a row of little wooden cabins with no canvas (north of the Auditorium)]
+export const TENTS6 = [['u', 51.0, 76.5, -628.6, -1, 5, 10.8, 7.0, 0], ['u', 95.8, 151.2, -628.6, -1, 11, 10.8, 7.0, 0], ['u', 85.2, 152.0, -595.4, 1, 12, 7.0, 6.5, 1], ['u', 20.0, 53.2, -647.9, 1, 6, 9.5, 6.0, 0], ['u', 26.6, 53.2, -686.8, -1, 5, 9.6, 6.0, 0], ['v', -686.0, -649.4, 67.6, 1, 7, 9.0, 4.0, 0], ['u', 17.6, 46.4, -698.6, 1, 5, 6.6, 8.0, 0], ['u', 52.0, 74.0, -698.6, 1, 4, 6.6, 8.0, 0], ['u', 31.0, 46.4, -730.8, -1, 3, 6.6, 8.5, 0], ['u', 52.0, 83.4, -730.8, -1, 6, 6.6, 8.5, 0], ['u', 66.8, 87.6, -753.8, 1, 4, 7.0, 5.0, 0], ['u', 91.5, 106.0, -753.8, 1, 3, 7.0, 5.0, 0], ['u', 63.0, 84.0, -783.6, -1, 4, 11.0, 4.0, 0], ['u', 168.8, 218.7, -636.5, -1, 9, 8.5, 5.0, 0]];
+export function tentCity(K) { const H = (a, b) => { const x = Math.sin(a * 12.9898 + b * 78.233) * 43758.5453; return x - Math.floor(x); }, CANVAS = K.rgb('#f4f1e8'), DECK = K.rgb('#9b7b59'), DARK = K.rgb('#5f5144'),
+    STRIPE = ['#2f6b45', '#2c4f7c', '#9b2f2f', '#2f6b45', '#3f6f8f'], WOOD = ['#f1ede3', '#e9e3d3', '#d9e4d0', '#cfdbe3', '#f1e1b0', '#e5d2b8'], SHED = ['#5d6166', '#6e6a63', '#4f5b55'], CABIN = ['#7b4b36', '#8a5a40', '#6e4636', '#7f5a45'];
+  for (const [ax, a0, a1, fr, fc, n, cv, sh, cabin] of TENTS6) { const p = (a1 - a0) / n, Q = ax === 'u' ? (x, s, h) => K.P3(x, fr - fc * s, h) : (x, s, h) => K.P3(fr - fc * s, x, h);
+    const B = (x0, x1, s0, s1, y0, y1, col, cap) => { const b0 = fr - fc * s0, b1 = fr - fc * s1; if (ax === 'u') K.block(x0, Math.min(b0, b1), x1, Math.max(b0, b1), y0, y1, col, cap); else K.block(Math.min(b0, b1), x0, Math.max(b0, b1), x1, y0, y1, col, cap); };
+    const gable = (x0, x1, s0, s1, y, rise, col, end, over) => { const xm = (x0 + x1) / 2, D = K.mul(col, 0.9); K.flat(Q(x0 - over, s0, y - 0.05), Q(x0 - over, s1, y - 0.05), Q(xm, s1, y + rise), Q(xm, s0, y + rise), col); K.flat(Q(x1 + over, s0, y - 0.05), Q(x1 + over, s1, y - 0.05), Q(xm, s1, y + rise), Q(xm, s0, y + rise), D); if (end) for (const s of end) K.flat(Q(x0, s, y), Q(x1, s, y), Q(xm, s, y + rise - 0.06), Q(xm, s, y + rise - 0.06), end.col); };
+    for (let i = 0; i < n; i++) { const x0 = a0 + i * p + 0.2, x1 = a0 + (i + 1) * p - 0.2, xm = (x0 + x1) / 2, h = H(x0, fr), wood = K.rgb(WOOD[Math.floor(h * WOOD.length)]), deep = cv + sh;
+      if (cabin) { const s0 = 1.6, roof = K.rgb(CABIN[Math.floor(H(fr, x0) * CABIN.length)]); B(x0, x1, 0, s0, 0, 0.3, DECK, true); B(x0, x1, s0, deep, 0, 2.9, wood, false); const ends = [s0, deep]; ends.col = wood; gable(x0, x1, s0 - 0.3, deep + 0.3, 2.9, 1.5, roof, ends, 0.25);
+        K.flat(Q(xm - 0.5, s0 - 0.03, 0.3), Q(xm + 0.5, s0 - 0.03, 0.3), Q(xm + 0.5, s0 - 0.03, 2.3), Q(xm - 0.5, s0 - 0.03, 2.3), DARK); for (const x of [x0 + 0.12, x1 - 0.12]) B(x - 0.06, x + 0.06, 0.12, 0.24, 0.3, 2.45, wood, false); K.flat(Q(x0, s0, 2.5), Q(x1, s0, 2.5), Q(x1, 0.05, 2.3), Q(x0, 0.05, 2.3), K.mul(roof, 1.1)); }
+      else { const s0 = 1.8, s1 = Math.min(cv, 9.6), stripe = K.rgb(STRIPE[Math.floor(H(x1, fr) * STRIPE.length)]), ends = [s0, s1]; ends.col = K.mul(CANVAS, 0.97);
+        B(x0, x1, 0, s1, 0, 0.35, DECK, true); B(x0, x1, s0, s1, 0.35, 2.55, CANVAS, false); gable(x0, x1, 0.15, s1 + 0.15, 2.55, 1.35, CANVAS, ends, 0.12);   // the canvas room, its roof running out over the porch
+        K.flat(Q(xm - 0.55, s0 - 0.03, 0.35), Q(xm + 0.55, s0 - 0.03, 0.35), Q(xm + 0.55, s0 - 0.03, 2.2), Q(xm - 0.55, s0 - 0.03, 2.2), DARK);   // the flaps tied back
+        const m = Math.max(4, Math.round((x1 - x0) / 0.45)), d = (x1 - x0 + 0.24) / m; for (let j = 0; j < m; j++) K.flat(Q(x0 - 0.12 + j * d, 0.12, 2.12), Q(x0 - 0.12 + (j + 1) * d, 0.12, 2.12), Q(x0 - 0.12 + (j + 1) * d, 0.12, 2.5), Q(x0 - 0.12 + j * d, 0.12, 2.5), j % 2 ? CANVAS : stripe);   // the striped awning
+        for (const x of [x0 + 0.1, x1 - 0.1]) B(x - 0.05, x + 0.05, 0.15, 0.25, 0.35, 2.12, CANVAS, false);
+        if (deep - s1 > 0.6) { const ce = [s1, deep]; ce.col = wood; B(x0 + 0.1, x1 - 0.1, s1, deep, 0, 2.7, wood, false); gable(x0 + 0.1, x1 - 0.1, s1 - 0.1, deep + 0.2, 2.7, 0.9, K.rgb(SHED[Math.floor(H(fr, x1) * SHED.length)]), ce, 0.2); } }   // the wooden cabin behind
+      const b0 = fr, b1 = fr - fc * deep, pts = ax === 'u' ? K.box(x0, Math.min(b0, b1), x1, Math.max(b0, b1)) : K.box(Math.min(b0, b1), x0, Math.max(b0, b1), x1); K.town.addObstacle(pts, 'h', 4.0); } } }
+
 // each one stands on the map outline that holds its "at" point
 export const civicRecipes = () => [
   { at: [-541, -540], make: municipal }, { at: [-548, -630], make: station }, { at: [-524, -419], make: postOffice }, { at: [-451, -90], make: fireHouse }, { at: [-118, -41], make: library },
   { at: [-135, -72], make: trinity }, { at: [-57, 41.5], make: methodist }, { at: [-126, 205], make: firstBaptist }, { at: [97, -38], make: atonement }, { at: [-262, 277], make: unitedFellowship },
   { at: [-24.5, -152.5], make: frenchBaptist }, { at: [-50, -183], make: laSenda }, { at: [-49, 397.5], make: cathedralAssembly }, { at: [-393, 165], make: holySpirit },
-  { at: [-750, -602], rect: [-758, -617, -742, -586], make: bethel }, { at: [-759, -811], rect: [-768, -822, -750, -801], make: stStephen }, { at: [-691, -517], make: friendship } ];
+  { at: [-750, -602], rect: [-758, -617, -742, -586], make: bethel }, { at: [-759, -811], rect: [-768, -822, -750, -801], make: stStephen }, { at: [-691, -517], make: friendship },
+  { at: [-712, -185], make: communityAffairs, late: true }, { at: [-719, -650], make: mahjaTemple, late: true }, { at: [72, 26], make: bungalow309, late: true }, { at: [-215, -165], make: elRey, late: true }, { at: [179.5, 905], make: asburyInn, late: true },
+  { at: [100.2, -720.6], make: bishopJanes, late: true }, { at: [178.8, -653.5], make: pavilion, late: true }, { at: [182, -719.5], rect: [168, -735, 196, -704], make: youthTemple, late: true } ];   // (late: put up after everything else, so no building already standing changes; downtown.js)
