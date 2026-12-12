@@ -49,7 +49,7 @@ export const PLACES = [
   P('hot-sand', 'Hot Sand', 'art', 'Downtown', '550 Cookman Ave, #103', 'Walk-in glassblowing studio and shop', 'check', -155, -519, { est: true }),
   P('art-club', 'Asbury Park Art Club', 'art', 'Boardwalk', '1100 Ocean Ave N', 'Hands-on art projects and local art for sale', 'check', 497, 322, { est: true }),
   P('art-alive', 'Art Alive Studios', 'art', 'Downtown', '415 Bond St', 'Home of the Blind Canvas Project: a gallery of art made from the stories of blind people. The studio that makes this map', 'open', -377, -413.7),
-  P('blind-canvas', 'Blind Canvas Project Gallery', 'art', 'Online', 'Online — step in from the boardwalk', '3D gallery of art by blind and visually impaired artists, as a building you can walk into', 'open', 501, 250, { link: 'https://blindbenfilms.github.io/FOXgate8/3D/gallery.html', linkText: 'ENTER THE GALLERY', top: 1, own: 1 }),
+  P('blind-canvas', 'Blind Canvas Project Gallery', 'art', 'Online', 'Online', '3D gallery of art by blind and visually impaired artists, online', 'open', 501, 250, { link: 'https://blindbenfilms.github.io/FOXgate8/3D/gallery.html', linkText: 'ENTER THE GALLERY', top: 1, own: 1 }),
   // ---- arcade & fun ----
   P('silverball', 'Silverball Retro Arcade', 'fun', 'Boardwalk', '1000 Ocean Ave', 'Pinball and classic arcade games back to the 1930s', 'open', 497, 199, { top: 1 }),
   P('pedal-boats', 'Asbury Park Pedal Boats', 'fun', 'Lakes & parks', 'Lake Ave, between Heck St & Grand Ave', 'Swan pedal boats on Wesley Lake: white, yellow and pink swans, flamingos and more', 'check', 59.5, -423.9, { note: 'Open in spring and summer. Hours change with the season. On this map, walk out on the dock to ride one', at: [69.9, -417.9], look: 133, nosign: true, turn: [-0.727, 0.687] }),   // (placed from the business's own map pin, 40.21646 N 74.00664 W: the dock in props.js is built on the shore nearest to it. nosign: its board stands on a post beside the lakeside path, just west of the quay, not on a building across the street. GO THERE sets you down on the quay, facing the dock)
@@ -110,7 +110,7 @@ export const PLACES = [
   P('asbury-ale-house', 'Asbury Ale House', 'bar', 'Downtown', '531 Cookman Ave', 'American food and beer', 'check', -208.1, -495.5, { lite: true }),
   P('asbury-social', 'Asbury Social', 'food', 'Downtown', '527 Lake Ave', 'Restaurant', 'check', -180, -583.4, { lite: true }),
   P('boho-hair-salon', 'Boho Hair Salon', 'shop', 'Downtown', '621 Lake Ave', 'Hair salon', 'check', -286, -657.7, { lite: true }),
-  P('bond-street-bar', 'Bond Street Bar', 'bar', 'Downtown', '208 Bond St', 'Bar', 'check', -378, -582, { lite: true }),
+  P('bond-street-bar', 'Bond Street Bar', 'bar', 'Downtown', '208 Bond St', 'Bar', 'check', -364.5, -580, { lite: true }),
   P('chop-chop-bang-bang', 'Chop Chop Bang Bang', 'shop', 'Downtown', '408 Emory St', 'Hair salon', 'check', -222, -402, { lite: true }),
   P('confections-of-a-rockstar', 'Confections of a Rockstar', 'cafe', 'Downtown', '550 Cookman Ave #104', 'Bake shop', 'check', -154.5, -515, { lite: true }),
   P('cookman-creamery', 'Cookman Creamery', 'cafe', 'Downtown', '711 Cookman Ave', 'Ice cream', 'check', -402, -614.4, { lite: true }),
@@ -437,5 +437,6 @@ export const PLACES = [
   P('centennial-cottage', 'Centennial Cottage', 'landmark', 'Ocean Grove', '43 McClintock St', 'A cottage of the 1870s in the Swiss chalet style, kept by the Historical Society of Ocean Grove as a living history museum, with a Victorian garden; free, open mid-June to September', 'check', 211.25, -731.1, {}),
   P('ocean-grove-pavilion', 'Ocean Grove Boardwalk Pavilion', 'landmark', 'Ocean Grove', 'Ocean Pathway at the boardwalk', 'The open pavilion on the boardwalk at the end of Ocean Pathway, a shady place to sit by the sea', 'open', 481.6, -666, { nosign: true, turn: [-1, 0], board: 4.0, sign: 'Boardwalk Pavilion' }),
   P('ocean-grove-beach', 'Ocean Grove Beach', 'park', 'Ocean Grove', 'Along Ocean Ave, south of Wesley Lake', "Ocean Grove's beach and boardwalk, south of Wesley Lake", 'open', 560, -655, { at: [515, -655] }),
+  P('stephen-crane-house', 'Stephen Crane House', 'landmark', 'The avenues', '508 4th Ave', "Queen Anne seaside cottage of about 1878 where the writer Stephen Crane lived as a teenager, now the home of the Asbury Park Historical Society", 'check', -173.3, 335.2, { note: 'The Historical Society lists tours on Sundays from noon to 2 pm, or by appointment; pin placed from its map coordinates, to be checked' }),   /* (11 Dec 2026, a city job from the plan) */
 ];
 export const byId = Object.fromEntries(PLACES.map(p => [p.id, p]));

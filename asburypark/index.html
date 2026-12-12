@@ -14,6 +14,14 @@
   :root { --ink:#141312; --paper:#fbfaf6; --soft:#ece9e1; --accent:#ec3013; --sea:#2f93bb; --font:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif; --sat:env(safe-area-inset-top,0px); --sab:env(safe-area-inset-bottom,0px); --sal:env(safe-area-inset-left,0px); --sar:env(safe-area-inset-right,0px); }
   * { box-sizing:border-box; }
   html { font-size:16px; } html.big { font-size:19px; }
+/* high contrast view (11 Dec 2026): black on white, thicker outlines, bigger pins and labels */
+.hc { --ink:#000; --paper:#fff; }
+.hc .pin .sq { border-width:3px; box-shadow:0 0 0 3px #000, 0 0 0 5px #fff; transform:scale(calc(var(--k,1) * 1.25)); }
+.hc .pin .lab { font-size:.92rem; border-width:3px; background:#fff; color:#000; box-shadow:0 0 0 2px #fff; }
+.hc .pin .lab small { font-size:.8rem; font-weight:700; }
+.hc .pin.sel .lab { background:#000; color:#ffd43b; }
+.hc .pin.tiny .sq { width:20px; height:20px; border-width:3px; box-shadow:0 0 0 2px #000; }
+.hc #toast { background:#000; color:#fff; border:3px solid #ffd43b; font-size:1rem; }
   html,body { margin:0; height:100%; background:#bfe0f3; color:var(--ink); font-family:var(--font); overflow:hidden; -webkit-user-select:none; user-select:none; touch-action:none; -webkit-tap-highlight-color:transparent; }
   #c { position:fixed; inset:0; width:100%; height:100%; display:block; outline:none; }
   button, input { font-family:var(--font); border-radius:0; color:var(--ink); }
@@ -105,6 +113,11 @@
   /* start */
   #intro { position:fixed; z-index:50; left:calc(12px + var(--sal)); bottom:calc(16px + var(--sab)); width:min(430px, calc(100% - 24px - var(--sal) - var(--sar))); padding:16px 18px 18px; border-left:10px solid var(--accent); }
   #intro h1 { font-size:2.5rem; line-height:.92; font-weight:800; letter-spacing:-.01em; text-transform:uppercase; margin:6px 0 8px; }
+/* first visit tour (11 Dec 2026): three short steps, shown once */
+#tour { position:fixed; z-index:45; left:calc(12px + var(--sal)); top:calc(84px + var(--sat)); width:min(400px, calc(100% - 24px - var(--sal) - var(--sar))); padding:14px 16px 16px; border-left:10px solid var(--accent); }
+#tour[hidden] { display:none; }
+#tour h2 { font-size:1.5rem; line-height:1; font-weight:800; text-transform:uppercase; margin:6px 0 8px; }
+#tour p { font-size:.98rem; line-height:1.38; margin-bottom:12px; }
   #intro p { font-size:.98rem; line-height:1.38; } #intro .fine { font-size:.72rem; margin-top:12px; line-height:1.4; } #intro .count { font-weight:800; font-size:.76rem; letter-spacing:.08em; text-transform:uppercase; margin-top:8px; }
   #load { position:fixed; inset:0; z-index:60; background:var(--paper); display:grid; place-items:center; text-align:left; } #load div { border-left:10px solid var(--accent); padding:4px 0 4px 14px; } #load b { display:block; font-size:1.9rem; font-weight:800; text-transform:uppercase; line-height:1; } #load span { font-size:.84rem; font-weight:600; }
 
@@ -175,7 +188,9 @@
   <button class="item" id="mSound" aria-pressed="true">Sound <small id="mSoundS">on</small></button>
   <button class="item" id="mFox" aria-pressed="false">Walk as the fox <small id="mFoxS">off</small></button>
   <button class="item" id="mBig" aria-pressed="false">Bigger text <small id="mBigS">off</small></button>
+  <button class="item" id="mHigh" aria-pressed="false">High contrast <small id="mHighS">off</small></button>
   <button class="item" id="mRich" aria-pressed="true">Shadows and fine detail <small id="mRichS">on</small></button>
+  <button class="item" id="mEve" aria-pressed="false">Evening <small id="mEveS">off</small></button>
   <button class="item" id="mVoice" aria-pressed="false">Read street names aloud <small id="mVoiceS">off</small></button>
   <button class="item" id="mHelp">How to get around <small>walk, look, map</small></button>
   <p class="fine">The streets, lakes, beach and building outlines are real map data: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>, ODbL. The boardwalk landmarks are built by hand from what the buildings look like; downtown and Main Street follow the real buildings where they could be looked up; the rest of town is simpler for now, and business names are in plain lettering. The closed landmarks are shown in their prime. Places were checked from November to December 2026 — call ahead before you travel. The games come from the FOXGATE collection.<br><br>Made by the Blind Canvas Project.</p>
@@ -219,6 +234,13 @@
   <p class="count" id="introN"></p>
   <div class="row"><button class="btn red" id="goWalk">Walk the boardwalk</button><button class="btn" id="goMap">Open the map</button><button class="btn" id="goHere">Start where I am</button></div>
   <p class="fine">Map data © OpenStreetMap contributors. The boardwalk, downtown and Main Street follow the real buildings; the rest of town is simpler for now.</p>
+</section>
+
+<section id="tour" class="box" role="dialog" aria-labelledby="tourH" aria-describedby="tourP" hidden>
+  <span class="kick" id="tourK"></span>
+  <h2 id="tourH"></h2>
+  <p id="tourP"></p>
+  <div class="row"><button class="btn red" id="tourNext">Next</button><button class="btn" id="tourSkip">Skip the tour</button></div>
 </section>
 
 <div id="game" role="dialog" aria-labelledby="gameName"><div id="gameBar"><div><b id="gameName"></b><span id="gameBy"></span></div><button class="btn red" id="gameX">Back to Asbury</button></div><iframe id="gameFrame" title="Game" allow="autoplay; fullscreen; gamepad"></iframe></div>

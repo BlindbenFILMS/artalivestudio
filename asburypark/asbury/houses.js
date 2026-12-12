@@ -120,6 +120,12 @@ export function buildHouses({ town }) {
 
   for (const f of LATER) f();   // the driveways and garages, now that every porch and front yard is known
   for (const f of FENCES) f();   // then the front fences and hedges, which stop short of the driveways
+  // (12 Dec 2026) every house: white corner boards up each corner, a frieze board along the top of each wall under the eaves, and a grey foundation band at the foot, as the town's shore houses have
+  { const TB = mul(WHITE, 0.98), FD = rgb('#9b968d'); let nTrim = 0; for (const H of town.houses) { const p = H.pts, n = p.length / 2, turn = polyArea(p) >= 0 ? 1 : -1, h = H.h; if (!h || n < 3) continue;
+      for (let i = 0; i < n; i++) { const a = [p[2 * i], p[2 * i + 1]], b = [p[(2 * i + 2) % (2 * n)], p[(2 * i + 3) % (2 * n)]], L = Math.hypot(b[0] - a[0], b[1] - a[1]); if (L < 1.2) continue; const tx = (b[0] - a[0]) / L, ty = (b[1] - a[1]) / L, nx = ty * turn, ny = -tx * turn, o = 0.03, Q = (d, y) => P3(a[0] + tx * d + nx * o, a[1] + ty * d + ny * o, y);
+        S.quad(Q(0, 0.42), Q(0.17, 0.42), Q(0.17, h), Q(0, h), Z, Z, Z, Z, TB); S.quad(Q(L - 0.17, 0.42), Q(L, 0.42), Q(L, h), Q(L - 0.17, h), Z, Z, Z, Z, TB);   /* the corner boards, one each side of every corner */
+        { const oF = 0.045, F = (d, y) => P3(a[0] + tx * d + nx * oF, a[1] + ty * d + ny * oF, y); S.quad(F(-0.02, 0), F(L + 0.02, 0), F(L + 0.02, 0.42), F(-0.02, 0.42), Z, Z, Z, Z, FD); }   /* the foundation: a band of grey parged block under the siding, as high as a porch floor */
+        S.quad(Q(0, h - 0.26), Q(L, h - 0.26), Q(L, h - 0.02), Q(0, h - 0.02), Z, Z, Z, Z, TB); nTrim++; } } count.trim = nTrim; }
   if (S.p.length) { const m = new THREE.Mesh(faceSun(S).geo(), new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide })); m.name = 'house-fronts'; m.frustumCulled = false; m.matrixAutoUpdate = false; group.add(m); }
   // the front walks are part of the ground: drawn with the town's flat ground layers (after the sidewalks, before the roads), so shade and shadows fall on them like on any pavement
   if (WK.p.length) { const m = new THREE.Mesh(WK.geo(), new THREE.MeshBasicMaterial({ color: WALK, depthWrite: false, side: THREE.DoubleSide })); m.name = 'front-walks'; m.renderOrder = -23.3; m.frustumCulled = false; m.matrixAutoUpdate = false; group.add(m); }

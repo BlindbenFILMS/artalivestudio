@@ -52,7 +52,7 @@ const SKINS = ['#f1c9a5', '#d9a57e', '#b07a55', '#8a5a3c', '#6b4430'];
 // a name split onto two lines at the space nearest its middle (one line when short)
 const linesOf = g => { if (g.sign) return g.sign; const t = g.n.toUpperCase(); if (t.length <= 7 || t.indexOf(' ') < 0) return [t]; let best = -1; for (let i = 0; i < t.length; i++) if (t[i] === ' ' && (best < 0 || Math.abs(i - t.length / 2) < Math.abs(best - t.length / 2))) best = i; return [t.slice(0, best), t.slice(best + 1)]; };
 
-export function placeGames({ town, letters, games, places = [] }) {
+export function placeGames({ town, letters, games, places = [], foxKeepers = false }) {
   const group = new THREE.Group(), soups = {}, glasses = {}, bulbs = [], late = [], pending = [], spin = [], byId = Object.fromEntries(places.map(p => [p.id, p])); group.name = 'games';
   let S = null, G = null; const use = k => { S = soups[k] || (soups[k] = new Soup()); G = glasses[k] || (glasses[k] = new Soup()); };
   // ---------- little shapes, in world points (P3) or in a frame: P(f, s, y) = f metres along the facing, s across it, y up ----------
@@ -166,7 +166,7 @@ export function placeGames({ town, letters, games, places = [] }) {
       town.addObstacle([c[0] - n[0] * 1.15 - t[0] * W, c[1] - n[1] * 1.15 - t[1] * W, c[0] + n[0] * 1.15 - t[0] * W, c[1] + n[1] * 1.15 - t[1] * W, c[0] + n[0] * 1.15 + t[0] * W, c[1] + n[1] * 1.15 + t[1] * W, c[0] - n[0] * 1.15 + t[0] * W, c[1] - n[1] * 1.15 + t[1] * W], 'w', 3);
       // the sign box on a pole up from the peak, the booth's own look, and its keeper
       signBox(c, n, linesOf(g), 4.3, { pole: 0.67, fw: 3.0, fh: 1.2 }); if (DRESS[g.id]) DRESS[g.id](P);
-      const ks = KEEPER[g.id] != null ? KEEPER[g.id] : 1.25; person(frame(P.uv(0.12, ks), n), 0, { shirt: g.color, skin: SKINS[bi % 5], hat: '#e8d9a8', band: g.color, apron: !!g.one, arms: g.open ? 'down' : 'counter', at: 1.1 }); bi++;
+      const ks = KEEPER[g.id] != null ? KEEPER[g.id] : 1.25, kp = P.uv(0.12, ks); if (foxKeepers) g.keeper = { u: kp[0], v: kp[1], n, lift: g.open ? 0 : 0.15 }; else person(frame(kp, n), 0, { shirt: g.color, skin: SKINS[bi % 5], hat: '#e8d9a8', band: g.color, apron: !!g.one, arms: g.open ? 'down' : 'counter', at: 1.1 }); bi++;   /* (Step 1, Dec 2026) with foxKeepers the keeper is a game fox, made by wander.js when you come near */
       g.spot = { u: front[0], v: front[1], y: 6.2 }; g.arrive = { u: c[0] + n[0] * 4.2, v: c[1] + n[1] * 4.2 }; g.reach = 8; g.where = g.where || 'The boardwalk'; }
     else if (g.kind === 'flag') { use('beach'); const v = g.v, u = g.u != null ? g.u : town.shore(v) + g.shore, y = town.groundY(u, v), col = rgb(g.color), c = [u, v], n = [-1, 0], P = frame(c, n);   // a tall flag facing the boardwalk, its sign box half way up
       rod(P3(u, v, y), P3(u, v, y + 6.9), 0.07, WHITE, 6); S.tri(P3(u, v + 0.08, y + 6.9), P3(u, v + 2.3, y + 6.45), P3(u, v + 0.08, y + 6.0), [0, 0], [1, 0.5], [0, 1], col); S.tri(P3(u, v + 0.08, y + 6.0), P3(u, v + 2.3, y + 6.45), P3(u, v + 0.08, y + 6.9), [0, 0], [1, 0.5], [0, 1], col);

@@ -282,3 +282,21 @@ The main site is one page for every piece, so a small Cloudflare helper ("Worker
 4. In `site-config.js`, set `shareBase: 'https://share.artalivestudio.com/'`, then commit and push.
 
 New links then look like `share.artalivestudio.com/k7m2qx9a`. Old links and printed QR codes keep working.
+
+## Rock Solid Blizzard Blitz (12 Dec 2026)
+
+The Ora Blizzard Blitz made again for Ben's BNI group, **Rock Solid Business Networking**. Short link: **artalivestudio.com/rocksolid/**
+(the game itself: `snowglobe/rocksolid.html`). The Ora game is untouched: the Rock Solid game uses its own copies of the files that name Ora.
+
+- `snowglobe/rocksolid.html` – the page (a copy of `snowman.html`): Rock Solid title, the Rock Solid logo on the card, its own share card,
+  its own empty top-scores list (`rock-solid`), and the **Learn about Rock Solid BNI** button (after a game) going to https://bnirocksolid.com
+  (`LEARN_URL` near the top of the script).
+- `snowglobe/figures/rocksolid-snowman.js` – the snowman with the Rock Solid logo on a navy beanie and an orange scarf.
+- `snowglobe/figures/rocksolid-snowmobile.js` – the snowmobile with that snowman (the logo is on its hood and on the coins).
+- `snowglobe/rocksolid-game.js` – the game (a copy of `snowgame.js`): "Rock Solid coins", and on foot a **double tap on the screen is a jump**.
+- `snowglobe/figures/rocksolid/` – the logo, drawn again from the picture Ben sent: `rocksolid-logo.png` (full colour) and
+  `rocksolid-mark-white.png` (white, for dark backgrounds: the hat, the card, the coins).
+- The iPhone's "Allow motion" question no longer comes up with LET IT SNOW (it covered the logo zooming in): it comes the first time
+  the player taps SHAKE or touches the globe.
+- `rocksolid/index.html` – the short address. `play/share/rocksolid-blitz.jpg` and `rocksolid-blitz-play.mp4` – the share card
+  (made from `play/share/rocksolid-blitz-source.html`).

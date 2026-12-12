@@ -2,7 +2,7 @@
 //   const letters = makeLetters();  const r = letters.add('THE STONE PONY', { stripe: '#7a3ff2' })  → { uv:[u0,v0,u1,v1], aspect }
 //   letters.board(text, [u, v], [nu, nv], y, height, opts)   a board on a wall: centre (u, v), facing (nu, nv), bottom edge at y
 //   letters.finish() → THREE.Mesh (call once, after the last add)
-//   placeSigns({ town, letters, places, cats })   every place gets a storefront sign (or a post sign), a pin spot and a GO THERE spot
+//   placeSigns({ town, letters, places, cats })   every place gets a storefront sign where it has a wall (no made-up sign posts), a pin spot and a GO THERE spot
 import * as THREE from '../vendor/three/three.module.js';
 import { Soup, P3, inPoly } from './town.js';
 
@@ -72,7 +72,7 @@ export function placeSigns({ town, letters, places, cats }) {
       p.arrive = p.at ? { u: p.at[0], v: p.at[1] } : { u: au, v: av }; p.face = { u: f.u, v: f.v, nu: f.nu, nv: f.nv, w: f.nb ? f.len / f.nb : f.len }; }   /* (nu, nv: the way that wall faces · w: how much of it is this place's, for the tables in props.js) */
     else { // no storefront here: a post with a board, turned to the nearest way
       const s = town.streetAt(p.u, p.v, 80); let nu = 0, nv = -1; if (s) { const dx = s.u - p.u, dy = s.v - p.v, L = Math.hypot(dx, dy) || 1; nu = dx / L; nv = dy / L; } if (p.c === 'park' && p.u > 500) { nu = -1; nv = 0; } if (p.turn) { nu = p.turn[0]; nv = p.turn[1]; }   /* (turn: [nu, nv] in a place's own data says which way its board faces) */
-      const gy = town.groundY(p.u, p.v); if (!p.lite && !town.inLake(p.u, p.v) && p.u < town.shore(p.v) - 2) {   /* (an everyday storefront with no wall to hang on gets no post: only its pin) */ letters.board(text, [p.u, p.v], [nu, nv], gy + 2.5, 0.8, { stripe: col, both: true, off: 0.09, maxW: p.board }); posts.push([p.u, p.v, gy]); }
+      const gy = town.groundY(p.u, p.v);   /* (11 Dec 2026) no made-up post and board any more: the parks and the beach had a 3.4 m sign post that nothing real stands for, so now they have only their pin, their card and the GO THERE spot, like an everyday storefront with no wall */
       p.spot = { u: p.u, v: p.v, y: gy + 4 }; p.arrive = p.at ? { u: p.at[0], v: p.at[1] } : { u: p.u + nu * 5, v: p.v + nv * 5 }; p.face = { u: p.u, v: p.v }; }
     if (p.at && p.look != null) p.arrive.yaw = Math.PI - p.look * Math.PI / 180; }   // look: 0 = up the boardwalk, 90 = toward the ocean, 180 = down the boardwalk
   if (posts.length) { const m = new THREE.InstancedMesh(new THREE.BoxGeometry(0.16, 3.4, 0.16).translate(0, 1.7, 0), new THREE.MeshLambertMaterial({ color: 0x23272c }), posts.length), M = new THREE.Matrix4(); posts.forEach(([u, v, y], i) => { M.makeTranslation(u, y, -v); m.setMatrixAt(i, M); }); m.frustumCulled = false; group.add(m); for (const [u, v] of posts) town.addObstacle([u - 0.2, v - 0.2, u + 0.2, v - 0.2, u + 0.2, v + 0.2, u - 0.2, v + 0.2], 'f', 3); }

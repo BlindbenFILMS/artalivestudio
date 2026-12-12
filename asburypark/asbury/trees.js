@@ -6,6 +6,7 @@
 //   plane    London planes: taller still, pale flaking bark, a lighter and looser crown
 //   street   the round-headed kerb trees of Cookman Avenue and of Library Square: a long clear trunk, so the shopfronts show underneath
 //   cherry   the small flowering cherries round Sunset Lake (in leaf: the map is in summer)
+//   locust   honey locusts, the commonest street tree of the Jersey Shore towns: a thin trunk, an open, airy crown of small yellow-green leaves (11 Dec 2026)
 //   pine     the game's evergreen, kept in the kit for a yard or a park that really has one. None is planted yet.
 // The phone budget: every tree exists three times. NEAR = the full tree (about 2,000 triangles) · MID = the same tree in about 250 ·
 // FAR = one leaf blob on a stick, 26. Which of the three a tree shows is settled again only when the camera has moved 4 m.
@@ -74,7 +75,7 @@ const clumps = (n, R, y0, y1, cols, r = 0.55) => { const L = []; if (LO) return 
 export const kit = { hash, merge, blob: (light, ...a) => { const was = LO; LO = light; try { return blob(...a); } finally { LO = was; } } };
 
 // ---------- the five kinds ----------
-export const TREE_KINDS = ['shade', 'plane', 'street', 'cherry', 'pine'];
+export const TREE_KINDS = ['shade', 'plane', 'street', 'cherry', 'locust', 'pine'];
 function parts(kind) {
   if (kind === 'shade') return [wood(0.18, 0.3, 3.4, BARK, 0, 0, 0), wood(0.07, 0.15, 2.5, BARK, 0, 2.8, 0, 0, -0.62), wood(0.07, 0.14, 2.4, BARK, 0, 3.0, 0, 0.35, 0.58), wood(0.06, 0.13, 2.2, BARK, 0, 3.1, 0, -0.62, 0.1),
     blob(1.6, '#3a6629', 0, 4.4, 0, 1.3, 0.6, 1.3), blob(2.0, '#4f7d35', 0, 5.6, 0, 1.15, 0.8, 1.1), ...ring(6, 1.9, 4.9, 1.45, ['#5a8a3b', '#46722f', '#527f36'], 0.6), blob(1.3, '#679845', 0.3, 6.9, 0.2), blob(1.0, '#5f9040', -0.9, 6.5, -0.6), ...roots(0.3), ...clumps(11, 2.75, 4.3, 6.4, ['#5f8f3e', '#4b7832', '#6a9a46'])];
@@ -84,6 +85,8 @@ function parts(kind) {
     blob(2.1, '#3d6c31', 0, 6.1, 0, 1, 1.2, 1), ...ring(8, 1.75, 5.0, 1.2, ['#3a672f', '#447536']), ...ring(5, 1.25, 7.1, 1.1, ['#4b7d39', '#548a3f']), blob(0.95, '#5c9244', 0, 8.2, 0), ...clumps(10, 2.35, 4.7, 7.4, ['#4a7a37', '#3d6a30', '#568c40'], 0.48)];
   if (kind === 'cherry') return [wood(0.13, 0.22, 1.7, '#4a3328', 0, 0, 0), wood(0.05, 0.11, 1.9, '#4a3328', 0, 1.45, 0, 0, -0.7), wood(0.05, 0.1, 1.8, '#4a3328', 0, 1.5, 0, 0.6, 0.45), wood(0.05, 0.1, 1.7, '#4a3328', 0, 1.5, 0, -0.55, 0.4),
     blob(1.45, '#4b8438', 0, 3.3, 0, 1.3, 0.72, 1.3), ...ring(6, 1.4, 2.95, 0.95, ['#5a9645', '#4a8438', '#54903f'], 0.4), blob(0.9, '#66a04c', 0.2, 4.1, 0.1), ...roots(0.22, 4, '#4a3328'), ...clumps(7, 1.95, 2.7, 3.8, ['#5f9a48', '#4f8a3c'], 0.42)];
+  if (kind === 'locust') return [wood(0.14, 0.24, 3.5, '#4b3b2e', 0, 0, 0), wood(0.05, 0.11, 2.4, '#4b3b2e', 0, 2.9, 0, 0, -0.75), wood(0.05, 0.1, 2.3, '#4b3b2e', 0, 3.0, 0, 0.5, 0.65), wood(0.05, 0.1, 2.2, '#4b3b2e', 0, 3.1, 0, -0.7, 0.2),
+    blob(1.25, '#7a9b3f', 0, 5.7, 0, 1.3, 0.55, 1.3), ...ring(7, 2.3, 5.3, 0.95, ['#82a242', '#71923a', '#8cab4a'], 0.5), ...ring(5, 1.4, 6.4, 0.9, ['#8aaa47', '#7a9b3f']), blob(1.05, '#93b250', 0.1, 7.0, 0.1), ...roots(0.24, 4, '#4b3b2e'), ...clumps(9, 2.8, 4.9, 6.7, ['#86a645', '#77983d', '#90af4c'], 0.44)];   /* an open crown: small blobs with sky between them */
   const L = [wood(0.16, 0.26, 2.4, '#4d3626', 0, 0, 0)]; for (let i = 0; i < 5; i++) L.push(tier(2.3 - i * 0.42, 2.1 - i * 0.12, i % 2 ? '#2f5a35' : '#2a5230', 1.7 + i * 1.08, i * 0.7)); L.push(tier(0.35, 1.0, '#3a6a3e', 6.9)); return L; }
 const GEO = {}, FARG = {};
 function geo(kind, lo) { const key = kind + (lo ? '_lo' : ''); if (GEO[key]) return GEO[key]; LO = lo; let G; try { G = merge(parts(kind)); } finally { LO = false; }
@@ -99,7 +102,7 @@ function geo(kind, lo) { const key = kind + (lo ? '_lo' : ''); if (GEO[key]) ret
   G.userData = { R: maxR, y0, y1, lo: lo3.slice(0, 3).map(v => v / (lo3[3] || 1)), hi: hi3.slice(0, 3).map(v => v / (hi3[3] || 1)), bark: bk.slice(0, 3).map(v => v / (bk[3] || 1)), tr: tr / (tn || 1) };
   return GEO[key] = G; }
 // the far tree: one faceted leaf blob (a cone for the pine) on a three-sided stick, coloured from the real tree it stands in for
-const TAPER = { shade: 0.2, plane: 0.2, street: 0.06, cherry: 0.12 };
+const TAPER = { shade: 0.2, plane: 0.2, street: 0.06, cherry: 0.12, locust: 0.16 };
 function farGeo(kind) { if (FARG[kind]) return FARG[kind]; const B = geo(kind, false).userData, C = (B.y0 + B.y1) / 2, H = (B.y1 - B.y0) / 2, tp = TAPER[kind] || 0;
   const tone = (c, t, n) => c.setRGB(Math.max(0.004, B.lo[0] + (B.hi[0] - B.lo[0]) * (t * 2 - 0.5)) * n, Math.max(0.004, B.lo[1] + (B.hi[1] - B.lo[1]) * (t * 2 - 0.5)) * n, Math.max(0.004, B.lo[2] + (B.hi[2] - B.lo[2]) * (t * 2 - 0.5)) * n);
   let crown;
@@ -125,9 +128,9 @@ export function asburyTrees(town = [], kerb = []) { const out = [];
       else if (p === 6) kind = a < 0.75 ? 'street' : 'shade';                      // Library Square: round, dense crowns on the lawn
       else if (p === 15) kind = 'shade';                                           // Kennedy Park
       else if (p === 7) kind = 'street';                                           // Bradley Park: a few small trees round the open lawn
-      else kind = a < 0.42 ? 'shade' : a < 0.66 ? 'plane' : a < 0.88 ? 'street' : 'cherry'; }
-    else { const r = word(t.street || ''), main = /Avenue$/.test(t.street || '') ? (r < 0.5 ? 'shade' : 'plane') : r < 0.42 ? 'shade' : r < 0.76 ? 'plane' : 'street'; kind = a < 0.8 ? main : a < 0.88 ? (main === 'shade' ? 'plane' : 'shade') : a < 0.95 ? 'street' : 'cherry'; }
-    let s = kind === 'cherry' ? 0.92 + big * 0.3 : kind === 'street' ? 0.95 + big * 0.4 : kind === 'plane' ? 0.98 + big * 0.55 : 1.02 + big * 0.6;
+      else kind = a < 0.38 ? 'shade' : a < 0.6 ? 'plane' : a < 0.76 ? 'locust' : a < 0.9 ? 'street' : 'cherry'; }
+    else { const r = word(t.street || ''), main = /Avenue$/.test(t.street || '') ? (r < 0.5 ? 'shade' : 'plane') : r < 0.34 ? 'shade' : r < 0.6 ? 'plane' : r < 0.8 ? 'locust' : 'street'; kind = a < 0.8 ? main : a < 0.87 ? (main === 'shade' ? 'plane' : 'shade') : a < 0.93 ? (main === 'locust' ? 'street' : 'locust') : a < 0.97 ? 'street' : 'cherry'; }
+    let s = kind === 'cherry' ? 0.92 + big * 0.3 : kind === 'street' ? 0.95 + big * 0.4 : kind === 'locust' ? 0.96 + big * 0.45 : kind === 'plane' ? 0.98 + big * 0.55 : 1.02 + big * 0.6;
     if (kind !== 'cherry' && c < 0.2) { s *= 0.62; w *= 1.05; }                    // a young tree, planted where an old one came down
     if (t.u > 300) s *= t.park === 7 ? 0.7 : 0.82;                                 // in the sea wind, by the beach, nothing grows as tall
     out.push({ u: t.u, v: t.v, s, kind, rot: t.rot, w, h }); }
@@ -138,7 +141,7 @@ export function plantTrees(list, { touch = false } = {}) {
   const group = new THREE.Group(); group.name = 'trees';
   const K = TREE_KINDS.map(() => []), X = new THREE.Vector3(), ZERO = new THREE.Matrix4().makeScale(0, 0, 0);
   for (const t of list) { const k = Math.max(0, TREE_KINDS.indexOf(t.kind)), x = t.u, z = -t.v, s = t.s || 1, w = t.w || 1, h = t.h || 1, r = hash(x, 1, z); Q.setFromEuler(E.set(0, t.rot ?? r * 6.28, 0));
-    K[k].push({ x, z, lv: 2, slot: K[k].length, m: new THREE.Matrix4().compose(V(x, 0, z), Q, V(s * w, s * h * (0.94 + hash(z, 2, x) * 0.12), s * w)), c: new THREE.Color().setHSL(0.2 + r * 0.1, 0.3, 0.84 + hash(x, 3, z) * 0.16) }); }
+    K[k].push({ x, z, lv: 2, slot: K[k].length, m: new THREE.Matrix4().compose(V(x, 0, z), Q, V(s * w, s * h * (0.94 + hash(z, 2, x) * 0.12), s * w)), c: new THREE.Color().setHSL(0.17 + r * 0.15, 0.36, 0.8 + hash(x, 3, z) * 0.2) });   /* (11 Dec 2026) a wider spread of greens from tree to tree: some maples brighter and yellower, some oaks deeper */ }
   const leafM = windMat(1.6, 0.0032, 1.05, 0.012, 3.4), farM = new THREE.MeshLambertMaterial({ vertexColors: true });
   const mesh = (g, m, n, name) => { const im = new THREE.InstancedMesh(g, m, n); im.name = name; im.frustumCulled = false; im.matrixAutoUpdate = false; group.add(im); return im; };
   // FAR: every tree keeps its own place in the list, and is shrunk to nothing while a better version of it is showing. NEAR and MID: short lists, written again when a tree changes over.

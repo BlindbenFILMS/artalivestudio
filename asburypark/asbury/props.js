@@ -7,6 +7,7 @@
 //   benches       at the free kerb places downtown (facing the shops), along Sunset Lake and Wesley Lake (facing the water), round eight parks (facing in)
 //   shrubs        in the yards of the houses: in front of the porch and along the front wall, some of them hydrangeas (houses.js says where)
 //   swan boats    on Wesley Lake: a dock on the Lake Avenue shore between Heck Street and Grand Avenue, where the real pedal boats are hired out; some tied up, some out on the water
+//   (planters: round tan concrete pots, as in street pictures of Cookman Avenue)
 //   bins          beside every third bench (a bin can be walked through: no corner between it and the bench to get caught in) · planters: at the kerb downtown and at the ends of a row of café tables · bike racks: at the kerb downtown
 // Whether a real business puts tables out was NOT looked up: it is a rule (food or drink + room on the sidewalk). Plain striped parasols, no brand names.
 // The phone budget: the small pieces are drawn only near the camera (80 m on a phone, 160 m on a desktop), one draw for each kind. The parasols are
@@ -36,10 +37,10 @@ function bench() { const L = [];   // three seat slats, two back slats leaning b
 function lamp() { const L = [];   // a park lamp: a dark post on a wider foot, a pale lantern under a small dark cap
   piece(L, Cy(0.09, 0.13, 0.55, 6, true), INK, 0, 0.275, 0); piece(L, Cy(0.045, 0.06, 2.95, 5, true), INK, 0, 2.02, 0); piece(L, Cy(0.2, 0.12, 0.44, 6), '#fff0c2', 0, 3.72, 0); piece(L, Cy(0.03, 0.25, 0.17, 6), INK, 0, 4.02, 0); return kit.merge(L); }
 function bin() { const L = []; piece(L, Cy(0.26, 0.24, 0.85, 8, true), INK, 0, 0.43, 0); piece(L, Cy(0.28, 0.28, 0.07, 8), '#46524b', 0, 0.89, 0); return kit.merge(L); }
-function planter() { const L = [], w = 1.5, d = 0.62;   // a stone box with a darker kerb, soil, three shrubs (the game's leaf blobs) and a few flower heads
-  piece(L, B(w, 0.55, d), STONE, 0, 0.275, 0); piece(L, B(w + 0.12, 0.07, d + 0.12), STONED, 0, 0.58, 0); piece(L, B(w - 0.22, 0.03, d - 0.22), SOIL, 0, 0.625, 0);
-  L.push(kit.blob(true, 0.36, '#3f7a3a', -0.38, 0.88, 0.02, 1.1, 0.8, 0.75), kit.blob(true, 0.3, '#4c8a40', 0.3, 0.86, -0.03, 1.2, 0.8, 0.8), kit.blob(true, 0.22, '#5a9a48', -0.02, 0.84, 0.06, 1, 0.8, 0.9));
-  ['#e23d3d', '#f2c230', '#f3f2f2', '#e86aa6', '#f2c230', '#e23d3d'].forEach((c, i) => piece(L, new THREE.TetrahedronGeometry(0.085), c, -0.6 + i * 0.24, 0.72 + (i % 2) * 0.05, 0.22 * (i % 2 ? 1 : -1)));
+function planter() { const L = [];   /* (11 Dec 2026) the round tan concrete pot that stands at the kerb downtown, soil, three shrubs (the game's leaf blobs) and a few flower heads */
+  piece(L, Cy(0.44, 0.36, 0.62, 12), STONE, 0, 0.31, 0); piece(L, Cy(0.47, 0.47, 0.07, 12), STONED, 0, 0.62, 0); piece(L, Cy(0.39, 0.39, 0.03, 10), SOIL, 0, 0.665, 0);
+  L.push(kit.blob(true, 0.3, '#3f7a3a', -0.14, 0.9, 0.04, 1.1, 0.8, 0.75), kit.blob(true, 0.26, '#4c8a40', 0.15, 0.88, -0.06, 1.2, 0.8, 0.8), kit.blob(true, 0.2, '#5a9a48', 0.0, 0.86, 0.14, 1, 0.8, 0.9));
+  ['#e23d3d', '#f2c230', '#f3f2f2', '#e86aa6', '#f2c230'].forEach((c, i) => { const a = i * 1.26; piece(L, new THREE.TetrahedronGeometry(0.075), c, Math.cos(a) * 0.3, 0.76 + (i % 2) * 0.05, Math.sin(a) * 0.3); });
   return kit.merge(L); }
 function rack() { const L = [];   // three hoops and two bikes
   for (const x of [-0.9, 0, 0.9]) { piece(L, new THREE.TorusGeometry(0.36, 0.03, 3, 6, Math.PI), STEEL, x, 0.5, 0, 0, Math.PI / 2, 0); for (const z of [-0.36, 0.36]) piece(L, Cy(0.03, 0.03, 0.5, 3, true), STEEL, x, 0.25, z); }
@@ -102,11 +103,11 @@ export function buildProps({ town, places = [], kerb = [], yards = [], touch = f
     const out = dk ? dk - 1.0 : 3.2, offs = p.c === 'food' && (f.w || 0) >= 11 ? [-5, -2, 2, 5] : [-2, 2], sc = STRIPES[nPlace % STRIPES.length]; let got = 0, lo = 0, hi = 0;   // (never one in the middle: the way to the door stays open)
     for (const o of offs) { const u = f.u + f.nu * out + tu * o, v = f.v + f.nv * out + tv * o; if (!room(u, v, 1.95)) continue; const y = put('set', u, v, f.nu, f.nv, [1.0, 0.5]); parasol(shades, u, y, -v, sc, kit.hash(u, 5, v) * 0.8); if (!got++) lo = hi = o; lo = Math.min(lo, o); hi = Math.max(hi, o); }
     if (!got) continue; nPlace++;
-    for (const o of [lo - 2.85, hi + 2.85]) { const u = f.u + f.nu * out + tu * o, v = f.v + f.nv * out + tv * o; if (room(u, v, 1.8)) put('planter', u, v, f.nu, f.nv, [0.85, 0.42]); } }   // a planter at each end of the row (far enough off that a visitor can walk between it and the chairs)
+    for (const o of [lo - 2.85, hi + 2.85]) { const u = f.u + f.nu * out + tu * o, v = f.v + f.nv * out + tv * o; if (room(u, v, 1.8)) put('planter', u, v, f.nu, f.nv, [0.48, 0.48]); } }   // a planter at each end of the row (far enough off that a visitor can walk between it and the chairs)
 
   // ---------- the free kerb places downtown: bench, planter, bench and bin, bike rack, planter … ----------
   kerb.forEach(([u, v, nu, nv, side], i) => { const k = i % 5, tu = -nv, tv = nu; if (side < 3.4 || !inTown(u, v) || !room(u, v, k === 3 ? 2.2 : 1.85)) return;   // (a narrow sidewalk is left clear)
-    if (k === 1 || k === 4) put('planter', u, v, nu, nv, [0.85, 0.42]); else if (k === 3) put('rack', u, v, nu, nv, [1.25, 0.85]); else { put('bench', u, v, nu, nv, [0.9, 0.36]); if (k === 2 && room(u + tu * 1.35, v + tv * 1.35, 0.35)) put('bin', u + tu * 1.35, v + tv * 1.35, nu, nv); } });
+    if (k === 1 || k === 4) put('planter', u, v, nu, nv, [0.48, 0.48]); else if (k === 3) put('rack', u, v, nu, nv, [1.25, 0.85]); else { put('bench', u, v, nu, nv, [0.9, 0.36]); if (k === 2 && room(u + tu * 1.35, v + tv * 1.35, 0.35)) put('bin', u + tu * 1.35, v + tv * 1.35, nu, nv); } });
 
   // ---------- benches by the water: Sunset Lake and Wesley Lake, every 45 m, facing the lake ----------
   let nBench = 0;
@@ -175,7 +176,7 @@ export function buildProps({ town, places = [], kerb = [], yards = [], touch = f
 
   // ---------- make it drawable ----------
   const mat = new THREE.MeshLambertMaterial({ vertexColors: true }), GEO = { set: cafeSet, bench, bin, planter, rack, shrub, hydrangea, lamp }, sets = [];
-  for (const k in items) { const T = items[k]; if (!T.length) continue; const im = new THREE.InstancedMesh(GEO[k](), mat, T.length); im.name = 'props-' + k; im.count = 0; im.frustumCulled = false; im.matrixAutoUpdate = false; group.add(im); sets.push({ T, im }); }
+  for (const k in items) { const T = items[k]; if (!T.length) continue; const im = new THREE.InstancedMesh(GEO[k](), mat, T.length); im.name = 'props-' + k; im.count = 0; im.frustumCulled = false; im.matrixAutoUpdate = false; if (k === 'lamp') { im.userData.head = [0, 3.72, 0, 4, 1.6]; im.userData.all = T; } group.add(im); sets.push({ T, im }); }   /* (a park lamp's light, for the evening glow: every lamp, not only the ones drawn just now) */
   if (shades.length) { const m = new THREE.Mesh(kit.merge(shades), new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide })); m.name = 'props-parasols'; m.matrixAutoUpdate = false; group.add(m); }
   if (harbour.length) { const m = new THREE.Mesh(kit.merge(harbour), mat); m.name = 'props-swan-boats'; m.matrixAutoUpdate = false; group.add(m); }   // the dock and the boats tied to it: one mesh that stands still
   if (quay.length) { const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(quay), 3)); const m = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ color: 0xd6c8a4, depthWrite: false, side: THREE.DoubleSide })); g.computeBoundingSphere(); m.name = 'props-quay'; m.renderOrder = -23; m.matrixAutoUpdate = false; group.add(m); }   // flat ground, drawn with the footpaths
