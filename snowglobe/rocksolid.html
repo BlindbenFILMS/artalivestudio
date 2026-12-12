@@ -450,7 +450,12 @@ function motionLater(fn) {
   return out;
 }
 $('start').onclick = async () => { if (starting) return; starting = true; try { screen.orientation.lock('portrait').catch(() => {}); } catch (e) {}   // (where the phone allows it, the screen stays upright)
-  if (soundOn) sounds.unlock(); if (line) line.unlock(); const opening = motionLater(() => g.start());
+  if (soundOn) sounds.unlock(); if (line) line.unlock();
+  // (12 Dec, second fix) the iPhone's "Allow motion" question is asked with this tap, as in the Ora game (the one way an iPhone is sure
+  // to ask), but the logo waits on the card until the question is answered, and only then zooms in, in plain view.
+  let asking = null; try { if (askM || askO) asking = Promise.all([askM ? askM.call(DM) : 0, askO ? askO.call(DO) : 0]).catch(() => {}); } catch (e) {}
+  const opening = motionLater(() => g.start());
+  if (asking) await Promise.race([asking, new Promise(r => setTimeout(r, 20000))]);   // (never stuck: after 20 seconds the logo goes on)
   const zoomed = await cardZoom(); await opening; started = true;
   if (zoomed) { document.body.classList.add('playing'); const done = game.intro(); await nextFrame(); await nextFrame(); $('go').remove(); await done; document.body.classList.remove('playing'); } else $('go').remove();   // (the greeting at the top comes in as the globe arrives)
   $('bar').hidden = false; fit({ top: topRoom(), bottom: lowRoom() }); $('shake').focus({ preventScroll: true });
