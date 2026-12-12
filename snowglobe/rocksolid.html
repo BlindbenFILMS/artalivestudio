@@ -428,7 +428,7 @@ async function cardZoom() {
 }
 // (12 Dec, Ben) THE iPHONE'S "ALLOW MOTION" QUESTION COMES LATER. It used to come up with the first tap ("Let it snow") and cover
 // the logo as it zoomed into the snowman's hat. Now that first tap does not ask: the globe listens for the phone's motion already,
-// and the iPhone asks the first time the visitor taps SHAKE or touches the globe (an iPhone asks only during a tap). Phones that do
+// and the iPhone asks the first time the visitor taps anywhere after that (an iPhone asks only during a tap). Phones that do
 // not ask (Android) and computers are as before.
 const DM = window.DeviceMotionEvent, DO = window.DeviceOrientationEvent, askM = DM && DM.requestPermission, askO = DO && DO.requestPermission;
 function motionLater(fn) {
@@ -437,9 +437,16 @@ function motionLater(fn) {
   try { if (askM) DM.requestPermission = ok; if (askO) DO.requestPermission = ok; } catch (e) { return fn(); }
   const back = () => { try { if (askM) DM.requestPermission = askM; if (askO) DO.requestPermission = askO; } catch (e) {} };
   let out; try { out = Promise.resolve(fn()); } catch (e) { back(); throw e; } out.then(back, back);   // (put back once the globe has started)
-  let asked = false; const ask = () => { if (asked) return; asked = true;
-    try { if (askM) askM.call(DM).catch(() => {}); } catch (e) {} try { if (askO) askO.call(DO).catch(() => {}); } catch (e) {} };
-  $('shake').addEventListener('click', ask); $('stage').addEventListener('touchend', ask, { passive: true }); $('stage').addEventListener('click', ask);
+  // (12 Dec, fix) asked at the first TAP ANYWHERE on the page (SHAKE, PLAY THE GAME, the globe…), and asked again at the next tap
+  // if the iPhone did not take it as a tap (a swipe does not count, and then it refuses without asking). Once the visitor has
+  // answered, it is not asked again.
+  let state = 'no';   // 'no' → 'asking' → 'done'
+  const ask = () => { if (state !== 'no') return; state = 'asking';
+    const p = [];
+    try { if (askM) p.push(askM.call(DM)); } catch (e) {} try { if (askO) p.push(askO.call(DO)); } catch (e) {}
+    Promise.all(p).then(() => { state = 'done'; off(); }, () => { state = 'no'; }); };
+  const off = () => { removeEventListener('touchend', ask, true); removeEventListener('click', ask, true); };
+  setTimeout(() => { addEventListener('touchend', ask, true); addEventListener('click', ask, true); }, 0);   // (after this tap on LET IT SNOW)
   return out;
 }
 $('start').onclick = async () => { if (starting) return; starting = true; try { screen.orientation.lock('portrait').catch(() => {}); } catch (e) {}   // (where the phone allows it, the screen stays upright)
