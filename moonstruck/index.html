@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Moonstruck · Restaurant and cocktail lounge on Lake Ave, Asbury Park</title>
+<meta name="description" content="Moonstruck at 517 Lake Ave, Asbury Park: American fare with Mediterranean influences, a cocktail lounge and porches by Wesley Lake. Full dinner, lounge and happy hour menus, hours and reservations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- FONTS: change the font families here and in the THEME block -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&amp;family=Karla:wght@400;600;700&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Moonstruck",
+  "description": "American restaurant with Mediterranean influences and a cocktail lounge on Lake Avenue.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "517 Lake Ave",
+    "addressLocality": "Asbury Park",
+    "addressRegion": "NJ",
+    "postalCode": "07712",
+    "addressCountry": "US"
+  },
+  "telephone": "+1-732-988-0123",
+  "email": "info@moonstrucknj.com",
+  "url": "https://moonstrucknj.com/",
+  "openingHours": [
+    "We-Th 17:00-21:00",
+    "Fr-Sa 17:00-21:30",
+    "Su 16:30-20:30"
+  ],
+  "servesCuisine": [
+    "American",
+    "Mediterranean",
+    "Seafood",
+    "Steak"
+  ],
+  "acceptsReservations": true,
+  "sameAs": [
+    "https://www.facebook.com/MoonstruckNJ",
+    "https://www.instagram.com/moonstrucknj/"
+  ]
+}
+</script>
+<style>
+:root {
+  /* === THEME: colours, fonts, sizes. Edit here === */
+  --text:18px;
+  --max:1180px;
+  --gutter:22px;
+  --space:84px;
+  --h1-max:96px;
+  --h2-max:60px;
+  --radius:2px;
+  --radius-lg:4px;
+  --head-weight:600;
+  --brand-size:38px;
+  --brand-track:.16em;
+  --em-style:italic;
+  --focus:#2A3A75;
+  --ph-bg:#FFF1C9;
+  --ph-ink:#3B2C00;
+  --field-bg:#FFFFFF;
+  --bg:#F4EEE2;
+  --surface:#FBF8F1;
+  --ink:#121A33;
+  --muted:#4A4E5E;
+  --link:#2A3A75;
+  --accent:#2A3A75;
+  --accent-deep:#1C2852;
+  --accent-ink:#FFFFFF;
+  --accent-text:#2A3A75;
+  --dark:#121A33;
+  --dark-2:#1E2848;
+  --dark-line:#3A4670;
+  --on-dark:#F1E7D0;
+  --on-dark-muted:#C8C3B6;
+  --on-dark-accent:#E8C77A;
+  --head-bg:#121A33;
+  --head-ink:#F1E7D0;
+  --head-hover:#1E2848;
+  --head-border:4px solid #E8C77A;
+  --foot-bg:#121A33;
+  --foot-ink:#F1E7D0;
+  --tab-line:#121A33;
+  --tab-ink:#121A33;
+  --tab-on-bg:#121A33;
+  --tab-on-ink:#F1E7D0;
+  --menu-rule:#121A33;
+  --menu-line:#D8CDB5;
+  --press-rule:#2A3A75;
+  --map-line:#E8C77A;
+  --field-ink:#121A33;
+  --field-line:#4A4E5E;
+  --card-border:1px solid #121A33;
+  --font-head:'Cormorant Garamond', Georgia, serif;
+  --font-body:'Karla', system-ui, sans-serif;
+  /* directory banner + Art Alive credit (fixed by spec) */
+  --aa-band:#15191F; --aa-text:#F2F1EE; --aa-gold:#FFD27A; --aa-paper:#FFFFFF; --aa-ink:#111111;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:var(--text);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--font-head);line-height:1.08;margin:0;font-weight:var(--head-weight)}
+p{margin:0}
+a{color:var(--link)}
+a:hover{color:var(--ink)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+.skip{position:absolute;left:12px;top:-140px;z-index:100;background:var(--aa-paper);color:var(--aa-ink);padding:12px 18px;border-radius:8px;font-weight:700;font-size:18px;text-decoration:none;border:3px solid var(--aa-ink)}
+.skip:focus{top:12px}
+/* directory banner */
+.dirbar{background:var(--aa-band);color:var(--aa-text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.45;font-weight:500}
+.dirbar__in{max-width:1200px;margin:0 auto;padding:6px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 18px;text-align:center}
+.dirbar img{height:36px;width:auto;display:block}
+.dirbar a{color:var(--aa-gold);font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+.dirbar a:hover{color:var(--aa-paper)}
+.dirbar a:focus-visible,.aa-credit:focus-visible{outline:3px solid var(--aa-gold);outline-offset:3px}
+.aa-credit{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;min-height:44px;padding:6px 14px 6px 6px;border-radius:10px;background:var(--aa-band);color:var(--aa-text);text-decoration:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;font-weight:600;line-height:1.3}
+.aa-credit:hover{color:var(--aa-paper)}
+.aa-credit img{height:36px;width:auto;display:block;border-radius:6px}
+/* shared bits */
+.eyebrow{font-size:17px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border-radius:var(--radius);font-weight:700;font-size:19px;text-decoration:none;border:3px solid var(--accent);font-family:var(--font-body);cursor:pointer;line-height:1.2}
+.btn--fill{background:var(--accent);color:var(--accent-ink)}
+.btn--fill:hover{background:var(--accent-deep);border-color:var(--accent-deep);color:var(--accent-ink)}
+.btn--line{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn--line:hover{background:var(--surface);color:var(--ink)}
+.dark .btn--line{color:var(--on-dark);border-color:var(--on-dark)}
+.dark .btn--line:hover{background:var(--dark-2);color:var(--on-dark)}
+.ph{display:inline-block;background:var(--ph-bg);color:var(--ph-ink);border:2px dashed var(--ph-ink);font-weight:700;padding:2px 10px;border-radius:6px;font-style:normal}
+.section{padding:var(--space) 0}
+.section h2{font-size:clamp(36px,5vw,var(--h2-max));margin:10px 0 16px}
+.lede{font-size:21px;max-width:40em}
+.dark{background:var(--dark);color:var(--on-dark)}
+.dark .eyebrow{color:var(--on-dark-accent)}
+.dark h2,.dark h3{color:var(--on-dark)}
+.dark a{color:var(--on-dark)}
+.dark a:hover{color:var(--on-dark-accent)}
+.dark :focus-visible{outline-color:var(--on-dark-accent)}
+.muted{color:var(--muted)}
+.dark .muted{color:var(--on-dark-muted)}
+/* header */
+.head{background:var(--head-bg);color:var(--head-ink);border-bottom:var(--head-border)}
+.head .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:14px;padding-bottom:14px}
+.brand{display:inline-flex;flex-direction:column;text-decoration:none;color:var(--head-ink);min-height:48px;justify-content:center;line-height:1}
+.brand b{font-family:var(--font-head);font-weight:var(--head-weight);font-size:var(--brand-size);letter-spacing:var(--brand-track)}
+.brand small{font-size:15px;font-weight:700;letter-spacing:.18em;margin-top:6px;text-transform:uppercase}
+.head nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.head nav a{color:var(--head-ink);text-decoration:none;font-weight:700;font-size:18px;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:var(--radius)}
+.head nav a:hover{background:var(--head-hover);color:var(--head-ink)}
+.head nav .btn{margin-left:6px;min-height:48px;padding:10px 18px;font-size:18px;color:var(--accent-ink)}
+.head nav .btn:hover{background:var(--accent-deep);color:var(--accent-ink)}
+/* hero */
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:44px;padding:60px 0 80px}
+.hero__text{flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:22px}
+.hero h1{font-size:clamp(46px,7vw,var(--h1-max));line-height:1}
+.hero h1 em{font-style:var(--em-style);color:var(--accent-text)}
+.hero__lede{font-size:22px;line-height:1.5;max-width:32em}
+.actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.hero__art{flex:1 1 340px;max-width:500px;min-width:0}
+.hero__art svg{width:100%;height:auto;display:block}
+/* cards / facts */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.card{background:var(--surface);border:var(--card-border);border-radius:var(--radius-lg);padding:24px;display:flex;flex-direction:column;gap:8px}
+.card h3{font-size:26px}
+.dark .card{background:var(--dark-2);border-color:var(--dark-line)}
+/* menu */
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 8px}
+.tabs button{font:inherit;font-weight:700;font-size:19px;min-height:48px;padding:8px 20px;border-radius:999px;border:2px solid var(--tab-line);background:transparent;color:var(--tab-ink);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--tab-on-bg);color:var(--tab-on-ink);border-color:var(--tab-on-bg)}
+.menu-panel{padding-top:16px}
+.menu-panel>h3{font-size:32px;margin:6px 0 4px}
+.menu-sec{margin-top:30px}
+.menu-sec h4{font-family:var(--font-head);font-weight:var(--head-weight);font-size:26px;margin:0 0 4px;padding-bottom:8px;border-bottom:2px solid var(--menu-rule)}
+.menu-sec .secnote{margin:8px 0 0}
+.menu-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));column-gap:44px}
+.menu-list li{padding:14px 0;border-bottom:1px solid var(--menu-line)}
+.menu-list .row{display:flex;justify-content:space-between;align-items:baseline;gap:14px}
+.menu-list .n{font-weight:700;font-size:19px}
+.menu-list .p{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.menu-list .d{font-size:17px;margin-top:2px}
+.menu-list .t{font-size:17px;font-weight:700;letter-spacing:.06em;color:var(--accent-text);margin-top:2px}
+.dark .menu-list .t{color:var(--on-dark-accent)}
+.menu-src{margin-top:30px;font-size:17px}
+.missing{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:14px 0 0}
+.missing li{border:2px dashed var(--menu-rule);border-radius:999px;padding:8px 16px;font-weight:700}
+/* panels (order, reserve, gift) */
+.panel{background:var(--surface);border:var(--card-border);border-radius:var(--radius-lg);padding:clamp(20px,4vw,40px)}
+.dark .panel{background:var(--dark-2);border-color:var(--dark-line)}
+.soon{display:inline-block;font-weight:700;font-size:17px;letter-spacing:.08em;text-transform:uppercase;background:var(--ph-bg);color:var(--ph-ink);padding:6px 12px;border-radius:6px;margin-bottom:12px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin-top:20px;align-items:end}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-weight:700;font-size:18px}
+.field input,.field select{font:inherit;font-size:18px;min-height:50px;padding:8px 12px;border:2px solid var(--field-line);border-radius:var(--radius);background:var(--field-bg);color:var(--field-ink);width:100%}
+.form .wide{grid-column:1/-1}
+.msg{margin-top:16px;font-weight:700;font-size:19px}
+.msg:empty{display:none}
+.msg:not(:empty){padding:14px 18px;border-radius:var(--radius);background:var(--ph-bg);color:var(--ph-ink)}
+.order-list{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.order-list li{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 0;border-bottom:1px solid var(--menu-line)}
+.order-list button{font:inherit;font-size:17px;font-weight:700;min-height:44px;padding:6px 14px;border-radius:var(--radius);border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+/* gallery panels */
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px}
+.panels figure{margin:0;display:flex;flex-direction:column;gap:10px}
+.panels svg{width:100%;height:auto;display:block;border-radius:var(--radius-lg)}
+.panels figcaption{font-size:17px}
+/* press */
+.press-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px}
+.press-list li{border-top:4px solid var(--press-rule);padding-top:16px;display:flex;flex-direction:column;gap:6px}
+.press-list .src{font-size:17px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-text)}
+.press-list .title{font-family:var(--font-head);font-size:24px;line-height:1.25}
+/* visit */
+.visit__grid{display:flex;flex-wrap:wrap;gap:40px}
+.visit__info{flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:26px}
+.visit h3{font-size:24px;margin-bottom:6px}
+.visit address{font-style:normal;font-size:20px}
+.visit .big{font-weight:700;font-size:21px;display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+.hours{border-collapse:collapse;font-size:19px}
+.hours th{text-align:left;font-weight:700;padding:4px 18px 4px 0;vertical-align:top}
+.hours td{padding:4px 0}
+.map{flex:1 1 420px;min-width:0;min-height:380px;border:3px solid var(--map-line);border-radius:var(--radius-lg);overflow:hidden}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+/* footer */
+.foot{background:var(--foot-bg);color:var(--foot-ink);padding:48px 0 40px}
+.foot__in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:24px}
+.foot__name{font-family:var(--font-head);font-weight:var(--head-weight);font-size:30px}
+.foot a{color:var(--foot-ink)}
+.foot nav{display:flex;flex-wrap:wrap;gap:6px}
+.foot nav a{font-weight:700;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px}
+.foot__credit{margin-top:30px}
+@media (max-width:560px){.head nav{width:100%}.head nav .btn{margin-left:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none !important;transition:none !important}}
+
+/* === Business-specific styling === */
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+.field textarea{font:inherit;font-size:18px;min-height:96px;padding:8px 12px;border:2px solid var(--field-line);border-radius:var(--radius);background:var(--field-bg);color:var(--field-ink);width:100%}
+.head .brand small{color:var(--on-dark-accent)}
+.near{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.near a{display:flex;flex-direction:column;gap:4px;min-height:44px;padding:18px 20px;border:var(--card-border);border-radius:var(--radius-lg);background:var(--surface);color:var(--ink);text-decoration:none}
+.near a:hover{background:var(--bg)}
+.near b{font-family:var(--font-head);font-weight:var(--head-weight);font-size:24px}
+.near span{color:var(--muted)}
+.hero__art svg{border-radius:var(--radius-lg)}
+
+.hero{padding-top:70px}
+.hero h1 em{color:var(--accent-text)}
+.stars{height:40px;background:radial-gradient(circle,var(--on-dark-accent) 1.5px,transparent 2px) 0 0/34px 20px,var(--dark)}
+.floors{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:0}
+.floors li{display:flex;flex-wrap:wrap;gap:6px 24px;align-items:baseline;padding:18px 0;border-top:1px solid var(--dark-line)}
+.floors b{font-family:var(--font-head);font-weight:600;font-size:30px;min-width:7em}
+
+/* === PHOTOS (Dec 12): own photos. Colours come from the THEME block === */
+.panels img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius-lg)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<!-- SECTION: directory banner -->
+<div class="dirbar" role="region" aria-label="About this page">
+  <div class="dirbar__in">
+    <img src="images/art-alive-logo.png" alt="Art Alive Studios" width="76" height="36">
+    <p>Asbury Park Directory by Art Alive Studios<!-- CLAIM --> · Is this your business? <a href="tel:+17329171775">Claim this page: 732-917-1775</a><!-- /CLAIM --></p>
+    <a href="/directory/">See the full directory</a>
+  </div>
+</div>
+<!-- SECTION: header -->
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href="#main"><b>MOONSTRUCK</b><small>Restaurant &amp; Lounge · Lake Ave</small></a>
+    <nav aria-label="Main"><a href="#menu">Menus</a><a href="#floors">Lounge</a><a href="#giftcards" data-wire-btn="giftcards">Gift cards</a><a href="#visit">Visit</a><a class="btn btn--fill" href="#reserve" data-wire-btn="reserve">Reserve</a></nav>
+  </div>
+</header>
+<main id="main">
+<!-- SECTION: hero -->
+  <div class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <p class="eyebrow">Restaurant · Cocktail lounge · Wesley Lake</p>
+        <h1 id="hero-title">Dinner by the lake, <em>under the moon.</em></h1>
+        <p class="hero__lede">American fare with Mediterranean influences in a multi-storey house on Lake Avenue: a cocktail lounge on the first floor, dining upstairs and porches on every level.</p>
+        <div class="actions"><a class="btn btn--fill" href="#reserve" data-wire-btn="reserve">Reserve a table</a><a class="btn btn--line" href="#menu">See the menus</a></div>
+        <p class="muted">Closed Mondays and Tuesdays.</p>
+      </div>
+      <div class="hero__art"><svg viewBox="0 0 480 480" aria-hidden="true" focusable="false">
+  <rect width="480" height="480" fill="#121A33"/>
+  <g fill="#F1E7D0"><circle cx="60" cy="70" r="2"/><circle cx="120" cy="40" r="1.5"/><circle cx="200" cy="90" r="2"/><circle cx="420" cy="200" r="1.5"/><circle cx="90" cy="180" r="1.5"/><circle cx="440" cy="60" r="2"/></g>
+  <!-- moon -->
+  <circle cx="350" cy="110" r="62" fill="#E8C77A"/>
+  <circle cx="376" cy="96" r="54" fill="#121A33"/>
+  <!-- three storey house with porches -->
+  <path d="M120 400 V200 L230 130 L340 200 V400 Z" fill="#1E2848" stroke="#E8C77A" stroke-width="3"/>
+  <g stroke="#E8C77A" stroke-width="3" fill="none"><path d="M100 270 H360 M100 340 H360"/><path d="M100 270 V400 M360 270 V400"/>
+  <path d="M110 270 V340 M140 270 V340 M170 270 V340 M290 270 V340 M320 270 V340 M350 270 V340"/></g>
+  <g fill="#E8C77A"><rect x="150" y="210" width="30" height="40"/><rect x="215" y="200" width="30" height="50"/><rect x="280" y="210" width="30" height="40"/>
+  <rect x="150" y="285" width="30" height="40" opacity=".85"/><rect x="280" y="285" width="30" height="40" opacity=".85"/><rect x="150" y="355" width="30" height="45" opacity=".7"/><rect x="215" y="350" width="30" height="50"/><rect x="280" y="355" width="30" height="45" opacity=".7"/></g>
+  <!-- lake -->
+  <rect x="0" y="400" width="480" height="80" fill="#1E2848"/>
+  <g stroke="#E8C77A" stroke-width="3" stroke-linecap="round" opacity=".8"><path d="M320 424 h60 M300 444 h40 M350 444 h50 M330 462 h40"/></g>
+</svg></div>
+    </section>
+  </div>
+  <div class="stars" aria-hidden="true"></div>
+<!-- SECTION: floors -->
+  <section class="section dark" id="floors" aria-labelledby="floors-title">
+    <div class="wrap">
+      <p class="eyebrow">Floor by floor</p>
+      <h2 id="floors-title">Lounge, dining room, porches.</h2>
+      <p>A Victorian-style building with lots of windows and wrap-around porches. In their words: &ldquo;Savor the simple joys of life: Love, Family, Food and Camaraderie.&rdquo; <span class="muted">From their website</span></p>
+      <ul class="floors">
+        <li><b>The lounge</b><span>First floor. Wednesday to Sunday, 4 to 11 PM, with its own lounge menu.</span></li>
+        <li><b>Happy hour</b><span>In the lounge, Wednesday, Thursday, Friday and Sunday. Drinks 4 to 7 PM, food 3 to 6 PM.</span></li>
+        <li><b>Dining room</b><span>Upstairs, with porch seating on every level. Reservations through Resy.</span></li>
+        <li><b>Private parties</b><span>On the third floor: the VIP Room with French doors seats 12 to 18; the main dining room, with its own bar for a cocktail hour, takes up to 60. The dining room is offered off-season only (not mid-June to mid-September), Wednesday to Friday and Sunday nights. A set package menu: hors d&#x27;oeuvres, a seasonal salad, a choice of entr&eacute;e, dessert and coffee. Deposits apply, 20% gratuity is added, and there&#x27;s no dancing, bands or DJs because of diners below. Call <a href="tel:+17329880123">(732) 988-0123</a> or email <a href="mailto:info@moonstrucknj.com">info@moonstrucknj.com</a>.</span></li>
+        <li><b>To go</b><span>Every dinner item is available to go. Call in from 4:30 PM for pickup.</span></li>
+      </ul>
+    </div>
+  </section>
+<!-- SECTION: menu -->
+  <section class="section" id="menu" aria-labelledby="menu-title">
+    <div class="wrap">
+      <p class="eyebrow">The menus</p>
+      <h2 id="menu-title">Dinner, lounge and happy hour.</h2>
+      <p class="lede muted">V vegetarian · Vv vegan · GF gluten-free · GF* gluten-free with a change. Fried items are not strictly gluten-free, vegetarian or vegan. A $6 entrée sharing charge applies, and dining room tables have a $30 per person minimum.</p>
+      <div class="tabs" role="tablist" aria-label="Choose a menu"><button type="button" role="tab" id="mo-0-tab" aria-controls="mo-0" aria-selected="true">Dinner</button><button type="button" role="tab" id="mo-1-tab" aria-controls="mo-1" aria-selected="false" tabindex="-1">Lounge</button><button type="button" role="tab" id="mo-2-tab" aria-controls="mo-2" aria-selected="false" tabindex="-1">Happy hour</button><button type="button" role="tab" id="mo-3-tab" aria-controls="mo-3" aria-selected="false" tabindex="-1">Drinks</button><button type="button" role="tab" id="mo-4-tab" aria-controls="mo-4" aria-selected="false" tabindex="-1">Wine list</button></div>
+      <div class="menu-panel" id="mo-0" role="tabpanel" aria-labelledby="mo-0-tab"><h3>Dinner menu</h3><div class="menu-sec"><h4>Appetizers</h4><ul class="menu-list"><li><div class="row"><span class="n">Lobster Bisque</span><span class="p">$12</span></div></li><li><div class="row"><span class="n">Eggplant Fries</span><span class="p">$12</span></div><p class="d muted">Maldon sea salt, local honey drizzle</p><p class="t">V · GF*</p></li><li><div class="row"><span class="n">Fried Artichokes</span><span class="p">$16</span></div><p class="d muted">Lemon aioli, grated Parmigiano</p><p class="t">V</p></li><li><div class="row"><span class="n">Spanish Octopus</span><span class="p">$19</span></div><p class="d muted">Braised octopus, EVOO, paprika, baby potatoes, chorizo, gigante white beans</p><p class="t">GF</p></li><li><div class="row"><span class="n">Brussels Sprouts</span><span class="p">$15</span></div><p class="d muted">Maple tahini, spice blend, toasted sesame seeds</p><p class="t">Vv · GF*</p></li><li><div class="row"><span class="n">Fried Calamari</span><span class="p">$19</span></div><p class="d muted">Fried pepperoncini, lemon, marinara</p></li><li><div class="row"><span class="n">Tuna Tartare</span><span class="p">$21</span></div><p class="d muted">Avocado mousse, sesame oil, ponzu, taro chips</p><p class="t">GF</p></li><li><div class="row"><span class="n">Lamb &amp; Beef Meatball</span><span class="p">$16</span></div><p class="d muted">Light tomato sauce, whipped ricotta and mascarpone, toasted bread</p></li><li><div class="row"><span class="n">Hamachi Crudo</span><span class="p">$23</span></div><p class="d muted">Thin-sliced yellowtail, Calabrian chilis, ladolemono drizzle, capers</p></li><li><div class="row"><span class="n">Mezze Platter</span><span class="p">$29</span></div><p class="d muted">Hummus, maple tahini, roasted eggplant, seasonal crudités, feta, olives and pita</p></li><li><div class="row"><span class="n">Baked Brie</span><span class="p">$16</span></div><p class="d muted">Apricot thyme jam, dried fruit, pistachios, pecans, crostini</p><p class="t">V</p></li><li><div class="row"><span class="n">Bistro Flatbread</span><span class="p">$16</span></div><p class="d muted">Tomato sauce, fresh tomatoes, mozzarella, gorgonzola, olives, capers, fresh basil, arugula</p><p class="t">V</p></li><li><div class="row"><span class="n">Chicken Pepperoni Flatbread</span><span class="p">$16</span></div><p class="d muted">Chicken cutlet, pepperoni, black olives, mozzarella, vodka sauce, chili-infused hot honey</p></li><li><div class="row"><span class="n">Prosciutto Pear Flatbread</span><span class="p">$16</span></div><p class="d muted">Caramelized onions, gorgonzola, fresh mozzarella, baby arugula, balsamic glaze</p></li><li><div class="row"><span class="n">Valencian Mussels &amp; Clams</span><span class="p">$21</span></div><p class="d muted">EVOO, garlic sherry reduction, lemon, butter, sun-dried tomatoes</p><p class="t">GF</p></li><li><div class="row"><span class="n">Garlic Roasted Shrimp</span><span class="p">$19</span></div><p class="d muted">Butter, lemon, parsley, breadcrumbs, Parmigiano</p></li><li><div class="row"><span class="n">Shrimp Cocktail</span><span class="p">$21</span></div><p class="d muted">Colossal shrimp, cocktail sauce</p><p class="t">GF</p></li><li><div class="row"><span class="n">Phyllo Crusted Feta</span><span class="p">$21</span></div><p class="t">V</p></li></ul></div>
+<div class="menu-sec"><h4>Salads</h4><ul class="menu-list"><li><div class="row"><span class="n">Greek Salad</span><span class="p">$18</span></div><p class="d muted">Vine-ripened tomatoes, cucumbers, peppers, red onions, romaine, Kalamata olives, feta, red wine vinegar, honey, oregano, private estate olive oil</p><p class="t">Vv · GF</p></li><li><div class="row"><span class="n">Caesar</span><span class="p">$14</span></div><p class="d muted">Romaine, croutons, shaved Parmigiano</p></li><li><div class="row"><span class="n">Shaved Baby Artichoke Salad</span><span class="p">$16</span></div><p class="d muted">Parmigiano-Reggiano, EVOO, aged balsamic, roasted peppers</p></li><li><div class="row"><span class="n">Beet Salad</span><span class="p">$15</span></div><p class="d muted">Whipped feta, arugula, red onion, balsamic vinaigrette, spice blend; contains nuts</p><p class="t">V · GF</p></li><li><div class="row"><span class="n">Strawberry Salad</span><span class="p">$18</span></div><p class="d muted">Mixed greens, fresh strawberries, candied walnuts, goat cheese, Dijon champagne vinaigrette</p><p class="t">GF</p></li></ul></div>
+<div class="menu-sec"><h4>Pasta</h4><ul class="menu-list"><li><div class="row"><span class="n">Spicy Vodka Rigatoni</span><span class="p">$28</span></div><p class="d muted">House-made spicy vodka sauce, mezzi rigatoni</p><p class="t">V · GF*</p></li><li><div class="row"><span class="n">Penne Veganesca</span><span class="p">$28</span></div><p class="d muted">Roasted eggplant, private estate olive oil, garlic, tomato sauce, Kalamata olives, capers</p><p class="t">Vv · GF*</p></li><li><div class="row"><span class="n">Gnocchi Primavera</span><span class="p">$28</span></div><p class="d muted">Spinach, broccoli, asparagus, squash, zucchini, white wine, Parmesan, touch of cream, toasted breadcrumbs</p><p class="t">V · GF*</p></li><li><div class="row"><span class="n">Wild Boar Bolognese</span><span class="p">$30</span></div><p class="d muted">Slow-simmered in San Marzano tomato sauce, Italian soffritto, pancetta, paccheri pasta</p><p class="t">GF*</p></li><li><div class="row"><span class="n">Lobster Makaronada</span><span class="p">$48</span></div><p class="d muted">2 lb Maine lobster, Aegean garlic tomato sauce, herbs, brandy, linguini</p><p class="t">GF*</p></li><li><div class="row"><span class="n">Fettuccine Salmon</span><span class="p">$32</span></div><p class="d muted">Spinach, garlic, shallots, sun-dried tomatoes, butter, cream, Parmesan</p><p class="t">GF*</p></li><li><div class="row"><span class="n">Seafood Marechiara</span><span class="p">$36</span></div><p class="d muted">Middleneck clams, P.E.I. mussels, day boat scallops, Gulf shrimp, tomatoes, garlic, white wine reduction, linguini</p><p class="t">GF*</p></li><li><div class="row"><span class="n">Braised Beef Pappardelle</span><span class="p">$32</span></div><p class="d muted">Slow-braised ragù Genovese, white wine, caramelized onions, herbs, Parmigiano-Reggiano, fresh ricotta</p><p class="t">GF*</p></li></ul></div>
+<div class="menu-sec"><h4>Entrées</h4><ul class="menu-list"><li><div class="row"><span class="n">Baked Icelandic Cod</span><span class="p">$36</span></div><p class="d muted">Almond-crusted, butter, capers, white wine, wild rice, seasonal vegetables</p><p class="t">GF</p></li><li><div class="row"><span class="n">Crusted Faroe Island Salmon</span><span class="p">$39</span></div><p class="d muted">Lemon Mornay sauce, capers, chives, dill, garlic mashed potatoes, seasonal vegetables</p><p class="t">GF*</p></li><li><div class="row"><span class="n">Mediterranean Branzino</span><span class="p">$39</span></div><p class="d muted">Saffron broth, fennel, sautéed spinach</p></li><li><div class="row"><span class="n">Sesame Seared Tuna</span><span class="p">$43</span></div><p class="d muted">Ginger soy wasabi drizzle, seasonal vegetables</p></li><li><div class="row"><span class="n">Baked Seafood</span><span class="p">$44</span></div><p class="d muted">Shrimp, scallops, Icelandic cod, walnut-crumb crust, lemon beurre blanc, wild rice</p></li><li><div class="row"><span class="n">Crispy Shrimp &amp; Cod Combo</span><span class="p">$39</span></div><p class="d muted">Lightly breaded, tartar sauce, French fries</p></li><li><div class="row"><span class="n">Seafood Risotto</span><span class="p">$46</span></div><p class="d muted">Jumbo Gulf shrimp, day boat scallops, calamari, middleneck clams, PEI mussels, saffron broth, risotto</p><p class="t">GF</p></li><li><div class="row"><span class="n">Seared Shrimp &amp; Scallops</span><span class="p">$46</span></div><p class="d muted">Lemon herb vinaigrette, mushroom risotto</p><p class="t">GF</p></li><li><div class="row"><span class="n">Chicken Milanese</span><span class="p">$32</span></div><p class="d muted">Breaded chicken cutlet, arugula, tomato, olive oil, lemon, garlic mashed potatoes</p></li><li><div class="row"><span class="n">Pan Roasted Bell &amp; Evans Chicken</span><span class="p">$36</span></div><p class="d muted">Pasture-raised French-cut breast, lemon garlic herb rub, garlic mashed potatoes, seasonal vegetables</p><p class="t">GF</p></li><li><div class="row"><span class="n">Roast Half Duck</span><span class="p">$42</span></div><p class="d muted">Orange-honey-rosemary glaze, wild rice, seasonal vegetables</p><p class="t">GF</p></li><li><div class="row"><span class="n">Lamb Shank</span><span class="p">$39</span></div><p class="d muted">Slow-braised in red wine with vegetables, mirepoix and herbs, over chive and feta mashed potatoes</p></li><li><div class="row"><span class="n">Surf &amp; Turf</span><span class="p">$64</span></div><p class="d muted">8 oz center-cut filet mignon, garlic herb-rubbed 6 oz Maine lobster tail, garlic mashed potatoes, seasonal vegetables</p><p class="t">GF*</p></li></ul></div>
+<div class="menu-sec"><h4>From the grill</h4><ul class="menu-list"><li><div class="row"><span class="n">16 oz NY Strip Steak</span><span class="p">$48</span></div><p class="d muted">Maître d' butter, demi-glace, garlic mashed potatoes</p><p class="t">GF*</p></li><li><div class="row"><span class="n">8 oz Filet Mignon</span><span class="p">$49</span></div><p class="d muted">Maître d' butter, demi-glace, garlic mashed potatoes</p><p class="t">GF*</p></li><li><div class="row"><span class="n">22 oz Boneless Ribeye</span><span class="p">$65</span></div><p class="d muted">Maître d' butter, demi-glace, garlic mashed potatoes</p><p class="t">GF*</p></li><li><div class="row"><span class="n">U12 Jumbo Gulf Shrimp</span><span class="p">$32</span></div><p class="d muted">Sweet onions, potatoes, tomato herb reduction</p><p class="t">GF</p></li><li><div class="row"><span class="n">2 lb Maine Lobster</span><span class="p">$49</span></div><p class="d muted">Yuzu kosho ladolemono, roasted lemon potatoes</p><p class="t">GF</p></li><li><div class="row"><span class="n">Chilean Sea Bass</span><span class="p">$42</span></div><p class="d muted">Sweet onions, potatoes, tomato herb reduction</p><p class="t">GF</p></li><li><div class="row"><span class="n">Day Boat Scallops</span><span class="p">$48</span></div><p class="d muted">Yuzu kosho ladolemono, roasted lemon potatoes</p><p class="t">GF</p></li><li><div class="row"><span class="n">Iberico Pork &#x27;Secreto&#x27;</span><span class="p">$49</span></div><p class="d muted">Red chimichurri, roasted lemon potatoes</p><p class="t">GF</p></li><li><div class="row"><span class="n">Lamb Chops</span><span class="p">$65</span></div><p class="d muted">Herb-rubbed, roasted lemon potatoes</p><p class="t">GF</p></li></ul></div></div>
+<div class="menu-panel" id="mo-1" role="tabpanel" aria-labelledby="mo-1-tab"><h3>Lounge menu</h3><div class="menu-sec"><h4>Lounge menu</h4><p class="secnote muted">Wednesday to Sunday, 4 to 9 PM.</p><ul class="menu-list"><li><div class="row"><span class="n">Bread &amp; Butter</span><span class="p">$5</span></div></li><li><div class="row"><span class="n">Mini Crab Cakes</span><span class="p">$15</span></div></li><li><div class="row"><span class="n">Cajun Filet Tips</span><span class="p">$15</span></div></li><li><div class="row"><span class="n">Garlic Knot Sliders</span><span class="p">$14</span></div></li><li><div class="row"><span class="n">Crispy Lobster Ravioli</span><span class="p">$14</span></div></li><li><div class="row"><span class="n">Tuna Nachos</span><span class="p">$18</span></div></li><li><div class="row"><span class="n">Arugula Salad</span><span class="p">$12</span></div><p class="t">V</p></li><li><div class="row"><span class="n">Bocconcini Mozzarella Salad</span><span class="p">$12</span></div><p class="t">V</p></li><li><div class="row"><span class="n">Radicchio Salad</span><span class="p">$12</span></div><p class="t">Vv</p></li><li><div class="row"><span class="n">Bistro Flatbread</span><span class="p">$16</span></div><p class="t">V</p></li><li><div class="row"><span class="n">Broccoli Flatbread</span><span class="p">$16</span></div><p class="t">V</p></li><li><div class="row"><span class="n">Aurora&#x27;s Chicken Pepperoni Flatbread</span><span class="p">$16</span></div></li><li><div class="row"><span class="n">Prosciutto Pear Flatbread</span><span class="p">$16</span></div></li></ul></div></div>
+<div class="menu-panel" id="mo-2" role="tabpanel" aria-labelledby="mo-2-tab"><h3>Happy hour menu</h3><div class="menu-sec"><h4>Drink specials</h4><p class="secnote muted">Lounge only. Wednesday, Thursday, Friday and Sunday, 4 to 7 PM. Signature cocktails and premium wines also discounted.</p><ul class="menu-list"><li><div class="row"><span class="n">Well mixed drinks</span><span class="p">$6</span></div></li><li><div class="row"><span class="n">House wines</span><span class="p">$5</span></div><p class="d muted">Maison Nicolas Pinot Grigio, Sauvignon Blanc, Chardonnay, Pinot Noir, Cabernet Sauvignon</p></li><li><div class="row"><span class="n">Cosmos &amp; &#x27;Ritas</span><span class="p">$8</span></div></li><li><div class="row"><span class="n">Domestic beers</span><span class="p">$4</span></div></li><li><div class="row"><span class="n">Imported &amp; craft beers</span><span class="p">$5</span></div></li></ul></div>
+<div class="menu-sec"><h4>Food specials</h4><p class="secnote muted">Lounge only. Wednesday, Thursday, Friday and Sunday, 3 to 6 PM.</p><ul class="menu-list"><li><div class="row"><span class="n">Oysters on the half shell</span><span class="p">$2 each</span></div><p class="d muted">Kalamata olives, toasted nuts</p></li><li><div class="row"><span class="n">Mini crab cakes</span><span class="p">$10</span></div><p class="d muted">Lemon mustard remoulade</p></li><li><div class="row"><span class="n">Cajun filet tips</span><span class="p">$10</span></div><p class="d muted">Roasted red pepper romesco, crumbled feta</p></li><li><div class="row"><span class="n">Garlic knot sliders</span><span class="p">$9</span></div><p class="d muted">Chicken cutlet, mozzarella, spicy vodka sauce</p></li><li><div class="row"><span class="n">Crispy lobster ravioli</span><span class="p">$8</span></div><p class="d muted">Tomato basil cream sauce</p></li><li><div class="row"><span class="n">Tuna nachos</span><span class="p">$12</span></div><p class="d muted">Tuna poke, avocado, cucumber, seaweed salad, spicy mayo, wasabi aioli, rice flour chips</p></li><li><div class="row"><span class="n">Arugula salad</span><span class="p">$8</span></div><p class="d muted">Red apples, feta, Meyer lemon vinaigrette</p><p class="t">V</p></li><li><div class="row"><span class="n">Bocconcini mozzarella salad</span><span class="p">$8</span></div><p class="d muted">Grape tomatoes, cucumber, basil, balsamic</p><p class="t">V</p></li><li><div class="row"><span class="n">Radicchio salad</span><span class="p">$8</span></div><p class="d muted">Orange, red onion, walnuts, grapefruit vinaigrette</p><p class="t">V</p></li><li><div class="row"><span class="n">Bistro flatbread</span><span class="p">$8</span></div><p class="d muted">Marinara, mozzarella, gorgonzola, olives, capers, arugula</p><p class="t">V</p></li><li><div class="row"><span class="n">Broccoli flatbread</span><span class="p">$8</span></div><p class="d muted">Mozzarella, ricotta, pecorino romano, pignoli</p><p class="t">V</p></li><li><div class="row"><span class="n">Chicken pepperoni flatbread</span><span class="p">$8</span></div><p class="d muted">Chicken cutlet, pepperoni, vodka sauce, chili hot honey</p></li><li><div class="row"><span class="n">Prosciutto pear flatbread</span><span class="p">$8</span></div><p class="d muted">Prosciutto, pear, caramelized onions, gorgonzola, arugula</p></li></ul></div></div>
+<div class="menu-panel" id="mo-3" role="tabpanel" aria-labelledby="mo-3-tab"><h3>Cocktails, wines and beer</h3><div class="menu-sec"><h4>Seasonal cocktails</h4><ul class="menu-list"><li><div class="row"><span class="n">Red Ryder</span><span class="p">$16</span></div><p class="d muted">Bulleit bourbon, Aperol, Amaro Nonino, blood orange syrup, lemon juice</p></li><li><div class="row"><span class="n">Sleigh Ride Sangria</span><span class="p">$14</span></div><p class="d muted">Grand Marnier, Ketel Oranje, Chianti, organic apple cider, fresh-squeezed OJ</p></li><li><div class="row"><span class="n">Winter Break</span><span class="p">$16</span></div><p class="d muted">G4 Blanco tequila, Del Maguey Vida mezcal, fresh-squeezed grapefruit, lime, pure maple syrup, splash of club soda</p></li><li><div class="row"><span class="n">Nice &amp; Naughty</span><span class="p">$16</span></div><p class="d muted">Aspen premium vodka, Cocchi dry vermouth, pepperoncini, twist of lemon</p></li><li><div class="row"><span class="n">Rice Pudding</span><span class="p">$17</span></div><p class="d muted">RumChata, Disaronno amaretto, vanilla vodka, brown sugar cinnamon syrup</p></li><li><div class="row"><span class="n">Ferrero Rocher Espresso-tini</span><span class="p">$18</span></div><p class="d muted">Frangelico, Mozart dark chocolate liqueur, vanilla vodka, Baileys Irish cream, fresh-brewed espresso (contains hazelnuts)</p></li><li><div class="row"><span class="n">Yippy-Ki-Yay</span><span class="p">$17</span></div><p class="d muted">Patrón Select Barrel Reserve reposado tequila, Barrow's Intense ginger liqueur, toasted almond syrup, cranberry blood orange</p></li></ul></div>
+<div class="menu-sec"><h4>Elevated classics</h4><ul class="menu-list"><li><div class="row"><span class="n">It's Old Fashioned</span><span class="p">$16</span></div><p class="d muted">Angel's Envy bourbon, Amaro Nonino, Luxardo cherry, fresh orange peel, brown sugar cinnamon syrup, Angostura bitters; on the rock, smoke it up +2</p></li><li><div class="row"><span class="n">Moonstruck Manhattan</span><span class="p">$16</span></div><p class="d muted">Woodford Reserve rye, sweet vermouth, bitters, Luxardo cherry juice</p></li><li><div class="row"><span class="n">Pistachio Espresso-tini</span><span class="p">$18</span></div><p class="d muted">Ketel One vodka, Mozart white chocolate liqueur, natural pistachio flavor, fresh-made espresso</p></li><li><div class="row"><span class="n">Down &amp; Filthy</span><span class="p">$18</span></div><p class="d muted">Ketel One vodka, dry vermouth, olive brine, EVOO droplets, fresh-cracked pepper, bleu cheese olives</p></li><li><div class="row"><span class="n">Spicy Moonstruck Margarita</span><span class="p">$14</span></div><p class="d muted">Patrón reposado reserve tequila, Cointreau, fresh jalapeño, lime juice, organic agave nectar, salt air</p></li><li><div class="row"><span class="n">A Sidecar Named Desire</span><span class="p">$16</span></div><p class="d muted">Courvoisier VSOP, Cointreau, Chinola passionfruit liqueur, fresh lemon juice</p></li></ul></div>
+<div class="menu-sec"><h4>Wines by the glass</h4><ul class="menu-list"><li><div class="row"><span class="n">House wines, Maison Nicolas (France/Italy)</span><span class="p">$9</span></div><p class="d muted">Pinot Grigio, Sauvignon Blanc, Chardonnay, Pinot Noir, Cabernet</p></li><li><div class="row"><span class="n">Sangria</span><span class="p">$10</span></div><p class="d muted">Seasonal blend: wine, spirits, fruit juice</p></li><li><div class="row"><span class="n">Moscato</span><span class="p">$11</span></div><p class="d muted">Caposaldo, Lombardy</p></li><li><div class="row"><span class="n">Sauvignon Blanc</span><span class="p">$12</span></div><p class="d muted">Oyster Bay, Marlborough, NZ</p></li><li><div class="row"><span class="n">Chardonnay</span><span class="p">$13</span></div><p class="d muted">Wente, Central Coast</p></li><li><div class="row"><span class="n">Assyrtiko</span><span class="p">$12</span></div><p class="d muted">Zacharias, Peloponnese</p></li><li><div class="row"><span class="n">Vermentino</span><span class="p">$13</span></div><p class="d muted">Limizzani, Sardinia</p></li><li><div class="row"><span class="n">Sancerre</span><span class="p">$18</span></div><p class="d muted">La Legende de Saint Martin, Loire</p></li><li><div class="row"><span class="n">Rosé</span><span class="p">$12</span></div><p class="d muted">Routas Coteaux Varois, Provence</p></li><li><div class="row"><span class="n">Pinot Noir</span><span class="p">$12</span></div><p class="d muted">Firesteed, Willamette, OR</p></li><li><div class="row"><span class="n">Chianti</span><span class="p">$12</span></div><p class="d muted">Cavaliere d'Oro Chianti Classico, Tuscany</p></li><li><div class="row"><span class="n">Cabernet Sauvignon</span><span class="p">$17</span></div><p class="d muted">Ca' Momi, Napa</p></li><li><div class="row"><span class="n">Red Zin</span><span class="p">$13</span></div><p class="d muted">Four Vines "The Biker", Paso Robles</p></li><li><div class="row"><span class="n">Prosecco</span><span class="p">$12</span></div><p class="d muted">Zonin, Italy (187ml bottle)</p></li><li><div class="row"><span class="n">Chandon Brut</span><span class="p">$12</span></div><p class="d muted">Sparkling, California (187ml bottle)</p></li><li><div class="row"><span class="n">Champagne Brut or Rosé</span><span class="p">$19</span></div><p class="d muted">Nicolas Feuillatte (187ml)</p></li><li><div class="row"><span class="n">Aperol Spritz</span><span class="p">$12</span></div><p class="d muted">Prosecco, Aperol, seltzer, orange</p></li></ul></div>
+<div class="menu-sec"><h4>Beer</h4><ul class="menu-list"><li><div class="row"><span class="n">Domestic</span><span class="p">$7</span></div><p class="d muted">Yuengling, Blue Moon, Miller Lite, Michelob Ultra</p></li><li><div class="row"><span class="n">Imported</span><span class="p">$8</span></div><p class="d muted">Corona, Stella, Heineken, Heineken Light</p></li><li><div class="row"><span class="n">Guinness</span><span class="p">$9</span></div><p class="d muted">14.9 oz cans</p></li><li><div class="row"><span class="n">Non-alcoholic</span><span class="p">$8</span></div><p class="d muted">Heineken 00, Athletic Run Wild IPA</p></li><li><div class="row"><span class="n">Asbury Park Brewing</span><span class="p">$8</span></div><p class="d muted">Sea Dragon east coast IPA or Stout, 12 oz cans</p></li></ul></div></div>
+<div class="menu-panel" id="mo-4" role="tabpanel" aria-labelledby="mo-4-tab"><h3>Wine list</h3><p class="secnote muted">Bottle prices (750ml unless marked). Some wines appear in more than one section, as on Moonstruck&#x27;s list.</p><div class="menu-sec"><h4>Sparkling</h4><ul class="menu-list"><li><div class="row"><span class="n">Freixenet Cava Cordon Negro Brut</span><span class="p">$32</span></div><p class="d muted">Spain · Bin 203</p></li><li><div class="row"><span class="n">Martini &amp; Rossi Asti Spumante</span><span class="p">$32</span></div><p class="d muted">Piedmont, Italy · Bin 204</p></li><li><div class="row"><span class="n">Lunetta Prosecco</span><span class="p">$34</span></div><p class="d muted">Veneto, Italy · Bin 207</p></li><li><div class="row"><span class="n">Lunetta Prosecco Rosé</span><span class="p">$34</span></div><p class="d muted">Veneto, Italy · Bin 218</p></li><li><div class="row"><span class="n">Korbel Rosé</span><span class="p">$36</span></div><p class="d muted">California · Bin 215</p></li><li><div class="row"><span class="n">Domaine Chandon Blanc de Noir</span><span class="p">$44</span></div><p class="d muted">Carneros, CA · Bin 205</p></li><li><div class="row"><span class="n">Veuve Clicquot Yellow Label</span><span class="p">375ml $65 · 750ml $120</span></div><p class="d muted">Champagne · Bin 208</p></li><li><div class="row"><span class="n">Taittinger "Prestige" Rosé</span><span class="p">$130</span></div><p class="d muted">Champagne · Bin 212</p></li><li><div class="row"><span class="n">Taittinger Prelude Grand Cru</span><span class="p">$150</span></div><p class="d muted">Champagne · Bin 213</p></li></ul></div>
+<div class="menu-sec"><h4>Riesling &amp; Moscato</h4><ul class="menu-list"><li><div class="row"><span class="n">Schlink Haus 2020 Kabinett</span><span class="p">$36</span></div><p class="d muted">Nahe Valley · Bin 1</p></li><li><div class="row"><span class="n">Chateau Ste. Michelle 2022 Dry Riesling</span><span class="p">$32</span></div><p class="d muted">Columbia Valley, WA · Bin 4</p></li><li><div class="row"><span class="n">Caposaldo Moscato</span><span class="p">$30</span></div><p class="d muted">Lombardy · Bin 6</p></li></ul></div>
+<div class="menu-sec"><h4>Pinot Grigio</h4><ul class="menu-list"><li><div class="row"><span class="n">Due Torre 2022</span><span class="p">$32</span></div><p class="d muted">Friuli · Bin 13</p></li><li><div class="row"><span class="n">Livio Felluga Collio 2022</span><span class="p">$44</span></div><p class="d muted">Friuli · Bin 10</p></li><li><div class="row"><span class="n">Santa Margherita 2022</span><span class="p">$48</span></div><p class="d muted">Alto Adige · Bin 11</p></li><li><div class="row"><span class="n">Ferrari-Carano 2022 Russian River</span><span class="p">$35</span></div><p class="d muted">Sonoma Valley · Bin 14</p></li></ul></div>
+<div class="menu-sec"><h4>Sauvignon Blanc</h4><ul class="menu-list"><li><div class="row"><span class="n">Oyster Bay 2023 Marlborough</span><span class="p">$36</span></div><p class="d muted">New Zealand · Bin 22</p></li><li><div class="row"><span class="n">Ferrari-Carano 2022 Fumé Blanc</span><span class="p">$32</span></div><p class="d muted">Sonoma Valley · Bin 23</p></li><li><div class="row"><span class="n">Cakebread Cellars 2022</span><span class="p">$59</span></div><p class="d muted">Napa Valley · Bin 27</p></li><li><div class="row"><span class="n">Jacques Dumont 2022</span><span class="p">$33</span></div><p class="d muted">Loire · Bin 24</p></li><li><div class="row"><span class="n">Sauvion 2022 Vouvray</span><span class="p">$38</span></div><p class="d muted">Loire · Bin 26</p></li><li><div class="row"><span class="n">Chateau du Sancerre 2022 Sancerre</span><span class="p">$54</span></div><p class="d muted">Loire · Bin 25</p></li><li><div class="row"><span class="n">La Legende de Saint Martin 2022 Sancerre</span><span class="p">$50</span></div><p class="d muted">Loire · Bin 21</p></li></ul></div>
+<div class="menu-sec"><h4>Chardonnay</h4><ul class="menu-list"><li><div class="row"><span class="n">Hahn 2021</span><span class="p">$39</span></div><p class="d muted">California · Bin 32</p></li><li><div class="row"><span class="n">Sonoma-Cutrer 2021 Russian River Ranches</span><span class="p">$42</span></div><p class="d muted">Sonoma Valley · Bin 42</p></li><li><div class="row"><span class="n">Jordan Winery 2021 Russian River</span><span class="p">$62</span></div><p class="d muted">Sonoma Valley · Bin 35</p></li><li><div class="row"><span class="n">Hess 2019 Select</span><span class="p">$32</span></div><p class="d muted">Napa Valley · Bin 31</p></li><li><div class="row"><span class="n">Cakebread 2022</span><span class="p">$79</span></div><p class="d muted">Napa Valley · Bin 36</p></li><li><div class="row"><span class="n">Shafer 2017/2022 Red Shoulder Ranch</span><span class="p">$95</span></div><p class="d muted">Carneros · Bin 47</p></li><li><div class="row"><span class="n">J. Lohr Estates 2021 Riverstone</span><span class="p">$32</span></div><p class="d muted">Monterey County · Bin 37</p></li><li><div class="row"><span class="n">Mer Soleil Silver 2021 Unoaked</span><span class="p">$34</span></div><p class="d muted">Monterey County · Bin 43</p></li><li><div class="row"><span class="n">Conundrum by Caymus 2022 Chardonnay Blend</span><span class="p">$35</span></div><p class="d muted">California · Bin 56</p></li><li><div class="row"><span class="n">Inglenook Blancaneaux 2020 Rhône White Blend</span><span class="p">$88</span></div><p class="d muted">Rutherford · Bin 45</p></li><li><div class="row"><span class="n">Louis Jadot 2022 Pouilly-Fuissé</span><span class="p">$59</span></div><p class="d muted">Burgundy · Bin 75</p></li></ul></div>
+<div class="menu-sec"><h4>Imported whites</h4><ul class="menu-list"><li><div class="row"><span class="n">Michele Chiarlo 2020 Gavi</span><span class="p">$32</span></div><p class="d muted">Piedmont · Bin 54</p></li><li><div class="row"><span class="n">Surrau "Limizzani" 2023 Vermentino di Gallura</span><span class="p">$42</span></div><p class="d muted">Sardinia · Bin 55</p></li><li><div class="row"><span class="n">Zacharias Wines 2023 Assyrtiko</span><span class="p">$33</span></div><p class="d muted">Peloponnese · Bin 59</p></li><li><div class="row"><span class="n">Jacques Dumont 2022 Sauvignon Blanc</span><span class="p">$33</span></div><p class="d muted">Loire · Bin 33</p></li><li><div class="row"><span class="n">Sauvion 2022 Vouvray</span><span class="p">$38</span></div><p class="d muted">Loire · Bin 26</p></li><li><div class="row"><span class="n">Chateau du Sancerre 2023</span><span class="p">$54</span></div><p class="d muted">Loire · Bin 25</p></li><li><div class="row"><span class="n">La Legende de Saint Martin 2023 Sancerre</span><span class="p">$50</span></div><p class="d muted">Loire · Bin 21</p></li><li><div class="row"><span class="n">Louis Jadot 2023 Pouilly-Fuissé</span><span class="p">$59</span></div><p class="d muted">Burgundy · Bin 75</p></li></ul></div>
+<div class="menu-sec"><h4>Rosé</h4><ul class="menu-list"><li><div class="row"><span class="n">Beringer 2020 White Zinfandel</span><span class="p">$28</span></div><p class="d muted">California · Bin 70</p></li><li><div class="row"><span class="n">Routas 2024 Coteaux Varois</span><span class="p">$36</span></div><p class="d muted">Provence · Bin 64</p></li><li><div class="row"><span class="n">Jean Luc Colombo 2023 Cape Bleue</span><span class="p">$36</span></div><p class="d muted">Provence · Bin 65</p></li><li><div class="row"><span class="n">Chateau D'Esclans 2023 Whispering Angel</span><span class="p">$44</span></div><p class="d muted">Provence · Bin 79</p></li><li><div class="row"><span class="n">Scaia Rosato of Rondinella 2023 (Valpolicella)</span><span class="p">$36</span></div><p class="d muted">Veneto · Bin 76</p></li></ul></div>
+<div class="menu-sec"><h4>Pinot Noir</h4><ul class="menu-list"><li><div class="row"><span class="n">Kenwood 2022 Sonoma County</span><span class="p">$34</span></div><p class="d muted">Sonoma · Bin 111</p></li><li><div class="row"><span class="n">Boen 2022 Russian River Valley</span><span class="p">$45</span></div><p class="d muted">Sonoma · Bin 115</p></li><li><div class="row"><span class="n">La Crema 2023 Sonoma Coast</span><span class="p">$42</span></div><p class="d muted">Sonoma · Bin 114</p></li><li><div class="row"><span class="n">Flowers 2023 Sonoma Coast</span><span class="p">$99</span></div><p class="d muted">Sonoma · Bin 107</p></li><li><div class="row"><span class="n">Cherry Pie 2021 Rodger's Creek</span><span class="p">$75</span></div><p class="d muted">Sonoma Coast · Bin 128</p></li><li><div class="row"><span class="n">Goldeneye 2019/2021</span><span class="p">$92</span></div><p class="d muted">Anderson Valley · Bin 134</p></li><li><div class="row"><span class="n">Firesteed 2022 Willamette Valley</span><span class="p">$36</span></div><p class="d muted">Oregon · Bin 182</p></li><li><div class="row"><span class="n">Erath Estate Selection 2021 Willamette Valley</span><span class="p">$48</span></div><p class="d muted">Oregon · Bin 135</p></li><li><div class="row"><span class="n">Primarius 2021</span><span class="p">$36</span></div><p class="d muted">Oregon · Bin 145</p></li><li><div class="row"><span class="n">Southern Right 2022 Pinotage Walker Bay</span><span class="p">$45</span></div><p class="d muted">South Africa · Bin 138</p></li></ul></div>
+<div class="menu-sec"><h4>Merlot</h4><ul class="menu-list"><li><div class="row"><span class="n">Chateau Ste. Michelle 2020 Indian Wells</span><span class="p">$36</span></div><p class="d muted">Columbia Valley · Bin 121</p></li><li><div class="row"><span class="n">Fourteen Hands 2021</span><span class="p">$33</span></div><p class="d muted">Columbia Valley · Bin 105</p></li><li><div class="row"><span class="n">J. Lohr Estates 2022 Los Osos</span><span class="p">$34</span></div><p class="d muted">Paso Robles · Bin 124</p></li><li><div class="row"><span class="n">Markham 2018</span><span class="p">$44</span></div><p class="d muted">Napa · Bin 126</p></li><li><div class="row"><span class="n">Stags' Leap Winery 2020/2022</span><span class="p">$52</span></div><p class="d muted">Napa · Bin 129</p></li><li><div class="row"><span class="n">Duckhorn 2020/2021 Bordeaux Blend</span><span class="p">$95</span></div><p class="d muted">Napa · Bin 127</p></li></ul></div>
+<div class="menu-sec"><h4>Cabernet Sauvignon</h4><ul class="menu-list"><li><div class="row"><span class="n">Charles Krug 2021</span><span class="p">$64</span></div><p class="d muted">Napa · Bin 144</p></li><li><div class="row"><span class="n">Ca' Momi 2022</span><span class="p">$49</span></div><p class="d muted">Napa · Bin 137</p></li><li><div class="row"><span class="n">Hess Collection 2022 Allomi</span><span class="p">$69</span></div><p class="d muted">Napa · Bin 146</p></li><li><div class="row"><span class="n">Simi 2012</span><span class="p">$60</span></div><p class="d muted">Alexander Valley · Bin 159</p></li><li><div class="row"><span class="n">J. Lohr 2022 Seven Oaks</span><span class="p">$35</span></div><p class="d muted">Paso Robles · Bin 143</p></li><li><div class="row"><span class="n">Daou Vineyards 2023</span><span class="p">$46</span></div><p class="d muted">Paso Robles · Bin 122</p></li><li><div class="row"><span class="n">Robert Mondavi Private Selection 2022</span><span class="p">$32</span></div><p class="d muted">Central Coast · Bin 140</p></li><li><div class="row"><span class="n">Lapostolle Cuvée Alexandre 2021</span><span class="p">$46</span></div><p class="d muted">Casablanca Valley, Chile · Bin 147</p></li></ul></div>
+<div class="menu-sec"><h4>Syrah &amp; red Zin</h4><ul class="menu-list"><li><div class="row"><span class="n">Penfolds 2020/21 Max's Shiraz</span><span class="p">$36</span></div><p class="d muted">South Australia · Bin 155</p></li><li><div class="row"><span class="n">Luke 2020 Wahluke Slope Syrah</span><span class="p">$45</span></div><p class="d muted">Columbia Valley · Bin 154</p></li><li><div class="row"><span class="n">St. Francis 2020 Old Vines Zinfandel</span><span class="p">$44</span></div><p class="d muted">Sonoma Valley · Bin 188</p></li><li><div class="row"><span class="n">Seghesio 2023 Zinfandel</span><span class="p">$49</span></div><p class="d muted">Sonoma Valley · Bin 156</p></li><li><div class="row"><span class="n">Four Vines 2021 The Biker Zinfandel</span><span class="p">$36</span></div><p class="d muted">Paso Robles · Bin 157</p></li></ul></div>
+<div class="menu-sec"><h4>Imported reds</h4><ul class="menu-list"><li><div class="row"><span class="n">Louis Jadot 2022 Beaujolais Villages</span><span class="p">$32</span></div><p class="d muted">Burgundy · Bin 104</p></li><li><div class="row"><span class="n">Bieler Père &amp; Fils "La Jassine" 2021 Côtes du Rhône</span><span class="p">$39</span></div><p class="d muted">Rhône · Bin 161</p></li><li><div class="row"><span class="n">Rocca delle Macìe 2022 Chianti Classico</span><span class="p">$35</span></div><p class="d muted">Tuscany · Bin 102</p></li><li><div class="row"><span class="n">Cavaliere d'Oro 2020/2021 Chianti Classico</span><span class="p">$36</span></div><p class="d muted">Tuscany · Bin 106</p></li><li><div class="row"><span class="n">Ruffino 2021 Aziano Chianti Classico</span><span class="p">$39</span></div><p class="d muted">Tuscany · Bin 101</p></li><li><div class="row"><span class="n">Ruffino 2021 Chianti Classico Riserva Ducale</span><span class="p">$55</span></div><p class="d muted">Tuscany · Bin 103</p></li><li><div class="row"><span class="n">"Le Volte" by Ornellaia 2021/22 Tuscan Blend</span><span class="p">$59</span></div><p class="d muted">Tuscany · Bin 158</p></li><li><div class="row"><span class="n">Cesari 2019 Amarone della Valpolicella Classico</span><span class="p">$69</span></div><p class="d muted">Veneto · Bin 164</p></li><li><div class="row"><span class="n">Marqués de Riscal 2019/2020 Rioja Reserva</span><span class="p">$42</span></div><p class="d muted">Rioja · Bin 166</p></li><li><div class="row"><span class="n">Alta Vista 2023 Premium Malbec</span><span class="p">$39</span></div><p class="d muted">Cuyo, Mendoza, Argentina · Bin 173</p></li></ul></div>
+<div class="menu-sec"><h4>Reserve wines</h4><ul class="menu-list"><li><div class="row"><span class="n">Cakebread Chardonnay 2020</span><span class="p">$79</span></div><p class="d muted">Napa Valley · Bin 36</p></li><li><div class="row"><span class="n">Shafer 2017 Red Shoulder Ranch Chardonnay</span><span class="p">$95</span></div><p class="d muted">Carneros · Bin 47</p></li><li><div class="row"><span class="n">Inglenook Blancaneaux Rhône White Blend</span><span class="p">$88</span></div><p class="d muted">Rutherford · Bin 45</p></li><li><div class="row"><span class="n">Flowers 2023 Sonoma Coast Pinot Noir</span><span class="p">$99</span></div><p class="d muted">Sonoma · Bin 107</p></li><li><div class="row"><span class="n">Duckhorn 2020/2021 Merlot Bordeaux Blend</span><span class="p">$95</span></div><p class="d muted">Napa · Bin 127</p></li><li><div class="row"><span class="n">Shafer "One Point Five" 2021 Cabernet, Stags Leap District</span><span class="p">$190</span></div><p class="d muted">Napa · Bin 177</p></li><li><div class="row"><span class="n">Hess Collection 2019 Cabernet, Mt Veeder</span><span class="p">$125</span></div><p class="d muted">Napa · Bin 148</p></li><li><div class="row"><span class="n">Caymus Cabernet 2022</span><span class="p">$160</span></div><p class="d muted">Napa · Bin 149</p></li><li><div class="row"><span class="n">Cakebread Cellars 2021 Cabernet</span><span class="p">$145</span></div><p class="d muted">Napa · Bin 168</p></li><li><div class="row"><span class="n">Overture by Opus One NV Cabernet Blend</span><span class="p">$200</span></div><p class="d muted">Napa · Bin 170</p></li><li><div class="row"><span class="n">Stag's Leap 2019/20 Cabernet, Artemis</span><span class="p">$175</span></div><p class="d muted">Napa · Bin 141</p></li><li><div class="row"><span class="n">The Prisoner 2022 Red Blend</span><span class="p">$95</span></div><p class="d muted">Napa · Bin 163</p></li><li><div class="row"><span class="n">Shafer "Relentless" 2018 Syrah/Petite Sirah</span><span class="p">$150</span></div><p class="d muted">Napa · Bin 181</p></li><li><div class="row"><span class="n">Jordan 2020 Cabernet</span><span class="p">$110</span></div><p class="d muted">Alexander Valley · Bin 180</p></li><li><div class="row"><span class="n">Tenuta La Fuga 2019 Brunello di Montalcino</span><span class="p">$140</span></div><p class="d muted">Tuscany · Bin 165</p></li></ul></div></div>
+      <div class="menu-sec">
+        <h4>Specials of the week</h4>
+        <p class="secnote muted">Moonstruck posts weekly specials, including a mid-week prix fixe on Wednesdays and Thursdays (appetizer, entrée and the chef&#x27;s nightly dessert) and special Surf &amp; Turf pricing on Sundays. The dishes change and prices aren&#x27;t published; ask your server.</p>
+      </div>
+      <p class="menu-src muted" style="margin-top:12px">V vegetarian, Vv vegan, GF gluten-free, GF* gluten-free with modification. Fried items not strictly GF/V/Vv.</p><p class="menu-src muted" style="margin-top:12px">All dinner items available to go: call in from 4:30 PM.</p><p class="menu-src muted" style="margin-top:12px">$6 entrée sharing charge; $30 per person minimum at dining room tables.</p>
+      <p class="menu-src muted">Menu from Moonstruck, December 2026. Prices and items may change.</p>
+    </div>
+  </section>
+<!-- SECTION: reserve (placeholder) -->
+  <section class="section" id="reserve" data-wire="reserve" aria-labelledby="reserve-title">
+    <div class="wrap">
+      <div class="panel">
+        <p class="soon">Online booking coming soon</p>
+        <h2 id="reserve-title">Reserve a table</h2>
+        <p class="lede">Upstairs in the dining room or out on a porch. Tell us when and how many.</p>
+        <form class="form js-hold" novalidate>
+          <div class="field"><label for="reserve-date">Date</label><input id="reserve-date" type="date"></div>
+          <div class="field"><label for="reserve-time">Time</label><input id="reserve-time" type="time"></div>
+          <div class="field"><label for="reserve-size">Party size</label><input id="reserve-size" type="number" min="1" max="30" value="2" inputmode="numeric"></div>
+          <div class="field"><label for="reserve-name">Your name</label><input id="reserve-name" type="text" autocomplete="name"></div>
+          <div class="field"><label for="reserve-phone">Phone</label><input id="reserve-phone" type="tel" autocomplete="tel"></div>
+          <div class="field"><button class="btn btn--fill" type="submit">Request a table</button></div>
+        </form>
+        <p class="msg" role="status" aria-live="polite" data-msg="Online booking isn't switched on yet. To book now, please call (732) 988-0123."></p>
+      </div>
+    </div>
+  </section>
+<!-- SECTION: gift cards (placeholder) -->
+  <section class="section" id="giftcards" data-wire="giftcards" aria-labelledby="gift-title">
+    <div class="wrap">
+      <div class="panel">
+        <p class="soon">Online gift cards coming soon</p>
+        <h2 id="gift-title">Gift cards</h2>
+        <p class="lede">A Moonstruck gift card, for dinner by the lake.</p>
+        <form class="form js-hold" novalidate>
+          <div class="field"><label for="gift-amt">Amount in dollars</label><input id="gift-amt" type="number" min="1" step="1" inputmode="numeric"></div>
+          <div class="field"><label for="gift-to">Who it's for</label><input id="gift-to" type="text"></div>
+          <div class="field"><button class="btn btn--fill" type="submit">Choose this gift card</button></div>
+        </form>
+        <p class="msg" role="status" aria-live="polite" data-msg="Online gift cards aren't switched on yet. To buy one now, please call (732) 988-0123."></p>
+      </div>
+    </div>
+  </section>
+<!-- SECTION: photos (designed panels until the owner says yes) -->
+  <section class="section" id="look" aria-labelledby="look-title">
+    <div class="wrap">
+      <p class="eyebrow">A look around</p>
+      <h2 id="look-title">Three floors on Lake Avenue.</h2>
+      
+      <div class="panels"><figure><img src="images/01.jpg" alt="The Moonstruck house at dusk: three stories of wraparound porches outlined in warm lights under a pink and purple sky" width="900" height="583" loading="lazy" decoding="async"><figcaption>The house on Lake Avenue at dusk</figcaption></figure><figure><img src="images/02.jpg" alt="The bar room: a long wooden bar with red stools, pendant lights, candlelit café tables and a painting of two swans" width="900" height="588" loading="lazy" decoding="async"><figcaption>The bar</figcaption></figure><figure><img src="images/03.jpg" alt="A dining room of white-clothed tables and dark wood chairs, with tall windows looking out at night" width="640" height="480" loading="lazy" decoding="async"><figcaption>A dining room set for dinner</figcaption></figure></div>
+    </div>
+  </section><!-- SECTION: nearby -->
+  <section class="section" id="nearby" aria-labelledby="nearby-title" style="padding-top:0">
+    <div class="wrap">
+      <p class="eyebrow">Keep exploring</p>
+      <h2 id="nearby-title">Nearby in the directory</h2>
+      <ul class="near"><li><a href="/asbury-park-distilling-co/"><b>Asbury Park Distilling Co.</b><span>527 Lake Ave</span></a></li><li><a href="/asbury-social/"><b>Asbury Social</b><span>527 Lake Ave</span></a></li><li><a href="/toast/"><b>Toast</b><span>516 Cookman Ave</span></a></li></ul>
+    </div>
+  </section>
+<!-- SECTION: visit -->
+  <section class="section dark visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap visit__grid">
+      <div class="visit__info">
+        <h2 id="visit-title">On Wesley Lake.</h2>
+        <div>
+          <h3>Where</h3>
+          <address>517 Lake Ave<br>Asbury Park, NJ 07712</address>
+          <a class="big" href="https://www.google.com/maps/search/?api=1&amp;query=Moonstruck%20517%20Lake%20Ave%20Asbury%20Park%20NJ">Get directions</a>
+        </div>
+        <div>
+          <h3>When</h3>
+          <table class="hours"><caption class="sr">Opening hours</caption><tbody><tr><th scope="row">Bar and lounge</th><td>Wednesday to Sunday, 4 to 11 PM</td></tr><tr><th scope="row">Dining, Wed and Thu</th><td>5 to 9 PM</td></tr><tr><th scope="row">Dining, Fri and Sat</th><td>5 to 9:30 PM</td></tr><tr><th scope="row">Dining, Sunday</th><td>4:30 to 8:30 PM</td></tr><tr><th scope="row">Monday and Tuesday</th><td>Closed</td></tr></tbody></table><p class="muted" style="margin-top:8px">Dining room hours above run from Labor Day to Memorial Day. In summer: Wednesday to Friday 5 to 10 PM, Saturday 5 to 10:30 PM, Sunday 4:30 to 10 PM.</p>
+          <p style="margin-top:8px"><strong>Winter break:</strong> closed Christmas Day. From 1 January 2027 the main dining room closes and the lounge stays open; the full restaurant reopens 12 February 2027.</p><!-- WINTER BREAK: from their details page, Dec 2026. Remove after 12 Feb 2027. -->
+        </div>
+        <div>
+          <h3>Get in touch</h3>
+          <p><a class="big" href="tel:+17329880123">(732) 988-0123</a></p><p><a class="big" href="mailto:info@moonstrucknj.com">info@moonstrucknj.com</a></p>
+          <p class="muted">All major credit cards accepted.</p>
+        </div>
+        <div>
+          <h3>Getting in and parking</h3>
+          <p>Step-free: a ramp beside the front steps leads to the side door, where an elevator serves every floor. ADA restrooms on every floor.</p>
+          <p class="muted">No parking lot or valet. Street parking is metered 9 AM to 2 AM, every day; pay by the Asbury Park app or at the kiosks.</p>
+        </div>
+        
+        <p><a class="big" href="https://moonstrucknj.com/">Official website</a></p>
+      </div>
+      <div class="map">
+        <iframe title="Map showing Moonstruck, 517 Lake Ave, Asbury Park, NJ 07712" src="https://www.google.com/maps?q=Moonstruck%20517%20Lake%20Ave%20Asbury%20Park%20NJ&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+<!-- SECTION: footer -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__in">
+      <div>
+        <p class="foot__name">MOONSTRUCK</p>
+        <p>Restaurant and cocktail lounge on Lake Avenue, Asbury Park.</p>
+      </div>
+      <nav aria-label="Social and links"><a href="https://www.instagram.com/moonstrucknj/">Instagram</a><a href="https://www.facebook.com/MoonstruckNJ">Facebook</a><a href="https://moonstrucknj.com/">Official website</a></nav>
+    </div>
+    <div class="foot__credit"><a class="aa-credit" href="/directory/"><img src="images/art-alive-logo.png" alt="" width="76" height="36"><span>Part of the Asbury Park Directory by Art Alive Studios</span></a></div>
+  </div>
+</footer>
+<script>
+/* === WIRING: set mode to "live" to send these buttons to the owner's own pages === */
+const WIRE = { mode: "placeholder", live: {"reserve": "https://resy.com/cities/asbury-nj/venues/moonstruck", "giftcards": "https://order.toasttab.com/egiftcards/moonstruck-517-lake-ave"} };
+
+(function () {
+  if (WIRE.mode === "live") {
+    Object.keys(WIRE.live).forEach(function (key) {
+      var url = WIRE.live[key];
+      if (!url) return;
+      document.querySelectorAll('[data-wire-btn="' + key + '"]').forEach(function (a) { a.setAttribute("href", url); });
+      document.querySelectorAll('[data-wire="' + key + '"]').forEach(function (p) { p.hidden = true; });
+    });
+  }
+
+  /* menu tabs */
+  document.querySelectorAll('[role="tablist"]').forEach(function (list) {
+    var tabs = Array.prototype.slice.call(list.querySelectorAll('[role="tab"]'));
+    function show(t) {
+      tabs.forEach(function (x) {
+        var on = x === t;
+        x.setAttribute("aria-selected", on ? "true" : "false");
+        x.tabIndex = on ? 0 : -1;
+        document.getElementById(x.getAttribute("aria-controls")).hidden = !on;
+      });
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener("click", function () { show(t); });
+      t.addEventListener("keydown", function (e) {
+        var n = null;
+        if (e.key === "ArrowRight") n = tabs[(i + 1) % tabs.length];
+        if (e.key === "ArrowLeft") n = tabs[(i - 1 + tabs.length) % tabs.length];
+        if (n) { e.preventDefault(); n.focus(); show(n); }
+      });
+    });
+    show(tabs[0]);
+  });
+
+  /* placeholder forms: never send anything */
+  function say(form) {
+    var msg = form.parentNode.querySelector(".msg");
+    if (msg) msg.textContent = msg.getAttribute("data-msg");
+  }
+  document.querySelectorAll("form.js-hold").forEach(function (f) {
+    f.addEventListener("submit", function (e) { e.preventDefault(); say(f); });
+  });
+
+  /* order list builder */
+  document.querySelectorAll("form.js-order").forEach(function (f) {
+    var list = f.querySelector(".js-list"), empty = f.querySelector(".js-empty");
+    f.querySelector(".js-add").addEventListener("click", function () {
+      var item = f.querySelector("select").value;
+      var qty = Math.max(1, Math.min(20, parseInt(f.querySelector('input[type="number"]').value, 10) || 1));
+      var li = document.createElement("li");
+      var span = document.createElement("span");
+      span.textContent = qty + " × " + item;
+      var b = document.createElement("button");
+      b.type = "button";
+      b.textContent = "Remove";
+      b.setAttribute("aria-label", "Remove " + item);
+      b.addEventListener("click", function () { li.remove(); if (!list.querySelector("li:not(.js-empty)")) empty.hidden = false; });
+      li.appendChild(span); li.appendChild(b);
+      list.appendChild(li);
+      empty.hidden = true;
+    });
+    f.addEventListener("submit", function (e) { e.preventDefault(); say(f); });
+  });
+
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cafe Volan · Specialty coffee on Bangs Avenue, Asbury Park</title>
+<meta name="description" content="Cafe Volan is a specialty coffee shop and bakery cafe at 510 Bangs Ave in downtown Asbury Park, NJ. Espresso, filter coffee, seasonal specials, a bakery case and breakfast.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- FONTS: change the font families here and in the THEME block -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500;1,9..144,700&family=Karla:wght@400;500;700&display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "Cafe Volan",
+  "description": "Specialty coffee shop and bakery cafe on Bangs Avenue.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "510 Bangs Ave",
+    "addressLocality": "Asbury Park",
+    "addressRegion": "NJ",
+    "postalCode": "07712",
+    "addressCountry": "US"
+  },
+  "telephone": "+1-732-455-3399",
+  "url": "https://www.cafevolan.com",
+  "servesCuisine": "Coffee",
+  "sameAs": [
+    "https://www.instagram.com/cafevolan/",
+    "http://www.facebook.com/profile.php?id=205849036115201"
+  ]
+}
+</script>
+<style>
+:root {
+  /* === THEME: colours, fonts, sizes. Edit here === */
+  --text-size:18px; --max:1180px;
+  /* colours */
+  --milk:#F3EDE4; --paper:#FBF7F1; --ink:#2A1E17;
+  --espresso:#3B2A20; --crema:#C9A27A; --sea:#1E5F66;
+  --sea-dark:#164A50; --muted:#5C4A3E; --line:#2A1E17;
+  --white:#FFFFFF; --on-dark-soft:#EADFD2; --card-bg:#4A372B;
+  --card-border:#6E5646; --ph-bg:#FFF1C9;
+  /* fonts (loaded in the FONTS <link> in the head) */
+  --font-aa:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --font-body:'Karla',system-ui,sans-serif;
+  --font-head:'Fraunces',Georgia,serif;
+  /* menu + placeholder panels */
+  --wire-bg:var(--paper);
+  --wire-ink:var(--ink);
+  --wire-muted:var(--muted);
+  --wire-line:var(--espresso);
+  --wire-radius:24px;
+  --soon-bg:var(--ph-bg);
+  --soon-ink:var(--ink);
+  --field-bg:var(--white);
+  --field-ink:var(--ink);
+  --field-line:var(--espresso);
+  --wire-btn-bg:var(--espresso);
+  --wire-btn-ink:var(--milk);
+  --wire-btn-hover:var(--sea-dark);
+  --wire-focus:var(--sea);
+  --menu-rule:var(--espresso);
+  --menu-line:var(--crema);
+  /* directory banner + Art Alive credit (fixed by spec) */
+  --aa-band:#15191F; --aa-text:#F2F1EE; --aa-gold:#FFD27A; --aa-paper:#FFFFFF; --aa-ink:#111111;
+}
+.skip{position:absolute;left:12px;top:-120px;z-index:100;background:var(--aa-paper);color:var(--aa-ink);padding:12px 18px;border-radius:8px;font-weight:700;font-size:18px;text-decoration:none;border:3px solid var(--aa-ink)}
+.skip:focus{top:12px}
+.dirbar{background:var(--aa-band);color:var(--aa-text);font-family:var(--font-aa);font-size:16px;line-height:1.45;font-weight:500}
+.dirbar__in{max-width:1200px;margin:0 auto;padding:6px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 18px;text-align:center}
+.dirbar img{height:36px;width:auto;display:block}
+.dirbar p{margin:0}
+.dirbar a{color:var(--aa-gold);font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+.dirbar a:hover{color:var(--aa-paper)}
+.dirbar a:focus-visible,.aa-credit:focus-visible{outline:3px solid var(--aa-gold);outline-offset:3px}
+.aa-credit{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;min-height:44px;padding:6px 14px 6px 6px;border-radius:10px;background:var(--aa-band);color:var(--aa-text) !important;text-decoration:none;font-family:var(--font-aa);font-size:16px;font-weight:600;line-height:1.3}
+.aa-credit img{height:36px;width:auto;display:block;border-radius:6px}
+.aa-credit:hover span{text-decoration:underline}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--milk);color:var(--ink);font-family:var(--font-body);font-size:var(--text-size);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--font-head);font-weight:700;line-height:1.05;margin:0;letter-spacing:-0.01em}
+p{margin:0}
+a{color:var(--sea)}
+a:hover{color:var(--sea-dark)}
+:focus-visible{outline:3px solid var(--sea);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+.eyebrow{font-size:17px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--sea)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border-radius:999px;font-weight:700;font-size:19px;text-decoration:none;border:3px solid var(--espresso);transition:transform .15s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn--fill{background:var(--espresso);color:var(--milk)}
+.btn--fill:hover{color:var(--white)}
+.btn--line{background:transparent;color:var(--espresso)}
+.btn--line:hover{background:var(--paper);color:var(--espresso)}
+
+/* header */
+.site-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;padding:18px 0}
+.wordmark{font-family:var(--font-head);font-style:italic;font-weight:500;font-size:36px;color:var(--espresso);text-decoration:none;letter-spacing:-0.02em;line-height:1;display:inline-flex;align-items:center;min-height:48px}
+.wordmark:hover{color:var(--espresso)}
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px}
+.nav a{color:var(--ink);text-decoration:none;font-weight:700;font-size:18px;padding:10px 14px;min-height:44px;display:inline-flex;align-items:center;border-radius:999px}
+.nav a:hover{background:var(--paper);color:var(--ink)}
+.nav .btn{margin-left:6px;min-height:48px;padding:10px 22px;font-size:18px}
+
+/* hero */
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:48px;padding:36px 0 84px}
+.hero__text{flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:24px}
+.hero h1{font-size:clamp(52px,8vw,108px);font-weight:500;font-style:italic;letter-spacing:-0.035em;line-height:.95}
+.hero h1 b{font-style:normal;font-weight:700;color:var(--sea)}
+.hero__lede{font-size:22px;line-height:1.5;max-width:32em}
+.hero__actions{display:flex;flex-wrap:wrap;gap:14px}
+.facts{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px 26px;font-weight:700;font-size:18px}
+.facts li{display:flex;align-items:center;gap:8px}
+.hero__media{flex:1 1 380px;max-width:520px;min-width:0;position:relative}
+.hero__media img,.hero__panel{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:50% 50% 28px 28px;border:4px solid var(--espresso)}
+.hero__panel{background:var(--espresso);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.hero__panel svg{width:100%;height:100%;display:block}
+.stamp{position:absolute;right:-14px;bottom:-26px;width:132px;height:132px}
+
+/* wave divider */
+.wave{display:block;width:100%;height:28px}
+
+/* offer */
+.offer{background:var(--espresso);color:var(--milk);padding:84px 0}
+.offer .eyebrow{color:var(--crema)}
+.offer h2{font-size:clamp(40px,5.4vw,68px);margin:12px 0 14px;color:var(--white)}
+.offer__intro{max-width:40em;font-size:20px;color:var(--on-dark-soft)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:20px;margin-top:44px}
+.card{background:var(--card-bg);border:2px solid var(--card-border);border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:10px}
+.card h3{font-size:28px;color:var(--white)}
+.card p{color:var(--on-dark-soft)}
+.card .tag{font-size:17px;font-weight:700;color:var(--crema);letter-spacing:.06em;text-transform:uppercase}
+.offer__cta{margin-top:40px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.offer__cta .btn{background:var(--milk);color:var(--espresso);border-color:var(--milk)}
+.offer__cta p{color:var(--on-dark-soft)}
+
+/* gallery */
+.gallery{padding:88px 0}
+.gallery__head{display:flex;flex-direction:column;gap:12px;max-width:44em;margin-bottom:36px}
+.gallery h2{font-size:clamp(38px,5vw,62px)}
+.gallery__head p{font-size:20px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}
+.grid figure{margin:0;display:flex;flex-direction:column;gap:10px}
+.grid img,.panel{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:22px;border:3px solid var(--espresso)}
+.grid figcaption{font-size:17px;color:var(--muted);font-weight:500}
+.panel{display:flex;align-items:center;justify-content:center;overflow:hidden}
+.panel svg{width:100%;height:100%;display:block}
+
+/* press */
+.press{background:var(--paper);border-top:3px solid var(--espresso);border-bottom:3px solid var(--espresso);padding:80px 0}
+.press h2{font-size:clamp(36px,4.6vw,56px);margin:10px 0 30px}
+.press ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.press li{background:var(--milk);border:2px solid var(--espresso);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:8px}
+.press .src{font-size:17px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--sea)}
+.press .title{font-family:var(--font-head);font-size:24px;line-height:1.2;font-weight:500}
+.press a{font-weight:700;display:inline-flex;align-items:center;min-height:44px}
+
+/* visit */
+.visit{padding:88px 0}
+.visit__grid{display:flex;flex-wrap:wrap;gap:40px}
+.visit__info{flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:30px}
+.visit h2{font-size:clamp(40px,5.4vw,66px)}
+.visit h3{font-size:26px;margin-bottom:8px}
+.visit address{font-style:normal;font-size:20px}
+.ph{display:inline-block;background:var(--ph-bg);border:2px dashed var(--espresso);color:var(--ink);font-weight:700;padding:4px 12px;border-radius:8px}
+.visit .note{color:var(--muted);margin-top:8px}
+.big-link{font-size:22px;font-weight:700;display:inline-flex;align-items:center;min-height:44px}
+.map{flex:1 1 420px;min-width:0;min-height:380px;border:3px solid var(--espresso);border-radius:24px;overflow:hidden;background:var(--paper)}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+
+/* footer */
+.foot{background:var(--espresso);color:var(--milk);padding:48px 0 40px}
+.foot__in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:28px}
+.foot .wordmark{color:var(--milk);font-size:34px}
+.foot p{color:var(--on-dark-soft)}
+.foot nav{display:flex;flex-wrap:wrap;gap:8px}
+.foot nav a{color:var(--milk);font-weight:700;text-decoration:underline;text-underline-offset:4px;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center}
+.foot nav a:hover{color:var(--white)}
+.foot :focus-visible{outline-color:var(--crema)}
+.foot__credit{margin-top:32px;padding-top:24px;border-top:1px solid var(--card-border)}
+
+@media (max-width:560px){
+  .nav{width:100%}
+  .nav .btn{margin-left:0}
+  .stamp{width:104px;height:104px;right:-4px;bottom:-20px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important;transition:none !important}
+  .btn:hover{transform:none}
+}
+
+/* === V2: in-page menu and placeholder panels (colours come from the THEME block) === */
+.wire{padding:72px 0}
+.wire-panel{background:var(--wire-bg);color:var(--wire-ink);border:3px solid var(--wire-line);border-radius:var(--wire-radius);padding:clamp(20px,4vw,40px)}
+.wire-panel h2{font-family:var(--font-head);font-size:clamp(34px,4.6vw,54px);line-height:1.08;margin:6px 0 12px;color:var(--wire-ink)}
+.wire-panel h3{font-family:var(--font-head);font-size:24px;margin:0 0 6px;color:var(--wire-ink)}
+.wire-panel .lede{font-size:20px;max-width:40em;color:var(--wire-ink)}
+.wire-panel .note{color:var(--wire-muted);margin-top:8px}
+.wire-panel a{color:var(--wire-ink)}
+.soon{display:inline-block;font-weight:700;font-size:17px;letter-spacing:.08em;text-transform:uppercase;background:var(--soon-bg);color:var(--soon-ink);padding:6px 12px;border-radius:6px;margin:0 0 10px}
+.wform{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin-top:22px;align-items:end}
+.wfield{display:flex;flex-direction:column;gap:6px}
+.wfield label{font-weight:700;font-size:18px;color:var(--wire-ink)}
+.wfield input,.wfield select,.wfield textarea{font:inherit;font-size:18px;min-height:50px;padding:8px 12px;border:2px solid var(--field-line);border-radius:6px;background:var(--field-bg);color:var(--field-ink);width:100%}
+.wfield textarea{min-height:110px;resize:vertical}
+.wform .wide{grid-column:1/-1}
+.wbtn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border-radius:var(--wire-radius);font:inherit;font-weight:700;font-size:19px;line-height:1.2;cursor:pointer;background:var(--wire-btn-bg);color:var(--wire-btn-ink);border:3px solid var(--wire-btn-bg);text-decoration:none}
+.wbtn:hover{background:var(--wire-btn-hover);border-color:var(--wire-btn-hover);color:var(--wire-btn-ink)}
+.wbtn--line{background:transparent;color:var(--wire-ink);border-color:var(--wire-ink)}
+.wbtn--line:hover{background:var(--wire-btn-bg);color:var(--wire-btn-ink);border-color:var(--wire-btn-bg)}
+.wmsg{margin-top:16px;font-weight:700;font-size:19px}
+.wmsg:empty{display:none}
+.wmsg:not(:empty){padding:14px 18px;border-radius:6px;background:var(--soon-bg);color:var(--soon-ink)}
+.wlist{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.wlist li{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 0;border-bottom:1px solid var(--menu-line)}
+.wlist button{font:inherit;font-size:17px;font-weight:700;min-height:44px;padding:6px 14px;border-radius:6px;border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+.wire-panel :focus-visible{outline:3px solid var(--wire-focus);outline-offset:3px}
+.fullmenu{margin-top:28px}
+.fullmenu .menu-sec{margin-top:30px}
+.fullmenu .msec{font-family:var(--font-head);font-size:28px;margin:0 0 4px;padding-bottom:8px;border-bottom:2px solid var(--menu-rule)}
+.fullmenu .secnote{margin:8px 0 0;font-size:17px}
+.menu-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));column-gap:44px}
+.menu-list li{padding:14px 0;border-bottom:1px solid var(--menu-line)}
+.menu-list .row{display:flex;justify-content:space-between;align-items:baseline;gap:14px}
+.menu-list .n{font-weight:700;font-size:19px}
+.menu-list .p{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.menu-list .d{font-size:17px;margin:2px 0 0}
+.menu-list .t{font-size:17px;font-weight:700;letter-spacing:.06em;margin:2px 0 0}
+.menu-src{margin-top:26px;font-size:17px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<!-- SECTION: preview banner -->
+<div class="dirbar" role="region" aria-label="About this page">
+ <div class="dirbar__in">
+  <img src="images/art-alive-logo.png" alt="Art Alive Studios" width="76" height="36">
+  <p>A preview made for Cafe Volan by Art Alive Studios · Asbury Park Directory</p>
+ </div>
+</div>
+
+<div class="wrap">
+  <!-- SECTION: header -->
+  <header class="site-head">
+    <a class="wordmark" href="#main">cafe volan</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#offer">Coffee &amp; food</a>
+      <a href="#menu">Menu</a>
+      <a href="#press">Press</a>
+      <a href="#visit">Visit</a>
+      <a class="btn btn--fill" href="#order" data-wire-btn="order">Order ahead</a>
+    </nav>
+  </header>
+</div>
+
+<main id="main">
+  <div class="wrap">
+    <!-- SECTION: hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <p class="eyebrow">Specialty coffee · 510 Bangs Ave · Asbury Park</p>
+        <h1 id="hero-title">a cafe on <b>Bangs Avenue.</b></h1>
+        <p class="hero__lede">Espresso pulled the traditional way and the modern way, filter coffee, cortados and a bakery case, in downtown Asbury Park.</p>
+        <div class="hero__actions">
+          <a class="btn btn--fill" href="#order" data-wire-btn="order">Order ahead online</a>
+          <a class="btn btn--line" href="#visit">Find the cafe</a>
+        </div>
+        <ul class="facts">
+          <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#1E5F66" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>Beans from Maiden Coffee Roasters</li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#1E5F66" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>Rotating guest roasters</li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#1E5F66" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg>Bakery case &amp; breakfast</li>
+        </ul>
+      </div>
+      <div class="hero__media">
+        <img src="images/01.jpg" alt="A tall glass of ruby-red iced summer special on an outdoor ledge, framed by red and white tulips, with a brick building and blue sky behind" width="813" height="813">
+        
+        <svg class="stamp" viewBox="0 0 160 160" aria-hidden="true" focusable="false">
+          <defs><path id="cvRing" d="M80 80 m-56 0 a56 56 0 1 1 112 0 a56 56 0 1 1 -112 0"/></defs>
+          <circle cx="80" cy="80" r="76" fill="#F3EDE4" stroke="#3B2A20" stroke-width="5"/>
+          <text font-family="Karla, sans-serif" font-size="15" font-weight="700" letter-spacing="2.4" fill="#3B2A20"><textPath href="#cvRing">ASBURY PARK · BANGS AVE · COFFEE ·</textPath></text>
+          <path d="M50 92 q15 -16 30 0 t30 0" fill="none" stroke="#1E5F66" stroke-width="6" stroke-linecap="round"/>
+          <text x="80" y="76" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="30" fill="#3B2A20">cv</text>
+        </svg>
+      </div>
+    </section>
+  </div>
+
+  <svg class="wave" viewBox="0 0 1200 28" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 28 V14 Q50 0 100 14 T200 14 T300 14 T400 14 T500 14 T600 14 T700 14 T800 14 T900 14 T1000 14 T1100 14 T1200 14 V28 Z" fill="#3B2A20"/></svg>
+  <!-- SECTION: offer -->
+  <section class="offer" id="offer" aria-labelledby="offer-title">
+    <div class="wrap">
+      <p class="eyebrow">At the counter</p>
+      <h2 id="offer-title">Coffee first. Then something from the case.</h2>
+      <p class="offer__intro">The bar runs on beans roasted by Maiden Coffee Roasters in Neptune, NJ, with featured roasters rotating through. Specials change with the season, so ask what's on today.</p>
+      <div class="cards">
+        <div class="card">
+          <p class="tag">The bar</p>
+          <h3>Espresso, two ways</h3>
+          <p>Traditional and modern espresso drinks, cortados and filter coffee.</p>
+        </div>
+        <div class="card">
+          <p class="tag">The beans</p>
+          <h3>Maiden &amp; friends</h3>
+          <p>House coffee from Maiden Coffee Roasters, plus rotating featured roasters.</p>
+        </div>
+        <div class="card">
+          <p class="tag">Seasonal</p>
+          <h3>Specials board</h3>
+          <p>Past summer specials included an Arnold Palmer cold brew with lemonade and the Agua De Sapo ginger lime cold brew.</p>
+        </div>
+        <div class="card">
+          <p class="tag">Bakery &amp; breakfast</p>
+          <h3>From the case</h3>
+          <p>Bakes like lemon lavender loaf and matcha sugar cookies, and an egg and cheese on a sesame bagel.</p>
+        </div>
+      </div>
+      <div class="offer__cta">
+        <a class="btn" href="#order" data-wire-btn="order">Order ahead for pickup</a>
+        <p>Or call the cafe: <a href="tel:+17324553399">(732) 455-3399</a>.</p>
+      </div>
+    </div>
+  </section>
+  <svg class="wave" viewBox="0 0 1200 28" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 0 V14 Q50 28 100 14 T200 14 T300 14 T400 14 T500 14 T600 14 T700 14 T800 14 T900 14 T1000 14 T1100 14 T1200 14 V0 Z" fill="#3B2A20"/></svg>
+
+  <!-- SECTION: menu -->
+  <section class="wire" id="menu" aria-labelledby="menu-title">
+    <div class="wrap">
+      <div class="wire-panel">
+        <p class="eyebrow">The menu</p>
+        <h2 id="menu-title">What's on the board.</h2>
+        <p class="lede">Cafe Volan doesn't publish its menu or prices on its website. The board changes with the season: ask at the counter, or call <a href="tel:+17324553399">(732) 455-3399</a>.</p>
+        <p class="note">What the cafe does list: espresso and filter coffee, cortados, seasonal cold brews, bakery case items and breakfast sandwiches (see above). Checked December 2026.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: order (placeholder) -->
+  <section class="wire" id="order" data-wire="order" aria-labelledby="order-title">
+    <div class="wrap">
+      <div class="wire-panel">
+        <p class="soon">Online ordering coming soon</p>
+        <h2 id="order-title">Order ahead for pickup</h2>
+        <p class="lede">Write down what you would like and when you will pick it up. When online ordering is switched on, this is where it will go.</p>
+        <form class="wform js-hold" novalidate>
+          <div class="wfield wide"><label for="order-what">What you&#x27;d like</label><textarea id="order-what"></textarea></div>
+          <div class="wfield"><label for="order-time">Pickup time</label><input id="order-time" type="time"></div>
+          <div class="wfield"><label for="order-name">Your name</label><input id="order-name" type="text" autocomplete="name"></div>
+          <div class="wfield"><label for="order-phone">Your phone</label><input id="order-phone" type="tel" autocomplete="tel"></div>
+          <div class="wfield"><button class="wbtn" type="submit">Send order</button></div>
+        </form>
+        <p class="wmsg" role="status" aria-live="polite" data-msg="Online ordering isn&#x27;t switched on yet. To order now, please call (732) 455-3399."></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: gallery -->
+  <section class="gallery" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <div class="gallery__head">
+        <p class="eyebrow">Lately on Bangs Ave</p>
+        <h2 id="gallery-title">Cold brew, cake, a good bagel.</h2>
+        <p>A few things from the cafe's own feed. The board and the bakery case change often.</p>
+      </div>
+      <div class="grid">
+        
+        <figure>
+          <img src="images/02.jpg" alt="A slice of lemon lavender loaf with pink glaze leaning on a matcha swirl cookie, on a white plate at the cafe's pale wood window counter" width="610" height="428" loading="lazy">
+          <figcaption>Lemon lavender loaf and a matcha cookie</figcaption>
+        </figure>
+        <figure>
+          <img src="images/03.jpg" alt="A sesame bagel egg-and-cheese sandwich cut in half on a white plate beside a white cup, on a butcher-block counter with the coffee bar blurred behind" width="621" height="483" loading="lazy">
+          <figcaption>Egg and cheese on a sesame bagel</figcaption>
+        </figure>
+        <figure>
+          <img src="images/04.jpg" alt="Two men seated on black spindle chairs either side of a small wooden cafe table with a coffee cup and a siphon brewer, against white wainscot and floral wallpaper" width="640" height="428" loading="lazy">
+          <figcaption>The cafe's 2011 portrait, photo by Mike McLaughlin</figcaption>
+        </figure>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: press -->
+  <section class="press" id="press" aria-labelledby="press-title">
+    <div class="wrap">
+      <p class="eyebrow">In the press</p>
+      <h2 id="press-title">Written up over the years.</h2>
+      <ul>
+        <li>
+          <p class="src">The Infatuation · June 2026</p>
+          <p class="title">Listed in “The Best Restaurants In &amp; Around Asbury Park”</p>
+        </li>
+        <li>
+          <p class="src">Sprudge · September 2015</p>
+          <p class="title">“Surf Vibes At Cafe Volan In Asbury Park, New Jersey”</p>
+        </li>
+        <li>
+          <p class="src">Asbury Park Sun · 2012</p>
+          <p class="title">Coverage of Volan's first anniversary</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SECTION: visit -->
+  <section class="visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap visit__grid">
+      <div class="visit__info">
+        <h2 id="visit-title">Come by for a cup.</h2>
+        <div>
+          <h3>Where</h3>
+          <address>510 Bangs Ave<br>Asbury Park, NJ 07712</address>
+          <a class="big-link" href="https://www.google.com/maps/search/?api=1&amp;query=Cafe%20Volan%20510%20Bangs%20Ave%20Asbury%20Park%20NJ">Get directions</a>
+        </div>
+        <div>
+          <h3>When</h3>
+          <p><span class="ph">[CONFIRM HOURS]</span></p>
+          <p class="note">Hours aren't posted on the cafe's own site yet. Call ahead to check.</p>
+        </div>
+        <div>
+          <h3>Call</h3>
+          <a class="big-link" href="tel:+17324553399">(732) 455-3399</a>
+        </div>
+      </div>
+      <div class="map">
+        <iframe title="Map showing Cafe Volan at 510 Bangs Ave, Asbury Park" src="https://www.google.com/maps?q=Cafe%20Volan%20510%20Bangs%20Ave%20Asbury%20Park%20NJ&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- SECTION: footer -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__in">
+      <div>
+        <p class="wordmark">cafe volan</p>
+        <p>Specialty coffee and bakery cafe, 510 Bangs Ave, Asbury Park.</p>
+      </div>
+      <nav aria-label="Social">
+        <a href="https://www.instagram.com/cafevolan/">Instagram</a>
+        <a href="http://www.facebook.com/profile.php?id=205849036115201">Facebook</a>
+        <a href="https://www.cafevolan.com">Current website</a>
+      </nav>
+    </div>
+    <div class="foot__credit"><a class="aa-credit" href="/directory/"><img src="images/art-alive-logo.png" alt="" width="76" height="36"><span>Part of the Asbury Park Directory by Art Alive Studios</span></a></div>
+  </div>
+</footer>
+<script>
+/* === WIRING: set mode to "live" to send these buttons to the owner's own pages === */
+const WIRE = { mode: "placeholder", live: {"order": "https://cafe-volan.square.site/"} };
+
+(function () {
+  if (WIRE.mode === "live") {
+    Object.keys(WIRE.live).forEach(function (key) {
+      var url = WIRE.live[key];
+      if (!url) return;
+      document.querySelectorAll('[data-wire-btn="' + key + '"]').forEach(function (a) { a.setAttribute("href", url); });
+      document.querySelectorAll('[data-wire="' + key + '"]').forEach(function (p) { p.hidden = true; });
+    });
+  }
+
+  /* placeholder forms: never send anything */
+  function say(form) {
+    var msg = form.parentNode.querySelector(".wmsg");
+    if (msg) msg.textContent = msg.getAttribute("data-msg");
+  }
+  document.querySelectorAll("form.js-hold").forEach(function (f) {
+    f.addEventListener("submit", function (e) { e.preventDefault(); say(f); });
+  });
+
+  /* order list builder (no prices, no payment) */
+  document.querySelectorAll("form.js-order").forEach(function (f) {
+    var list = f.querySelector(".js-list"), empty = f.querySelector(".js-empty");
+    f.querySelector(".js-add").addEventListener("click", function () {
+      var item = f.querySelector("select").value;
+      var qty = Math.max(1, Math.min(20, parseInt(f.querySelector('input[type="number"]').value, 10) || 1));
+      var li = document.createElement("li");
+      var span = document.createElement("span");
+      span.textContent = qty + " × " + item;
+      var b = document.createElement("button");
+      b.type = "button";
+      b.textContent = "Remove";
+      b.setAttribute("aria-label", "Remove " + item);
+      b.addEventListener("click", function () { li.remove(); if (!list.querySelector("li:not(.js-empty)")) empty.hidden = false; });
+      li.appendChild(span); li.appendChild(b);
+      list.appendChild(li);
+      empty.hidden = true;
+    });
+    f.addEventListener("submit", function (e) { e.preventDefault(); say(f); });
+  });
+})();
+</script>
+</body>
+</html>

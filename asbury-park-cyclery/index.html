@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Asbury Park Cyclery · Bike shop on Main Street, Asbury Park</title>
+<meta name="description" content="Asbury Park Cyclery at 1201 Main St: bike sales, service and repair, tune-up prices, rentals, classes, team and hours.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- FONTS: change the font families here and in the THEME block -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=Barlow:wght@400;600;700&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BikeStore",
+  "name": "Asbury Park Cyclery",
+  "description": "Full-service bike shop: sales, service, repair, rentals and classes.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1201 Main St",
+    "addressLocality": "Asbury Park",
+    "addressRegion": "NJ",
+    "postalCode": "07712",
+    "addressCountry": "US"
+  },
+  "telephone": "+1-732-502-0077",
+  "email": "info@asburyparkcyclery.com",
+  "url": "https://briellecyclery.com/about/asbury-park-cyclery-pg298.htm",
+  "openingHours": [
+    "Mo-Sa 10:00-18:00",
+    "Su 10:00-16:00"
+  ],
+  "sameAs": [
+    "https://www.instagram.com/asburyparkcyclery",
+    "https://www.facebook.com/asburyparkcyclery"
+  ]
+}
+</script>
+<style>
+:root {
+  /* === THEME: colours, fonts, sizes. Edit here === */
+  --text:18px;
+  --max:1180px;
+  --gutter:22px;
+  --space:84px;
+  --h1-max:92px;
+  --h2-max:60px;
+  --bg:#F3F3F0;
+  --surface:#FFFFFF;
+  --ink:#1B1D20;
+  --muted:#4B4F55;
+  --link:#7A5A00;
+  --accent:#FFC629;
+  --accent-deep:#E0A800;
+  --accent-ink:#1B1D20;
+  --accent-text:#7A5A00;
+  --dark:#1B1D20;
+  --dark-2:#2A2D31;
+  --dark-line:#45494F;
+  --on-dark:#F3F3F0;
+  --on-dark-muted:#C4C7CC;
+  --on-dark-accent:#FFC629;
+  --focus:#7A5A00;
+  --ph-bg:#FFF1C2;
+  --ph-ink:#3A2D00;
+  --head-bg:#1B1D20;
+  --head-ink:#F3F3F0;
+  --head-hover:#2A2D31;
+  --head-border:4px solid #FFC629;
+  --foot-bg:#1B1D20;
+  --foot-ink:#F3F3F0;
+  --tab-line:#1B1D20;
+  --tab-ink:#1B1D20;
+  --tab-on-bg:#1B1D20;
+  --tab-on-ink:#F3F3F0;
+  --menu-rule:#1B1D20;
+  --menu-line:#C9CBCE;
+  --press-rule:#FFC629;
+  --map-line:#1B1D20;
+  --field-bg:#FFFFFF;
+  --field-ink:#1B1D20;
+  --field-line:#4B4F55;
+  --card-border:3px solid #1B1D20;
+  --radius:6px;
+  --radius-lg:10px;
+  --font-head:'Barlow Condensed', 'Arial Narrow', sans-serif;
+  --font-body:'Barlow', system-ui, sans-serif;
+  --head-weight:700;
+  --brand-size:40px;
+  --brand-track:.06em;
+  --em-style:normal;
+  --tread:#45494F;
+  /* directory banner + Art Alive credit (fixed by spec) */
+  --aa-band:#15191F; --aa-text:#F2F1EE; --aa-gold:#FFD27A; --aa-paper:#FFFFFF; --aa-ink:#111111;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:var(--text);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--font-head);line-height:1.08;margin:0;font-weight:var(--head-weight)}
+p{margin:0}
+a{color:var(--link)}
+a:hover{color:var(--ink)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+.skip{position:absolute;left:12px;top:-140px;z-index:100;background:var(--aa-paper);color:var(--aa-ink);padding:12px 18px;border-radius:8px;font-weight:700;font-size:18px;text-decoration:none;border:3px solid var(--aa-ink)}
+.skip:focus{top:12px}
+/* directory banner */
+.dirbar{background:var(--aa-band);color:var(--aa-text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.45;font-weight:500}
+.dirbar__in{max-width:1200px;margin:0 auto;padding:6px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 18px;text-align:center}
+.dirbar img{height:36px;width:auto;display:block}
+.dirbar a{color:var(--aa-gold);font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+.dirbar a:hover{color:var(--aa-paper)}
+.dirbar a:focus-visible,.aa-credit:focus-visible{outline:3px solid var(--aa-gold);outline-offset:3px}
+.aa-credit{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;min-height:44px;padding:6px 14px 6px 6px;border-radius:10px;background:var(--aa-band);color:var(--aa-text);text-decoration:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;font-weight:600;line-height:1.3}
+.aa-credit:hover{color:var(--aa-paper)}
+.aa-credit img{height:36px;width:auto;display:block;border-radius:6px}
+/* shared bits */
+.eyebrow{font-size:17px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border-radius:var(--radius);font-weight:700;font-size:19px;text-decoration:none;border:3px solid var(--accent);font-family:var(--font-body);cursor:pointer;line-height:1.2}
+.btn--fill{background:var(--accent);color:var(--accent-ink)}
+.btn--fill:hover{background:var(--accent-deep);border-color:var(--accent-deep);color:var(--accent-ink)}
+.btn--line{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn--line:hover{background:var(--surface);color:var(--ink)}
+.dark .btn--line{color:var(--on-dark);border-color:var(--on-dark)}
+.dark .btn--line:hover{background:var(--dark-2);color:var(--on-dark)}
+.ph{display:inline-block;background:var(--ph-bg);color:var(--ph-ink);border:2px dashed var(--ph-ink);font-weight:700;padding:2px 10px;border-radius:6px;font-style:normal}
+.section{padding:var(--space) 0}
+.section h2{font-size:clamp(36px,5vw,var(--h2-max));margin:10px 0 16px}
+.lede{font-size:21px;max-width:40em}
+.dark{background:var(--dark);color:var(--on-dark)}
+.dark .eyebrow{color:var(--on-dark-accent)}
+.dark h2,.dark h3{color:var(--on-dark)}
+.dark a{color:var(--on-dark)}
+.dark a:hover{color:var(--on-dark-accent)}
+.dark :focus-visible{outline-color:var(--on-dark-accent)}
+.muted{color:var(--muted)}
+.dark .muted{color:var(--on-dark-muted)}
+/* header */
+.head{background:var(--head-bg);color:var(--head-ink);border-bottom:var(--head-border)}
+.head .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:14px;padding-bottom:14px}
+.brand{display:inline-flex;flex-direction:column;text-decoration:none;color:var(--head-ink);min-height:48px;justify-content:center;line-height:1}
+.brand b{font-family:var(--font-head);font-weight:var(--head-weight);font-size:var(--brand-size);letter-spacing:var(--brand-track)}
+.brand small{font-size:15px;font-weight:700;letter-spacing:.18em;margin-top:6px;text-transform:uppercase}
+.head nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.head nav a{color:var(--head-ink);text-decoration:none;font-weight:700;font-size:18px;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:var(--radius)}
+.head nav a:hover{background:var(--head-hover);color:var(--head-ink)}
+.head nav .btn{margin-left:6px;min-height:48px;padding:10px 18px;font-size:18px;color:var(--accent-ink)}
+.head nav .btn:hover{background:var(--accent-deep);color:var(--accent-ink)}
+/* hero */
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:44px;padding:60px 0 80px}
+.hero__text{flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:22px}
+.hero h1{font-size:clamp(46px,7vw,var(--h1-max));line-height:1}
+.hero h1 em{font-style:var(--em-style);color:var(--accent-text)}
+.hero__lede{font-size:22px;line-height:1.5;max-width:32em}
+.actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.hero__art{flex:1 1 340px;max-width:500px;min-width:0}
+.hero__art svg{width:100%;height:auto;display:block}
+/* cards / facts */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.card{background:var(--surface);border:var(--card-border);border-radius:var(--radius-lg);padding:24px;display:flex;flex-direction:column;gap:8px}
+.card h3{font-size:26px}
+.dark .card{background:var(--dark-2);border-color:var(--dark-line)}
+/* menu */
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 8px}
+.tabs button{font:inherit;font-weight:700;font-size:19px;min-height:48px;padding:8px 20px;border-radius:999px;border:2px solid var(--tab-line);background:transparent;color:var(--tab-ink);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--tab-on-bg);color:var(--tab-on-ink);border-color:var(--tab-on-bg)}
+.menu-panel{padding-top:16px}
+.menu-panel>h3{font-size:32px;margin:6px 0 4px}
+.menu-sec{margin-top:30px}
+.menu-sec h4{font-family:var(--font-head);font-weight:var(--head-weight);font-size:26px;margin:0 0 4px;padding-bottom:8px;border-bottom:2px solid var(--menu-rule)}
+.menu-sec .secnote{margin:8px 0 0}
+.menu-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));column-gap:44px}
+.menu-list li{padding:14px 0;border-bottom:1px solid var(--menu-line)}
+.menu-list .row{display:flex;justify-content:space-between;align-items:baseline;gap:14px}
+.menu-list .n{font-weight:700;font-size:19px}
+.menu-list .p{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.menu-list .d{font-size:17px;margin-top:2px}
+.menu-list .t{font-size:17px;font-weight:700;letter-spacing:.06em;color:var(--accent-text);margin-top:2px}
+.dark .menu-list .t{color:var(--on-dark-accent)}
+.menu-src{margin-top:30px;font-size:17px}
+.missing{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:14px 0 0}
+.missing li{border:2px dashed var(--menu-rule);border-radius:999px;padding:8px 16px;font-weight:700}
+/* panels (order, reserve, gift) */
+.panel{background:var(--surface);border:var(--card-border);border-radius:var(--radius-lg);padding:clamp(20px,4vw,40px)}
+.dark .panel{background:var(--dark-2);border-color:var(--dark-line)}
+.soon{display:inline-block;font-weight:700;font-size:17px;letter-spacing:.08em;text-transform:uppercase;background:var(--ph-bg);color:var(--ph-ink);padding:6px 12px;border-radius:6px;margin-bottom:12px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin-top:20px;align-items:end}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-weight:700;font-size:18px}
+.field input,.field select{font:inherit;font-size:18px;min-height:50px;padding:8px 12px;border:2px solid var(--field-line);border-radius:var(--radius);background:var(--field-bg);color:var(--field-ink);width:100%}
+.form .wide{grid-column:1/-1}
+.msg{margin-top:16px;font-weight:700;font-size:19px}
+.msg:empty{display:none}
+.msg:not(:empty){padding:14px 18px;border-radius:var(--radius);background:var(--ph-bg);color:var(--ph-ink)}
+.order-list{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.order-list li{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 0;border-bottom:1px solid var(--menu-line)}
+.order-list button{font:inherit;font-size:17px;font-weight:700;min-height:44px;padding:6px 14px;border-radius:var(--radius);border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+/* gallery panels */
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px}
+.panels figure{margin:0;display:flex;flex-direction:column;gap:10px}
+.panels svg{width:100%;height:auto;display:block;border-radius:var(--radius-lg)}
+.panels figcaption{font-size:17px}
+/* press */
+.press-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px}
+.press-list li{border-top:4px solid var(--press-rule);padding-top:16px;display:flex;flex-direction:column;gap:6px}
+.press-list .src{font-size:17px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-text)}
+.press-list .title{font-family:var(--font-head);font-size:24px;line-height:1.25}
+/* visit */
+.visit__grid{display:flex;flex-wrap:wrap;gap:40px}
+.visit__info{flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:26px}
+.visit h3{font-size:24px;margin-bottom:6px}
+.visit address{font-style:normal;font-size:20px}
+.visit .big{font-weight:700;font-size:21px;display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+.hours{border-collapse:collapse;font-size:19px}
+.hours th{text-align:left;font-weight:700;padding:4px 18px 4px 0;vertical-align:top}
+.hours td{padding:4px 0}
+.map{flex:1 1 420px;min-width:0;min-height:380px;border:3px solid var(--map-line);border-radius:var(--radius-lg);overflow:hidden}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+/* footer */
+.foot{background:var(--foot-bg);color:var(--foot-ink);padding:48px 0 40px}
+.foot__in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:24px}
+.foot__name{font-family:var(--font-head);font-weight:var(--head-weight);font-size:30px}
+.foot a{color:var(--foot-ink)}
+.foot nav{display:flex;flex-wrap:wrap;gap:6px}
+.foot nav a{font-weight:700;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px}
+.foot__credit{margin-top:30px}
+@media (max-width:560px){.head nav{width:100%}.head nav .btn{margin-left:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none !important;transition:none !important}}
+
+/* === Business-specific styling === */
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.rel{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.rel li{background:var(--surface);border:var(--card-border);border-radius:var(--radius-lg);padding:18px 20px;display:flex;flex-direction:column;gap:4px}
+.rel a{font-family:var(--font-head);font-weight:var(--head-weight);font-size:24px;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px}
+.notice{background:var(--ph-bg);color:var(--ph-ink);border-radius:var(--radius);padding:14px 18px;font-weight:600;margin-top:16px}
+.facts{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.facts li{background:var(--surface);border:var(--card-border);border-radius:var(--radius-lg);padding:20px}
+.facts b{display:block;font-family:var(--font-head);font-weight:var(--head-weight);font-size:22px;margin-bottom:4px}
+.dark .facts li{background:var(--dark-2);border-color:var(--dark-line)}
+.ul{margin:12px 0 0;padding-left:1.2em}.ul li{margin:6px 0}
+
+.hero h1{text-transform:uppercase;letter-spacing:.01em}
+.hero h1 em{display:block;color:var(--ink);background:var(--accent);padding:0 .15em;width:fit-content}
+.tread{height:16px;border:0;margin:0;background:repeating-linear-gradient(90deg,var(--ink) 0 18px,var(--accent) 18px 36px)}
+.price-list{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px}
+.price-list li{background:var(--surface);border:var(--card-border);border-radius:var(--radius-lg);padding:22px;display:flex;flex-direction:column;gap:8px}
+.price-list .amt{font-family:var(--font-head);font-size:44px;font-weight:700;line-height:1}
+.price-list h3{font-size:28px;text-transform:uppercase}
+.team{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px}
+.team li{background:var(--dark-2);border:2px solid var(--dark-line);border-radius:var(--radius-lg);padding:22px;display:flex;flex-direction:column;gap:6px}
+.team h3{font-size:28px}
+.team .role{color:var(--on-dark-accent);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:17px}
+.brands{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:18px 0 0}
+.brands li{border:2px solid var(--ink);border-radius:999px;padding:6px 16px;font-weight:700}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<!-- SECTION: directory banner -->
+<div class="dirbar" role="region" aria-label="About this page">
+  <div class="dirbar__in">
+    <img src="images/art-alive-logo.png" alt="Art Alive Studios" width="76" height="36">
+    <p>Asbury Park Directory by Art Alive Studios<!-- CLAIM --> <span aria-hidden="true">·</span> Is this your business? <a href="tel:+17329171775">Claim this page: 732-917-1775</a><!-- /CLAIM --></p>
+    <a href="/directory/">See the full directory</a>
+  </div>
+</div>
+<!-- SECTION: header -->
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href="#main"><b>ASBURY PARK CYCLERY</b><small>Main St at Fourth Ave</small></a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#prices">Tune-ups</a>
+      <a href="#team">Team</a>
+      <a href="#visit">Visit</a>
+      <a class="btn btn--fill" href="#book" data-wire-btn="book">Book service</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<!-- SECTION: hero -->
+  <div class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <p class="eyebrow">Sales · Service · Rentals</p>
+        <h1 id="hero-title">Every bike, <em>every rider.</em></h1>
+        <p class="hero__lede">A full-service bike shop in a former car dealership on Main Street, here since 2016. Sales, service and repair of all kinds of bikes, rentals, maintenance classes and indoor cycling.</p>
+        <div class="actions">
+          <a class="btn btn--fill" href="#book" data-wire-btn="book">Book a tune-up</a>
+          <a class="btn btn--line" href="tel:+17325020077">Call (732) 502-0077</a>
+        </div>
+        <p class="muted">Part of Brielle Cyclery, locally owned since 1970.</p>
+      </div>
+      <div class="hero__art"><svg viewBox="0 0 480 480" aria-hidden="true" focusable="false">
+  <rect width="480" height="480" fill="#1B1D20"/>
+  <rect x="30" y="60" width="420" height="250" fill="#2A2D31" stroke="#45494F" stroke-width="4"/>
+  <g stroke="#45494F" stroke-width="3"><path d="M30 120 H450 M30 180 H450 M30 240 H450"/></g>
+  <text x="240" y="104" text-anchor="middle" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="30" font-weight="700" letter-spacing="6" fill="#FFC629">1201 MAIN ST</text>
+  <g fill="none" stroke="#F3F3F0" stroke-width="8">
+    <circle cx="140" cy="350" r="70"/><circle cx="340" cy="350" r="70"/>
+  </g>
+  <g stroke="#C4C7CC" stroke-width="2"><path d="M140 280 V420 M70 350 H210 M90 300 L190 400 M190 300 L90 400 M340 280 V420 M270 350 H410 M290 300 L390 400 M390 300 L290 400"/></g>
+  <g fill="none" stroke="#FFC629" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M140 350 L210 250 L320 250 L240 350 Z"/><path d="M240 350 L210 250"/><path d="M320 250 L340 350"/><path d="M320 250 L330 220 h30"/><path d="M200 230 h30"/>
+  </g>
+  <circle cx="240" cy="350" r="14" fill="#F3F3F0"/>
+</svg></div>
+    </section>
+  </div>
+  <hr class="tread">
+
+<!-- SECTION: services -->
+  <section class="section" id="services" aria-labelledby="svc-title">
+    <div class="wrap">
+      <p class="eyebrow">What we do</p>
+      <h2 id="svc-title">Services.</h2>
+      <ul class="facts">
+        <li><b>Sales</b>New bikes for road, mountain, city, kids and e-bikes. Trek dealer.</li>
+        <li><b>Service and repair</b>All bike types. A certified Shimano Service Center team. Single adjustments can be bought on their own.</li>
+        <li><b>Rentals</b>Beach cruisers and bikes to rent. Rental prices aren't published; please call.</li>
+        <li><b>Classes</b>Maintenance classes and Park Tool School, plus indoor cycling.</li>
+        <li><b>Trade-ins and financing</b>Trade in your used bike, finance a new one, or design a Trek Project One custom bike.</li>
+        <li><b>E-bike battery recycling</b>Drop off old e-bike batteries for recycling.</li>
+      </ul>
+      <h3 style="margin-top:34px;font-size:26px">Brands carried</h3>
+      <ul class="brands" aria-label="Some of the brands carried"><li>Trek</li><li>Electra</li><li>SE Bikes</li><li>Surly</li><li>Fuji</li><li>Breezer</li><li>Shimano</li><li>SRAM</li><li>Park Tool</li><li>Thule</li><li>Garmin</li><li>Wahoo</li></ul>
+      <p class="muted" style="margin-top:10px">And many more. Also: 30-day test ride guarantee and price match guarantee.</p>
+    </div>
+  </section>
+
+<!-- SECTION: tune-up prices -->
+  <section class="section" id="prices" aria-labelledby="price-title" style="padding-top:0">
+    <div class="wrap">
+      <p class="eyebrow">Tune-up packages</p>
+      <h2 id="price-title">Good, better, best.</h2>
+      <ul class="price-list"><li><h3>Tune Up (single speed)</h3><p class="amt">$59.99</p><p>Safety check, brake adjustment, chain lube, wipe-down</p></li><li><h3>Level 1 Maintenance (Good)</h3><p class="amt">$99.99</p><p>Tune Up plus all bearing systems, shifting and pivot points adjusted, standard frame clean</p></li><li><h3>Level 2 Performance (Better)</h3><p class="amt">$179.99</p><p>Level 1 plus drivetrain solvent-tank clean, detailed clean, both wheels trued, drivetrain parts installed</p></li><li><h3>Level 3 Overhaul (Best)</h3><p class="amt">$349.99</p><p>Level 1 plus full strip to the frame, detailed clean and wax, everything lubricated, install labor</p></li></ul>
+      <p class="menu-src muted">Prices from Brielle Cyclery's published repair page (all its shops), December 2026. Prices may change; please confirm at the shop.</p>
+    </div>
+  </section>
+
+<!-- SECTION: book a service (placeholder) -->
+  <section class="section" id="book" data-wire="book" aria-labelledby="book-title">
+    <div class="wrap">
+      <div class="panel">
+        <p class="soon">Online booking coming soon</p>
+        <h2 id="book-title">Book a tune-up or rental</h2>
+        <p class="lede">Pick a service and a day. When online booking is switched on, this is where it will go.</p>
+        <form class="form js-hold" novalidate>
+          <div class="field wide"><label for="book-svc">Service</label><select id="book-svc"><option>Tune Up (single speed)</option><option>Level 1 Maintenance</option><option>Level 2 Performance</option><option>Level 3 Overhaul</option><option>Repair (tell us at drop-off)</option><option>Bike rental</option><option>Bike fitting or new bike visit</option></select></div>
+          <div class="field"><label for="book-date">Date</label><input id="book-date" type="date"></div>
+          <div class="field"><label for="book-name">Your name</label><input id="book-name" type="text" autocomplete="name"></div>
+          <div class="field"><label for="book-phone">Phone</label><input id="book-phone" type="tel" autocomplete="tel"></div>
+          <div class="field"><button class="btn btn--fill" type="submit">Request this</button></div>
+        </form>
+        <p class="msg" role="status" aria-live="polite" data-msg="Online booking isn't switched on yet. To book now, please call (732) 502-0077."></p>
+      </div>
+    </div>
+  </section>
+
+<!-- SECTION: team -->
+  <section class="section dark" id="team" aria-labelledby="team-title">
+    <div class="wrap">
+      <p class="eyebrow">Behind the counter</p>
+      <h2 id="team-title">Meet the team.</h2>
+      <ul class="team"><li><p class="role">Store Manager</p><h3>Dave Katz</h3><p>Started cycling in 1997 on a Cannondale R500; left a decade of teaching to manage the store: &#x27;The shop is my classroom, the bikes my chalkboard.&#x27;</p></li><li><p class="role">Assistant Manager</p><h3>Dustin Tarleton</h3><p>Grew up in Manasquan; green Hampton cruiser at 11; began as a driver between stores in 2020, managed Brielle Cyclery Kids, then joined Asbury Park Cyclery.</p></li><li><p class="role">Mechanic</p><h3>Jeremy Lang</h3><p>Joined August 2021 after 18 years managing seafood departments; bicycle mechanics course in Colorado, 2022.</p></li></ul>
+    </div>
+  </section>
+
+<!-- SECTION: photos (designed panels until the owner says yes) -->
+  <section class="section" id="look" aria-labelledby="look-title">
+    <div class="wrap">
+      <p class="eyebrow">A look around</p>
+      <h2 id="look-title">Bikes, tools and the shore.</h2>
+      
+      <div class="panels"><figure><svg viewBox="0 0 400 300" aria-hidden="true" focusable="false"><rect width="400" height="300" fill="#1B1D20"/><g fill="none" stroke="#FFC629" stroke-width="8"><circle cx="200" cy="150" r="90"/></g><g stroke="#C4C7CC" stroke-width="3"><path d="M200 60 V240 M110 150 H290 M136 86 L264 214 M264 86 L136 214"/></g><circle cx="200" cy="150" r="16" fill="#F3F3F0"/><path d="M270 230 l50 50" stroke="#F3F3F0" stroke-width="14" stroke-linecap="round"/><path d="M300 210 a26 26 0 1 0 30 30 l-12 -4 l-6 -12 z" fill="#F3F3F0"/></svg><figcaption>The repair stand: service for every kind of bike</figcaption></figure><figure><svg viewBox="0 0 400 300" aria-hidden="true" focusable="false"><rect width="400" height="300" fill="#BFE0F0"/><rect y="200" width="400" height="100" fill="#E9D8A6"/><path d="M0 200 q50 -20 100 0 t100 0 t100 0 t100 0" fill="#7FB7D9"/><rect y="0" width="400" height="190" fill="#BFE0F0"/><circle cx="320" cy="70" r="30" fill="#FFC629"/><g fill="none" stroke="#1B1D20" stroke-width="7"><circle cx="130" cy="230" r="36"/><circle cx="250" cy="230" r="36"/><path d="M130 230 L170 180 h50 L250 230 M170 180 L190 230 H130 M220 180 l10 -20 h20 M160 170 h26"/></g></svg><figcaption>Beach cruisers to rent for a ride to the shore</figcaption></figure><figure><svg viewBox="0 0 400 300" aria-hidden="true" focusable="false"><rect width="400" height="300" fill="#2A2D31"/><g fill="#FFC629"><rect x="60" y="80" width="80" height="140" rx="6"/><rect x="160" y="60" width="80" height="160" rx="6"/><rect x="260" y="100" width="80" height="120" rx="6"/></g><g fill="#1B1D20"><circle cx="100" cy="190" r="14"/><circle cx="200" cy="190" r="14"/><circle cx="300" cy="190" r="14"/></g><path d="M40 240 H360" stroke="#F3F3F0" stroke-width="6"/><text x="200" y="280" text-anchor="middle" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="26" font-weight="700" letter-spacing="4" fill="#F3F3F0">TOOLS + CLASSES</text></svg><figcaption>Maintenance classes and Park Tool School</figcaption></figure></div>
+    </div>
+  </section>
+
+<!-- SECTION: visit -->
+  <section class="section dark visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap visit__grid">
+      <div class="visit__info">
+        <h2 id="visit-title">On Main Street at Fourth Avenue.</h2>
+        <div>
+          <h3>Where</h3>
+          <address>1201 Main St<br>Asbury Park, NJ 07712</address>
+          <a class="big" href="https://www.google.com/maps/search/?api=1&amp;query=Asbury%20Park%20Cyclery%201201%20Main%20St%20Asbury%20Park%20NJ">Get directions</a>
+        </div>
+        <div>
+          <h3>When</h3>
+          <table class="hours"><caption class="sr">Opening hours</caption><tbody><tr><th scope="row">Monday to Saturday</th><td>10 AM to 6 PM</td></tr><tr><th scope="row">Sunday</th><td>10 AM to 4 PM</td></tr></tbody></table><p class="muted" style="margin-top:8px">Holiday hours may differ.</p>
+        </div>
+        <div>
+          <h3>Get in touch</h3>
+          <p><a class="big" href="tel:+17325020077">(732) 502-0077</a></p><p><a href="mailto:info@asburyparkcyclery.com">info@asburyparkcyclery.com</a></p>
+        </div>
+        
+        <p><a class="big" href="https://briellecyclery.com/about/asbury-park-cyclery-pg298.htm">Official website</a></p>
+      </div>
+      <div class="map">
+        <iframe title="Map showing Asbury Park Cyclery, 1201 Main St, Asbury Park, NJ 07712" src="https://www.google.com/maps?q=Asbury%20Park%20Cyclery%201201%20Main%20St%20Asbury%20Park%20NJ&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+<!-- SECTION: related places -->
+  <section class="section related" id="nearby" aria-labelledby="nearby-title">
+    <div class="wrap">
+      <p class="eyebrow">Around the corner</p>
+      <h2 id="nearby-title">Nearby in the directory</h2>
+      <ul class="rel"><li><a href="/catbird/">Catbird</a><span class="muted">Wood-fired pizza on Deal Lake</span></li><li><a href="/deal-lake/">Deal Lake</a><span class="muted">A ride along the lake</span></li><li><a href="/cameo-love-market/">Cameo Love Market</a><span class="muted">Coffee and bistro up the block</span></li><li><a href="/cielito-lindo-3/">Cielito Lindo 3</a><span class="muted">Mexican food across Main Street</span></li><li><a href="/crown-fried-chicken-and-pizza/">Crown Fried Chicken and Pizza</a><span class="muted">Across Main Street</span></li><li><a href="/mclain-studios/">McLain Studios</a><span class="muted">Sign maker next door</span></li></ul>
+    </div>
+  </section>
+</main>
+
+<!-- SECTION: footer -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__in">
+      <div>
+        <p class="foot__name">ASBURY PARK CYCLERY</p>
+        <p>Full-service bike shop on Main Street, Asbury Park. Part of Brielle Cyclery.</p>
+      </div>
+      <nav aria-label="Social and links"><a href="https://www.instagram.com/asburyparkcyclery">Instagram</a><a href="https://www.facebook.com/asburyparkcyclery">Facebook</a><a href="https://briellecyclery.com/about/asbury-park-cyclery-pg298.htm">Official website</a></nav>
+    </div>
+    <div class="foot__credit"><a class="aa-credit" href="/directory/"><img src="images/art-alive-logo.png" alt="" width="76" height="36"><span>Part of the Asbury Park Directory by Art Alive Studios</span></a></div>
+  </div>
+</footer>
+<script>
+/* === WIRING: set mode to "live" to send these buttons to the owner's own pages === */
+const WIRE = { mode: "placeholder", live: {"book": "", "shop": "https://www.briellecyclery.com/"} };
+
+(function () {
+  if (WIRE.mode === "live") {
+    Object.keys(WIRE.live).forEach(function (key) {
+      var url = WIRE.live[key];
+      if (!url) return;
+      document.querySelectorAll('[data-wire-btn="' + key + '"]').forEach(function (a) { a.setAttribute("href", url); });
+      document.querySelectorAll('[data-wire="' + key + '"]').forEach(function (p) { p.hidden = true; });
+    });
+  }
+
+  /* menu tabs */
+  document.querySelectorAll('[role="tablist"]').forEach(function (list) {
+    var tabs = Array.prototype.slice.call(list.querySelectorAll('[role="tab"]'));
+    function show(t) {
+      tabs.forEach(function (x) {
+        var on = x === t;
+        x.setAttribute("aria-selected", on ? "true" : "false");
+        x.tabIndex = on ? 0 : -1;
+        document.getElementById(x.getAttribute("aria-controls")).hidden = !on;
+      });
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener("click", function () { show(t); });
+      t.addEventListener("keydown", function (e) {
+        var n = null;
+        if (e.key === "ArrowRight") n = tabs[(i + 1) % tabs.length];
+        if (e.key === "ArrowLeft") n = tabs[(i - 1 + tabs.length) % tabs.length];
+        if (n) { e.preventDefault(); n.focus(); show(n); }
+      });
+    });
+    show(tabs[0]);
+  });
+
+  /* placeholder forms: never send anything */
+  function say(form) {
+    var msg = form.parentNode.querySelector(".msg");
+    if (msg) msg.textContent = msg.getAttribute("data-msg");
+  }
+  document.querySelectorAll("form.js-hold").forEach(function (f) {
+    f.addEventListener("submit", function (e) { e.preventDefault(); say(f); });
+  });
+
+  /* order list builder */
+  document.querySelectorAll("form.js-order").forEach(function (f) {
+    var list = f.querySelector(".js-list"), empty = f.querySelector(".js-empty");
+    f.querySelector(".js-add").addEventListener("click", function () {
+      var item = f.querySelector("select").value;
+      var qty = Math.max(1, Math.min(20, parseInt(f.querySelector('input[type="number"]').value, 10) || 1));
+      var li = document.createElement("li");
+      var span = document.createElement("span");
+      span.textContent = qty + " × " + item;
+      var b = document.createElement("button");
+      b.type = "button";
+      b.textContent = "Remove";
+      b.setAttribute("aria-label", "Remove " + item);
+      b.addEventListener("click", function () { li.remove(); if (!list.querySelector("li:not(.js-empty)")) empty.hidden = false; });
+      li.appendChild(span); li.appendChild(b);
+      list.appendChild(li);
+      empty.hidden = true;
+    });
+    f.addEventListener("submit", function (e) { e.preventDefault(); say(f); });
+  });
+
+})();
+</script>
+</body>
+</html>

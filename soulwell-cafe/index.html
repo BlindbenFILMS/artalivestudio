@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>SOULwell Cafe &amp; Wellness Sanctuary · Asbury Park</title>
+  <meta name="description" content="SOULwell is a botanical cafe and social wellness sanctuary at the Asbury Ocean Club, 1101 Ocean Ave, Asbury Park: organic coffee, a tea well, house elixirs, movement classes, private sessions and gatherings.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- FONTS: change the families here and in the THEME block -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,400&family=Karla:wght@400;700&display=swap">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "SOULwell Cafe & Wellness Sanctuary",
+  "description": "Botanical cafe and social wellness sanctuary: organic coffee, tea well, botanical elixirs, a movement studio, private intuitive sessions, gatherings and a membership.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1101 Ocean Ave, Retail K",
+    "addressLocality": "Asbury Park",
+    "addressRegion": "NJ",
+    "postalCode": "07712",
+    "addressCountry": "US"
+  },
+  "telephone": "+1-551-310-3218",
+  "url": "https://soulwellcafe.com/",
+  "openingHours": [
+    "Mo-Fr 07:00-14:30",
+    "Sa-Su 08:00-14:30"
+  ],
+  "servesCuisine": "Coffee, Tea"
+}
+  </script>
+  <style>
+:root{
+  /* === THEME: colours, fonts, sizes. Edit here === */
+  --cream: #F6F1E7;
+  --paper: #FFFCF6;
+  --ink: #1F2A22;
+  --muted: #4E574F;
+  --moss: #2F4A36;
+  --moss-dark: #22382A;
+  --sage: #DCE6D5;
+  --rose: #9C4A4F;
+  --rose-soft: #F1DCD8;
+  --gold: #D9B26A;
+  --ph-bg: #FFF1C9;
+  --ph-ink: #1F2A22;
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Karla', system-ui, sans-serif;
+  --radius: 999px;
+  --radius-card: 28px;
+  --gap: 26px;
+  --section-pad: 92px;
+  --aa-dark: #15191F;
+  --aa-light: #F2F1EE;
+  --aa-gold: #FFD27A;
+  --aa-white: #FFFFFF;
+}
+
+/* Directory banner and Art Alive credit (keep) */
+.skip{position:absolute;left:12px;top:-140px;z-index:100;background:var(--aa-white);color:var(--aa-dark);padding:12px 18px;border-radius:8px;font-weight:700;font-size:18px;text-decoration:none;border:3px solid var(--aa-dark)}
+.skip:focus{top:12px}
+.dirbar{background:var(--aa-dark);color:var(--aa-light);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.45;font-weight:500}
+.dirbar__in{max-width:1200px;margin:0 auto;padding:6px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 18px;text-align:center}
+.dirbar img{height:36px;width:auto;display:block}
+.dirbar p{margin:0}
+.dirbar a{color:var(--aa-gold);font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+.dirbar a:hover{color:var(--aa-white)}
+.dirbar a:focus-visible,.aa-credit:focus-visible{outline:3px solid var(--aa-gold);outline-offset:3px}
+.aa-credit{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;min-height:44px;padding:6px 14px 6px 6px;border-radius:10px;background:var(--aa-dark);color:var(--aa-light) !important;text-decoration:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;font-weight:600;line-height:1.3}
+.aa-credit img{height:36px;width:auto;display:block;border-radius:6px}
+.aa-credit:hover span{text-decoration:underline}
+/* Placeholder chips and wired panels */
+.ph{display:inline-block;background:var(--ph-bg);color:var(--ph-ink);border:2px dashed var(--ph-ink);font-weight:700;padding:2px 10px;border-radius:6px}
+.soon{display:inline-block;font-size:17px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:999px;background:var(--ph-bg);color:var(--ph-ink)}
+.wire-msg{margin-top:14px;font-weight:700;min-height:1em}
+.wire-msg:empty{display:none}
+.wire-msg:not(:empty){padding:14px 18px;border-radius:10px;background:var(--ph-bg);color:var(--ph-ink)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--font-body);font-size:18px;line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:var(--font-display);font-weight:500;line-height:1.05;margin:0}
+p{margin:0}
+a{color:var(--rose)}
+a:hover{color:var(--moss)}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.eyebrow{font-size:17px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--rose)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border-radius:var(--radius);font-weight:700;font-size:19px;text-decoration:none;border:2px solid var(--moss);font-family:var(--font-body);cursor:pointer}
+.btn--fill{background:var(--moss);color:var(--paper)}
+.btn--fill:hover{background:var(--moss-dark);color:var(--paper)}
+.btn--line{background:transparent;color:var(--moss)}
+.btn--line:hover{background:var(--sage);color:var(--ink)}
+.actions{display:flex;flex-wrap:wrap;gap:14px}
+h2.big{font-size:clamp(40px,5.6vw,68px);margin:10px 0 16px}
+.lede{font-size:21px;max-width:40em;color:var(--muted)}
+
+/* header */
+.head .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:16px;padding-bottom:16px}
+.brand{display:inline-flex;flex-direction:column;text-decoration:none;color:var(--ink);min-height:48px;justify-content:center;line-height:1}
+.brand b{font-family:var(--font-display);font-size:34px;font-weight:600}
+.brand b i{font-style:italic;font-weight:400}
+.brand small{font-size:16px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+.head nav{display:flex;flex-wrap:wrap;gap:2px;align-items:center}
+.head nav a{color:var(--ink);text-decoration:none;font-weight:700;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:var(--radius)}
+.head nav a:hover{background:var(--sage)}
+.head nav .btn{color:var(--paper);margin-left:6px}
+
+/* hero */
+.hero .wrap{display:flex;flex-wrap:wrap;gap:44px;align-items:center;padding-top:40px;padding-bottom:80px}
+.hero__text{flex:1 1 460px;min-width:0;display:flex;flex-direction:column;gap:22px}
+.hero h1{font-size:clamp(52px,8vw,104px);font-weight:400;letter-spacing:-.02em}
+.hero h1 em{color:var(--rose)}
+.hero__lede{font-size:22px;max-width:30em}
+.hero__art{flex:1 1 360px;max-width:460px;min-width:0}
+.hero__art svg{width:100%;height:auto;display:block;border-radius:230px 230px 28px 28px}
+
+/* menu */
+.menu{background:var(--paper);padding:var(--section-pad) 0;border-top:1px solid var(--sage)}
+.menu__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:var(--gap);margin-top:34px;align-items:start}
+.msec{border:2px solid var(--moss);border-radius:var(--radius-card);padding:28px}
+.msec h3{font-size:34px}
+.msec .note{color:var(--muted);margin:6px 0 14px;font-size:17px}
+.items{list-style:none;margin:0;padding:0}
+.items li{padding:10px 0;border-bottom:1px dashed var(--sage)}
+.items .row{display:flex;justify-content:space-between;gap:12px;font-weight:700}
+.items .row span:last-child{font-family:var(--font-display);color:var(--rose);white-space:nowrap}
+.items .desc{color:var(--muted);font-size:17px}
+.addons{margin-top:14px;background:var(--sage);border-radius:16px;padding:14px 16px}
+.addons h4{margin:0 0 6px;font-size:18px}
+.addons ul{margin:0;padding-left:1.1em;font-size:17px}
+.menu__foot{margin-top:24px;color:var(--muted);font-size:17px}
+
+/* panels + practices */
+.practice{padding:var(--section-pad) 0}
+.trio{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:var(--gap);margin-top:34px}
+.trio article{background:var(--paper);border-radius:var(--radius-card);overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--sage)}
+.trio svg{width:100%;height:auto;display:block}
+.trio .txt{padding:24px;display:flex;flex-direction:column;gap:10px}
+.trio h3{font-size:30px}
+.trio .link{font-weight:700;display:inline-flex;align-items:center;min-height:44px}
+
+/* wired panels */
+.wired{padding:var(--section-pad) 0;background:var(--sage)}
+.wired--rose{background:var(--rose-soft)}
+.box{background:var(--paper);border-radius:var(--radius-card);padding:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px;margin-top:24px}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.field label,.field legend{font-weight:700}
+.field select,.field input{font:inherit;font-size:18px;min-height:50px;padding:8px 14px;border:2px solid var(--moss);border-radius:14px;background:var(--paper);color:var(--ink);max-width:100%}
+fieldset.field{border:0;padding:0;margin:0 0 16px}
+.choice{display:flex;align-items:center;gap:10px;min-height:44px}
+.choice input{width:22px;height:22px;accent-color:var(--moss)}
+.tray{border:2px dashed var(--moss);border-radius:18px;padding:20px;min-height:150px}
+.tray h3{font-size:26px;margin-bottom:8px}
+.tray ul{list-style:none;margin:0;padding:0}
+.tray li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:6px 0;border-bottom:1px solid var(--sage)}
+.tray li button{min-height:44px;min-width:44px;border:2px solid var(--moss);border-radius:999px;background:var(--paper);color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+.tray .empty{color:var(--muted)}
+.send{margin-top:16px}
+
+/* membership */
+.members{padding:var(--section-pad) 0}
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:var(--gap);margin-top:30px}
+.tier{border:2px solid var(--moss);border-radius:var(--radius-card);padding:30px;background:var(--paper)}
+.tier--deep{background:var(--moss);color:var(--paper)}
+.tier h3{font-size:32px}
+.tier .price{font-family:var(--font-display);font-size:40px;color:var(--rose);margin:6px 0 12px}
+.tier--deep .price{color:var(--gold)}
+.tier ul{margin:0;padding-left:1.1em}
+.members .note{margin-top:18px;color:var(--muted)}
+
+/* visit */
+.visit{background:var(--moss);color:var(--paper);padding:var(--section-pad) 0}
+.visit .eyebrow{color:var(--gold)}
+.visit h2{color:var(--paper)}
+.visit__grid{display:flex;flex-wrap:wrap;gap:40px}
+.visit__info{flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:24px}
+.visit h3{font-size:26px;color:var(--gold);margin-bottom:4px}
+.visit address{font-style:normal;font-size:20px}
+.visit a{color:var(--paper);font-weight:700;font-size:21px;display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+.visit a:hover{color:var(--gold)}
+.visit :focus-visible{outline-color:var(--gold)}
+.visit .small{color:var(--sage);margin-top:6px}
+.hours{border-collapse:collapse;font-size:19px}
+.hours td{padding:4px 18px 4px 0}
+.map{flex:1 1 420px;min-width:0;min-height:380px;border-radius:var(--radius-card);overflow:hidden;border:2px solid var(--gold)}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+
+/* footer */
+.foot{padding:44px 0 40px}
+.foot__in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px}
+.foot__name{font-family:var(--font-display);font-size:30px}
+.foot p{color:var(--muted)}
+.foot nav a{font-weight:700;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center}
+.foot__credit{margin-top:28px}
+@media (max-width:560px){ .head nav{width:100%} .head nav .btn{margin-left:0} .box{padding:22px} }
+
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important;transition:none !important}
+}
+
+  
+  /* enrich-12dec */
+  .x-video{margin:0 0 24px;}
+  .x-video__frame{position:relative;width:100%;aspect-ratio:16/9;background:var(--moss);border-radius:var(--radius-card);overflow:hidden;}
+  .x-video__frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+  .x-video figcaption{margin-top:10px;color:var(--muted);}
+  .x-quotes{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));}
+  .x-quotes li{margin:0;padding:22px;background:var(--paper);border:1px solid var(--sage);border-radius:var(--radius-card);}
+  .x-quotes blockquote{margin:0;font-size:1.05em;}
+  .x-quotes cite{display:block;margin-top:10px;font-style:normal;color:var(--muted);}
+  .x-src{margin-top:16px;color:var(--muted);font-size:.95em;}
+  .x-grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));margin-top:24px;}
+  .x-card{padding:22px;background:var(--paper);border:1px solid var(--sage);border-radius:var(--radius-card);}
+  .x-card h3{margin-top:0;}
+  .x-list{margin:12px 0 0;padding-left:1.2em;}
+  .x-list li{margin:6px 0;}
+  .x-photos{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));margin-top:24px;}
+  .x-photos figure{margin:0;}
+  .x-photos img{display:block;width:100%;height:auto;border-radius:var(--radius-card);}
+  .x-photos figcaption{margin-top:8px;color:var(--muted);}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<!-- SECTION: directory banner -->
+<div class="dirbar" role="region" aria-label="About this page">
+  <div class="dirbar__in">
+    <img src="images/art-alive-logo.png" alt="Art Alive Studios" width="76" height="36">
+    <p>Asbury Park Directory by Art Alive Studios<!-- CLAIM --> · Is this your business? <a href="tel:+17329171775">Claim this page: 732-917-1775</a><!-- /CLAIM --></p>
+    <a href="/directory/">See the full directory</a>
+  </div>
+</div>
+
+<!-- SECTION: header -->
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href="#main"><b>SOUL<i>well</i></b><small>Cafe · Wellness Sanctuary</small></a>
+    <nav aria-label="Main">
+      <a href="#menu">Cafe menu</a>
+      <a href="#practice">Classes &amp; gatherings</a>
+      <a href="#members">Membership</a>
+      <a href="#visit">Visit</a>
+      <a class="btn btn--fill" href="#order" data-wire-btn="order">Order ahead</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- SECTION: hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero__text">
+        <p class="eyebrow">At the Asbury Ocean Club · Entrance on Third Ave</p>
+        <h1 id="hero-title">Live beneath <em>the noise.</em></h1>
+        <p class="hero__lede">A botanical cafe and social wellness sanctuary: part coffeehouse, part sanctuary, part gathering place. Organic coffee, a tea well, house elixirs, a movement studio and private sessions.</p>
+        <div class="actions">
+          <a class="btn btn--fill" href="#menu">See the cafe menu</a>
+          <a class="btn btn--line" href="#book" data-wire-btn="book">Book a private session</a>
+        </div>
+      </div>
+      <div class="hero__art">
+        <svg viewBox="0 0 400 480" aria-hidden="true" focusable="false">
+          <rect width="400" height="480" fill="#2F4A36"/>
+          <circle cx="200" cy="170" r="92" fill="#D9B26A" opacity=".9"/>
+          <g fill="none" stroke="#DCE6D5" stroke-width="2" opacity=".5">
+            <path d="M0 360 C80 340 120 380 200 360 S320 340 400 360"/>
+            <path d="M0 390 C80 370 120 410 200 390 S320 370 400 390"/>
+            <path d="M0 420 C80 400 120 440 200 420 S320 400 400 420"/>
+          </g>
+          <path d="M200 470 C200 380 200 300 200 230" stroke="#DCE6D5" stroke-width="5" fill="none"/>
+          <path d="M200 330 C150 320 120 280 118 240 C160 246 190 280 200 330z" fill="#9C4A4F"/>
+          <path d="M200 300 C250 290 280 250 282 210 C240 216 210 250 200 300z" fill="#F1DCD8"/>
+          <path d="M200 400 C160 396 130 370 124 340 C160 342 190 366 200 400z" fill="#DCE6D5"/>
+          <path d="M200 380 C240 376 270 350 276 320 C240 322 210 346 200 380z" fill="#9C4A4F"/>
+          <text x="200" y="80" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="30" fill="#F6F1E7">live beneath the noise</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: menu -->
+  <section class="menu" id="menu" aria-labelledby="menu-title">
+    <div class="wrap">
+      <p class="eyebrow">The ritual cafe</p>
+      <h2 class="big" id="menu-title">Coffee, tea and elixirs.</h2>
+      <p class="lede">USDA organic coffee and certified organic teas from small organic and biodynamic farms, with real, all-natural flavour and no synthetic bases.</p>
+      <div class="menu__grid">
+        <article class="msec" aria-labelledby="m-coffee">
+          <h3 id="m-coffee">Coffee</h3>
+          <p class="note">Brewed with Purity Organic Coffee, a USDA organic Arabica, third-party tested for purity.</p>
+          <ul class="items">
+            <li><div class="row"><span>House Coffee</span><span>4.44</span></div><p class="desc">Daily drip, hot or iced</p></li>
+            <li><div class="row"><span>French Press</span><span>6.67</span></div><p class="desc">Full-immersion brew, pressed to order, hot or iced</p></li>
+            <li><div class="row"><span>Espresso</span><span>3.33</span></div></li>
+            <li><div class="row"><span>Americano</span><span>4.44</span></div></li>
+            <li><div class="row"><span>Cappuccino</span><span>5.55</span></div></li>
+          </ul>
+          <div class="addons">
+            <h4>Add-ons</h4>
+            <ul>
+                <li>Milk: oat, almond, whole: no charge</li>
+                <li>House syrups: Rose No.01, Cinnamon Vanilla No.02, Lavender No.03, Hibiscus No.04, Vanilla Bean No.05: +1.11</li>
+                <li>Functional boosts: collagen, lion&#x27;s mane, MCT: +2</li>
+            </ul>
+          </div>
+        </article>
+        <article class="msec" aria-labelledby="m-tea">
+          <h3 id="m-tea">Tea Well</h3>
+          <p class="note">Certified organic teas, hand-blended with real flowers, herbs, spices and adaptogens. All teas 7.77.</p>
+          <ul class="items">
+            <li><div class="row"><span>Bohemian Breakfast</span><span>7.77</span></div><p class="desc">Pu-erh black tea with Madagascar vanilla. Caffeinated.</p></li>
+            <li><div class="row"><span>Jasmine Pearls</span><span>7.77</span></div><p class="desc">Green tea pearls with jasmine blossoms. Caffeinated.</p></li>
+            <li><div class="row"><span>Moonlight in Marrakesh</span><span>7.77</span></div><p class="desc">Green tea, peppermint, ginger, cardamom, clove, cinnamon, nutmeg. Lightly caffeinated.</p></li>
+            <li><div class="row"><span>The Star</span><span>7.77</span></div><p class="desc">Ginger, apple, jujube, dandelion, shatavari, vanilla, rose, jasmine, cinnamon. Caffeine-free, adaptogenic.</p></li>
+            <li><div class="row"><span>Ruby Moon</span><span>7.77</span></div><p class="desc">Hibiscus, cranberry and berries. Caffeine-free.</p></li>
+            <li><div class="row"><span>Butterfly Blue Coconut Cream</span><span>7.77</span></div><p class="desc">White tea, butterfly pea flower, coconut. Lightly caffeinated.</p></li>
+            <li><div class="row"><span>Blueberry Cheesecake Oolong</span><span>7.77</span></div><p class="desc">Oolong, green tea, blueberry, Madagascar vanilla, butterfly pea flower. Caffeinated.</p></li>
+          </ul>
+          <div class="addons">
+            <h4>Add-ons</h4>
+            <ul>
+                <li>Milk: oat, almond, whole: +1.11</li>
+                <li>Sweetener: honey, date or allulose: +0.55</li>
+            </ul>
+          </div>
+        </article>
+        <article class="msec" aria-labelledby="m-house">
+          <h3 id="m-house">House Specials</h3>
+          <p class="note">Elixirs with real, all-natural flavour; many built on adaptogenic and nootropic botanicals.</p>
+          <ul class="items">
+            <li><div class="row"><span>The SOULwell</span><span>8.88</span></div><p class="desc">Signature. Purity French press, a shot of cold The Star tea, rose, cardamom, oat milk. Hot or iced.</p></li>
+            <li><div class="row"><span>Horchata Chai</span><span>8.88</span></div><p class="desc">Yerba mate, rooibos, cinnamon, ginger, cardamom, coconut, rice, ashwagandha, dandelion root, oat milk. Hot or iced. Add espresso +2.50.</p></li>
+            <li><div class="row"><span>Daily Iced Tea</span><span>7.77</span></div><p class="desc">Vanilla Lavender or Butterfly Blue Coconut, cold-steeped daily.</p></li>
+            <li><div class="row"><span>Honey Pistachio Matcha Latte</span><span>9.99</span></div><p class="desc">Matcha, toasted pistachio, honey, your choice of milk, with adaptogens and functional mushrooms. Hot or iced.</p></li>
+            <li><div class="row"><span>Tantric Rose Sacred Cacao</span><span>9.99</span></div><p class="desc">Ora ceremonial cacao, rose, cinnamon, maple, oat milk. Hot or iced.</p></li>
+          </ul>
+        </article>
+      </div>
+      <p class="menu__foot">Menu from SOULwell Cafe, December 2026. Prices and items may change.</p>
+    </div>
+  </section>
+
+  <!-- SECTION: order ahead (placeholder panel, wired later) -->
+  <section class="wired" id="order" data-wire="order" aria-labelledby="order-title">
+    <div class="wrap">
+      <p class="soon">Online ordering coming soon</p>
+      <h2 class="big" id="order-title">Order ahead.</h2>
+      <form class="box" data-wire-form data-msg="Online ordering isn't switched on yet. To order now, please call (551) 310-3218." novalidate>
+        <div>
+          <div class="field">
+            <label for="o-item">Drink</label>
+            <select id="o-item">
+            <optgroup label="Coffee">
+              <option>House Coffee</option>
+              <option>French Press</option>
+              <option>Espresso</option>
+              <option>Americano</option>
+              <option>Cappuccino</option>
+            </optgroup>
+            <optgroup label="Tea Well">
+              <option>Bohemian Breakfast</option>
+              <option>Jasmine Pearls</option>
+              <option>Moonlight in Marrakesh</option>
+              <option>The Star</option>
+              <option>Ruby Moon</option>
+              <option>Butterfly Blue Coconut Cream</option>
+              <option>Blueberry Cheesecake Oolong</option>
+            </optgroup>
+            <optgroup label="House Specials">
+              <option>The SOULwell</option>
+              <option>Horchata Chai</option>
+              <option>Daily Iced Tea</option>
+              <option>Honey Pistachio Matcha Latte</option>
+              <option>Tantric Rose Sacred Cacao</option>
+            </optgroup>
+            </select>
+          </div>
+          <fieldset class="field">
+            <legend>Hot or iced</legend>
+            <label class="choice"><input type="radio" name="o-temp" value="hot" checked> Hot</label>
+            <label class="choice"><input type="radio" name="o-temp" value="iced"> Iced</label>
+          </fieldset>
+          <div class="field">
+            <label for="o-milk">Milk</label>
+            <select id="o-milk"><option>No milk</option><option>Oat</option><option>Almond</option><option>Whole</option></select>
+          </div>
+          <button class="btn btn--line" type="button" id="o-add">Add to my order</button>
+        </div>
+        <div>
+          <div class="tray">
+            <h3>My order</h3>
+            <ul id="o-list"></ul>
+            <p class="empty" id="o-empty">Nothing added yet.</p>
+          </div>
+          <p class="sr-only" aria-live="polite" id="o-live"></p>
+          <div class="actions send"><button class="btn btn--fill" type="submit">Send order</button></div>
+          <p class="wire-msg" aria-live="polite"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- SECTION: classes and gatherings (designed panels in place of photos) -->
+  <section class="practice" id="practice" aria-labelledby="practice-title">
+    <div class="wrap">
+      <p class="eyebrow">Find your way</p>
+      <h2 class="big" id="practice-title">Move, gather, rest.</h2>
+      <p class="lede">No experience and no membership needed. Just walk in.</p>
+      <div class="trio">
+        <article>
+          <svg viewBox="0 0 360 220" aria-hidden="true" focusable="false"><rect width="360" height="220" fill="#DCE6D5"/><rect x="60" y="170" width="240" height="12" rx="6" fill="#2F4A36"/><circle cx="180" cy="62" r="16" fill="#9C4A4F"/><path d="M180 78 L180 130 M180 96 L130 70 M180 96 L230 70 M180 130 L140 168 M180 130 L220 168" stroke="#1F2A22" stroke-width="8" stroke-linecap="round" fill="none"/><g fill="#D9B26A"><circle cx="60" cy="50" r="6"/><circle cx="300" cy="40" r="6"/><circle cx="320" cy="120" r="4"/></g></svg>
+          <div class="txt">
+            <h3>Movement studio</h3>
+            <p>Classes through the week, such as Mat Pilates, Embodied Dance Flows and Candlelight Yin, plus evenings for movement classes.</p>
+            <p><span class="ph">[ADD WEEKLY CLASS SCHEDULE]</span></p>
+          </div>
+        </article>
+        <article>
+          <svg viewBox="0 0 360 220" aria-hidden="true" focusable="false"><rect width="360" height="220" fill="#F1DCD8"/><ellipse cx="180" cy="150" rx="130" ry="34" fill="#9C4A4F"/><g fill="#FFFCF6" stroke="#1F2A22" stroke-width="4"><path d="M110 112 h36 v22 a18 18 0 0 1 -36 0z"/><path d="M162 104 h36 v30 a18 18 0 0 1 -36 0z"/><path d="M214 112 h36 v22 a18 18 0 0 1 -36 0z"/></g><path d="M170 96 c-6 -12 6 -18 0 -30 M190 96 c-6 -12 6 -18 0 -30" stroke="#2F4A36" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+          <div class="txt">
+            <h3>Gatherings</h3>
+            <p>Social salons like Mahjong nights, book club and beach walks, monthly healing ceremonies and communal tea parties. A free Passport brings invites to events.</p>
+          </div>
+        </article>
+        <article>
+          <svg viewBox="0 0 360 220" aria-hidden="true" focusable="false"><rect width="360" height="220" fill="#2F4A36"/><circle cx="180" cy="110" r="70" fill="none" stroke="#D9B26A" stroke-width="3"/><circle cx="180" cy="110" r="46" fill="none" stroke="#DCE6D5" stroke-width="3"/><circle cx="180" cy="110" r="20" fill="#D9B26A"/><g stroke="#F1DCD8" stroke-width="3" stroke-linecap="round"><path d="M180 20 v14 M180 186 v14 M90 110 h14 M256 110 h14"/></g></svg>
+          <div class="txt">
+            <h3>Private sessions</h3>
+            <p>Private intuitive and energy healing sessions with Mariel, by appointment.</p>
+            <a class="link" href="#book" data-wire-btn="book">Request a session</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: book a session (placeholder panel, wired later) -->
+  <section class="wired wired--rose" id="book" data-wire="book" aria-labelledby="book-title">
+    <div class="wrap">
+      <p class="soon">Online booking coming soon</p>
+      <h2 class="big" id="book-title">Book a session or class.</h2>
+      <form class="box" data-wire-form data-msg="Online booking isn't switched on yet. To book now, please call (551) 310-3218." novalidate>
+        <div>
+          <div class="field">
+            <label for="b-what">What would you like?</label>
+            <select id="b-what">
+              <option>Private intuitive session with Mariel</option>
+              <option>Energy work / reiki session</option>
+              <option>A movement class</option>
+              <option>A gathering</option>
+            </select>
+          </div>
+          <div class="field"><label for="b-date">Preferred date</label><input id="b-date" type="date"></div>
+        </div>
+        <div>
+          <div class="field"><label for="b-name">Name</label><input id="b-name" type="text" autocomplete="name"></div>
+          <div class="field"><label for="b-phone">Phone</label><input id="b-phone" type="tel" autocomplete="tel"></div>
+          <button class="btn btn--fill" type="submit">Request booking</button>
+          <p class="wire-msg" aria-live="polite"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- SECTION: rhythms, people and immersions (from SOULwell's own website) -->
+  <section class="practice" id="rhythms" aria-labelledby="rhythms-title">
+    <div class="wrap">
+      <p class="eyebrow">Every week</p>
+      <h2 class="big" id="rhythms-title">Mornings at the Well.</h2>
+      <p class="lede">Free weekday gatherings, 10 to 11 AM.</p>
+      <div class="x-grid">
+        <div class="x-card"><h3>Monday</h3><p>The Monday Reset</p></div>
+        <div class="x-card"><h3>Tuesday</h3><p>Coffee + Conversation</p></div>
+        <div class="x-card"><h3>Wednesday</h3><p>Wellkeepers Wednesday</p></div>
+        <div class="x-card"><h3>Thursday</h3><p>The Art of Becoming, Live</p></div>
+        <div class="x-card"><h3>Friday</h3><p>Tarot Friday</p></div>
+      </div>
+      <div class="x-grid">
+        <div class="x-card">
+          <h3>Coming up</h3>
+          <p><b>Winter Magick: Full Moon Ceremony, Sound Healing and Sacred Cacao.</b> Tuesday 22 December 2026, 6 to 8 PM. $66 early bird, $77 standard.</p>
+          <p>Planned for 2027: a New Moon Gathering, a 7 Spiritual Societies Dinner and Tea Party, and Mahjong 101.</p>
+        </div>
+        <div class="x-card">
+          <h3>Sessions with Mariel</h3>
+          <p>Founder Mariel Alvarado, a spiritual teacher and energy practitioner, offers private sessions at SOULwell or on Zoom.</p>
+          <ul class="x-list"><li>Soul Reading (tarot, Akashic Records and an intuitive crystal reading): 30 minutes $133, 60 minutes $222</li><li>Etheric Light Healing: 30 minutes $133, 60 minutes $222</li><li>Longer 3- or 6-month journeys by discovery call</li></ul>
+        </div>
+        <div class="x-card">
+          <h3>The Wellkeepers</h3>
+          <p>The people who hold the space: Mariel Alvarado, founder; Myra Territo, astrologer and Realtor, for transitions (Next Chapter Hours, Thursdays 11 AM to 1 PM); Destiny Simmons, artist and intuitive bodyworker, for art and creativity; and Shannon Fasone, for visibility and branding. A wider Wellkeepers Club of practitioners meets monthly.</p>
+        </div>
+        <div class="x-card">
+          <h3>Wellness immersions</h3>
+          <p>Private or small-group experiences built around one intention, mixing slow movement, crystal sound bowls, energy work, aromatherapy, candlelit ritual and botanical elixirs. Intentions include The Deep Reset, The Threshold, The Flow, The Rise, The Clearing, The Gathering, The Release and The Ritual. Community dates are coming soon.</p>
+        </div>
+      </div>
+      <p class="x-src">From SOULwell&#x27;s website, December 2026. Times and prices may change.</p>
+    </div>
+  </section>
+
+<!-- SECTION: membership -->
+  <section class="members" id="members" aria-labelledby="members-title">
+    <div class="wrap">
+      <p class="eyebrow">The Inner Well</p>
+      <h2 class="big" id="members-title">Membership.</h2>
+      <p class="lede">Private memberships are intentionally limited. Founding membership is capped at 33 spots.</p>
+      <div class="tiers">
+        <article class="tier">
+          <h3>The Inner Well</h3>
+          <p class="price">$177/month</p>
+          <ul>
+            <li>Monthly signature gatherings</li>
+            <li>Member socials and book club</li>
+            <li>SOUL School live and online</li>
+            <li>Member app and teaching library</li>
+            <li>Two monthly movement classes</li>
+            <li>Clubhouse access</li>
+            <li>Private member directory</li>
+            <li>Optional Wellkeeper profile</li>
+            <li>15% space rental discount</li>
+            <li>Member pricing and privileges</li>
+            <li>Private Soul Welcome Session</li>
+            <li>Quarterly 45-minute Flex Benefit</li>
+          </ul>
+        </article>
+        <article class="tier tier--deep">
+          <h3>The Inner Well Private</h3>
+          <p class="price">$333/month</p>
+          <ul>
+            <li>Everything in The Inner Well</li>
+            <li>Monthly 60-minute private session</li>
+          </ul>
+        </article>
+      </div>
+      <p class="note">Eligibility, availability and membership terms apply. To join, call <a href="tel:+15513103218">(551) 310-3218</a> or ask at the cafe.</p>
+    </div>
+  </section>
+
+  <!-- SECTION: visit -->
+  <section class="visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap visit__grid">
+      <div class="visit__info">
+        <p class="eyebrow">Plan your visit</p>
+        <h2 class="big" id="visit-title">Third Avenue, by the sea.</h2>
+        <div>
+          <h3>Where</h3>
+          <address>1101 Ocean Ave, Retail K<br>Asbury Park, NJ 07712</address>
+          <p class="small">At the Asbury Ocean Club. The entrance is on Third Ave. Parking is available nearby.</p>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=SOULwell%20Cafe%2C%201101%20Ocean%20Ave%2C%20Asbury%20Park%2C%20NJ%2007712">Get directions</a>
+        </div>
+        <div>
+          <h3>Hours</h3>
+          <table class="hours">
+            <caption class="sr-only">Cafe hours</caption>
+            <tbody>
+              <tr><td>Weekdays</td><td>7 AM to 2:30 PM</td></tr>
+              <tr><td>Weekends</td><td>8 AM to 2:30 PM</td></tr>
+              <tr><td>Evenings</td><td>Movement classes</td></tr>
+            </tbody>
+          </table>
+          <p class="small">Their site also says "open daily 8 to 2:30": <span class="ph">[CONFIRM WEEKDAY OPENING TIME]</span></p>
+        </div>
+        <div>
+          <h3>Call</h3>
+          <a href="tel:+15513103218">(551) 310-3218</a>
+        </div>
+      </div>
+      <div class="map">
+        <iframe title="Map showing SOULwell Cafe at 1101 Ocean Ave, Asbury Park" src="https://www.google.com/maps?q=SOULwell%20Cafe%2C%201101%20Ocean%20Ave%2C%20Asbury%20Park%2C%20NJ%2007712&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- SECTION: footer -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__in">
+      <div>
+        <p class="foot__name">SOULwell</p>
+        <p>A social wellness sanctuary at the Asbury Ocean Club.</p>
+      </div>
+      <nav aria-label="Website">
+        <a href="https://soulwellcafe.com/">Official website</a>
+      </nav>
+    </div>
+    <div class="foot__credit"><a class="aa-credit" href="/directory/"><img src="images/art-alive-logo.png" alt="" width="76" height="36"><span>Part of the Asbury Park Directory by Art Alive Studios</span></a></div>
+  </div>
+</footer>
+<script>
+/* === WIRING: set mode to "live" to send these buttons to the owner's own pages === */
+const WIRE = { mode: "placeholder", live: { order: "", book: "https://soulwellcafe.com/energy-work-reiki", classes: "https://soulwellcafe.com/movement-schedule", membership: "https://soulwellcafe.com/membership" } };
+
+(function () {
+  // Live mode: point buttons at the owner's own pages and hide the in-page panel.
+  if (WIRE.mode === "live") {
+    Object.keys(WIRE.live).forEach(function (key) {
+      var url = WIRE.live[key];
+      if (!url) return;
+      document.querySelectorAll('[data-wire-btn="' + key + '"]').forEach(function (a) { a.href = url; });
+      document.querySelectorAll('[data-wire="' + key + '"]').forEach(function (s) { s.hidden = true; });
+    });
+  }
+  // Placeholder mode: forms never send anything. They show a polite message instead.
+  document.querySelectorAll("form[data-wire-form]").forEach(function (f) {
+    f.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var out = f.querySelector(".wire-msg");
+      if (out) out.textContent = f.getAttribute("data-msg");
+    });
+  });
+})();
+
+// Order list (placeholder: nothing is sent and no prices are totalled)
+(function () {
+  var add = document.getElementById("o-add"); if (!add) return;
+  var sel = document.getElementById("o-item"), milk = document.getElementById("o-milk");
+  var list = document.getElementById("o-list"), empty = document.getElementById("o-empty"), live = document.getElementById("o-live");
+  function refresh(){ empty.hidden = list.children.length > 0; }
+  add.addEventListener("click", function () {
+    var temp = document.querySelector('input[name="o-temp"]:checked').value;
+    var label = sel.value + ", " + temp + (milk.value === "No milk" ? "" : ", " + milk.value.toLowerCase() + " milk");
+    var li = document.createElement("li");
+    var t = document.createElement("span"); t.textContent = label;
+    var b = document.createElement("button"); b.type = "button"; b.textContent = "×";
+    b.setAttribute("aria-label", "Remove " + label);
+    b.addEventListener("click", function () { li.remove(); refresh(); live.textContent = "Removed."; add.focus(); });
+    li.appendChild(t); li.appendChild(b); list.appendChild(li); refresh();
+    live.textContent = "Added " + label + ".";
+  });
+  refresh();
+})();
+</script>
+</body>
+</html>

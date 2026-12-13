@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Wesley Lake · Between Asbury Park and Ocean Grove · Asbury Park Directory</title>
+<meta name="description" content="Wesley Lake runs between Asbury Park and Ocean Grove: history from Long Pond to the 1932 footbridges, lakeside paths, pedal boats and nearby places.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- FONTS: change the font families here and in the THEME block -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&amp;family=Karla:wght@400;600;700&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "LakeBodyOfWater",
+    "TouristAttraction"
+  ],
+  "name": "Wesley Lake",
+  "description": "Lake on the border of Asbury Park and Ocean Grove with footbridges, paths and seasonal pedal boats.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Lake Ave",
+    "addressLocality": "Asbury Park",
+    "addressRegion": "NJ",
+    "postalCode": "07712",
+    "addressCountry": "US"
+  },
+  "isAccessibleForFree": true,
+  "publicAccess": true
+}
+</script>
+<style>
+:root {
+  /* === THEME: colours, fonts, sizes. Edit here === */
+  --text:18px;
+  --max:1180px;
+  --gutter:22px;
+  --space:84px;
+  --h1-max:92px;
+  --h2-max:60px;
+  --bg:#F4F1E8;
+  --surface:#FFFFFF;
+  --ink:#17262B;
+  --muted:#4A5558;
+  --link:#1C5960;
+  --accent:#1F5F66;
+  --accent-deep:#164A50;
+  --accent-ink:#FFFFFF;
+  --accent-text:#1C5960;
+  --dark:#17262B;
+  --dark-2:#22363D;
+  --dark-line:#4E6870;
+  --on-dark:#F4F1E8;
+  --on-dark-muted:#C9D3D2;
+  --on-dark-accent:#E9C46A;
+  --focus:#17262B;
+  --ph-bg:#FFF1C9;
+  --ph-ink:#3B2C00;
+  --head-bg:#1F5F66;
+  --head-ink:#FFFFFF;
+  --head-hover:#164A50;
+  --head-border:0;
+  --foot-bg:#17262B;
+  --foot-ink:#F4F1E8;
+  --tab-line:#17262B;
+  --tab-ink:#17262B;
+  --tab-on-bg:#1F5F66;
+  --tab-on-ink:#FFFFFF;
+  --menu-rule:#1C5960;
+  --menu-line:#D6D0C2;
+  --press-rule:#1F5F66;
+  --map-line:#E9C46A;
+  --field-bg:#FFFFFF;
+  --field-ink:#17262B;
+  --field-line:#4A5558;
+  --card-border:2px solid #D6D0C2;
+  --radius:4px;
+  --radius-lg:6px;
+  --font-head:'Playfair Display', Georgia, serif;
+  --font-body:'Karla', system-ui, sans-serif;
+  --head-weight:700;
+  --brand-size:34px;
+  --brand-track:0;
+  --em-style:italic;
+  /* directory banner + Art Alive credit (fixed by spec) */
+  --aa-band:#15191F; --aa-text:#F2F1EE; --aa-gold:#FFD27A; --aa-paper:#FFFFFF; --aa-ink:#111111;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:var(--text);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--font-head);line-height:1.08;margin:0;font-weight:var(--head-weight)}
+p{margin:0}
+a{color:var(--link)}
+a:hover{color:var(--ink)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+.skip{position:absolute;left:12px;top:-140px;z-index:100;background:var(--aa-paper);color:var(--aa-ink);padding:12px 18px;border-radius:8px;font-weight:700;font-size:18px;text-decoration:none;border:3px solid var(--aa-ink)}
+.skip:focus{top:12px}
+/* directory banner */
+.dirbar{background:var(--aa-band);color:var(--aa-text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.45;font-weight:500}
+.dirbar__in{max-width:1200px;margin:0 auto;padding:6px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 18px;text-align:center}
+.dirbar img{height:36px;width:auto;display:block}
+.dirbar a{color:var(--aa-gold);font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+.dirbar a:hover{color:var(--aa-paper)}
+.dirbar a:focus-visible,.aa-credit:focus-visible{outline:3px solid var(--aa-gold);outline-offset:3px}
+.aa-credit{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;min-height:44px;padding:6px 14px 6px 6px;border-radius:10px;background:var(--aa-band);color:var(--aa-text);text-decoration:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;font-weight:600;line-height:1.3}
+.aa-credit:hover{color:var(--aa-paper)}
+.aa-credit img{height:36px;width:auto;display:block;border-radius:6px}
+/* shared bits */
+.eyebrow{font-size:17px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border-radius:var(--radius);font-weight:700;font-size:19px;text-decoration:none;border:3px solid var(--accent);font-family:var(--font-body);cursor:pointer;line-height:1.2}
+.btn--fill{background:var(--accent);color:var(--accent-ink)}
+.btn--fill:hover{background:var(--accent-deep);border-color:var(--accent-deep);color:var(--accent-ink)}
+.btn--line{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn--line:hover{background:var(--surface);color:var(--ink)}
+.dark .btn--line{color:var(--on-dark);border-color:var(--on-dark)}
+.dark .btn--line:hover{background:var(--dark-2);color:var(--on-dark)}
+.ph{display:inline-block;background:var(--ph-bg);color:var(--ph-ink);border:2px dashed var(--ph-ink);font-weight:700;padding:2px 10px;border-radius:6px;font-style:normal}
+.section{padding:var(--space) 0}
+.section h2{font-size:clamp(36px,5vw,var(--h2-max));margin:10px 0 16px}
+.lede{font-size:21px;max-width:40em}
+.dark{background:var(--dark);color:var(--on-dark)}
+.dark .eyebrow{color:var(--on-dark-accent)}
+.dark h2,.dark h3{color:var(--on-dark)}
+.dark a{color:var(--on-dark)}
+.dark a:hover{color:var(--on-dark-accent)}
+.dark :focus-visible{outline-color:var(--on-dark-accent)}
+.muted{color:var(--muted)}
+.dark .muted{color:var(--on-dark-muted)}
+/* header */
+.head{background:var(--head-bg);color:var(--head-ink);border-bottom:var(--head-border)}
+.head .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:14px;padding-bottom:14px}
+.brand{display:inline-flex;flex-direction:column;text-decoration:none;color:var(--head-ink);min-height:48px;justify-content:center;line-height:1}
+.brand b{font-family:var(--font-head);font-weight:var(--head-weight);font-size:var(--brand-size);letter-spacing:var(--brand-track)}
+.brand small{font-size:15px;font-weight:700;letter-spacing:.18em;margin-top:6px;text-transform:uppercase}
+.head nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.head nav a{color:var(--head-ink);text-decoration:none;font-weight:700;font-size:18px;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:var(--radius)}
+.head nav a:hover{background:var(--head-hover);color:var(--head-ink)}
+.head nav .btn{margin-left:6px;min-height:48px;padding:10px 18px;font-size:18px;color:var(--accent-ink)}
+.head nav .btn:hover{background:var(--accent-deep);color:var(--accent-ink)}
+/* hero */
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:44px;padding:60px 0 80px}
+.hero__text{flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:22px}
+.hero h1{font-size:clamp(46px,7vw,var(--h1-max));line-height:1}
+.hero h1 em{font-style:var(--em-style);color:var(--accent-text)}
+.hero__lede{font-size:22px;line-height:1.5;max-width:32em}
+.actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.hero__art{flex:1 1 340px;max-width:500px;min-width:0}
+.hero__art svg{width:100%;height:auto;display:block}
+/* cards / facts */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.card{background:var(--surface);border:var(--card-border);border-radius:var(--radius-lg);padding:24px;display:flex;flex-direction:column;gap:8px}
+.card h3{font-size:26px}
+.dark .card{background:var(--dark-2);border-color:var(--dark-line)}
+/* menu */
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 8px}
+.tabs button{font:inherit;font-weight:700;font-size:19px;min-height:48px;padding:8px 20px;border-radius:999px;border:2px solid var(--tab-line);background:transparent;color:var(--tab-ink);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--tab-on-bg);color:var(--tab-on-ink);border-color:var(--tab-on-bg)}
+.menu-panel{padding-top:16px}
+.menu-panel>h3{font-size:32px;margin:6px 0 4px}
+.menu-sec{margin-top:30px}
+.menu-sec h4{font-family:var(--font-head);font-weight:var(--head-weight);font-size:26px;margin:0 0 4px;padding-bottom:8px;border-bottom:2px solid var(--menu-rule)}
+.menu-sec .secnote{margin:8px 0 0}
+.menu-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));column-gap:44px}
+.menu-list li{padding:14px 0;border-bottom:1px solid var(--menu-line)}
+.menu-list .row{display:flex;justify-content:space-between;align-items:baseline;gap:14px}
+.menu-list .n{font-weight:700;font-size:19px}
+.menu-list .p{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.menu-list .d{font-size:17px;margin-top:2px}
+.menu-list .t{font-size:17px;font-weight:700;letter-spacing:.06em;color:var(--accent-text);margin-top:2px}
+.dark .menu-list .t{color:var(--on-dark-accent)}
+.menu-src{margin-top:30px;font-size:17px}
+.missing{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:14px 0 0}
+.missing li{border:2px dashed var(--menu-rule);border-radius:999px;padding:8px 16px;font-weight:700}
+/* panels (order, reserve, gift) */
+.panel{background:var(--surface);border:var(--card-border);border-radius:var(--radius-lg);padding:clamp(20px,4vw,40px)}
+.dark .panel{background:var(--dark-2);border-color:var(--dark-line)}
+.soon{display:inline-block;font-weight:700;font-size:17px;letter-spacing:.08em;text-transform:uppercase;background:var(--ph-bg);color:var(--ph-ink);padding:6px 12px;border-radius:6px;margin-bottom:12px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin-top:20px;align-items:end}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-weight:700;font-size:18px}
+.field input,.field select{font:inherit;font-size:18px;min-height:50px;padding:8px 12px;border:2px solid var(--field-line);border-radius:var(--radius);background:var(--field-bg);color:var(--field-ink);width:100%}
+.form .wide{grid-column:1/-1}
+.msg{margin-top:16px;font-weight:700;font-size:19px}
+.msg:empty{display:none}
+.msg:not(:empty){padding:14px 18px;border-radius:var(--radius);background:var(--ph-bg);color:var(--ph-ink)}
+.order-list{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.order-list li{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 0;border-bottom:1px solid var(--menu-line)}
+.order-list button{font:inherit;font-size:17px;font-weight:700;min-height:44px;padding:6px 14px;border-radius:var(--radius);border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+/* gallery panels */
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px}
+.panels figure{margin:0;display:flex;flex-direction:column;gap:10px}
+.panels svg{width:100%;height:auto;display:block;border-radius:var(--radius-lg)}
+.panels figcaption{font-size:17px}
+/* press */
+.press-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px}
+.press-list li{border-top:4px solid var(--press-rule);padding-top:16px;display:flex;flex-direction:column;gap:6px}
+.press-list .src{font-size:17px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-text)}
+.press-list .title{font-family:var(--font-head);font-size:24px;line-height:1.25}
+/* visit */
+.visit__grid{display:flex;flex-wrap:wrap;gap:40px}
+.visit__info{flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:26px}
+.visit h3{font-size:24px;margin-bottom:6px}
+.visit address{font-style:normal;font-size:20px}
+.visit .big{font-weight:700;font-size:21px;display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+.hours{border-collapse:collapse;font-size:19px}
+.hours th{text-align:left;font-weight:700;padding:4px 18px 4px 0;vertical-align:top}
+.hours td{padding:4px 0}
+.map{flex:1 1 420px;min-width:0;min-height:380px;border:3px solid var(--map-line);border-radius:var(--radius-lg);overflow:hidden}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+/* footer */
+.foot{background:var(--foot-bg);color:var(--foot-ink);padding:48px 0 40px}
+.foot__in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:24px}
+.foot__name{font-family:var(--font-head);font-weight:var(--head-weight);font-size:30px}
+.foot a{color:var(--foot-ink)}
+.foot nav{display:flex;flex-wrap:wrap;gap:6px}
+.foot nav a{font-weight:700;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px}
+.foot__credit{margin-top:30px}
+@media (max-width:560px){.head nav{width:100%}.head nav .btn{margin-left:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none !important;transition:none !important}}
+
+/* === Business-specific styling === */
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.related .card h3 a{display:inline-flex;min-height:44px;align-items:center;text-underline-offset:4px}
+.facts{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
+.facts li{border-top:4px solid var(--accent);padding-top:14px}
+.facts b{display:block;font-family:var(--font-head);font-size:23px;margin-bottom:4px}
+.dark .facts li{border-top-color:var(--on-dark-accent)}
+.timeline{list-style:none;margin:26px 0 0;padding:0;display:flex;flex-direction:column;gap:16px;max-width:46em}
+.timeline li{display:grid;grid-template-columns:minmax(80px,110px) 1fr;gap:16px;align-items:baseline}
+.timeline b{font-family:var(--font-head);font-size:24px;color:var(--accent-text)}
+.dark .timeline b{color:var(--on-dark-accent)}
+.quote{font-family:var(--font-head);font-size:clamp(26px,3.4vw,38px);line-height:1.25;max-width:24em;margin:18px 0 10px}
+.src-note{font-size:17px;margin-top:22px}
+.visit p,.visit a,.lede a{overflow-wrap:anywhere}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<!-- SECTION: directory banner -->
+<div class="dirbar" role="region" aria-label="About this page">
+  <div class="dirbar__in">
+    <img src="images/art-alive-logo.png" alt="Art Alive Studios" width="76" height="36">
+    <p>Asbury Park Directory by Art Alive Studios</p>
+    <a href="/directory/">See the full directory</a>
+  </div>
+</div>
+<!-- SECTION: header -->
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href="#main"><b>Wesley Lake</b><small>Asbury Park · Ocean Grove</small></a>
+    <nav aria-label="Main"><a href="#history">History</a><a href="#today">Today</a><a href="#nearby">Nearby</a><a href="#visit">Visit</a></nav>
+  </div>
+</header>
+<main id="main">
+<!-- SECTION: hero -->
+  <div class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <p class="eyebrow">A lake between two towns</p>
+        <h1 id="hero-title">The lake that <em>joins two towns.</em></h1>
+        <p class="hero__lede">Wesley Lake runs along the south edge of Asbury Park, with Ocean Grove on the other shore. Two footbridges cross it, paths run along its banks and, in the warm months, pedal boats glide across it.</p>
+        <div class="actions"><a class="btn btn--fill" href="#visit">Get directions</a><a class="btn btn--line" href="/asbury-park-pedal-boats/">Ride a pedal boat</a></div>
+        
+      </div>
+      <div class="hero__art"><svg viewBox="0 0 480 400" aria-hidden="true" focusable="false">
+  <rect width="480" height="400" fill="#17262B"/>
+  <circle cx="380" cy="80" r="34" fill="#E9C46A"/>
+  <g fill="#2E4A3E"><ellipse cx="70" cy="190" rx="60" ry="46"/><ellipse cx="150" cy="176" rx="50" ry="40"/><ellipse cx="420" cy="186" rx="64" ry="44"/></g>
+  <path d="M0 210 H480 V400 H0 Z" fill="#1F5F66"/>
+  <g fill="none" stroke="#F4F1E8" stroke-width="6"><path d="M40 250 Q160 180 280 250"/><path d="M40 250 H280"/></g>
+  <g stroke="#F4F1E8" stroke-width="3"><path d="M80 238 V250 M120 222 V250 M160 216 V250 M200 222 V250 M240 238 V250"/></g>
+  <g fill="none" stroke="#F4F1E8" stroke-width="5" opacity=".75"><path d="M300 236 Q380 196 460 236"/><path d="M300 236 H460"/></g>
+  <g fill="none" stroke="#C9D3D2" stroke-width="3" stroke-linecap="round" opacity=".7"><path d="M60 300 h60 M200 320 h80 M320 296 h70 M120 350 h90 M300 360 h60"/></g>
+  <g fill="#F4F1E8"><path d="M330 330 c-6 -22 6 -36 22 -36 c-8 6 -10 14 -6 22 c10 -2 22 2 26 14 z"/></g>
+  <text x="240" y="384" text-anchor="middle" font-family="Playfair Display, Georgia, serif" font-size="26" font-style="italic" fill="#F4F1E8">Wesley Lake</text>
+</svg></div>
+    </section>
+  </div>
+
+<!-- SECTION: history -->
+  <section class="section dark" id="history" aria-labelledby="history-title">
+    <div class="wrap">
+      <p class="eyebrow">History</p>
+      <h2 id="history-title">From Long Pond to Wesley Lake.</h2>
+      <p class="lede">The lake was first called Long Pond. It was soon renamed for John Wesley, the founder of Methodism. Lake Avenue takes its name from the path along the water, which once marked Ocean Grove's northern edge.</p>
+      <ol class="timeline">
+        <li><b>1871</b><span>Rev. E. H. Stokes proposes damming the lake to deepen it. Its eastern end had been a tidal inlet where herring spawned.</span></li>
+        <li><b>1874</b><span>The lake is considered fresh water. In the early 1870s ice was cut from it to sell.</span></li>
+        <li><b>1878</b><span>A Lake Police force is set up to keep order among the many rowing boats.</span></li>
+        <li><b>1880</b><span>Rope-pulled ferry barges give way to a wooden Rustic Bridge.</span></li>
+        <li><b>1888</b><span>Iron footbridges, shared by Ocean Grove and Asbury Park founder James A. Bradley, charge walkers one cent in summer.</span></li>
+        <li><b>1929</b><span>Fairy Island, a little island with a gazebo at the head of the lake, is removed to help the water flow.</span></li>
+        <li><b>1932</b><span>The ornamental concrete footbridges open. They still carry people across today.</span></li>
+        <li><b>2025</b><span>Neptune Township votes to unlock the gates on the two footbridges, which had been locked overnight since 1995.</span></li>
+      </ol>
+      <p class="src-note muted">Sources: Historical Society of Ocean Grove; News 12 New Jersey (September 2025).</p>
+    </div>
+  </section>
+
+<!-- SECTION: today -->
+  <section class="section" id="today" aria-labelledby="today-title">
+    <div class="wrap">
+      <p class="eyebrow">What's here now</p>
+      <h2 id="today-title">Paths, bridges and boats.</h2>
+      <ul class="facts">
+        <li><b>Lakeside paths</b>Footpaths run along the lake on both shores.</li>
+        <li><b>Two footbridges</b>Walk straight across to Ocean Grove, or go around by Main Street or the boardwalk.</li>
+        <li><b>Pedal boats</b>Swan, dragon, heron and flamingo pedal boats run from Lake Avenue in season. Swan boats were on this lake as far back as the 1930s.</li>
+        <li><b>Two historic districts</b>The lake is the south edge of Asbury Park's Waterfront Resort Historic District, with Victorian cottages along the Ocean Grove side.</li>
+        <li><b>Who looks after it</b>The Wesley Lake Commission looks after the lake and holds public meetings.</li>
+      </ul>
+    </div>
+  </section>
+
+<!-- SECTION: photos (designed panels until the owner says yes) -->
+  <section class="section" id="look" aria-labelledby="look-title">
+    <div class="wrap">
+      <p class="eyebrow">A look around</p>
+      <h2 id="look-title">Around the lake.</h2>
+      
+      <div class="panels"><figure><svg viewBox="0 0 400 300" aria-hidden="true" focusable="false"><rect width="400" height="300" fill="#17262B"/><path d="M0 170 H400 V300 H0Z" fill="#1F5F66"/><path d="M30 190 Q200 80 370 190" fill="none" stroke="#F4F1E8" stroke-width="8"/><path d="M30 190 H370" stroke="#F4F1E8" stroke-width="6"/><g stroke="#F4F1E8" stroke-width="3"><path d="M90 160 V190 M150 135 V190 M200 128 V190 M250 135 V190 M310 160 V190"/></g></svg><figcaption>The concrete footbridges, open since 1932</figcaption></figure><figure><svg viewBox="0 0 400 300" aria-hidden="true" focusable="false"><rect width="400" height="300" fill="#22363D"/><path d="M0 180 H400 V300 H0Z" fill="#1F5F66"/><g fill="#F4F1E8"><path d="M150 210 c-10 -40 10 -66 40 -66 c-14 10 -18 26 -12 40 c18 -4 40 4 48 26 z"/></g><g fill="#E9C46A"><path d="M250 214 c-8 -30 8 -50 30 -50 c-10 8 -14 20 -8 30 c14 -4 30 4 36 20 z"/></g></svg><figcaption>Pedal boats out on the water</figcaption></figure><figure><svg viewBox="0 0 400 300" aria-hidden="true" focusable="false"><rect width="400" height="300" fill="#2E4A3E"/><g fill="#F4F1E8"><rect x="40" y="110" width="90" height="120"/><path d="M30 112 L85 60 L140 112Z"/><rect x="160" y="96" width="100" height="134"/><path d="M150 98 L210 40 L270 98Z"/><rect x="290" y="120" width="80" height="110"/><path d="M282 122 L330 76 L378 122Z"/></g><g fill="#1F5F66"><rect x="60" y="140" width="16" height="22"/><rect x="96" y="140" width="16" height="22"/><rect x="186" y="126" width="16" height="22"/><rect x="220" y="126" width="16" height="22"/><rect x="310" y="150" width="14" height="20"/><rect x="340" y="150" width="14" height="20"/></g><path d="M0 240 H400 V300 H0Z" fill="#1F5F66"/></svg><figcaption>Victorian cottages along Lake Avenue in Ocean Grove</figcaption></figure></div>
+    </div>
+  </section>
+
+<!-- SECTION: related places -->
+  <section class="section related" id="nearby" aria-labelledby="nearby-title">
+    <div class="wrap">
+      <p class="eyebrow">Close by</p>
+      <h2 id="nearby-title">Nearby in the directory.</h2>
+      <div class="grid"><div class="card"><h3><a href="/asbury-park-pedal-boats/">Asbury Park Pedal Boats</a></h3><p>Swan boats on the lake, from Lake Avenue.</p></div><div class="card"><h3><a href="/moonstruck/">Moonstruck</a></h3><p>Restaurant in a big house with porches over the lake.</p></div><div class="card"><h3><a href="/kennedy-park/">Kennedy Park</a></h3><p>Small historic park beside the lake.</p></div><div class="card"><h3><a href="/cross-and-orange/">Cross &amp; Orange</a></h3><p>Restaurant a short walk from the lake.</p></div></div>
+    </div>
+  </section>
+
+<!-- SECTION: visit -->
+  <section class="section dark visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap visit__grid">
+      <div class="visit__info">
+        <h2 id="visit-title">Getting there.</h2>
+        <div>
+          <h3>Where</h3>
+          <address>Lake Ave<br>Asbury Park, NJ 07712</address>
+          <a class="big" href="https://www.google.com/maps/search/?api=1&amp;query=Wesley%20Lake%2C%20Asbury%20Park%2C%20NJ">Get directions</a>
+        </div>
+        <div>
+          <h3>When</h3>
+          <p>A public lake, open to all. No hours are posted for the paths.</p>
+        </div>
+        <div>
+          <h3>Get in touch</h3>
+          <p>Lake matters go to the Wesley Lake Commission, whose meeting minutes are posted by Neptune Township.</p>
+        </div>
+        <div><h3>Access</h3><p>Lake Avenue runs along the Asbury Park shore between Main Street and the boardwalk. Street parking is on Lake Avenue. Path surfaces and ramps aren't published. <span class="ph">[CONFIRM ACCESSIBILITY DETAILS]</span></p></div>
+        
+      </div>
+      <div class="map">
+        <iframe title="Map showing Wesley Lake, Lake Ave, Asbury Park, NJ 07712" src="https://www.google.com/maps?q=Wesley%20Lake%2C%20Asbury%20Park%2C%20NJ&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- SECTION: footer -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__in">
+      <div>
+        <p class="foot__name">Wesley Lake</p>
+        <p>The lake between Asbury Park and Ocean Grove.</p>
+      </div>
+      <nav aria-label="Social and links"><a href="/directory/">Full directory</a></nav>
+    </div>
+    <div class="foot__credit"><a class="aa-credit" href="/directory/"><img src="images/art-alive-logo.png" alt="" width="76" height="36"><span>Part of the Asbury Park Directory by Art Alive Studios</span></a></div>
+  </div>
+</footer>
+
+</body>
+</html>

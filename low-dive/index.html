@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Low Dive · Boardwalk bar with free local live music, Asbury Park</title>
+<meta name="description" content="Low Dive at 1000 Ocean Ave on the Asbury Park boardwalk: a concrete bar opening onto the beach with free local live music, DJs and boardwalk food.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- FONTS: change the families here and in the THEME block -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Archivo:wght@400;600;700&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BarOrPub",
+  "name": "Low Dive",
+  "description": "Boardwalk bar in Asbury Park with free local live music, DJs and boardwalk food.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1000 Ocean Ave",
+    "addressLocality": "Asbury Park",
+    "addressRegion": "NJ",
+    "postalCode": "07712",
+    "addressCountry": "US"
+  },
+  "telephone": "+1-732-455-3275",
+  "url": "https://www.lowdiveap.com/",
+  "servesCuisine": "Bar food",
+  "sameAs": [
+    "https://www.instagram.com/lowdiveap/",
+    "https://www.facebook.com/LowDiveAP/"
+  ]
+}
+</script>
+<style>
+:root{
+  /* === THEME: colours, fonts, sizes. Edit here === */
+  --concrete:#E2DFD8; --slab:#CFCBC2; --white:#FAF9F6; --ink:#161616; --muted:#46443F;
+  --coral:#B02A18; --coral-dark:#9A2515; --aqua:#0A6E69; --sun:#FFC83D; --night:#161616; --on-night:#F4F2EC;
+  --font-display:'Archivo Black', Impact, sans-serif; --font-body:'Archivo', system-ui, sans-serif;
+  --radius:4px; --space:88px; --wrap:1180px;
+
+  /* directory banner + placeholders */
+  --dir-bg:#15191F; --dir-ink:#F2F1EE; --dir-link:#FFD27A;
+  --ph-bg:#FFF1C9; --ph-ink:#1B1B1B; --skip-bg:#FFFFFF; --skip-ink:#111111;
+}
+
+/* ---- Directory banner + credit (shared pattern; colours from THEME) ---- */
+.skip{position:absolute;left:12px;top:-140px;z-index:100;background:var(--skip-bg);color:var(--skip-ink);padding:12px 18px;border-radius:8px;font-weight:700;font-size:18px;text-decoration:none;border:3px solid var(--skip-ink)}
+.skip:focus{top:12px}
+.dirbar{background:var(--dir-bg);color:var(--dir-ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.45;font-weight:500}
+.dirbar__in{max-width:1200px;margin:0 auto;padding:6px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 18px;text-align:center}
+.dirbar img{height:36px;width:auto;display:block}
+.dirbar p{margin:0}
+.dirbar a{color:var(--dir-link);font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+.dirbar a:hover{color:var(--dir-ink)}
+.dirbar a:focus-visible,.aa-credit:focus-visible{outline:3px solid var(--dir-link);outline-offset:3px}
+.aa-credit{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;min-height:44px;padding:6px 14px 6px 6px;border-radius:10px;background:var(--dir-bg);color:var(--dir-ink) !important;text-decoration:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;font-weight:600;line-height:1.3}
+.aa-credit img{height:36px;width:auto;display:block;border-radius:6px}
+.aa-credit:hover span{text-decoration:underline}
+.ph{display:inline-block;background:var(--ph-bg);color:var(--ph-ink);border:2px dashed var(--ph-ink);font-weight:700;padding:2px 10px;border-radius:6px;font-size:inherit}
+.soon{display:inline-block;background:var(--ph-bg);color:var(--ph-ink);font-weight:700;font-size:17px;padding:6px 14px;border-radius:999px;border:2px solid var(--ph-ink)}
+.status-msg{min-height:1.6em;font-weight:700;margin-top:12px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+[hidden]{display:none !important}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important;transition:none !important}
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--concrete);color:var(--ink);font-family:var(--font-body);font-size:19px;line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:var(--font-display);font-weight:400;line-height:1;margin:0;text-transform:uppercase;letter-spacing:-.01em}
+p{margin:0}
+a{color:var(--aqua)}
+a:hover{color:var(--coral)}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 22px}
+.tag{display:inline-block;font-family:var(--font-display);font-size:17px;letter-spacing:.06em;text-transform:uppercase;background:var(--ink);color:var(--sun);padding:4px 10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border-radius:var(--radius);font:700 19px var(--font-body);text-decoration:none;border:3px solid var(--ink);cursor:pointer;box-shadow:5px 5px 0 var(--ink)}
+.btn--fill{background:var(--coral);color:var(--white)}
+.btn--fill:hover{background:var(--coral-dark);color:var(--white)}
+.btn--line{background:var(--white);color:var(--ink)}
+.btn--line:hover{background:var(--sun);color:var(--ink)}
+h2.big{font-size:clamp(38px,6vw,72px);margin:14px 0 16px}
+.lead{font-size:21px;max-width:40em}
+
+/* header */
+.head{background:var(--ink);color:var(--on-night)}
+.head .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:14px;padding-bottom:14px}
+.brand{font-family:var(--font-display);font-size:34px;color:var(--white);text-decoration:none;min-height:48px;display:inline-flex;align-items:center;gap:10px;line-height:1}
+.brand span{color:var(--sun)}
+.head nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.head nav a{color:var(--on-night);text-decoration:none;font-weight:700;font-size:18px;padding:10px 14px;min-height:44px;display:inline-flex;align-items:center}
+.head nav a:hover{color:var(--sun);text-decoration:underline}
+.head nav .btn{margin-left:8px;min-height:48px;box-shadow:4px 4px 0 var(--sun);border-color:var(--sun);color:var(--white)}
+.head :focus-visible{outline-color:var(--sun)}
+
+/* hero */
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:44px;padding:60px 0 var(--space)}
+.hero__text{flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:24px}
+.hero h1{font-size:clamp(50px,8.4vw,112px)}
+.hero h1 em{font-style:normal;color:var(--coral);display:block}
+.actions{display:flex;flex-wrap:wrap;gap:16px}
+.hero__art{flex:1 1 340px;max-width:460px;min-width:0;margin:0 auto}
+.hero__art svg{width:100%;height:auto;display:block;border:4px solid var(--ink)}
+
+/* music */
+.music{background:var(--night);color:var(--on-night);padding:var(--space) 0}
+.music a{color:var(--sun)}
+.music :focus-visible{outline-color:var(--sun)}
+.music__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px;margin-top:30px}
+.music article{border:3px solid var(--on-night);padding:26px;display:flex;flex-direction:column;gap:10px}
+.music article:nth-child(2){border-color:var(--sun)}
+.music h3{font-size:28px}
+.music .btn--line{box-shadow:5px 5px 0 var(--sun)}
+
+/* menu */
+.menu{padding:var(--space) 0}
+.menu__grid{display:flex;flex-wrap:wrap;gap:36px;margin-top:20px}
+.menu__cols{flex:2 1 520px;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:30px}
+.msec h3{font-size:34px;background:var(--sun);display:inline-block;padding:4px 12px;margin-bottom:10px}
+.msec ul{list-style:none;margin:0;padding:0}
+.msec li{display:grid;grid-template-columns:1fr auto;gap:4px 14px;padding:12px 0;border-bottom:3px solid var(--slab)}
+.msec .nm{font-weight:700;font-size:20px}
+.msec .pr{font-family:var(--font-display);font-size:22px}
+.msec .ds{grid-column:1/2;color:var(--muted);font-size:17px}
+.msec .add{grid-column:2/3;justify-self:end}
+.add{min-height:44px;min-width:44px;padding:6px 14px;border:3px solid var(--ink);background:var(--white);color:var(--ink);font:700 17px var(--font-body);cursor:pointer;border-radius:var(--radius)}
+.add:hover{background:var(--aqua);color:var(--white)}
+.menu-note{margin-top:22px;color:var(--muted);font-size:17px}
+.order{flex:1 1 300px;min-width:0;background:var(--white);border:4px solid var(--ink);padding:24px;align-self:flex-start;box-shadow:8px 8px 0 var(--aqua)}
+.order h3{font-size:30px;margin:12px 0 6px}
+.order-list{list-style:none;margin:10px 0;padding:0}
+.order-list li{display:flex;align-items:center;gap:8px;padding:6px 0;border-bottom:2px solid var(--slab)}
+.order-name{flex:1;font-weight:700}
+.order-list button{min-width:44px;min-height:44px;border:3px solid var(--ink);background:var(--concrete);color:var(--ink);font-size:22px;cursor:pointer;border-radius:var(--radius)}
+.order-empty{color:var(--muted)}
+
+/* gift */
+.gift{background:var(--aqua);color:var(--white);padding:72px 0}
+.gift :focus-visible{outline-color:var(--sun)}
+.gift__in{display:flex;flex-wrap:wrap;gap:30px;align-items:center;justify-content:space-between}
+.gift h2{font-size:clamp(34px,5vw,58px)}
+.giftbox{background:var(--white);color:var(--ink);border:4px solid var(--ink);padding:24px;flex:1 1 340px;max-width:520px;min-width:0}
+.form{display:grid;gap:14px;margin-top:12px}
+.form label{display:flex;flex-direction:column;gap:6px;font-weight:700}
+.form input{font:inherit;font-size:19px;min-height:48px;padding:8px 12px;border:3px solid var(--ink);background:var(--white);color:var(--ink);border-radius:var(--radius);width:100%;min-width:0}
+
+/* panels */
+.gallery{padding:var(--space) 0}
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px;margin-top:24px}
+.panels figure{margin:0;display:flex;flex-direction:column;gap:10px}
+.panels svg{width:100%;height:auto;display:block;border:4px solid var(--ink)}
+.panels figcaption{color:var(--muted);font-size:17px}
+
+/* visit */
+.visit{background:var(--night);color:var(--on-night);padding:var(--space) 0}
+.visit a{color:var(--sun)}
+.visit :focus-visible{outline-color:var(--sun)}
+.visit__grid{display:flex;flex-wrap:wrap;gap:40px}
+.visit__info{flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:26px}
+.visit h3{font-size:26px;color:var(--sun);margin-bottom:6px}
+.visit address{font-style:normal;font-size:21px}
+.visit a.big{font-weight:700;font-size:21px;display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+.map{flex:1 1 420px;min-width:0;min-height:380px;border:4px solid var(--sun);overflow:hidden}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+
+/* footer */
+.foot{padding:48px 0 40px}
+.foot__in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px}
+.foot__name{font-family:var(--font-display);font-size:30px;text-transform:uppercase}
+.foot p{color:var(--muted)}
+.foot nav{display:flex;flex-wrap:wrap;gap:6px}
+.foot nav a{font-weight:700;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;color:var(--ink)}
+.foot__credit{margin-top:30px}
+@media (max-width:560px){ .head nav .btn{margin-left:0} }
+
+
+/* december music list */
+.gigs{margin-top:34px}
+.gigs h3{margin-bottom:6px}
+.gig-list{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:10px 24px}
+.gig-list li{padding:10px 0;border-top:1px solid currentColor}
+.gig-when{display:block;font-weight:700}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<!-- SECTION: directory banner -->
+<div class="dirbar" role="region" aria-label="About this page">
+  <div class="dirbar__in">
+    <img src="images/art-alive-logo.png" alt="Art Alive Studios" width="76" height="36">
+    <p>Asbury Park Directory by Art Alive Studios<!-- CLAIM --> · Is this your business? <a href="tel:+17329171775">Claim this page: 732-917-1775</a><!-- /CLAIM --></p>
+    <a href="/directory/">See the full directory</a>
+  </div>
+</div>
+
+<!-- SECTION: header -->
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href="#main">LOW <span>DIVE</span></a>
+    <nav aria-label="Main">
+      <a href="#music">Music</a>
+      <a href="#menu">Food</a>
+      <a href="#giftcards" data-wire-btn="giftcards">Gift cards</a>
+      <a href="#visit">Visit</a>
+      <a class="btn btn--fill" href="#order" data-wire-btn="order">Order food</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- SECTION: hero -->
+  <div class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <p><span class="tag">On the boardwalk · Asbury Park</span></p>
+        <h1 id="hero-title">Concrete bar. <em>Free local music.</em></h1>
+        <p class="lead">A small bar that opens straight onto the boardwalk and the beach, with live bands, DJs, a deck, bright wall art and a short menu of boardwalk food.</p>
+        <div class="actions">
+          <a class="btn btn--fill" href="#music">Who's playing</a>
+          <a class="btn btn--line" href="#menu">See the food</a>
+        </div>
+      </div>
+      <div class="hero__art">
+        <svg viewBox="0 0 400 440" aria-hidden="true" focusable="false">
+          <rect width="400" height="440" fill="#CFCBC2"/>
+          <g stroke="#B9B4AA" stroke-width="2"><path d="M0 110 H400 M0 220 H400 M0 330 H400"/><path d="M133 0 V440 M266 0 V440"/></g>
+          <circle cx="300" cy="100" r="62" fill="#FFC83D"/>
+          <path d="M40 60 L180 30 L150 170 Z" fill="#B02A18"/>
+          <rect x="40" y="200" width="120" height="120" fill="#0A6E69" transform="rotate(-8 100 260)"/>
+          <path d="M210 230 C250 190 300 270 360 220 L360 300 C300 350 250 270 210 310 Z" fill="#161616"/>
+          <g fill="#161616"><rect x="196" y="120" width="70" height="104" rx="6"/></g>
+          <circle cx="231" cy="150" r="16" fill="#E2DFD8"/><circle cx="231" cy="196" r="22" fill="#E2DFD8"/><circle cx="231" cy="196" r="8" fill="#161616"/>
+          <path d="M0 380 C70 360 130 400 200 382 S330 360 400 384 L400 440 L0 440Z" fill="#0A6E69"/>
+          <path d="M0 404 C70 388 130 424 200 408 S330 388 400 410 L400 440 L0 440Z" fill="#FAF9F6"/>
+          <text x="22" y="372" font-family="Archivo Black, Impact, sans-serif" font-size="40" fill="#161616">LOW DIVE</text>
+        </svg>
+      </div>
+    </section>
+  </div>
+
+  <!-- SECTION: music -->
+  <section class="music" id="music" aria-labelledby="music-title">
+    <div class="wrap">
+      <p><span class="tag">Live</span></p>
+      <h2 id="music-title" class="big">Bands and DJs, no cover.</h2>
+      <p class="lead">Local live music and DJs fill the calendar all month. Plans change, so check Low Dive's Instagram for tonight's line-up.</p>
+      <div class="music__grid">
+        <article><h3>Tonight</h3><p>The current line-up is posted on Instagram.</p><a class="btn btn--line" href="https://www.instagram.com/lowdiveap/">See Instagram</a></article>
+        <article><h3>Play here</h3><p>Bands and DJs can ask about booking by email. Use the subject “Low Dive Music Booking Inquiry”.</p><a href="mailto:info@mazi401.com?subject=Low%20Dive%20Music%20Booking%20Inquiry">info@mazi401.com</a></article>
+      </div>
+      <div class="gigs">
+        <h3>Coming up this December</h3>
+        <p>As posted on Low Dive's own music calendar. Shows run Thursday to Sunday; check Instagram for any changes.</p>
+        <ul class="gig-list">
+          <li><span class="gig-when">Sat Dec 12, 1 PM</span> Neon Garage</li>
+          <li><span class="gig-when">Sat Dec 12, 9 PM</span> Boardwalk Boogie Xmas Party with Foggy Notion</li>
+          <li><span class="gig-when">Sun Dec 13, 1 PM</span> The Good Guys</li>
+          <li><span class="gig-when">Thu Dec 17, 8 PM</span> Forced to Joust + Great Oblivion</li>
+          <li><span class="gig-when">Fri Dec 18, 9 PM</span> Jewels Gold + Ella Ross + Sofani</li>
+          <li><span class="gig-when">Sat Dec 19, 1 PM</span> Zimmer + Galeen</li>
+          <li><span class="gig-when">Sat Dec 19, 9 PM</span> Yacht Rock with Atom Worth</li>
+          <li><span class="gig-when">Sun Dec 20, 1 PM</span> Jesse Ryan Duo</li>
+          <li><span class="gig-when">Thu Dec 24, 8 PM</span> The Yule Log</li>
+          <li><span class="gig-when">Fri Dec 25, 9 PM</span> Ho, Ho, Ho</li>
+          <li><span class="gig-when">Sat Dec 26, 1 PM</span> The Boardwalk Social Club</li>
+          <li><span class="gig-when">Sat Dec 26, 9 PM</span> Christmas Hangover with Clementine + More</li>
+          <li><span class="gig-when">Sun Dec 27, 1 PM</span> Groove Vultures</li>
+          <li><span class="gig-when">Thu Dec 31, 10 PM</span> New Year's Eve with Adam Jay</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: menu + order -->
+  <section class="menu" id="menu" aria-labelledby="menu-title">
+    <div class="wrap">
+      <p><span class="tag">Food</span></p>
+      <h2 id="menu-title" class="big">Boardwalk eats.</h2>
+      <div class="menu__grid">
+        <div class="menu__cols">
+        <div class="msec">
+          <h3>Handhelds</h3>
+          <ul>
+            <li><span class="nm">CheeseSteak</span><span class="pr">$15</span><span class="ds">Thinly sliced beef, peppers, onions, Cheez Whiz</span><button class="add" type="button" data-add="CheeseSteak" aria-label="Add CheeseSteak to your order list">Add</button></li>
+            <li><span class="nm">Low Dive Burger</span><span class="pr">$14</span><span class="ds">Smash burger, cheddar, BBQ sauce, frizzled onions, sliced tomato</span><button class="add" type="button" data-add="Low Dive Burger" aria-label="Add Low Dive Burger to your order list">Add</button></li>
+            <li><span class="nm">Chicken Caesar Wrap</span><span class="pr">$15</span><span class="ds">Grilled chicken, croutons, Parmesan, housemade Caesar</span><button class="add" type="button" data-add="Chicken Caesar Wrap" aria-label="Add Chicken Caesar Wrap to your order list">Add</button></li>
+            <li><span class="nm">Pork Roll + Egg + Cheese</span><span class="pr">$12</span><span class="ds">Thinly sliced pork roll, American cheese, fried egg, brioche</span><button class="add" type="button" data-add="Pork Roll + Egg + Cheese" aria-label="Add Pork Roll + Egg + Cheese to your order list">Add</button></li>
+            <li><span class="nm">Elote Hot Dog</span><span class="pr">$10</span><span class="ds">Fried Sabrett hot dog, cotija cheese, corn, lime, Tajin</span><button class="add" type="button" data-add="Elote Hot Dog" aria-label="Add Elote Hot Dog to your order list">Add</button></li>
+            <li><span class="nm">Cheese Quesadilla</span><span class="pr">$12</span><span class="ds">Pico, sour cream. Add grilled chicken +$5</span><button class="add" type="button" data-add="Cheese Quesadilla" aria-label="Add Cheese Quesadilla to your order list">Add</button></li>
+          </ul>
+        </div>
+        <div class="msec">
+          <h3>Snacks</h3>
+          <ul>
+            <li><span class="nm">Walking Taco</span><span class="pr">$12</span><span class="ds">Nacho cheese Doritos, ground beef, queso, cheddar, lettuce, tomato, onion, sour cream</span><button class="add" type="button" data-add="Walking Taco" aria-label="Add Walking Taco to your order list">Add</button></li>
+            <li><span class="nm">Loaded Tater Tots</span><span class="pr">$14</span><span class="ds">Tater tots, bacon, cheese sauce, sriracha ranch, green onions</span><button class="add" type="button" data-add="Loaded Tater Tots" aria-label="Add Loaded Tater Tots to your order list">Add</button></li>
+            <li><span class="nm">Chicken Wings</span><span class="pr">$15</span><span class="ds">Buffalo, BBQ, sweet chili or dry rub, with blue cheese or ranch</span><button class="add" type="button" data-add="Chicken Wings" aria-label="Add Chicken Wings to your order list">Add</button></li>
+            <li><span class="nm">Chicken Fingers + Fries</span><span class="pr">$14</span><span class="ds">Plain with honey mustard, or tossed in dry rub, buffalo, BBQ or sweet chili</span><button class="add" type="button" data-add="Chicken Fingers + Fries" aria-label="Add Chicken Fingers + Fries to your order list">Add</button></li>
+            <li><span class="nm">Crinkle Cut Fries</span><span class="pr">$8</span><span class="ds"></span><button class="add" type="button" data-add="Crinkle Cut Fries" aria-label="Add Crinkle Cut Fries to your order list">Add</button></li>
+            <li><span class="nm">Tater Tots</span><span class="pr">$8</span><span class="ds"></span><button class="add" type="button" data-add="Tater Tots" aria-label="Add Tater Tots to your order list">Add</button></li>
+            <li><span class="nm">Sweet Potato Fries</span><span class="pr">$8</span><span class="ds">On the online ordering menu</span><button class="add" type="button" data-add="Sweet Potato Fries" aria-label="Add Sweet Potato Fries to your order list">Add</button></li>
+            <li><span class="nm">Onion Rings</span><span class="pr">$8</span><span class="ds">On the online ordering menu</span><button class="add" type="button" data-add="Onion Rings" aria-label="Add Onion Rings to your order list">Add</button></li>
+          </ul>
+        </div>
+        </div>
+        <div class="order" id="order" data-wire="order" data-order>
+          <span class="soon">Online ordering coming soon</span>
+          <h3>Your order</h3>
+          <p class="order-empty">Tap Add on the menu to start a list.</p>
+          <ul class="order-list" aria-label="Items in your order"></ul>
+          <p class="sr-only" aria-live="polite" data-order-live></p>
+          <form data-ph="Online ordering isn't switched on yet. To order now, please call 732-455-3275.">
+            <button class="btn btn--fill" type="submit">Send order</button>
+            <p class="status-msg" role="status" data-status></p>
+          </form>
+        </div>
+      </div>
+      <p class="menu-note">Menu from Low Dive, October 2026. Prices and items may change. Low Dive doesn&#x27;t publish its drinks list or drink prices online; ask at the bar.</p>
+    </div>
+  </section>
+
+  <!-- SECTION: gift cards -->
+  <section class="gift" id="giftcards" aria-labelledby="gift-title">
+    <div class="wrap gift__in">
+      <div>
+        <h2 id="gift-title">Gift a round.</h2>
+        <p class="lead">Low Dive gift cards.</p>
+      </div>
+      <div class="giftbox" data-wire="giftcards">
+        <span class="soon">Online gift cards coming soon</span>
+        <form class="form" data-ph="Online gift cards aren't switched on yet. To buy one now, please call 732-455-3275.">
+          <label>Amount in dollars<input type="number" name="amount" min="5" step="5" inputmode="numeric"></label>
+          <label>Who is it for?<input type="text" name="to"></label>
+          <button class="btn btn--fill" type="submit">Get a gift card</button>
+          <p class="status-msg" role="status" data-status></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: photo panels (designed panels until the owner says yes) -->
+  <section class="gallery" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <p><span class="tag">The spot</span></p>
+      <h2 id="gallery-title" class="big">Sand, deck, wall art.</h2>
+      <div class="panels">
+        <figure>
+          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
+            <rect width="400" height="300" fill="#0A6E69"/>
+            <rect y="190" width="400" height="110" fill="#E2DFD8"/>
+            <g fill="#9C9686"><rect y="190" width="400" height="10"/><rect y="230" width="400" height="6"/><rect y="266" width="400" height="6"/></g>
+            <circle cx="320" cy="80" r="40" fill="#FFC83D"/>
+            <path d="M0 170 C60 150 120 186 200 166 S330 150 400 172 L400 190 L0 190Z" fill="#FAF9F6"/>
+          </svg>
+          <figcaption>The deck, right on the boardwalk</figcaption>
+        </figure>
+        <figure>
+          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
+            <rect width="400" height="300" fill="#FAF9F6"/>
+            <path d="M0 0 H180 L60 300 H0Z" fill="#B02A18"/>
+            <circle cx="260" cy="120" r="80" fill="#FFC83D"/>
+            <rect x="200" y="180" width="160" height="90" fill="#0A6E69" transform="rotate(6 280 225)"/>
+            <path d="M120 40 L170 140 L70 140Z" fill="#161616"/>
+          </svg>
+          <figcaption>Bright wall art on concrete</figcaption>
+        </figure>
+        <figure>
+          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
+            <rect width="400" height="300" fill="#161616"/>
+            <rect x="70" y="160" width="260" height="20" fill="#CFCBC2"/>
+            <rect x="110" y="60" width="44" height="100" fill="#B02A18"/>
+            <circle cx="132" cy="96" r="14" fill="#161616"/><circle cx="132" cy="136" r="16" fill="#161616"/>
+            <path d="M230 160 V90 M230 90 l30 -20" stroke="#F4F2EC" stroke-width="6" stroke-linecap="round"/>
+            <circle cx="262" cy="68" r="12" fill="#FFC83D"/>
+            <g fill="#FFC83D"><circle cx="60" cy="40" r="5"/><circle cx="340" cy="50" r="5"/><circle cx="300" cy="240" r="5"/></g>
+          </svg>
+          <figcaption>Local bands and DJs</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: visit -->
+  <section class="visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap visit__grid">
+      <div class="visit__info">
+        <h2 id="visit-title" class="big">Find us on the boards.</h2>
+        <div>
+          <h3>Where</h3>
+          <address>1000 Ocean Ave, on the boardwalk<br>Asbury Park, NJ 07712</address>
+          <a class="big" href="https://www.google.com/maps/search/?api=1&amp;query=Low%20Dive%201000%20Ocean%20Ave%20Asbury%20Park%20NJ">Get directions</a>
+        </div>
+        <div>
+          <h3>When</h3>
+          <p><span class="ph">[CONFIRM HOURS]</span></p>
+        </div>
+        <div>
+          <h3>Call</h3>
+          <a class="big" href="tel:+17324553275">732-455-3275</a>
+        
+          <p style="margin-top:18px">Sister spots in the directory: <a href="/palmetto-kitchen-bar/">Palmetto</a> and <a href="/the-black-swan-public-house/">The Black Swan</a>.</p>
+        </div>
+      </div>
+      <div class="map">
+        <iframe title="Map showing Low Dive at 1000 Ocean Ave, Asbury Park" src="https://www.google.com/maps?q=Low%20Dive%201000%20Ocean%20Ave%20Asbury%20Park%20NJ&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- SECTION: footer -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__in">
+      <div>
+        <p class="foot__name">Low Dive</p>
+        <p>Boardwalk bar with free local live music, Asbury Park.</p>
+      </div>
+      <nav aria-label="Social and official website">
+        <a href="https://www.instagram.com/lowdiveap/">Instagram</a>
+        <a href="https://www.facebook.com/LowDiveAP/">Facebook</a>
+        <a href="https://www.lowdiveap.com/">Official website</a>
+      </nav>
+    </div>
+    <div class="foot__credit"><a class="aa-credit" href="/directory/"><img src="images/art-alive-logo.png" alt="" width="76" height="36"><span>Part of the Asbury Park Directory by Art Alive Studios</span></a></div>
+  </div>
+</footer>
+<script>
+/* === WIRING: set mode to "live" to send these buttons to the owner's own pages === */
+const WIRE = { mode: "placeholder", live: {"order": "https://order.toasttab.com/online/the-break-low-dive-1000-ocean-ave", "giftcards": "https://www.toasttab.com/the-break-low-dive-1000-ocean-ave/giftcards"} };
+
+(function () {
+  /* Live mode: point buttons at the owner's pages and hide the in-page panels */
+  if (WIRE.mode === "live") {
+    Object.keys(WIRE.live).forEach(function (key) {
+      var url = WIRE.live[key];
+      if (!url) return;
+      document.querySelectorAll('[data-wire-btn="' + key + '"]').forEach(function (a) { a.href = url; });
+      document.querySelectorAll('[data-wire="' + key + '"]').forEach(function (p) { p.hidden = true; });
+      if (key === "order") document.querySelectorAll("[data-add]").forEach(function (b) { b.hidden = true; });
+    });
+  }
+
+  /* Placeholder forms never send anything: show a polite message instead */
+  document.querySelectorAll("form[data-ph]").forEach(function (f) {
+    f.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var out = f.querySelector("[data-status]");
+      if (out) out.textContent = f.getAttribute("data-ph");
+    });
+  });
+
+  /* Order list (no prices, no payment) */
+  var panel = document.querySelector("[data-order]");
+  if (panel) {
+    var list = panel.querySelector(".order-list");
+    var empty = panel.querySelector(".order-empty");
+    var live = panel.querySelector("[data-order-live]");
+    var items = [];
+    function find(n) { for (var i = 0; i < items.length; i++) if (items[i].name === n) return items[i]; return null; }
+    function render() {
+      list.innerHTML = "";
+      items.forEach(function (it) {
+        var li = document.createElement("li");
+        var s = document.createElement("span"); s.className = "order-name"; s.textContent = it.name;
+        var q = document.createElement("span"); q.className = "order-qty"; q.textContent = "× " + it.qty;
+        var minus = document.createElement("button"); minus.type = "button"; minus.textContent = "−"; minus.setAttribute("aria-label", "One fewer " + it.name); minus.dataset.dec = it.name;
+        var plus = document.createElement("button"); plus.type = "button"; plus.textContent = "+"; plus.setAttribute("aria-label", "One more " + it.name); plus.dataset.inc = it.name;
+        li.append(s, q, minus, plus); list.appendChild(li);
+      });
+      empty.hidden = items.length > 0;
+    }
+    function count() { return items.reduce(function (a, b) { return a + b.qty; }, 0); }
+    function add(n) { var it = find(n); if (it) it.qty++; else items.push({ name: n, qty: 1 }); render(); live.textContent = "Added " + n + ". " + count() + " in your list."; }
+    document.addEventListener("click", function (e) {
+      var b = e.target.closest("[data-add]");
+      if (b) { add(b.getAttribute("data-add")); return; }
+      var inc = e.target.closest("[data-inc]"), dec = e.target.closest("[data-dec]");
+      if (inc) add(inc.dataset.inc);
+      if (dec) {
+        var it = find(dec.dataset.dec);
+        if (it) { it.qty--; if (it.qty < 1) items.splice(items.indexOf(it), 1); render(); live.textContent = "Removed one " + dec.dataset.dec + ". " + count() + " in your list."; }
+      }
+    });
+    var pick = panel.querySelector("[data-pick]");
+    if (pick) pick.addEventListener("click", function () { var sel = panel.querySelector("select"); if (sel && sel.value) add(sel.value); });
+  }
+
+})();
+</script>
+</body>
+</html>

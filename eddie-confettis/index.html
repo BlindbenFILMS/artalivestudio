@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Eddie Confetti&#x27;s Ice Cream &amp; Cafe · Asbury Park Boardwalk</title>
+  <meta name="description" content="Eddie Confetti&#x27;s Ice Cream &amp; Cafe at 1100 North Ocean Avenue on the Asbury Park Boardwalk: over 42 flavours of classic, vegan and no-sugar-added ice cream, sundaes, shakes, slushies and specialty coffee.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- FONTS: change the families here and in the THEME block -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito+Sans:wght@400;700;800&display=swap">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "IceCreamShop",
+  "name": "Eddie Confetti's Ice Cream & Cafe",
+  "description": "Boardwalk ice cream parlour and cafe: hand-scooped ice cream (classic, vegan, no-sugar-added), soft serve, frozen yogurt and sorbet, sundaes and banana splits, milkshakes, malts, slushies, smoothies and specialty coffee.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1100 North Ocean Avenue",
+    "addressLocality": "Asbury Park",
+    "addressRegion": "NJ",
+    "postalCode": "07712",
+    "addressCountry": "US"
+  },
+  "telephone": "+1-732-361-7670",
+  "url": "https://eddieconfettinj.com",
+  "openingHours": "Mo-Su 11:00-24:00",
+  "servesCuisine": "Ice cream, Coffee",
+  "sameAs": [
+    "https://www.instagram.com/eddieconfettiicecream/"
+  ]
+}
+  </script>
+  <style>
+:root{
+  /* === THEME: colours, fonts, sizes. Edit here === */
+  --cream: #FFF8EE;
+  --paper: #FFFFFF;
+  --ink: #2B1A1F;
+  --muted: #5B4A4F;
+  --berry: #A3154F;
+  --berry-dark: #7C0F3C;
+  --pink: #F7C6D9;
+  --mint: #CDEFE3;
+  --mint-ink: #0F5B46;
+  --lemon: #FFE89A;
+  --sky: #CFE6FF;
+  --cream-soft: #EADBDF;
+  --ph-bg: #FFF1C9;
+  --ph-ink: #2B1A1F;
+  --font-display: 'Fredoka', 'Trebuchet MS', sans-serif;
+  --font-body: 'Nunito Sans', system-ui, sans-serif;
+  --radius: 22px;
+  --radius-sm: 12px;
+  --gap: 24px;
+  --section-pad: 84px;
+  --aa-dark: #15191F;
+  --aa-light: #F2F1EE;
+  --aa-gold: #FFD27A;
+  --aa-white: #FFFFFF;
+}
+
+/* Directory banner and Art Alive credit (keep) */
+.skip{position:absolute;left:12px;top:-140px;z-index:100;background:var(--aa-white);color:var(--aa-dark);padding:12px 18px;border-radius:8px;font-weight:700;font-size:18px;text-decoration:none;border:3px solid var(--aa-dark)}
+.skip:focus{top:12px}
+.dirbar{background:var(--aa-dark);color:var(--aa-light);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.45;font-weight:500}
+.dirbar__in{max-width:1200px;margin:0 auto;padding:6px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 18px;text-align:center}
+.dirbar img{height:36px;width:auto;display:block}
+.dirbar p{margin:0}
+.dirbar a{color:var(--aa-gold);font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+.dirbar a:hover{color:var(--aa-white)}
+.dirbar a:focus-visible,.aa-credit:focus-visible{outline:3px solid var(--aa-gold);outline-offset:3px}
+.aa-credit{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;min-height:44px;padding:6px 14px 6px 6px;border-radius:10px;background:var(--aa-dark);color:var(--aa-light) !important;text-decoration:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;font-weight:600;line-height:1.3}
+.aa-credit img{height:36px;width:auto;display:block;border-radius:6px}
+.aa-credit:hover span{text-decoration:underline}
+/* Placeholder chips and wired panels */
+.ph{display:inline-block;background:var(--ph-bg);color:var(--ph-ink);border:2px dashed var(--ph-ink);font-weight:700;padding:2px 10px;border-radius:6px}
+.soon{display:inline-block;font-size:17px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:999px;background:var(--ph-bg);color:var(--ph-ink)}
+.wire-msg{margin-top:14px;font-weight:700;min-height:1em}
+.wire-msg:empty{display:none}
+.wire-msg:not(:empty){padding:14px 18px;border-radius:10px;background:var(--ph-bg);color:var(--ph-ink)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--font-body);font-size:18px;line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:var(--font-display);font-weight:600;line-height:1.05;margin:0}
+p{margin:0}
+a{color:var(--berry)}
+a:hover{color:var(--berry-dark)}
+:focus-visible{outline:3px solid var(--berry);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.eyebrow{font-size:17px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--berry)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border-radius:999px;font-weight:800;font-size:19px;text-decoration:none;border:3px solid var(--berry);font-family:var(--font-body);cursor:pointer;transition:transform .15s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn--fill{background:var(--berry);color:var(--paper)}
+.btn--fill:hover{background:var(--berry-dark);border-color:var(--berry-dark);color:var(--paper)}
+.btn--line{background:var(--paper);color:var(--ink);border-color:var(--ink)}
+
+/* header */
+.head{background:var(--paper);border-bottom:3px solid var(--ink)}
+.head .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:12px;padding-bottom:12px}
+.brand{display:inline-flex;flex-direction:column;text-decoration:none;color:var(--ink);min-height:48px;justify-content:center}
+.brand b{font-family:var(--font-display);font-size:32px;font-weight:700;line-height:1}
+.brand b span{color:var(--berry)}
+.brand small{font-size:16px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.head nav{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.head nav a{color:var(--ink);text-decoration:none;font-weight:800;padding:10px 14px;min-height:44px;display:inline-flex;align-items:center;border-radius:999px}
+.head nav a:hover{background:var(--pink)}
+.head nav .btn{color:var(--paper);margin-left:6px;min-height:48px}
+
+/* hero */
+.hero{padding:56px 0 72px}
+.hero .wrap{display:flex;flex-wrap:wrap;gap:44px;align-items:center}
+.hero__text{flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:22px}
+.hero h1{font-size:clamp(48px,7.4vw,92px);letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--berry)}
+.hero__lede{font-size:22px;max-width:30em}
+.actions{display:flex;flex-wrap:wrap;gap:14px}
+.hero__art{flex:1 1 340px;max-width:460px;min-width:0}
+.hero__art svg{width:100%;height:auto;display:block}
+
+/* ribbon of facts */
+.ribbon{background:var(--ink);color:var(--cream)}
+.ribbon ul{list-style:none;margin:0 auto;max-width:1160px;padding:18px 22px;display:flex;flex-wrap:wrap;gap:10px 32px;justify-content:center;font-weight:800;font-size:19px}
+
+/* menu */
+.menu{padding:var(--section-pad) 0}
+.menu h2,.order h2,.visit h2,.scoops h2{font-size:clamp(40px,5.6vw,66px);margin:10px 0 14px}
+.menu__intro{font-size:20px;max-width:42em;color:var(--muted)}
+.menu__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:var(--gap);margin-top:40px}
+.card{background:var(--paper);border:3px solid var(--ink);border-radius:var(--radius);padding:28px;display:flex;flex-direction:column;gap:12px}
+.card--pink{background:var(--pink)}
+.card--mint{background:var(--mint)}
+.card--lemon{background:var(--lemon)}
+.card--sky{background:var(--sky)}
+.card h3{font-size:32px}
+.card .note{font-size:18px}
+.flavours{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.flavours li{background:var(--paper);border:2px solid var(--ink);border-radius:999px;padding:4px 14px;font-weight:700;font-size:17px}
+.list{margin:0;padding-left:1.2em}
+.list li{margin:2px 0}
+.subhead{font-family:var(--font-display);font-size:22px;font-weight:600;margin-top:6px}
+.menu__foot{margin-top:28px;font-size:17px;color:var(--muted)}
+.price-note{margin-top:18px;font-size:19px}
+
+/* scoops (designed panels in place of photos) */
+.scoops{background:var(--paper);border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);padding:var(--section-pad) 0}
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:var(--gap);margin-top:34px}
+.panels figure{margin:0;display:flex;flex-direction:column;gap:10px}
+.panels svg{width:100%;height:auto;display:block;border-radius:var(--radius);border:3px solid var(--ink)}
+.panels figcaption{font-weight:700;color:var(--muted)}
+
+/* order */
+.order{padding:var(--section-pad) 0}
+.order__box{background:var(--mint);border:3px solid var(--ink);border-radius:var(--radius);padding:32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.field label{font-weight:800}
+.field select,.field input{font:inherit;font-size:18px;min-height:48px;padding:8px 12px;border:2px solid var(--ink);border-radius:var(--radius-sm);background:var(--paper);color:var(--ink);max-width:100%}
+.tray{background:var(--paper);border:2px dashed var(--ink);border-radius:var(--radius-sm);padding:20px;min-height:160px}
+.tray h3{font-size:26px;margin-bottom:10px}
+.tray ul{margin:0;padding:0;list-style:none}
+.tray li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:6px 0;border-bottom:1px solid var(--pink)}
+.tray li button{min-height:44px;min-width:44px;border:2px solid var(--ink);border-radius:999px;background:var(--paper);font:inherit;font-weight:800;cursor:pointer;color:var(--ink)}
+.tray .empty{color:var(--muted)}
+.order__call{margin-top:14px}
+
+/* visit */
+.visit{background:var(--ink);color:var(--cream);padding:var(--section-pad) 0}
+.visit .eyebrow{color:var(--lemon)}
+.visit__grid{display:flex;flex-wrap:wrap;gap:40px}
+.visit__info{flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:26px}
+.visit h2{color:var(--paper)}
+.visit h3{font-size:26px;color:var(--pink);margin-bottom:6px}
+.visit address{font-style:normal;font-size:20px}
+.visit a{color:var(--paper);font-weight:800;font-size:21px;display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+.visit a:hover{color:var(--lemon)}
+.visit :focus-visible{outline-color:var(--lemon)}
+.hours{border-collapse:collapse;font-size:19px}
+.hours td{padding:4px 18px 4px 0}
+.visit .small{color:var(--cream-soft);font-size:18px;margin-top:6px}
+.map{flex:1 1 420px;min-width:0;min-height:380px;border:3px solid var(--pink);border-radius:var(--radius);overflow:hidden}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+
+/* footer */
+.foot{padding:44px 0 40px}
+.foot__in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:flex-start}
+.foot__name{font-family:var(--font-display);font-size:30px;font-weight:700}
+.foot p{color:var(--muted)}
+.foot nav{display:flex;flex-wrap:wrap;gap:6px}
+.foot nav a{font-weight:800;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center}
+.foot__credit{margin-top:28px}
+@media (max-width:560px){ .head nav{width:100%} .head nav .btn{margin-left:0} .order__box{padding:22px} }
+@media (prefers-reduced-motion: reduce){ .btn:hover{transform:none} }
+
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important;transition:none !important}
+}
+
+  /* own photo (enrich pass, 12 Dec 2026) */
+.hero__art img{display:block;width:100%;height:auto;border-radius:var(--radius);border:3px solid var(--ink)}
+/* === enrich pass (12 Dec 2026): quotes from the shop's own Reviews page. Colours from THEME === */
+.kind{padding:var(--section-pad) 0}
+.quotes{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:var(--gap)}
+.quotes blockquote{margin:0;font-size:20px;line-height:1.45}
+.quotes .who{margin:10px 0 0;font-weight:800}
+.src-note{font-size:17px;margin-top:20px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<!-- SECTION: directory banner -->
+<div class="dirbar" role="region" aria-label="About this page">
+  <div class="dirbar__in">
+    <img src="images/art-alive-logo.png" alt="Art Alive Studios" width="76" height="36">
+    <p>Asbury Park Directory by Art Alive Studios<!-- CLAIM --> · Is this your business? <a href="tel:+17329171775">Claim this page: 732-917-1775</a><!-- /CLAIM --></p>
+    <a href="/directory/">See the full directory</a>
+  </div>
+</div>
+
+<!-- SECTION: header -->
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href="#main"><b>Eddie <span>Confetti's</span></b><small>Ice Cream &amp; Cafe · Boardwalk</small></a>
+    <nav aria-label="Main">
+      <a href="#menu">Menu</a>
+      <a href="#scoops">Treats</a>
+      <a href="#visit">Visit</a>
+      <a class="btn btn--fill" href="#order" data-wire-btn="order">Start an order</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- SECTION: hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero__text">
+        <p class="eyebrow">1100 North Ocean Ave · Asbury Park Boardwalk</p>
+        <h1 id="hero-title">Everything's better <em>with ice cream.</em></h1>
+        <p class="hero__lede">Hand-scooped ice cream, sundaes, banana splits, milkshakes, slushies, smoothies and specialty coffee, right on the boardwalk next to Madam Marie's.</p>
+        <div class="actions">
+          <a class="btn btn--fill" href="#menu">See the flavours</a>
+          <a class="btn btn--line" href="tel:+17323617670">Call (732) 361-7670</a>
+        </div>
+      </div>
+      <div class="hero__art">
+        <img src="images/01.jpg" alt="Eddie Confetti's boardwalk stand: ice cream and coffee menu boards under blue gooseneck lamps, side panels listing smoothies, floats, sundaes and coffee drinks, over a wood-paneled counter" width="751" height="390">
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: quick facts -->
+  <div class="ribbon">
+    <ul aria-label="Quick facts">
+      <li>Over 42 flavours</li>
+      <li>Vegan and no-sugar-added choices</li>
+      <li>Soft serve and hard serve</li>
+      <li>Coffee from a local Asbury Park roaster</li>
+    </ul>
+  </div>
+
+  <!-- SECTION: menu -->
+  <section class="menu" id="menu" aria-labelledby="menu-title">
+    <div class="wrap">
+      <p class="eyebrow">The menu</p>
+      <h2 id="menu-title">Scoops, splits, shakes and coffee.</h2>
+      <p class="menu__intro">Classic, vegan and no-sugar-added ice cream, plus frozen yogurt and sorbet. Ask for a hard chocolate or cherry shell on top.</p>
+      <div class="menu__grid">
+        <article class="card card--pink" aria-labelledby="m-ice">
+          <h3 id="m-ice">Ice cream</h3>
+          <p class="note">Over 42 flavours, classic, vegan and no-sugar-added. Soft serve and hard serve, frozen yogurt and sorbet. Hard chocolate or cherry shell on request.</p>
+          <p class="subhead">Flavours on the menu</p>
+          <ul class="flavours">
+              <li>Oreo</li>
+              <li>Coffee</li>
+              <li>Banana</li>
+              <li>Caramel</li>
+              <li>Pistachio</li>
+              <li>Strawberry</li>
+              <li>Raspberry</li>
+              <li>Rocky road</li>
+              <li>Cake batter</li>
+              <li>Creamsicle</li>
+              <li>Vanilla bean</li>
+              <li>Almond Joy</li>
+              <li>Monster mint</li>
+              <li>Butter pecan</li>
+              <li>Cotton candy</li>
+              <li>Cookie dough</li>
+              <li>Cherry vanilla</li>
+              <li>Cinnamon bun</li>
+              <li>Salted caramel</li>
+              <li>Dark chocolate</li>
+              <li>Georgia peach</li>
+              <li>Coffee mud pie</li>
+              <li>Cookies &amp; cream</li>
+              <li>Chocolate brownie</li>
+              <li>Vanilla peanut butter</li>
+              <li>Banana peanut butter</li>
+              <li>Peanut butter brownie</li>
+              <li>Chocolate peanut butter</li>
+              <li>Peanut butter caramel cookie dough</li>
+          </ul>
+        </article>
+        <article class="card card--lemon" aria-labelledby="m-sundae">
+          <h3 id="m-sundae">Sundaes &amp; splits</h3>
+          <ul class="list">
+            <li>Banana split</li>
+            <li>Hot fudge sundae</li>
+          </ul>
+          <p class="subhead">Toppings</p>
+          <p>Candy, Hot fudge, Caramel, Fresh fruit, Brownie bites, Chopped nuts, Whipped cream, Graham crackers.</p>
+          <p class="subhead">Candy</p>
+          <p>M&amp;Ms, Sprinkles, Gummy bears, Reese&#x27;s Pieces, Reese&#x27;s Peanut Butter Cups.</p>
+        </article>
+        <article class="card card--sky" aria-labelledby="m-shake">
+          <h3 id="m-shake">Milkshakes, malts &amp; slushies</h3>
+          <p class="note">Any shake can be a malt. Slushies and fruit smoothies are made with locally sourced produce.</p>
+          <ul class="list">
+              <li>Chocolate peanut butter with Oreos</li>
+              <li>Cappuccino crunch with hot fudge</li>
+              <li>Cookie dough with cake crunch pieces</li>
+              <li>Red velvet with strawberries and cherries</li>
+              <li>Cotton candy with rainbow sprinkles</li>
+              <li>Slushies</li>
+              <li>Fruit smoothies</li>
+          </ul>
+        </article>
+        <article class="card card--mint" aria-labelledby="m-coffee">
+          <h3 id="m-coffee">Specialty coffee</h3>
+          <p class="note">Beans from a local Asbury Park roaster. Soy or almond milk on request; Torani syrups for espresso drinks.</p>
+          <ul class="list">
+              <li>Drip coffee</li>
+              <li>Iced coffee</li>
+              <li>Cold brew</li>
+              <li>Espresso</li>
+              <li>Cappuccino</li>
+              <li>Chai tea latte</li>
+              <li>Matcha tea latte</li>
+              <li>Hot chocolate</li>
+              <li>Chai freeze</li>
+              <li>Matcha freeze</li>
+              <li>Cappuccino freeze</li>
+          </ul>
+        </article>
+      </div>
+      <p class="price-note">Eddie Confetti's doesn't publish prices or cup and cone sizes online. Ask at the counter.</p>
+      <p class="menu__foot">Menu from Eddie Confetti's, December 2026. Prices and items may change.</p>
+    </div>
+  </section>
+
+  <!-- SECTION: treats (designed panels; photos go here once the owner says yes) -->
+  <section class="scoops" id="scoops" aria-labelledby="scoops-title">
+    <div class="wrap">
+      <p class="eyebrow">Boardwalk treats</p>
+      <h2 id="scoops-title">Pick your happy.</h2>
+      <div class="panels">
+        <figure>
+          <svg viewBox="0 0 300 300" aria-hidden="true" focusable="false">
+            <rect width="300" height="300" fill="#FFE89A"/>
+            <circle cx="36" cy="54" r="4" fill="#A3154F"/><circle cx="165" cy="136" r="4" fill="#F07AA7"/><circle cx="89" cy="228" r="4" fill="#3D7DD8"/><circle cx="286" cy="235" r="4" fill="#F07AA7"/><circle cx="22" cy="194" r="4" fill="#3D7DD8"/><rect x="224" y="277" width="14" height="6" rx="3" fill="#0F5B46" transform="rotate(143 231 280)"/><rect x="126" y="20" width="14" height="6" rx="3" fill="#0F5B46" transform="rotate(83 133 23)"/><circle cx="269" cy="269" r="4" fill="#F2B705"/><circle cx="101" cy="236" r="4" fill="#3D7DD8"/><rect x="194" y="189" width="14" height="6" rx="3" fill="#F2B705" transform="rotate(114 201 192)"/><rect x="212" y="244" width="14" height="6" rx="3" fill="#F07AA7" transform="rotate(63 219 247)"/><circle cx="263" cy="264" r="4" fill="#F07AA7"/><circle cx="240" cy="244" r="4" fill="#F2B705"/><circle cx="241" cy="257" r="4" fill="#0F5B46"/><rect x="93" y="145" width="14" height="6" rx="3" fill="#3D7DD8" transform="rotate(79 100 148)"/><circle cx="266" cy="273" r="4" fill="#F07AA7"/><circle cx="216" cy="167" r="4" fill="#0F5B46"/><circle cx="46" cy="182" r="4" fill="#A3154F"/><rect x="62" y="38" width="14" height="6" rx="3" fill="#F07AA7" transform="rotate(167 69 41)"/><circle cx="124" cy="62" r="4" fill="#F07AA7"/><circle cx="133" cy="115" r="4" fill="#A3154F"/><rect x="24" y="37" width="14" height="6" rx="3" fill="#F2B705" transform="rotate(92 31 40)"/><rect x="20" y="50" width="14" height="6" rx="3" fill="#A3154F" transform="rotate(17 27 53)"/><circle cx="18" cy="199" r="4" fill="#F2B705"/><rect x="88" y="102" width="14" height="6" rx="3" fill="#F07AA7" transform="rotate(177 95 105)"/><rect x="30" y="134" width="14" height="6" rx="3" fill="#0F5B46" transform="rotate(9 37 137)"/>
+            <rect x="40" y="170" width="220" height="60" rx="30" fill="#FFFFFF" stroke="#2B1A1F" stroke-width="5"/><path d="M60 175 C80 120 220 120 240 175" fill="#F2D27A" stroke="#2B1A1F" stroke-width="5"/><circle cx="100" cy="148" r="30" fill="#A3154F" stroke="#2B1A1F" stroke-width="5"/><circle cx="150" cy="140" r="30" fill="#FFF8EE" stroke="#2B1A1F" stroke-width="5"/><circle cx="200" cy="148" r="30" fill="#6B3A2A" stroke="#2B1A1F" stroke-width="5"/><circle cx="150" cy="100" r="12" fill="#D3203A" stroke="#2B1A1F" stroke-width="4"/><path d="M120 126 q30 18 60 0" stroke="#4A2516" stroke-width="7" fill="none" stroke-linecap="round"/>
+          </svg>
+          <figcaption>Banana splits with hot fudge</figcaption>
+        </figure>
+        <figure>
+          <svg viewBox="0 0 300 300" aria-hidden="true" focusable="false">
+            <rect width="300" height="300" fill="#CFE6FF"/>
+            <circle cx="129" cy="286" r="4" fill="#0F5B46"/><circle cx="250" cy="41" r="4" fill="#F07AA7"/><rect x="248" y="140" width="14" height="6" rx="3" fill="#F07AA7" transform="rotate(59 255 143)"/><rect x="248" y="284" width="14" height="6" rx="3" fill="#F07AA7" transform="rotate(121 255 287)"/><rect x="85" y="126" width="14" height="6" rx="3" fill="#0F5B46" transform="rotate(133 92 129)"/><rect x="15" y="40" width="14" height="6" rx="3" fill="#0F5B46" transform="rotate(151 22 43)"/><circle cx="23" cy="145" r="4" fill="#3D7DD8"/><rect x="206" y="226" width="14" height="6" rx="3" fill="#3D7DD8" transform="rotate(147 213 229)"/><rect x="76" y="195" width="14" height="6" rx="3" fill="#A3154F" transform="rotate(9 83 198)"/><circle cx="119" cy="140" r="4" fill="#3D7DD8"/><rect x="223" y="267" width="14" height="6" rx="3" fill="#3D7DD8" transform="rotate(146 230 270)"/><circle cx="216" cy="126" r="4" fill="#F2B705"/><circle cx="22" cy="151" r="4" fill="#F07AA7"/><rect x="175" y="285" width="14" height="6" rx="3" fill="#F07AA7" transform="rotate(145 182 288)"/><rect x="116" y="144" width="14" height="6" rx="3" fill="#F2B705" transform="rotate(31 123 147)"/><rect x="255" y="53" width="14" height="6" rx="3" fill="#F2B705" transform="rotate(17 262 56)"/><circle cx="85" cy="18" r="4" fill="#F2B705"/><circle cx="68" cy="30" r="4" fill="#F07AA7"/><circle cx="201" cy="177" r="4" fill="#F07AA7"/><rect x="26" y="166" width="14" height="6" rx="3" fill="#A3154F" transform="rotate(19 33 169)"/><rect x="282" y="24" width="14" height="6" rx="3" fill="#0F5B46" transform="rotate(104 289 27)"/><rect x="142" y="87" width="14" height="6" rx="3" fill="#A3154F" transform="rotate(86 149 90)"/><circle cx="78" cy="201" r="4" fill="#3D7DD8"/><rect x="205" y="60" width="14" height="6" rx="3" fill="#F07AA7" transform="rotate(129 212 63)"/><circle cx="129" cy="162" r="4" fill="#3D7DD8"/><circle cx="288" cy="181" r="4" fill="#A3154F"/>
+            <path d="M100 110 L120 260 L180 260 L200 110 Z" fill="#F7C6D9" stroke="#2B1A1F" stroke-width="5" stroke-linejoin="round"/><path d="M92 110 h116" stroke="#2B1A1F" stroke-width="6" stroke-linecap="round"/><path d="M100 110 C110 70 190 70 200 110" fill="#FFFFFF" stroke="#2B1A1F" stroke-width="5"/><rect x="160" y="30" width="10" height="70" rx="4" fill="#3D7DD8" stroke="#2B1A1F" stroke-width="4" transform="rotate(14 165 65)"/><circle cx="150" cy="70" r="11" fill="#D3203A" stroke="#2B1A1F" stroke-width="4"/>
+          </svg>
+          <figcaption>Milkshakes and malts</figcaption>
+        </figure>
+        <figure>
+          <svg viewBox="0 0 300 300" aria-hidden="true" focusable="false">
+            <rect width="300" height="300" fill="#CDEFE3"/>
+            <rect x="128" y="163" width="14" height="6" rx="3" fill="#A3154F" transform="rotate(101 135 166)"/><circle cx="54" cy="42" r="4" fill="#A3154F"/><circle cx="156" cy="38" r="4" fill="#0F5B46"/><rect x="149" y="96" width="14" height="6" rx="3" fill="#A3154F" transform="rotate(67 156 99)"/><rect x="21" y="141" width="14" height="6" rx="3" fill="#F2B705" transform="rotate(49 28 144)"/><rect x="156" y="198" width="14" height="6" rx="3" fill="#A3154F" transform="rotate(155 163 201)"/><rect x="206" y="267" width="14" height="6" rx="3" fill="#0F5B46" transform="rotate(45 213 270)"/><rect x="151" y="53" width="14" height="6" rx="3" fill="#F07AA7" transform="rotate(76 158 56)"/><rect x="157" y="167" width="14" height="6" rx="3" fill="#F07AA7" transform="rotate(49 164 170)"/><rect x="155" y="228" width="14" height="6" rx="3" fill="#3D7DD8" transform="rotate(41 162 231)"/><rect x="140" y="30" width="14" height="6" rx="3" fill="#A3154F" transform="rotate(11 147 33)"/><rect x="151" y="273" width="14" height="6" rx="3" fill="#F07AA7" transform="rotate(165 158 276)"/><rect x="183" y="82" width="14" height="6" rx="3" fill="#0F5B46" transform="rotate(17 190 85)"/><rect x="111" y="233" width="14" height="6" rx="3" fill="#F2B705" transform="rotate(47 118 236)"/><circle cx="172" cy="109" r="4" fill="#F2B705"/><circle cx="125" cy="150" r="4" fill="#F07AA7"/><rect x="70" y="177" width="14" height="6" rx="3" fill="#0F5B46" transform="rotate(74 77 180)"/><circle cx="29" cy="190" r="4" fill="#A3154F"/><rect x="175" y="17" width="14" height="6" rx="3" fill="#F2B705" transform="rotate(73 182 20)"/><circle cx="86" cy="218" r="4" fill="#F07AA7"/><rect x="158" y="106" width="14" height="6" rx="3" fill="#3D7DD8" transform="rotate(74 165 109)"/><rect x="203" y="89" width="14" height="6" rx="3" fill="#F2B705" transform="rotate(146 210 92)"/><circle cx="30" cy="240" r="4" fill="#0F5B46"/><rect x="193" y="156" width="14" height="6" rx="3" fill="#F07AA7" transform="rotate(24 200 159)"/><rect x="114" y="225" width="14" height="6" rx="3" fill="#0F5B46" transform="rotate(29 121 228)"/><circle cx="36" cy="94" r="4" fill="#F07AA7"/>
+            <path d="M90 120 L110 250 L190 250 L210 120 Z" fill="#FFFFFF" stroke="#2B1A1F" stroke-width="5" stroke-linejoin="round"/><rect x="82" y="104" width="136" height="18" rx="8" fill="#0F5B46" stroke="#2B1A1F" stroke-width="5"/><rect x="100" y="160" width="100" height="40" fill="#A3154F"/><text x="150" y="188" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="20" fill="#FFFFFF">COFFEE</text><path d="M130 90 c-8 -14 8 -20 0 -34 M160 90 c-8 -14 8 -20 0 -34" stroke="#2B1A1F" stroke-width="4" fill="none" stroke-linecap="round"/>
+          </svg>
+          <figcaption>Coffee and espresso drinks</figcaption>
+        </figure>
+        <figure>
+          <svg viewBox="0 0 300 300" aria-hidden="true" focusable="false">
+            <rect width="300" height="300" fill="#F7C6D9"/>
+            <circle cx="138" cy="191" r="4" fill="#F07AA7"/><rect x="135" y="34" width="14" height="6" rx="3" fill="#0F5B46" transform="rotate(28 142 37)"/><circle cx="134" cy="202" r="4" fill="#F07AA7"/><rect x="14" y="118" width="14" height="6" rx="3" fill="#3D7DD8" transform="rotate(71 21 121)"/><circle cx="207" cy="89" r="4" fill="#A3154F"/><circle cx="235" cy="72" r="4" fill="#0F5B46"/><circle cx="10" cy="115" r="4" fill="#0F5B46"/><circle cx="156" cy="168" r="4" fill="#0F5B46"/><rect x="112" y="101" width="14" height="6" rx="3" fill="#0F5B46" transform="rotate(98 119 104)"/><rect x="192" y="220" width="14" height="6" rx="3" fill="#0F5B46" transform="rotate(37 199 223)"/><rect x="177" y="162" width="14" height="6" rx="3" fill="#F07AA7" transform="rotate(150 184 165)"/><circle cx="181" cy="41" r="4" fill="#F2B705"/><rect x="254" y="169" width="14" height="6" rx="3" fill="#0F5B46" transform="rotate(123 261 172)"/><circle cx="98" cy="37" r="4" fill="#F2B705"/><circle cx="191" cy="214" r="4" fill="#A3154F"/><rect x="195" y="200" width="14" height="6" rx="3" fill="#F07AA7" transform="rotate(2 202 203)"/><circle cx="100" cy="108" r="4" fill="#A3154F"/><circle cx="244" cy="184" r="4" fill="#F07AA7"/><circle cx="136" cy="244" r="4" fill="#A3154F"/><circle cx="196" cy="159" r="4" fill="#A3154F"/><circle cx="54" cy="114" r="4" fill="#F2B705"/><circle cx="83" cy="182" r="4" fill="#F2B705"/><circle cx="167" cy="170" r="4" fill="#F2B705"/><circle cx="84" cy="166" r="4" fill="#3D7DD8"/><rect x="49" y="281" width="14" height="6" rx="3" fill="#3D7DD8" transform="rotate(8 56 284)"/><rect x="184" y="136" width="14" height="6" rx="3" fill="#3D7DD8" transform="rotate(166 191 139)"/>
+            <text x="150" y="170" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="120" fill="#A3154F" stroke="#2B1A1F" stroke-width="4">42+</text><text x="150" y="220" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="600" font-size="30" fill="#2B1A1F">FLAVOURS</text>
+          </svg>
+          <figcaption>Over 42 flavours</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: kind words (quotes the shop shows on its own Reviews page) -->
+  <section class="kind" id="kind-words" aria-labelledby="kind-title">
+    <div class="wrap">
+      <p class="eyebrow">Kind words</p>
+      <h2 id="kind-title">Scooping on the boardwalk for over 30 years.</h2>
+      <ul class="quotes">
+        <li class="card card--pink"><blockquote>“The Best ice cream I've ever had! I come from Toms River for it! Highly recommend if you're in the area!”</blockquote><p class="who">Toni B.</p></li>
+        <li class="card card--mint"><blockquote>“Best ice cream I've had. Friendliest people working there.”</blockquote><p class="who">Byron Z.</p></li>
+        <li class="card card--lemon"><blockquote>“THE BEST ICE CREAM HANDS DOWN! What a variety of choices too! Vegan, gluten free, sugar free, gelato, sorbet!”</blockquote><p class="who">Jaime L.</p></li>
+        <li class="card card--sky"><blockquote>“The best ice cream place around! Great vegan ice cream selection!”</blockquote><p class="who">Effie P.</p></li>
+      </ul>
+      <p class="src-note">From Eddie Confetti's website, as the shop shows them.</p>
+    </div>
+  </section>
+
+  <!-- SECTION: order (placeholder panel, wired later) -->
+  <section class="order" id="order" data-wire="order" aria-labelledby="order-title">
+    <div class="wrap">
+      <p class="soon">Online ordering coming soon</p>
+      <h2 id="order-title">Plan your order.</h2>
+      <form class="order__box" data-wire-form data-msg="Online ordering isn't switched on yet. To order now, please call (732) 361-7670." novalidate>
+        <div>
+          <div class="field">
+            <label for="o-item">Treat</label>
+            <select id="o-item">
+            <optgroup label="Ice Cream">
+              <option>Oreo ice cream</option>
+              <option>Coffee ice cream</option>
+              <option>Banana ice cream</option>
+              <option>Caramel ice cream</option>
+              <option>Pistachio ice cream</option>
+              <option>Strawberry ice cream</option>
+              <option>Raspberry ice cream</option>
+              <option>Rocky road ice cream</option>
+              <option>Cake batter ice cream</option>
+              <option>Creamsicle ice cream</option>
+              <option>Vanilla bean ice cream</option>
+              <option>Almond Joy ice cream</option>
+              <option>Monster mint ice cream</option>
+              <option>Butter pecan ice cream</option>
+              <option>Cotton candy ice cream</option>
+              <option>Cookie dough ice cream</option>
+              <option>Cherry vanilla ice cream</option>
+              <option>Cinnamon bun ice cream</option>
+              <option>Salted caramel ice cream</option>
+              <option>Dark chocolate ice cream</option>
+              <option>Georgia peach ice cream</option>
+              <option>Coffee mud pie ice cream</option>
+              <option>Cookies &amp; cream ice cream</option>
+              <option>Chocolate brownie ice cream</option>
+              <option>Vanilla peanut butter ice cream</option>
+              <option>Banana peanut butter ice cream</option>
+              <option>Peanut butter brownie ice cream</option>
+              <option>Chocolate peanut butter ice cream</option>
+              <option>Peanut butter caramel cookie dough ice cream</option>
+            </optgroup>
+            <optgroup label="Sundaes &amp; Splits">
+              <option>Banana split</option>
+              <option>Hot fudge sundae</option>
+            </optgroup>
+            <optgroup label="Milkshakes, Malts &amp; Slushies">
+              <option>Chocolate peanut butter with Oreos</option>
+              <option>Cappuccino crunch with hot fudge</option>
+              <option>Cookie dough with cake crunch pieces</option>
+              <option>Red velvet with strawberries and cherries</option>
+              <option>Cotton candy with rainbow sprinkles</option>
+              <option>Slushies</option>
+              <option>Fruit smoothies</option>
+            </optgroup>
+            <optgroup label="Specialty Coffee">
+              <option>Drip coffee</option>
+              <option>Iced coffee</option>
+              <option>Cold brew</option>
+              <option>Espresso</option>
+              <option>Cappuccino</option>
+              <option>Chai tea latte</option>
+              <option>Matcha tea latte</option>
+              <option>Hot chocolate</option>
+              <option>Chai freeze</option>
+              <option>Matcha freeze</option>
+              <option>Cappuccino freeze</option>
+            </optgroup>
+            </select>
+          </div>
+          <div class="field">
+            <label for="o-qty">How many</label>
+            <input id="o-qty" type="number" min="1" max="20" value="1" inputmode="numeric">
+          </div>
+          <button class="btn btn--line" type="button" id="o-add">Add to my list</button>
+        </div>
+        <div>
+          <div class="tray" aria-labelledby="tray-title">
+            <h3 id="tray-title">My list</h3>
+            <ul id="o-list"></ul>
+            <p class="empty" id="o-empty">Nothing added yet.</p>
+          </div>
+          <p class="sr-only" aria-live="polite" id="o-live"></p>
+          <div class="order__call actions">
+            <button class="btn btn--fill" type="submit">Send order</button>
+          </div>
+          <p class="wire-msg" aria-live="polite"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- SECTION: visit -->
+  <section class="visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap visit__grid">
+      <div class="visit__info">
+        <p class="eyebrow">Find us</p>
+        <h2 id="visit-title">On the boards, next to Madam Marie's.</h2>
+        <div>
+          <h3>Where</h3>
+          <address>1100 North Ocean Avenue<br>Asbury Park, NJ 07712</address>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Eddie%20Confetti%27s%20Ice%20Cream%20%26%20Cafe%2C%201100%20North%20Ocean%20Avenue%2C%20Asbury%20Park%2C%20NJ%2007712">Get directions</a>
+        </div>
+        <div>
+          <h3>Hours</h3>
+          <table class="hours">
+            <caption class="sr-only">Opening hours</caption>
+            <tbody>
+              <tr><td>Monday to Sunday</td><td>11 AM to midnight</td></tr>
+            </tbody>
+          </table>
+          <p class="small">These are the hours the shop publishes. As a boardwalk shop it is likely seasonal: <span class="ph">[CONFIRM OFF-SEASON HOURS]</span></p>
+        </div>
+        <div>
+          <h3>Call</h3>
+          <a href="tel:+17323617670">(732) 361-7670</a>
+        </div>
+      </div>
+      <div class="map">
+        <iframe title="Map showing Eddie Confetti's at 1100 North Ocean Avenue, Asbury Park" src="https://www.google.com/maps?q=Eddie%20Confetti%27s%20Ice%20Cream%20%26%20Cafe%2C%201100%20North%20Ocean%20Avenue%2C%20Asbury%20Park%2C%20NJ%2007712&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- SECTION: footer -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__in">
+      <div>
+        <p class="foot__name">Eddie Confetti's</p>
+        <p>Ice Cream &amp; Cafe on the Asbury Park Boardwalk.</p>
+      </div>
+      <nav aria-label="Social and website">
+        <a href="https://www.instagram.com/eddieconfettiicecream/">Instagram</a>
+        <a href="https://eddieconfettinj.com">Official website</a>
+      </nav>
+    </div>
+    <div class="foot__credit"><a class="aa-credit" href="/directory/"><img src="images/art-alive-logo.png" alt="" width="76" height="36"><span>Part of the Asbury Park Directory by Art Alive Studios</span></a></div>
+  </div>
+</footer>
+<script>
+/* === WIRING: set mode to "live" to send these buttons to the owner's own pages === */
+const WIRE = { mode: "placeholder", live: { order: "" } };
+
+(function () {
+  // Live mode: point buttons at the owner's own pages and hide the in-page panel.
+  if (WIRE.mode === "live") {
+    Object.keys(WIRE.live).forEach(function (key) {
+      var url = WIRE.live[key];
+      if (!url) return;
+      document.querySelectorAll('[data-wire-btn="' + key + '"]').forEach(function (a) { a.href = url; });
+      document.querySelectorAll('[data-wire="' + key + '"]').forEach(function (s) { s.hidden = true; });
+    });
+  }
+  // Placeholder mode: forms never send anything. They show a polite message instead.
+  document.querySelectorAll("form[data-wire-form]").forEach(function (f) {
+    f.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var out = f.querySelector(".wire-msg");
+      if (out) out.textContent = f.getAttribute("data-msg");
+    });
+  });
+})();
+
+// Order list (placeholder: nothing is sent and no prices are totalled)
+(function () {
+  var add = document.getElementById("o-add"); if (!add) return;
+  var sel = document.getElementById("o-item"), qty = document.getElementById("o-qty");
+  var list = document.getElementById("o-list"), empty = document.getElementById("o-empty"), live = document.getElementById("o-live");
+  function refresh(){ empty.hidden = list.children.length > 0; }
+  add.addEventListener("click", function () {
+    var n = Math.max(1, Math.min(20, parseInt(qty.value, 10) || 1));
+    var li = document.createElement("li");
+    var t = document.createElement("span"); t.textContent = n + " × " + sel.value;
+    var b = document.createElement("button"); b.type = "button"; b.textContent = "×";
+    b.setAttribute("aria-label", "Remove " + sel.value);
+    b.addEventListener("click", function () { li.remove(); refresh(); live.textContent = "Removed."; add.focus(); });
+    li.appendChild(t); li.appendChild(b); list.appendChild(li); refresh();
+    live.textContent = "Added " + n + " " + sel.value + ".";
+  });
+  refresh();
+})();
+</script>
+</body>
+</html>

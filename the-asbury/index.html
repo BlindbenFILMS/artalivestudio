@@ -1,0 +1,744 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Asbury · Rock 'n' roll boutique hotel on 5th Ave, Asbury Park</title>
+<meta name="description" content="The Asbury, 210 5th Ave, Asbury Park NJ: a rock 'n' roll-inspired boutique hotel a block from the beach, with The Baronet rooftop, a pool deck, bars and live music. Asbury Park Directory by Art Alive Studios.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- FONTS: change the font families here and in the THEME block -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&amp;family=Karla:wght@400;500;600;700;800&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Hotel",
+  "name": "The Asbury",
+  "description": "Boutique rock 'n' roll-inspired hotel a block from the beach in Asbury Park, with a rooftop lounge, pool and several bars and eateries.",
+  "url": "https://www.theasburyhotel.com",
+  "telephone": "+1-732-774-7100",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "210 5th Ave",
+    "addressLocality": "Asbury Park",
+    "addressRegion": "NJ",
+    "postalCode": "07712",
+    "addressCountry": "US"
+  },
+  "petsAllowed": true,
+  "sameAs": [
+    "https://www.facebook.com/theasburyhotel",
+    "https://www.instagram.com/theasburyhotel/"
+  ]
+}
+</script>
+<style>
+:root {
+  /* === THEME: colours, fonts, sizes. Edit here === */
+  /* fonts */
+  --font-body:'Karla',system-ui,sans-serif;
+  --font-head:'Big Shoulders Display',system-ui,sans-serif;
+  /* colours */
+  --aa-bar:#15191F;
+  --aa-line:#3B4048;
+  --aa-link:#FFD27A;
+  --aa-link-hover:#FFE7B3;
+  --cobalt:#1E3FB8;
+  --cobalt-dk:#142C85;
+  --foot-muted:#D6D2C8;
+  --ink:#161616;
+  --mint:#BFE3D2;
+  --muted:#5A5B55;
+  --paper:#F4F1EA;
+  --pink:#F3C4BB;
+  --sand:#E6E0D3;
+  --slate:#75766F;
+  --white:#FFFFFF;
+  /* placeholder panels and forms */
+  --panel-bg:var(--white);
+  --panel-ink:var(--ink);
+  --panel-line:var(--ink);
+  --panel-radius:4px;
+  --field-bg:var(--white);
+  --field-ink:var(--ink);
+  --field-line:var(--muted);
+  --btn-bg:var(--ink);
+  --btn-ink:var(--white);
+  --btn-hover:var(--cobalt);
+  --ph-bg:var(--mint);
+  --ph-ink:var(--ink);
+  /* sizes */
+  --text:18px;
+  --max:1200px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-body);font-size:var(--text);line-height:1.55}
+img,svg{max-width:100%}
+a{color:var(--cobalt)}
+a:hover{color:var(--cobalt-dk)}
+h1,h2,h3{font-family:var(--font-head);font-weight:800;line-height:.95;margin:0;letter-spacing:.005em;text-transform:uppercase}
+p{margin:0}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:4px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:12px;top:-100px;background:var(--ink);color:var(--white);padding:12px 18px;font-weight:700;z-index:10;text-decoration:none;border-radius:8px}
+.skip:focus{top:12px}
+
+/* Directory banner */
+.dirbar{background:var(--aa-bar);color:var(--paper);font-size:17px}
+.dirbar .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding-top:8px;padding-bottom:8px}
+.dirbar img{height:36px;width:auto;display:block}
+.dirbar p{flex:1 1 320px}
+.dirbar a{color:var(--aa-link);font-weight:700;display:inline-flex;align-items:center;min-height:44px}
+.dirbar a:hover{color:var(--aa-link-hover)}
+.dirbar :focus-visible{outline-color:var(--aa-link)}
+
+/* Header */
+.site-head{border-bottom:2px solid var(--ink)}
+.site-head .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:16px;padding-bottom:16px}
+.brand{font-family:var(--font-head);font-weight:900;font-size:40px;letter-spacing:.06em;color:var(--ink);text-decoration:none;line-height:1;text-transform:uppercase;display:inline-flex;align-items:center;min-height:44px}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 6px;align-items:center}
+nav a{color:var(--ink);text-decoration:none;font-weight:700;font-size:18px;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:6px}
+nav a:hover{background:var(--sand);color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;font-weight:800;font-size:19px;text-decoration:none;border:3px solid var(--ink);line-height:1.2;text-align:center;border-radius:4px;letter-spacing:.02em}
+.btn-dark{background:var(--ink);color:var(--white)}
+.btn-dark:hover{background:var(--cobalt);border-color:var(--cobalt);color:var(--white)}
+.btn-line{background:transparent;color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--white)}
+nav .btn{min-height:48px;font-size:18px;padding:10px 20px}
+
+/* Hero */
+.hero .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:48px;padding-top:56px;padding-bottom:88px}
+.hero-text{flex:1 1 500px;min-width:0;display:flex;flex-direction:column;gap:24px}
+.eyebrow{font-weight:800;font-size:18px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.hero h1{font-size:clamp(64px,11vw,148px);line-height:.86}
+.hero h1 em{font-style:normal;color:var(--cobalt)}
+.lede{font-size:clamp(19px,2vw,23px);max-width:31em}
+.quote{font-size:20px;font-weight:700;border-top:2px solid var(--ink);padding-top:16px;max-width:30em}
+.actions{display:flex;flex-wrap:wrap;gap:14px}
+.hero-art{flex:1 1 360px;max-width:500px;min-width:0}
+.hero-art svg{display:block;width:100%;height:auto;border:3px solid var(--ink)}
+
+/* Rooms */
+.rooms{background:var(--slate);color:var(--white)}
+.rooms .wrap{padding-top:88px;padding-bottom:88px;display:flex;flex-direction:column;gap:40px}
+.rooms .eyebrow{color:var(--white)}
+.section-head{display:flex;flex-direction:column;gap:14px;max-width:780px}
+.section-head h2{font-size:clamp(46px,7vw,92px)}
+.section-head .sub{font-size:20px}
+.tags{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:16px}
+.tags li{position:relative;background:var(--paper);color:var(--ink);border-radius:10px 10px 40px 40px;padding:36px 18px 24px;text-align:center;font-weight:800;font-size:19px;line-height:1.25;min-height:120px;display:flex;align-items:center;justify-content:center}
+.tags li::before{content:"";position:absolute;top:12px;left:50%;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--slate);border:2px solid var(--ink)}
+.room-notes{display:flex;flex-wrap:wrap;gap:10px 28px;list-style:none;margin:0;padding:0;font-size:19px;font-weight:700}
+.room-notes li::before{content:"";display:inline-block;width:12px;height:12px;background:var(--paper);margin-right:10px;vertical-align:middle}
+.rooms .actions .btn{border-color:var(--white)}
+.rooms .btn-light{background:var(--white);color:var(--ink)}
+.rooms .btn-light:hover{background:var(--ink);color:var(--white);border-color:var(--ink)}
+.rooms .btn-ghost{color:var(--white)}
+.rooms .btn-ghost:hover{background:var(--white);color:var(--ink)}
+.rooms :focus-visible{outline-color:var(--white)}
+
+/* Venues */
+.venues .wrap{padding-top:96px;padding-bottom:96px;display:flex;flex-direction:column;gap:40px}
+.venue-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:0;border-top:2px solid var(--ink);margin:0;padding:0;list-style:none}
+.venue-list li{border-bottom:2px solid var(--ink);padding:26px 24px 26px 0;display:flex;flex-direction:column;gap:8px}
+.venue-list h3{font-size:36px}
+.venue-list .kind{font-size:18px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+.venue-list a{font-weight:700;min-height:44px;display:inline-flex;align-items:center}
+
+/* Panels */
+.panels{background:var(--ink)}
+.panels .wrap{padding-top:72px;padding-bottom:72px}
+.panel-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;list-style:none;margin:0;padding:0}
+.panel-grid figure{margin:0;display:flex;flex-direction:column;gap:12px}
+.panel-grid svg{display:block;width:100%;height:auto}
+.panel-grid figcaption{color:var(--paper);font-weight:700;font-size:18px}
+
+/* Michelin */
+.press{background:var(--pink);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.press .wrap{padding-top:56px;padding-bottom:56px;display:flex;flex-wrap:wrap;align-items:center;gap:20px 48px}
+.press .big{font-family:var(--font-head);font-weight:900;font-size:clamp(56px,9vw,112px);line-height:.85;text-transform:uppercase}
+.press .copy{flex:1 1 340px;display:flex;flex-direction:column;gap:8px;font-size:20px}
+.press a{color:var(--ink);font-weight:800}
+
+/* Events */
+.events .wrap{padding-top:88px;padding-bottom:88px;display:flex;flex-wrap:wrap;gap:40px;align-items:center}
+.events .copy{flex:1 1 460px;min-width:0;display:flex;flex-direction:column;gap:20px}
+.events h2{font-size:clamp(46px,7vw,92px)}
+.events .neighbors{flex:1 1 340px;min-width:0;background:var(--mint);border:2px solid var(--ink);padding:30px;display:flex;flex-direction:column;gap:12px}
+.events .neighbors h3{font-size:34px}
+.events .neighbors a{color:var(--ink);font-weight:800;min-height:44px;display:inline-flex;align-items:center}
+
+/* Visit */
+.visit{background:var(--white);border-top:2px solid var(--ink)}
+.visit .wrap{padding-top:88px;padding-bottom:88px;display:flex;flex-wrap:wrap;gap:48px;align-items:stretch}
+.visit-info{flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:30px}
+.visit h2{font-size:clamp(46px,7vw,92px)}
+.label{font-family:var(--font-body);font-weight:800;font-size:18px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);line-height:1.3;margin-bottom:6px}
+.big-line{font-size:24px;font-weight:700;line-height:1.35}
+.placeholder{background:var(--ink);color:var(--white);font-weight:800;padding:2px 8px;border-radius:4px;white-space:nowrap}
+.contact a{font-weight:800;min-height:44px;display:inline-flex;align-items:center}
+.contact a.phone{font-size:28px;color:var(--ink)}
+.map{flex:1 1 420px;min-width:0;min-height:420px;border:3px solid var(--ink);overflow:hidden;background:var(--sand)}
+.map iframe{display:block;width:100%;height:100%;min-height:420px;border:0}
+
+/* Footer */
+footer{background:var(--ink);color:var(--paper)}
+footer .wrap{padding-top:48px;padding-bottom:48px;display:flex;flex-direction:column;gap:28px}
+.foot-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.foot-top .brand{color:var(--paper);font-size:36px}
+.social{display:flex;flex-wrap:wrap;gap:6px 18px;list-style:none;margin:0;padding:0}
+.social a{color:var(--paper);font-weight:700;min-height:44px;display:inline-flex;align-items:center}
+footer :focus-visible{outline-color:var(--aa-link)}
+.credit{display:flex;flex-wrap:wrap;align-items:center;gap:12px;color:var(--paper);text-decoration:none;font-size:17px;background:var(--aa-bar);border:1px solid var(--aa-line);border-radius:12px;padding:10px 16px;align-self:flex-start;min-height:44px}
+.credit img{height:36px;width:auto;display:block}
+.credit:hover{color:var(--white);text-decoration:underline}
+.fine{font-size:17px;color:var(--foot-muted)}
+.fine a{color:var(--aa-link)}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* ---------- placeholder panels (WIRE) ---------- */
+.ph-sec{scroll-margin-top:16px}
+.ph-sec .wrap{padding-top:72px;padding-bottom:72px}
+.ph-panel{background:var(--panel-bg);color:var(--panel-ink);border:2px solid var(--panel-line);border-radius:var(--panel-radius);padding:clamp(20px,4vw,40px);max-width:900px}
+.ph-panel h2{font-size:clamp(34px,4.6vw,54px);margin:4px 0 10px}
+.ph-panel h3{font-size:26px;margin:0 0 8px}
+.ph-panel .lede{font-size:19px;max-width:40em}
+.soon{display:inline-block;font-weight:700;font-size:17px;letter-spacing:.08em;text-transform:uppercase;background:var(--ph-bg);color:var(--ph-ink);padding:6px 12px;border-radius:6px;margin:0 0 12px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin-top:22px;align-items:end}
+.form .wide{grid-column:1/-1}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-weight:700;font-size:18px}
+.field input,.field select,.field textarea{font:inherit;font-size:18px;min-height:50px;padding:8px 12px;border:2px solid var(--field-line);border-radius:6px;background:var(--field-bg);color:var(--field-ink);width:100%}
+.field textarea{min-height:110px}
+.ph-btn{font:inherit;font-weight:700;font-size:18px;min-height:50px;padding:10px 24px;border-radius:var(--panel-radius);border:2px solid var(--btn-bg);background:var(--btn-bg);color:var(--btn-ink);cursor:pointer}
+.ph-btn--line{background:transparent;color:var(--panel-ink);border-color:var(--panel-ink)}
+.ph-btn:hover{background:var(--btn-hover);border-color:var(--btn-hover);color:var(--btn-ink)}
+.ph-panel :focus-visible{outline:3px solid var(--panel-ink);outline-offset:3px}
+.msg{margin-top:16px;font-weight:700;font-size:19px}
+.msg:empty{display:none}
+.msg:not(:empty){padding:14px 18px;border-radius:6px;background:var(--ph-bg);color:var(--ph-ink)}
+.pick-list{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.pick-list li{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 0;border-bottom:1px solid var(--field-line)}
+.pick-list button{font:inherit;font-size:17px;font-weight:700;min-height:44px;padding:6px 14px;border-radius:6px;border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- room table, offers ---------- */
+.room-detail{display:flex;flex-direction:column;gap:14px}
+.room-detail h3{font-size:40px}
+.table-scroll{overflow-x:auto;max-width:100%}
+.room-table{width:100%;border-collapse:collapse;font-size:18px;min-width:520px}
+.room-table th,.room-table td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-top:1px solid var(--paper)}
+.room-table thead th{border-top:0;font-size:16px;letter-spacing:.1em;text-transform:uppercase}
+.fine-light{font-size:17px}
+.offers{background:var(--paper);border-top:2px solid var(--ink)}
+.offers .wrap{padding-top:88px;padding-bottom:88px;display:flex;flex-direction:column;gap:32px}
+.offer-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.offer-list li{background:var(--white);border:2px solid var(--ink);border-radius:4px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.offer-list h3{font-size:30px}
+.addon-title{font-size:36px}
+.addon-list{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.addon-list li{display:grid;grid-template-columns:1fr auto;gap:2px 18px;padding:14px 0;border-bottom:2px solid var(--ink)}
+.addon-list span{font-weight:800;font-size:20px}
+.addon-list b{font-size:20px}
+.addon-list small{grid-column:1/-1;font-size:17px;color:var(--muted)}
+.fine-dark{font-size:17px;color:var(--muted)}
+
+
+/* === enrich pass (12 Dec 2026): own photos, own video, good to know. Colours from THEME === */
+.panel-grid img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border:3px solid var(--paper)}
+.watch{background:var(--paper);border-top:2px solid var(--ink)}
+.watch .wrap{padding-top:88px;padding-bottom:88px;display:flex;flex-direction:column;gap:24px}
+.watch h2,.know h2{font-size:clamp(46px,7vw,92px)}
+.video{position:relative;width:100%;max-width:960px;aspect-ratio:16/9;background:var(--ink);border:3px solid var(--ink)}
+.video video{position:absolute;inset:0;width:100%;height:100%;display:block}
+.know{background:var(--sand);border-top:2px solid var(--ink)}
+.know .wrap{padding-top:88px;padding-bottom:88px;display:flex;flex-direction:column;gap:32px}
+.know-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px}
+.know-card{background:var(--white);border:2px solid var(--ink);padding:24px;display:flex;flex-direction:column;gap:10px}
+.know-card h3{font-size:30px}
+.know-card ul{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:6px}
+.src-note{font-size:17px;color:var(--muted)}
+.cal-list{margin:16px 0 0;padding-left:1.2em;display:flex;flex-direction:column;gap:8px}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<!-- SECTION: directory banner -->
+<div class="dirbar" role="region" aria-label="Directory notice">
+  <div class="wrap">
+    <img src="images/art-alive-logo.png" alt="Art Alive" width="76" height="36">
+    <p>Asbury Park Directory by Art Alive Studios<!-- CLAIM --> · Is this your business? <a href="tel:+17329171775">Claim this page: 732-917-1775</a><!-- /CLAIM --></p>
+    <a href="/directory/">See the full directory</a>
+  </div>
+</div>
+
+<!-- SECTION: header -->
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="#main">The Asbury</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#rooms">Rooms</a></li>
+        <li><a href="#play">Eat &amp; drink</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#visit">Visit</a></li>
+        <li><a href="#offers">Offers</a></li>
+        <li><a class="btn btn-dark" href="#book" data-wire-btn="book">Book a room</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- SECTION: hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-text">
+        <p class="eyebrow">Boutique hotel · 210 5th Ave · A block from the beach</p>
+        <h1 id="hero-title">Honey, you're <em>home.</em></h1>
+        <p class="lede">A rock 'n' roll-inspired hotel in downtown Asbury Park with a rooftop lounge, a pool deck, cocktail bars and live music, all a block from the sand.</p>
+        <p class="quote">“Electric, eclectic &amp; a little unexpected.”</p>
+        <div class="actions">
+          <a class="btn btn-dark" href="#rooms">See rooms &amp; suites</a>
+          <a class="btn btn-line" href="#offers">Current offers</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <svg viewBox="0 0 500 600" aria-hidden="true" focusable="false">
+          <rect width="500" height="600" fill="#F3C4BB"/>
+          <!-- sky stripes at dusk -->
+          <rect width="500" height="220" fill="#1E3FB8"/>
+          <circle cx="390" cy="90" r="40" fill="#F4F1EA"/>
+          <!-- brick building -->
+          <rect x="40" y="250" width="420" height="350" fill="#9C4A36"/>
+          <g fill="#7E3A2A">
+            <rect x="80" y="300" width="70" height="80"/><rect x="215" y="300" width="70" height="80"/><rect x="350" y="300" width="70" height="80"/>
+            <rect x="80" y="430" width="70" height="80"/><rect x="215" y="430" width="70" height="80"/><rect x="350" y="430" width="70" height="80"/>
+          </g>
+          <g fill="#FFD27A">
+            <rect x="88" y="308" width="54" height="64"/><rect x="358" y="438" width="54" height="64"/><rect x="223" y="438" width="54" height="64"/>
+          </g>
+          <!-- rooftop turf -->
+          <rect x="30" y="232" width="440" height="22" fill="#5FA052" stroke="#161616" stroke-width="3"/>
+          <!-- movie screen -->
+          <rect x="70" y="120" width="200" height="104" fill="#F4F1EA" stroke="#161616" stroke-width="4"/>
+          <path d="M100 224 V232 M240 224 V232" stroke="#161616" stroke-width="5"/>
+          <path d="M95 200 l40 -50 l30 30 l25 -20 l55 40 z" fill="#75766F"/>
+          <!-- lifeguard stand -->
+          <g stroke="#161616" stroke-width="4" fill="#FFFFFF">
+            <path d="M350 232 L370 160 M420 232 L400 160" fill="none"/>
+            <rect x="360" y="140" width="50" height="22"/>
+            <path d="M362 190 H408 M356 212 H414" fill="none"/>
+          </g>
+          <path d="M362 140 L385 112 L408 140" fill="#E8383D" stroke="#161616" stroke-width="4"/>
+          <!-- string lights -->
+          <path d="M30 236 Q130 200 250 222 Q370 244 470 210" fill="none" stroke="#161616" stroke-width="2"/>
+          <g fill="#FFD27A"><circle cx="70" cy="224" r="5"/><circle cx="130" cy="214" r="5"/><circle cx="190" cy="214" r="5"/><circle cx="310" cy="230" r="5"/><circle cx="430" cy="222" r="5"/></g>
+          <!-- big wordmark -->
+          <text x="250" y="585" text-anchor="middle" font-family="Big Shoulders Display, sans-serif" font-weight="900" font-size="64" letter-spacing="6" fill="#F4F1EA">THE ASBURY</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: rooms and suites -->
+  <section class="rooms" id="rooms" aria-labelledby="rooms-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Rooms &amp; suites</p>
+        <h2 id="rooms-title">Pick your key.</h2>
+        <p class="sub">Scandinavian-inspired rooms for two, for the whole band, and for the dog. Stay like a local in a fun, creative, rock 'n' roll-inspired setting.</p>
+      </div>
+      <ul class="tags" aria-label="Room types">
+        <li>Standard Queen</li>
+        <li>Standard King</li>
+        <li>Superior King</li>
+        <li>Deluxe King</li>
+        <li>Ocean View King</li>
+        <li>Double Double</li>
+        <li>Studio Suite</li>
+        <li>Park Suite</li>
+        <li>Panoramic Suite</li>
+        <li>Quad</li>
+        <li>Octo</li>
+      </ul>
+      <ul class="room-notes">
+        <li>Bunk-bed rooms for groups</li>
+        <li>Pet accommodations</li>
+        <li>Add-ons and enhancements</li>
+      </ul>
+      <div class="room-detail">
+        <h3>Room by room</h3>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Room details table">
+          <table class="room-table">
+            <caption class="sr">Room types with beds, guests and size</caption>
+            <thead><tr><th scope="col">Room</th><th scope="col">Beds and features</th><th scope="col">Sleeps</th><th scope="col">Square feet</th></tr></thead>
+            <tbody>
+            <tr><th scope="row">Standard Queen</th><td>1 queen</td><td>2</td><td>188 to 243</td></tr>
+            <tr><th scope="row">Standard King</th><td>1 king, park views</td><td>2</td><td>193 to 239</td></tr>
+            <tr><th scope="row">Superior King</th><td>1 king, park views</td><td>2</td><td>247 to 286</td></tr>
+            <tr><th scope="row">Deluxe King</th><td>1 king, views of Convention Hall and Bradley Park</td><td>2</td><td>281 to 307</td></tr>
+            <tr><th scope="row">Ocean View King</th><td>1 king, quiet corner room, city and ocean views</td><td>2</td><td>297</td></tr>
+            <tr><th scope="row">Double Double</th><td>2 doubles, two lounge chairs, work nook</td><td>2</td><td>264 to 283</td></tr>
+            <tr><th scope="row">Studio Suite</th><td>1 king, lounging area with convertible futon</td><td>2</td><td>274 to 278</td></tr>
+            <tr><th scope="row">Park Suite</th><td>1 king plus daybed, sunlit living area</td><td>3</td><td>580</td></tr>
+            <tr><th scope="row">Panoramic Suite</th><td>1 king, city and ocean views all around</td><td>3</td><td>264 to 283</td></tr>
+            <tr><th scope="row">Quad</th><td>4 bunk beds, for families or groups</td><td>4</td><td>265</td></tr>
+            <tr><th scope="row">Octo</th><td>8 bunk beds, apartment-style, two full bathrooms</td><td>8</td><td>595</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>In every room: in-room safe, iron and ironing board, plush mattress and linens, rainfall shower head, cable TV, private bathroom and free Wi-Fi. Accessible rooms are available.</p>
+        <p class="fine-light">Room details from The Asbury, December 2026. Rooms and features may change.</p>
+      </div>
+      <div class="actions">
+        <a class="btn btn-light" href="#book" data-wire-btn="book">Book a room</a>
+        <a class="btn btn-ghost" href="#offers">See offers and add-ons</a>
+      </div>
+    </div>
+  </section>
+
+<!-- SECTION: offers and add-ons -->
+  <section class="offers" id="offers" aria-labelledby="offers-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Offers &amp; add-ons</p>
+        <h2 id="offers-title">A little extra.</h2>
+        <p class="sub">Ongoing ways to save, and treats to add to your stay.</p>
+      </div>
+      <ul class="offer-list">
+        <li><h3>Garden State Getaway</h3><p>Up to 20% off a future stay.</p></li>
+        <li><h3>Flexible Member Rate</h3><p>Members save up to 15% off the best available rate. Sign in or join when you book.</p></li>
+        <li><h3>Thanks in Advance</h3><p>Book early and save: the further ahead you book, the more you get in return.</p></li>
+        <li><h3>VIP (Very Important Pups)</h3><p>A getaway for the whole family, dog included.</p></li>
+        <li><h3>AAA</h3><p>AAA and CAA members get up to 10% off rooms.</p></li>
+      </ul>
+      <h3 class="addon-title">Add to your stay</h3>
+      <ul class="addon-list">
+        <li><span>25% off food and drink credit</span><b>$75</b><small>$100 in food and beverage credit, bought in advance</small></li>
+        <li><span>Bubbles Darling!</span><b>$65</b><small>A bottle of bubbles for your stay</small></li>
+      </ul>
+      <p class="fine-dark">Offers and add-ons from The Asbury, December 2026. Offers, prices and terms may change; seasonal extras are not listed.</p>
+    </div>
+  </section>
+
+  <!-- SECTION: book (placeholder) -->
+  <section class="ph-sec " id="book" data-wire="book" aria-labelledby="book-title">
+    <div class="wrap">
+      <div class="ph-panel">
+        <p class="soon">Online booking coming soon</p>
+        <h2 id="book-title">Book a room</h2>
+        <p class="lede">Pick your dates, your room and how many are coming.</p>
+        <form class="form js-hold" novalidate>
+          <div class="field"><label for="b-in">Arrival date</label><input id="b-in" type="date"></div>
+          <div class="field"><label for="b-out">Departure date</label><input id="b-out" type="date"></div>
+          <div class="field"><label for="b-guests">Guests</label><input id="b-guests" type="number" min="1" max="8" value="2" inputmode="numeric"></div>
+          <div class="field"><label for="b-room">Room</label><select id="b-room"><option>Any room</option><option>Standard Queen</option><option>Standard King</option><option>Superior King</option><option>Deluxe King</option><option>Ocean View King</option><option>Double Double</option><option>Studio Suite</option><option>Park Suite</option><option>Panoramic Suite</option><option>Quad</option><option>Octo</option></select></div>
+          <div class="field"><label for="b-name">Your name</label><input id="b-name" type="text" autocomplete="name"></div>
+          <div class="field"><label for="b-phone">Phone</label><input id="b-phone" type="tel" autocomplete="tel"></div>
+          <div class="field"><button class="ph-btn" type="submit">Request this stay</button></div>
+        </form>
+        <p class="msg" role="status" aria-live="polite" data-msg="Online booking isn't switched on yet. To book now, please call (732) 774-7100."></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: eat, drink, play -->
+  <section class="venues" id="play" aria-labelledby="play-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Eat, drink, play</p>
+        <h2 id="play-title">Let the good times roll.</h2>
+        <p class="sub">Be social, and be yourself. Here's where to go once you've dropped your bags.</p>
+      </div>
+      <ul class="venue-list">
+        <li><p class="kind">Rooftop lounge</p><h3>The Baronet</h3><p>Up on the roof, with an outdoor movie screen.</p></li>
+        <li><p class="kind">Poolside</p><h3>The Pool Deck</h3><p>Food and drinks by the water.</p></li>
+        <li><p class="kind">Cafe</p><h3>The Counter</h3><p>Coffee and breakfast to start the day.</p></li>
+        <li><p class="kind">Cocktails &amp; live music</p><h3>Salvation</h3><p>Drinks with a soundtrack.</p></li>
+        <li><p class="kind">Music venue</p><h3>Soundbooth</h3><p>A music venue and social hub.</p></li>
+        <li><p class="kind">A block away</p><h3>The Diner</h3><p>At Asbury Lanes, the bowling alley and concert venue in The Asbury's collection. <a href="/asbury-lanes/">Asbury Lanes in the directory</a></p></li>
+      </ul>
+      <p><a href="#calendar" data-wire-btn="calendar">See what's on at the hotel this week</a></p>
+    </div>
+  </section>
+
+  <!-- SECTION: photos (the hotel's own photos, from its website) -->
+  <section class="panels" aria-label="Photos of the hotel, from The Asbury's own website">
+    <div class="wrap">
+      <ul class="panel-grid">
+        <li>
+          <figure>
+            <img src="images/01.jpg" alt="Aerial view at dusk of The Asbury's red-brick hotel: the green-turf Baronet rooftop with a white lifeguard stand and an outdoor movie screen under the Baronet sign, string lights and a glowing clear tent below, with the pool and Sunset Lake beside it" width="900" height="451" loading="lazy">
+            <figcaption>The Baronet rooftop and its movie screen, from above</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="images/02.jpg" alt="The sunlit Sunroom: a sunken blue velvet sectional with mint, pink and orange cushions, a long wood table with rust leather chairs, woven bamboo pendant lamps, straw hats on a red-brick wall and a bright blue bleacher at the back" width="900" height="563" loading="lazy">
+            <figcaption>The Sunroom</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <img src="images/03.jpg" alt="The Diner at Asbury Lanes: a long curved teal tufted booth with white tables and black chrome chairs, black pendant lamps, a hex-tile floor, gig-poster walls and a coffee counter with chalkboard menus" width="900" height="559" loading="lazy">
+            <figcaption>The Diner at Asbury Lanes</figcaption>
+          </figure>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+<!-- SECTION: watch (the hotel's own video, hosted on its own website) -->
+  <section class="watch" id="watch" aria-labelledby="watch-title">
+    <div class="wrap">
+      <p class="eyebrow">Watch</p>
+      <h2 id="watch-title">A day in the life.</h2>
+      <div class="video">
+        <video controls preload="none" playsinline title="A day in the life at The Asbury: the hotel's own short film" aria-label="A day in the life at The Asbury: the hotel's own short film">
+          <source src="https://www.theasburyhotel.com/content/uploads/2025/01/The-Asbury-Hotel_Day-In-The-Life_Final-19MB-wide_10JAN20241.mp4" type="video/mp4">
+          <p>Your browser can't play this video here.</p>
+        </video>
+      </div>
+      <p class="src-note">A short film from The Asbury's own website.</p>
+    </div>
+  </section>
+
+  <!-- SECTION: press -->
+  <section class="press" aria-labelledby="press-title">
+    <div class="wrap">
+      <p class="big" aria-hidden="true">Michelin</p>
+      <div class="copy">
+        <h2 id="press-title" style="font-size:clamp(30px,3.6vw,44px)">In the MICHELIN Guide.</h2>
+        <p>The Asbury is part of the MICHELIN Guide's hotel selection.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: meetings, weddings and events -->
+  <section class="events" id="events" aria-labelledby="events-title">
+    <div class="wrap">
+      <div class="copy">
+        <p class="eyebrow">Meetings, weddings &amp; events</p>
+        <h2 id="events-title">Throw a party with a soundtrack.</h2>
+        <p class="lede">The Asbury hosts meetings, weddings and special events. Send a request and tell the team what you have in mind.</p>
+        <div class="actions">
+          <a class="btn btn-dark" href="#proposal" data-wire-btn="events">Request an event proposal</a>
+          <a class="btn btn-line" href="#calendar" data-wire-btn="calendar">Events calendar</a>
+        </div>
+      </div>
+      <aside class="neighbors" aria-labelledby="neighbors-title">
+        <h3 id="neighbors-title">Also at 210 5th Ave</h3>
+        <p>Transparent Clinch Gallery, the gallery and shop for Danny Clinch's music photography, is inside the hotel.</p>
+        <a href="/transparent-clinch-gallery/">Transparent Clinch Gallery in the directory</a>
+      </aside>
+    </div>
+  </section>
+
+<!-- SECTION: events calendar (placeholder) -->
+  <section class="ph-sec" id="calendar" data-wire="calendar" aria-labelledby="calendar-title">
+    <div class="wrap">
+      <div class="ph-panel">
+        <p class="soon">Events calendar coming soon</p>
+        <h2 id="calendar-title">What's on this week</h2>
+        <p class="lede">What's on changes from week to week. The hotel's calendar will show here. To ask what's on now, please call <a href="tel:+17327747100">(732) 774-7100</a>.</p>
+        <!-- dated list from the hotel's calendar, read 11 Dec 2026: remove each line after its date -->
+        <h3>Coming up in December</h3>
+        <ul class="cal-list">
+          <li>Sunday 13 December, noon: Pictures with Santa Paws at Soundbooth, with Rescue Ridge</li>
+          <li>Sunday 13 December, 1 PM: Dungeons N Drafts in the lobby</li>
+          <li>Thursday 17 December, 7 to 10 PM: Hot Wax, a vinyl set by Shore Sonic</li>
+          <li>Friday 18 and Saturday 19 December, 7 PM: local entertainment in the lobby</li>
+          <li>Tuesday 22 December, 7 PM: Full Moon Party by Sarah Potter</li>
+          <li>Wednesday 23 December, 7 PM: City Pop, Boro Records spins 1980s Japanese city pop</li>
+          <li>Saturday 26 December, 7 PM: Orlando Q Duo at Soundbooth</li>
+          <li>Wednesday 30 December, 5 PM: Asbury Park Jams for Jill</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: events (placeholder) -->
+  <section class="ph-sec " id="proposal" data-wire="events" aria-labelledby="proposal-title">
+    <div class="wrap">
+      <div class="ph-panel">
+        <p class="soon">Online event requests coming soon</p>
+        <h2 id="proposal-title">Request an event proposal</h2>
+        <p class="lede">Meetings, weddings and special events. Tell the team what you have in mind.</p>
+        <form class="form js-hold" novalidate>
+          <div class="field"><label for="e-type">Kind of event</label><select id="e-type"><option>Meeting</option><option>Wedding</option><option>Special event</option></select></div>
+          <div class="field"><label for="e-date">Date</label><input id="e-date" type="date"></div>
+          <div class="field"><label for="e-guests">Number of guests</label><input id="e-guests" type="number" min="1" inputmode="numeric"></div>
+          <div class="field"><label for="e-name">Your name</label><input id="e-name" type="text" autocomplete="name"></div>
+          <div class="field"><label for="e-phone">Phone</label><input id="e-phone" type="tel" autocomplete="tel"></div>
+          <div class="field wide"><label for="e-msg">Tell us about it</label><textarea id="e-msg"></textarea></div>
+          <div class="field"><button class="ph-btn" type="submit">Send request</button></div>
+        </form>
+        <p class="msg" role="status" aria-live="polite" data-msg="Online event requests aren't switched on yet. To plan an event now, please call (732) 774-7100."></p>
+      </div>
+    </div>
+  </section>
+
+<!-- SECTION: good to know (from the hotel's own FAQ, December 2026) -->
+  <section class="know" id="know" aria-labelledby="know-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Good to know</p>
+        <h2 id="know-title">Before you check in.</h2>
+      </div>
+      <div class="know-grid">
+        <div class="know-card">
+          <h3>Arriving</h3>
+          <ul>
+            <li>Check-in 4 PM, check-out 11 AM. Early and late times depend on availability.</li>
+            <li>Bring a photo ID and a credit card. Guests must be 21 or older.</li>
+            <li>A $250 hold per stay goes on your card at check-in and is released after you leave.</li>
+            <li>The whole hotel is smoke-free.</li>
+          </ul>
+        </div>
+        <div class="know-card">
+          <h3>Bring the dog</h3>
+          <ul>
+            <li>Up to two dogs per room, $100 plus tax per stay. Part of the fee goes to Rescue Ridge, a local animal rescue.</li>
+            <li>Dogs are welcome in all 100 rooms, the lobby and on the pool deck, but not in the pool, on the rooftop, at Baronet or at Salvation.</li>
+          </ul>
+        </div>
+        <div class="know-card">
+          <h3>Destination fee</h3>
+          <p>$40.12 a night including tax. It covers:</p>
+          <ul>
+            <li>10% off at The Diner at Asbury Lanes, and 15% off a future stay booked before you leave</li>
+            <li>Two refilled water bottles a day, and local and long-distance calls</li>
+            <li>24-hour fitness centre, and bicycles from the front desk</li>
+            <li>Pool, lounge chairs, towel service and beach towels in season</li>
+          </ul>
+        </div>
+        <div class="know-card">
+          <h3>Parking and the beach</h3>
+          <ul>
+            <li>Hotel guests: $55 a night from 15 May to 15 October, $40 a night from 16 October to 14 May.</li>
+            <li>Valet for non-guests, 7 AM to 10 PM, $25 to $50, when there is room.</li>
+            <li>The beach is about a six-minute walk. Beach badges are needed in season.</li>
+          </ul>
+        </div>
+        <div class="know-card">
+          <h3>Cancelling</h3>
+          <ul>
+            <li>1 May to 15 October: free up to 7 days before arrival, then a 50% charge.</li>
+            <li>15 October to 30 April: free up to 48 hours before check-in, then one night plus tax.</li>
+          </ul>
+        </div>
+        <div class="know-card">
+          <h3>Families</h3>
+          <ul>
+            <li>Free Pack 'n Plays while they last.</li>
+            <li>Summer movie nights at Baronet, lobby games and the boardwalk a block away.</li>
+            <li>Gluten-free and vegan food at every outlet. Tell your server about allergies.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="src-note">From The Asbury's own FAQ, December 2026. Prices and policies may change.</p>
+    </div>
+  </section>
+
+  <!-- SECTION: visit -->
+  <section class="visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <div class="visit-info">
+        <h2 id="visit-title">Find your way home.</h2>
+        <div>
+          <h3 class="label">Where</h3>
+          <p class="big-line">210 5th Avenue<br>Asbury Park, NJ 07712</p>
+          <p class="contact"><a href="https://www.google.com/maps/search/?api=1&amp;query=The%20Asbury%20hotel%20210%205th%20Ave%20Asbury%20Park%20NJ">Get directions</a></p>
+        </div>
+        <div>
+          <h3 class="label">When</h3>
+          <p class="big-line">The hotel is open every day.</p>
+          <ul class="cal-list">
+            <li>The Counter Café: Sunday to Wednesday 7 AM to 3 PM; Friday and Saturday 7 AM to 11 PM; grab and go any time.</li>
+            <li>Soundbooth bar: Sunday to Thursday 3 PM to 11 PM; Friday and Saturday 3 PM to midnight.</li>
+            <li>The Diner at Asbury Lanes: daily, 8 AM to 10 PM.</li>
+            <li>In-room dining: Sunday to Thursday 7 AM to 10 PM; Friday and Saturday 7 AM to 11 PM.</li>
+          </ul>
+          <p class="src-note">From the hotel's FAQ, December 2026. Rooftop and pool hours are seasonal: <span class="placeholder">[CONFIRM SEASONAL HOURS]</span></p>
+        </div>
+        <div class="contact">
+          <h3 class="label">Call</h3>
+          <p><a class="phone" href="tel:+17327747100">(732) 774-7100</a></p>
+          <p><a href="https://www.theasburyhotel.com">theasburyhotel.com</a></p>
+        </div>
+      </div>
+      <div class="map">
+        <iframe title="Map showing The Asbury hotel at 210 5th Ave, Asbury Park" src="https://www.google.com/maps?q=The%20Asbury%20hotel%2C%20210%205th%20Ave%2C%20Asbury%20Park%2C%20NJ&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- SECTION: footer -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <p class="brand">The Asbury</p>
+      <ul class="social" aria-label="The Asbury online">
+        <li><a href="https://www.theasburyhotel.com">Official website</a></li>
+        <li><a href="https://www.instagram.com/theasburyhotel/">Instagram</a></li>
+        <li><a href="https://www.facebook.com/theasburyhotel">Facebook</a></li>
+      </ul>
+    </div>
+    <a class="credit" href="/directory/"><img src="images/art-alive-logo.png" alt="" width="76" height="36">Part of the Asbury Park Directory by Art Alive Studios</a>
+    <p class="fine">This directory page was made by Art Alive Studios from The Asbury's own public information.<!-- CLAIM --> Is this your business? <a href="tel:+17329171775">Claim this page: 732-917-1775</a><!-- /CLAIM --></p>
+  </div>
+</footer>
+<script>
+/* === WIRING: set mode to "live" to send these buttons to the owner's own pages === */
+const WIRE = { mode: "placeholder", live: {"book": "https://www.theasburyhotel.com/rooms-and-suites", "events": "https://www.theasburyhotel.com/rfp", "calendar": "https://www.theasburyhotel.com/things-to-do/events-calendar"} };
+
+(function () {
+  if (WIRE.mode === "live") {
+    Object.keys(WIRE.live).forEach(function (key) {
+      var url = WIRE.live[key];
+      if (!url) return;
+      document.querySelectorAll('[data-wire-btn="' + key + '"]').forEach(function (a) { a.setAttribute("href", url); });
+      document.querySelectorAll('[data-wire="' + key + '"]').forEach(function (p) { p.hidden = true; });
+    });
+  }
+
+  /* placeholder forms: never send anything */
+  function say(form) {
+    var msg = form.parentNode.querySelector(".msg");
+    if (msg) msg.textContent = msg.getAttribute("data-msg");
+  }
+  document.querySelectorAll("form.js-hold").forEach(function (f) {
+    f.addEventListener("submit", function (e) { e.preventDefault(); say(f); });
+  });
+
+  /* pick list builder (adds chosen items to a list; nothing is sent) */
+  document.querySelectorAll("form.js-pick").forEach(function (f) {
+    var list = f.querySelector(".js-list"), empty = f.querySelector(".js-empty");
+    f.querySelector(".js-add").addEventListener("click", function () {
+      var item = f.querySelector("select").value;
+      var q = f.querySelector('input[type="number"]');
+      var qty = q ? Math.max(1, Math.min(20, parseInt(q.value, 10) || 1)) : 1;
+      var li = document.createElement("li");
+      var span = document.createElement("span");
+      span.textContent = qty + " \u00d7 " + item;
+      var b = document.createElement("button");
+      b.type = "button";
+      b.textContent = "Remove";
+      b.setAttribute("aria-label", "Remove " + item);
+      b.addEventListener("click", function () { li.remove(); if (!list.querySelector("li:not(.js-empty)")) empty.hidden = false; });
+      li.appendChild(span); li.appendChild(b);
+      list.appendChild(li);
+      empty.hidden = true;
+    });
+    f.addEventListener("submit", function (e) { e.preventDefault(); say(f); });
+  });
+})();
+</script>
+</body>
+</html>

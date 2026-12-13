@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Art of the Bean and Leaf · Coffee house and gallery on Cookman Ave, Asbury Park</title>
+<meta name="description" content="The Art of the Bean and Leaf is a coffee house and gallery at 633 Cookman Ave, Asbury Park: lattes, teas, pastries and local art. Hours and directions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- FONTS: change the font families here and in the THEME block -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;1,600&amp;family=Karla:wght@400;700&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "The Art of the Bean and Leaf",
+  "description": "Specialty coffee house and gallery showing local art.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "633 Cookman Ave, Unit 1",
+    "addressLocality": "Asbury Park",
+    "addressRegion": "NJ",
+    "postalCode": "07712",
+    "addressCountry": "US"
+  },
+  "telephone": "+1-732-988-2000",
+  "sameAs": [
+    "https://www.instagram.com/artofbeanandleaf",
+    "https://www.facebook.com/artofbeanandleaf/"
+  ]
+}
+</script>
+<style>
+:root {
+  /* === THEME: colours, fonts, sizes. Edit here === */
+  --text:18px;
+  --max:1180px;
+  --gutter:22px;
+  --space:84px;
+  --h1-max:92px;
+  --h2-max:60px;
+  --bg:#FBF8F2;
+  --surface:#FFFFFF;
+  --ink:#2B1D14;
+  --muted:#5B4A3E;
+  --link:#2F6B3A;
+  --accent:#2F6B3A;
+  --accent-deep:#21502A;
+  --accent-ink:#FFFFFF;
+  --accent-text:#2C6436;
+  --dark:#3B2618;
+  --dark-2:#4A3222;
+  --dark-line:#6B4E3A;
+  --on-dark:#FBF3E6;
+  --on-dark-muted:#E1D2BF;
+  --on-dark-accent:#B9DDA0;
+  --focus:#2F6B3A;
+  --ph-bg:#FFEDB3;
+  --ph-ink:#3A2800;
+  --head-bg:#FBF8F2;
+  --head-ink:#2B1D14;
+  --head-hover:#EFE7DA;
+  --head-border:1px solid #2B1D14;
+  --foot-bg:#3B2618;
+  --foot-ink:#FBF3E6;
+  --tab-line:#2B1D14;
+  --tab-ink:#2B1D14;
+  --tab-on-bg:#2B1D14;
+  --tab-on-ink:#FBF3E6;
+  --menu-rule:#2B1D14;
+  --menu-line:#E3D8C8;
+  --press-rule:#2F6B3A;
+  --map-line:#2B1D14;
+  --field-bg:#FFFFFF;
+  --field-ink:#2B1D14;
+  --field-line:#5B4A3E;
+  --card-border:10px solid #2B1D14;
+  --radius:0px;
+  --radius-lg:0px;
+  --font-head:'Fraunces', Georgia, serif;
+  --font-body:'Karla', system-ui, sans-serif;
+  --head-weight:600;
+  --brand-size:28px;
+  --brand-track:0;
+  --em-style:italic;
+  --mat:#EFE7DA;
+  /* directory banner + Art Alive credit (fixed by spec) */
+  --aa-band:#15191F; --aa-text:#F2F1EE; --aa-gold:#FFD27A; --aa-paper:#FFFFFF; --aa-ink:#111111;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:var(--text);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--font-head);line-height:1.08;margin:0;font-weight:var(--head-weight)}
+p{margin:0}
+a{color:var(--link)}
+a:hover{color:var(--ink)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+.skip{position:absolute;left:12px;top:-140px;z-index:100;background:var(--aa-paper);color:var(--aa-ink);padding:12px 18px;border-radius:8px;font-weight:700;font-size:18px;text-decoration:none;border:3px solid var(--aa-ink)}
+.skip:focus{top:12px}
+/* directory banner */
+.dirbar{background:var(--aa-band);color:var(--aa-text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.45;font-weight:500}
+.dirbar__in{max-width:1200px;margin:0 auto;padding:6px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 18px;text-align:center}
+.dirbar img{height:36px;width:auto;display:block}
+.dirbar a{color:var(--aa-gold);font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+.dirbar a:hover{color:var(--aa-paper)}
+.dirbar a:focus-visible,.aa-credit:focus-visible{outline:3px solid var(--aa-gold);outline-offset:3px}
+.aa-credit{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;min-height:44px;padding:6px 14px 6px 6px;border-radius:10px;background:var(--aa-band);color:var(--aa-text);text-decoration:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;font-weight:600;line-height:1.3}
+.aa-credit:hover{color:var(--aa-paper)}
+.aa-credit img{height:36px;width:auto;display:block;border-radius:6px}
+/* shared bits */
+.eyebrow{font-size:17px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border-radius:var(--radius);font-weight:700;font-size:19px;text-decoration:none;border:3px solid var(--accent);font-family:var(--font-body);cursor:pointer;line-height:1.2}
+.btn--fill{background:var(--accent);color:var(--accent-ink)}
+.btn--fill:hover{background:var(--accent-deep);border-color:var(--accent-deep);color:var(--accent-ink)}
+.btn--line{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn--line:hover{background:var(--surface);color:var(--ink)}
+.dark .btn--line{color:var(--on-dark);border-color:var(--on-dark)}
+.dark .btn--line:hover{background:var(--dark-2);color:var(--on-dark)}
+.ph{display:inline-block;background:var(--ph-bg);color:var(--ph-ink);border:2px dashed var(--ph-ink);font-weight:700;padding:2px 10px;border-radius:6px;font-style:normal}
+.section{padding:var(--space) 0}
+.section h2{font-size:clamp(36px,5vw,var(--h2-max));margin:10px 0 16px}
+.lede{font-size:21px;max-width:40em}
+.dark{background:var(--dark);color:var(--on-dark)}
+.dark .eyebrow{color:var(--on-dark-accent)}
+.dark h2,.dark h3{color:var(--on-dark)}
+.dark a{color:var(--on-dark)}
+.dark a:hover{color:var(--on-dark-accent)}
+.dark :focus-visible{outline-color:var(--on-dark-accent)}
+.muted{color:var(--muted)}
+.dark .muted{color:var(--on-dark-muted)}
+/* header */
+.head{background:var(--head-bg);color:var(--head-ink);border-bottom:var(--head-border)}
+.head .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:14px;padding-bottom:14px}
+.brand{display:inline-flex;flex-direction:column;text-decoration:none;color:var(--head-ink);min-height:48px;justify-content:center;line-height:1}
+.brand b{font-family:var(--font-head);font-weight:var(--head-weight);font-size:var(--brand-size);letter-spacing:var(--brand-track)}
+.brand small{font-size:15px;font-weight:700;letter-spacing:.18em;margin-top:6px;text-transform:uppercase}
+.head nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.head nav a{color:var(--head-ink);text-decoration:none;font-weight:700;font-size:18px;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:var(--radius)}
+.head nav a:hover{background:var(--head-hover);color:var(--head-ink)}
+.head nav .btn{margin-left:6px;min-height:48px;padding:10px 18px;font-size:18px;color:var(--accent-ink)}
+.head nav .btn:hover{background:var(--accent-deep);color:var(--accent-ink)}
+/* hero */
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:44px;padding:60px 0 80px}
+.hero__text{flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:22px}
+.hero h1{font-size:clamp(46px,7vw,var(--h1-max));line-height:1}
+.hero h1 em{font-style:var(--em-style);color:var(--accent-text)}
+.hero__lede{font-size:22px;line-height:1.5;max-width:32em}
+.actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.hero__art{flex:1 1 340px;max-width:500px;min-width:0}
+.hero__art svg{width:100%;height:auto;display:block}
+/* cards / facts */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.card{background:var(--surface);border:var(--card-border);border-radius:var(--radius-lg);padding:24px;display:flex;flex-direction:column;gap:8px}
+.card h3{font-size:26px}
+.dark .card{background:var(--dark-2);border-color:var(--dark-line)}
+/* menu */
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 8px}
+.tabs button{font:inherit;font-weight:700;font-size:19px;min-height:48px;padding:8px 20px;border-radius:999px;border:2px solid var(--tab-line);background:transparent;color:var(--tab-ink);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--tab-on-bg);color:var(--tab-on-ink);border-color:var(--tab-on-bg)}
+.menu-panel{padding-top:16px}
+.menu-panel>h3{font-size:32px;margin:6px 0 4px}
+.menu-sec{margin-top:30px}
+.menu-sec h4{font-family:var(--font-head);font-weight:var(--head-weight);font-size:26px;margin:0 0 4px;padding-bottom:8px;border-bottom:2px solid var(--menu-rule)}
+.menu-sec .secnote{margin:8px 0 0}
+.menu-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));column-gap:44px}
+.menu-list li{padding:14px 0;border-bottom:1px solid var(--menu-line)}
+.menu-list .row{display:flex;justify-content:space-between;align-items:baseline;gap:14px}
+.menu-list .n{font-weight:700;font-size:19px}
+.menu-list .p{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.menu-list .d{font-size:17px;margin-top:2px}
+.menu-list .t{font-size:17px;font-weight:700;letter-spacing:.06em;color:var(--accent-text);margin-top:2px}
+.dark .menu-list .t{color:var(--on-dark-accent)}
+.menu-src{margin-top:30px;font-size:17px}
+.missing{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:14px 0 0}
+.missing li{border:2px dashed var(--menu-rule);border-radius:999px;padding:8px 16px;font-weight:700}
+/* panels (order, reserve, gift) */
+.panel{background:var(--surface);border:var(--card-border);border-radius:var(--radius-lg);padding:clamp(20px,4vw,40px)}
+.dark .panel{background:var(--dark-2);border-color:var(--dark-line)}
+.soon{display:inline-block;font-weight:700;font-size:17px;letter-spacing:.08em;text-transform:uppercase;background:var(--ph-bg);color:var(--ph-ink);padding:6px 12px;border-radius:6px;margin-bottom:12px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin-top:20px;align-items:end}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-weight:700;font-size:18px}
+.field input,.field select{font:inherit;font-size:18px;min-height:50px;padding:8px 12px;border:2px solid var(--field-line);border-radius:var(--radius);background:var(--field-bg);color:var(--field-ink);width:100%}
+.form .wide{grid-column:1/-1}
+.msg{margin-top:16px;font-weight:700;font-size:19px}
+.msg:empty{display:none}
+.msg:not(:empty){padding:14px 18px;border-radius:var(--radius);background:var(--ph-bg);color:var(--ph-ink)}
+.order-list{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.order-list li{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 0;border-bottom:1px solid var(--menu-line)}
+.order-list button{font:inherit;font-size:17px;font-weight:700;min-height:44px;padding:6px 14px;border-radius:var(--radius);border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+/* gallery panels */
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px}
+.panels figure{margin:0;display:flex;flex-direction:column;gap:10px}
+.panels svg{width:100%;height:auto;display:block;border-radius:var(--radius-lg)}
+.panels figcaption{font-size:17px}
+/* press */
+.press-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px}
+.press-list li{border-top:4px solid var(--press-rule);padding-top:16px;display:flex;flex-direction:column;gap:6px}
+.press-list .src{font-size:17px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-text)}
+.press-list .title{font-family:var(--font-head);font-size:24px;line-height:1.25}
+/* visit */
+.visit__grid{display:flex;flex-wrap:wrap;gap:40px}
+.visit__info{flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:26px}
+.visit h3{font-size:24px;margin-bottom:6px}
+.visit address{font-style:normal;font-size:20px}
+.visit .big{font-weight:700;font-size:21px;display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+.hours{border-collapse:collapse;font-size:19px}
+.hours th{text-align:left;font-weight:700;padding:4px 18px 4px 0;vertical-align:top}
+.hours td{padding:4px 0}
+.map{flex:1 1 420px;min-width:0;min-height:380px;border:3px solid var(--map-line);border-radius:var(--radius-lg);overflow:hidden}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+/* footer */
+.foot{background:var(--foot-bg);color:var(--foot-ink);padding:48px 0 40px}
+.foot__in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:24px}
+.foot__name{font-family:var(--font-head);font-weight:var(--head-weight);font-size:30px}
+.foot a{color:var(--foot-ink)}
+.foot nav{display:flex;flex-wrap:wrap;gap:6px}
+.foot nav a{font-weight:700;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px}
+.foot__credit{margin-top:30px}
+@media (max-width:560px){.head nav{width:100%}.head nav .btn{margin-left:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none !important;transition:none !important}}
+
+/* === Business-specific styling === */
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.menu-sec .todo-h{font-size:26px;margin:0 0 4px;padding-bottom:8px;border-bottom:2px solid var(--menu-rule)}
+.rel{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
+.rel li{font-size:19px}
+.rel a{font-weight:700;display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+.field textarea{font:inherit;font-size:18px;padding:8px 12px;border:2px solid var(--field-line);border-radius:var(--radius);background:var(--field-bg);color:var(--field-ink);width:100%}
+
+.head .brand small{color:var(--accent-text)}
+.hero h1 em{display:block;color:var(--accent-text)}
+.frames{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:26px;margin-top:26px}
+.frames .card{outline:2px solid var(--ink);outline-offset:-22px;padding:38px 32px}
+.frames .card h3{font-size:24px}
+.label{font-size:17px;font-style:italic;color:var(--muted);margin-top:4px}
+.panels svg{border:10px solid var(--ink);border-radius:0}
+
+
+  /* photos-12dec */
+.panels img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:var(--radius-lg);display:block}
+
+  /* enrich-12dec */
+  .x-video{margin:0 0 24px;}
+  .x-video__frame{position:relative;width:100%;aspect-ratio:16/9;background:var(--dark);border-radius:var(0);overflow:hidden;}
+  .x-video__frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+  .x-video figcaption{margin-top:10px;color:var(--muted);}
+  .x-quotes{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));}
+  .x-quotes li{margin:0;padding:22px;background:var(--surface);border:1px solid var(--menu-line);border-radius:var(0);}
+  .x-quotes blockquote{margin:0;font-size:1.05em;}
+  .x-quotes cite{display:block;margin-top:10px;font-style:normal;color:var(--muted);}
+  .x-src{margin-top:16px;color:var(--muted);font-size:.95em;}
+  .x-grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));margin-top:24px;}
+  .x-card{padding:22px;background:var(--surface);border:1px solid var(--menu-line);border-radius:var(0);}
+  .x-card h3{margin-top:0;}
+  .x-list{margin:12px 0 0;padding-left:1.2em;}
+  .x-list li{margin:6px 0;}
+  .x-photos{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));margin-top:24px;}
+  .x-photos figure{margin:0;}
+  .x-photos img{display:block;width:100%;height:auto;border-radius:var(0);}
+  .x-photos figcaption{margin-top:8px;color:var(--muted);}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<!-- SECTION: directory banner -->
+<div class="dirbar" role="region" aria-label="About this page">
+  <div class="dirbar__in">
+    <img src="images/art-alive-logo.png" alt="Art Alive Studios" width="76" height="36">
+    <p>Asbury Park Directory by Art Alive Studios<!-- CLAIM --> · Is this your business? <a href="tel:+17329171775">Claim this page: 732-917-1775</a><!-- /CLAIM --></p>
+    <a href="/directory/">See the full directory</a>
+  </div>
+</div>
+<!-- SECTION: header -->
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href="#main"><b>The Art of the Bean &amp; Leaf</b><small>Coffee house &amp; gallery</small></a>
+    <nav aria-label="Main">
+      <a href="#menu">Menu</a><a href="#gallery">The gallery</a><a href="#visit">Visit</a><a class="btn btn--fill" href="#order" data-wire-btn="order">Order ahead</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<!-- SECTION: hero -->
+  <div class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <p class="eyebrow">Coffee · Tea · Local art</p>
+        <h1 id="hero-title">Coffee, tea <em>and art on every wall.</em></h1>
+        <p class="hero__lede">A specialty coffee house and gallery on Cookman Avenue, owned by Nancy Jonson. Lattes, teas and pastries, with work by local artists rotating on the walls.</p>
+        <div class="actions"><a class="btn btn--fill" href="#order" data-wire-btn="order">Order ahead</a><a class="btn btn--line" href="#menu">See what&#x27;s brewing</a></div>
+        
+      </div>
+      <div class="hero__art"><svg viewBox="0 0 480 480" aria-hidden="true" focusable="false">
+  <rect width="480" height="480" fill="#FBF8F2"/>
+  <!-- gilt frame -->
+  <rect x="40" y="40" width="400" height="400" fill="#B8893E"/>
+  <rect x="58" y="58" width="364" height="364" fill="#8A6528"/>
+  <rect x="72" y="72" width="336" height="336" fill="#EFE7DA"/>
+  <rect x="104" y="104" width="272" height="272" fill="#3B2618"/>
+  <!-- cup -->
+  <path d="M170 220 h120 v50 c0 40 -26 62 -60 62 c-34 0 -60 -22 -60 -62 z" fill="#FBF8F2"/>
+  <path d="M290 236 c30 0 30 44 0 44" fill="none" stroke="#FBF8F2" stroke-width="10"/>
+  <ellipse cx="230" cy="222" rx="58" ry="10" fill="#7A4E2D"/>
+  <path d="M230 222 c-10 -4 -16 -2 -18 4 c10 0 14 2 18 -4 z M230 222 c10 -4 16 -2 18 4 c-10 0 -14 2 -18 4" fill="#FBF8F2" opacity=".9"/>
+  <path d="M150 340 h160" stroke="#FBF8F2" stroke-width="6" stroke-linecap="round"/>
+  <!-- leaf -->
+  <path d="M300 170 c40 -40 70 -30 70 -30 c0 0 6 40 -40 62 c-20 10 -30 0 -30 -32 z" fill="#5E9B4C"/>
+  <path d="M300 200 c20 -20 40 -40 64 -58" stroke="#2F6B3A" stroke-width="3" fill="none"/>
+  <!-- steam -->
+  <path d="M206 200 c-12 -16 12 -24 0 -42 M236 196 c-12 -16 12 -24 0 -42" stroke="#EFE7DA" stroke-width="5" fill="none" stroke-linecap="round"/>
+</svg></div>
+    </section>
+  </div>
+
+<!-- SECTION: menu -->
+  <section class="section" id="menu" aria-labelledby="menu-title">
+    <div class="wrap">
+      <p class="eyebrow">The counter</p>
+      <h2 id="menu-title">What&#x27;s brewing.</h2>
+      
+      <div class="frames">
+        <div class="card"><h3>Coffee</h3><p>Coffees, cappuccinos, lattes and mochaccinos.</p><p class="label">Espresso bar</p></div>
+        <div class="card"><h3>Signature lattes</h3><p>A red velvet latte, a chai espresso drink with chocolate and milk, and two house signature lattes.</p><p class="label">House favourites</p></div>
+        <div class="card"><h3>Tea</h3><p>Teas from the leaf side of the name.</p><p class="label">Leaf</p></div>
+        <div class="card"><h3>Pastries</h3><p>Pastries and treats to go with your cup.</p><p class="label">From the case</p></div>
+      </div><div class="menu-sec"><h3 class="todo-h">Prices</h3><p class="secnote muted">The café doesn&#x27;t publish its drinks menu or prices online, so none are shown here. Ask at the counter. Its own roasted beans are listed below.</p></div><p class="menu-src muted">Drinks as described by the Asbury Park Press. Items may change.</p>
+    </div>
+  </section>
+<!-- SECTION: roastery (from the business's own website) -->
+  <section class="section" id="roastery" aria-labelledby="roastery-title">
+    <div class="wrap">
+      <p class="eyebrow">Roasted here</p>
+      <h2 id="roastery-title">A hometown craft roastery, too.</h2>
+      <p class="lede">The Art of the Bean and Leaf roasts its own coffee in small batches, every weekend, on a fluid bed roaster: hot air floats and turns the beans for an even roast. Green beans are bought as needed, and the list stays short so nothing sits on the shelf.</p>
+      <div class="x-grid">
+        <div class="x-card">
+          <h3>Bags of beans</h3>
+          <ul class="x-list">
+            <li>Brazilian Cerrado, $19.50</li>
+            <li>Colombian Organic, $18.50</li>
+            <li>Decaf Espresso, $19.75</li>
+            <li>Bali Blue Moon, Organic, $19.00</li>
+            <li>Bourbon Infused Tanzanian Peaberry, $15.00</li>
+            <li>Colombian Gesha, $43.00</li>
+            <li>Colombian Nariño Aponte Royal Reserve Honey, $20.50</li>
+            <li>Decaf Brazil, $19.50</li>
+          </ul>
+          <p class="muted">Several were sold out when we checked. Ask in the shop what&#x27;s fresh.</p>
+        </div>
+        <div class="x-card">
+          <h3>Read the bag</h3>
+          <p>Plain bags, a logo sticker and the bean written by hand. The colour tells you the tier: red for the everyday favourites, black for special coffees, and blue or gold for exclusive, high-end beans. Skipping fancy packaging keeps the price down.</p>
+        </div>
+        <div class="x-card">
+          <h3>How it started</h3>
+          <p>Owner Nancy had always loved coffee and tea. When the financial company she worked for closed in 2020, she decided to open the coffee house she had dreamed of since her days in the San Francisco Bay Area. The name comes from her belief that making coffee and tea well is an art.</p>
+        </div>
+      </div>
+      <p class="x-src">From The Art of the Bean and Leaf&#x27;s website, December 2026. Prices and stock may change.</p>
+    </div>
+  </section>
+
+<!-- SECTION: gallery -->
+  <section class="section dark" id="gallery" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <p class="eyebrow">The gallery</p>
+      <h2 id="gallery-title">Art on every wall.</h2>
+      
+      <p class="lede">Local artists show their work here, and the art changes through the year. Some nights there's live music or an open mic. <span class="ph">[CONFIRM EVENT NIGHTS]</span></p>
+    </div>
+  </section>
+
+<!-- SECTION: order (placeholder) -->
+  <section class="section" id="order" data-wire="order" aria-labelledby="order-title">
+    <div class="wrap">
+      <div class="panel">
+        <p class="soon">Online ordering coming soon</p>
+        <h2 id="order-title">Order ahead</h2>
+        <p class="lede">Tell us your drink and when you&#x27;ll come by.</p>
+        <form class="form js-hold" novalidate>
+          <div class="field wide"><label for="order-items">What you&#x27;d like</label><textarea id="order-items" rows="3"></textarea></div><div class="field"><label for="order-time">Pickup time</label><input id="order-time" type="time"></div><div class="field"><label for="order-name">Your name</label><input id="order-name" type="text" autocomplete="name"></div><div class="field"><label for="order-phone">Phone</label><input id="order-phone" type="tel" autocomplete="tel"></div>
+          <div class="field"><button class="btn btn--fill" type="submit">Send order</button></div>
+        </form>
+        <p class="msg" role="status" aria-live="polite" data-msg="Online ordering isn&#x27;t switched on yet. To order now, please call (732) 988-2000."></p>
+      </div>
+    </div>
+  </section>
+
+<!-- SECTION: photos (the business's own photos, from its own website) -->
+  <section class="section" id="look" aria-labelledby="look-title">
+    <div class="wrap">
+      <p class="eyebrow">A look around</p>
+      <h2 id="look-title">Frames and foam.</h2>
+      
+      <div class="panels">
+        <figure><img src="images/01.jpg" alt="The café counter: a menu screen above, a wicker basket stand of snacks, a lit pastry case and colourful art on sage-green walls" width="360" height="452" loading="lazy"><figcaption>The counter, the pastry case and art on the walls</figcaption></figure>
+        <figure><img src="images/02.jpg" alt="A cosy lounge corner: a navy sofa with yellow patterned pillows, a round wooden coffee table with a chess set, and a large painting of two women at tea above" width="360" height="480" loading="lazy"><figcaption>The lounge corner, with a chess set ready</figcaption></figure>
+        <figure><img src="images/03.jpg" alt="A latte topped with whipped cream in a speckled mug printed with the Art of the Bean &amp; Leaf logo, on a saucer on a wooden table" width="480" height="468" loading="lazy"><figcaption>A whipped-cream latte in a house mug</figcaption></figure>
+        <figure><img src="images/04.jpg" alt="A toasted bagel sandwich with a nut topping on a black-and-white striped plate in a sunny window, a small potted plant behind" width="480" height="456" loading="lazy"><figcaption>A toasted bagel sandwich by the window</figcaption></figure></div>
+    </div>
+  </section>
+
+<!-- SECTION: press -->
+  <section class="section" id="press" aria-labelledby="press-title">
+    <div class="wrap">
+      <p class="eyebrow">In the press</p>
+      <h2 id="press-title">What others have said.</h2>
+      <ul class="press-list"><li><p class="src">Asbury Park Press</p><p class="title">“Asbury Park coffee shop owner is not afraid of hard work, thanks to grandmother&#x27;s lesson”</p></li></ul>
+    </div>
+  </section>
+
+<!-- SECTION: nearby -->
+  <section class="section" id="nearby" aria-labelledby="nearby-title">
+    <div class="wrap">
+      <p class="eyebrow">Nearby in the directory</p>
+      <h2 id="nearby-title">Neighbours worth a visit.</h2>
+      <p class="lede">More places close by, in the directory.</p>
+      <ul class="rel"><li><a href="/art-alive-studios/">Art Alive Studios</a><span class="muted"> · Blind Canvas Project art, on Bond St</span></li><li><a href="/capitoline/">Capitoline</a><span class="muted"> · Italian across the street at 639 Cookman</span></li><li><a href="/mogo-korean-fusion-tacos/">MOGO Korean Fusion Tacos</a><span class="muted"> · tacos across the street at 632 Cookman</span></li><li><a href="/destination-asbury-boutique/">Destination Asbury Boutique</a><span class="muted"> · clothing up the block at 644 Cookman</span></li></ul>
+    </div>
+  </section>
+
+<!-- SECTION: visit -->
+  <section class="section dark visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap visit__grid">
+      <div class="visit__info">
+        <h2 id="visit-title">On Cookman Avenue.</h2>
+        <div>
+          <h3>Where</h3>
+          <address>633 Cookman Ave, Unit 1<br>Asbury Park, NJ 07712</address>
+          <a class="big" href="https://www.google.com/maps/search/?api=1&amp;query=The%20Art%20of%20the%20Bean%20and%20Leaf%20633%20Cookman%20Ave%20Asbury%20Park%20NJ">Get directions</a>
+        </div>
+        <div>
+          <h3>When</h3>
+          <table class="hours"><caption class="sr">Opening hours</caption><tbody><tr><th scope="row">Every day</th><td>8:30 AM to 6 PM <span class="ph">[CONFIRM HOURS]</span></td></tr></tbody></table>
+        </div>
+        <div>
+          <h3>Get in touch</h3>
+          <p><a class="big" href="tel:+17329882000">(732) 988-2000</a></p>
+        </div>
+        
+        
+      </div>
+      <div class="map">
+        <iframe title="Map showing The Art of the Bean and Leaf, 633 Cookman Ave, Unit 1, Asbury Park, NJ 07712" src="https://www.google.com/maps?q=The%20Art%20of%20the%20Bean%20and%20Leaf%20633%20Cookman%20Ave%20Asbury%20Park%20NJ&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- SECTION: footer -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__in">
+      <div>
+        <p class="foot__name">The Art of the Bean &amp; Leaf</p>
+        <p>Coffee house and gallery at 633 Cookman Ave, Asbury Park.</p>
+      </div>
+      <nav aria-label="Social and links"><a href="https://www.instagram.com/artofbeanandleaf">Instagram</a><a href="https://www.facebook.com/artofbeanandleaf/">Facebook</a></nav>
+    </div>
+    <div class="foot__credit"><a class="aa-credit" href="/directory/"><img src="images/art-alive-logo.png" alt="" width="76" height="36"><span>Part of the Asbury Park Directory by Art Alive Studios</span></a></div>
+  </div>
+</footer>
+<script>
+/* === WIRING: set mode to "live" to send these buttons to the owner's own pages === */
+const WIRE = { mode: "placeholder", live: {"order": ""} };
+
+(function () {
+  if (WIRE.mode === "live") {
+    Object.keys(WIRE.live).forEach(function (key) {
+      var url = WIRE.live[key];
+      if (!url) return;
+      document.querySelectorAll('[data-wire-btn="' + key + '"]').forEach(function (a) { a.setAttribute("href", url); });
+      document.querySelectorAll('[data-wire="' + key + '"]').forEach(function (p) { p.hidden = true; });
+    });
+  }
+
+  /* menu tabs */
+  document.querySelectorAll('[role="tablist"]').forEach(function (list) {
+    var tabs = Array.prototype.slice.call(list.querySelectorAll('[role="tab"]'));
+    function show(t) {
+      tabs.forEach(function (x) {
+        var on = x === t;
+        x.setAttribute("aria-selected", on ? "true" : "false");
+        x.tabIndex = on ? 0 : -1;
+        document.getElementById(x.getAttribute("aria-controls")).hidden = !on;
+      });
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener("click", function () { show(t); });
+      t.addEventListener("keydown", function (e) {
+        var n = null;
+        if (e.key === "ArrowRight") n = tabs[(i + 1) % tabs.length];
+        if (e.key === "ArrowLeft") n = tabs[(i - 1 + tabs.length) % tabs.length];
+        if (n) { e.preventDefault(); n.focus(); show(n); }
+      });
+    });
+    show(tabs[0]);
+  });
+
+  /* placeholder forms: never send anything */
+  function say(form) {
+    var msg = form.parentNode.querySelector(".msg");
+    if (msg) msg.textContent = msg.getAttribute("data-msg");
+  }
+  document.querySelectorAll("form.js-hold").forEach(function (f) {
+    f.addEventListener("submit", function (e) { e.preventDefault(); say(f); });
+  });
+
+  /* order list builder */
+  document.querySelectorAll("form.js-order").forEach(function (f) {
+    var list = f.querySelector(".js-list"), empty = f.querySelector(".js-empty");
+    f.querySelector(".js-add").addEventListener("click", function () {
+      var item = f.querySelector("select").value;
+      var qty = Math.max(1, Math.min(20, parseInt(f.querySelector('input[type="number"]').value, 10) || 1));
+      var li = document.createElement("li");
+      var span = document.createElement("span");
+      span.textContent = qty + " × " + item;
+      var b = document.createElement("button");
+      b.type = "button";
+      b.textContent = "Remove";
+      b.setAttribute("aria-label", "Remove " + item);
+      b.addEventListener("click", function () { li.remove(); if (!list.querySelector("li:not(.js-empty)")) empty.hidden = false; });
+      li.appendChild(span); li.appendChild(b);
+      list.appendChild(li);
+      empty.hidden = true;
+    });
+    f.addEventListener("submit", function (e) { e.preventDefault(); say(f); });
+  });
+
+})();
+</script>
+</body>
+</html>

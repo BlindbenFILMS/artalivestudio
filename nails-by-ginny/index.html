@@ -1,0 +1,690 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Nails by Ginny · Boutique nail salon on Emory Street, Asbury Park</title>
+<meta name="description" content="A boutique, appointment-only nail salon in Asbury Park: Dazzle Dry manicures, structured gel, extensions and pedicures, with wall art by local artists.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- FONTS: one link for all Google Fonts. Change families here and in the THEME block -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;family=Dancing+Script:wght@600;700&amp;family=Figtree:wght@400;500;600;700&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NailSalon",
+  "name": "Nails by Ginny",
+  "description": "A boutique, appointment-only nail salon offering Dazzle Dry manicures, structured gel nails and pedicures.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "408 Emory Street #2",
+    "addressLocality": "Asbury Park",
+    "addressRegion": "NJ",
+    "postalCode": "07712",
+    "addressCountry": "US"
+  },
+  "telephone": "+1-732-361-3850",
+  "email": "nailsbyginny1@gmail.com",
+  "openingHours": "Mo,Th,Fr,Sa,Su 09:00-18:30",
+  "url": "https://www.nailsbyginnyap.com/",
+  "sameAs": ["https://instagram.com/nailsbyginny"]
+}
+</script>
+<style>
+:root{
+  /* === THEME: colours, fonts, sizes. Edit here === */
+  /* Nails by Ginny: magenta, orchid and pink polish colours */
+  /* brand colours */
+  --magenta:#A22283;
+  --orchid:#A63E96;
+  --pink:#DC57A0;
+  --blush:#FCEAF3;
+  --petal:#FFF7FB;
+  --plum:#2C0F28;
+  --ink:#2C0F28;
+  --muted:#5E3C57;
+  --line:#F2C7DF;
+  /* fonts (loaded in the FONTS link in <head>) */
+  --font-figtree:'Figtree',system-ui,sans-serif;
+  --font-dm-serif-display:'DM Serif Display',Georgia,serif;
+  --font-dancing-script:'Dancing Script',cursive;
+  --font-figtree-plain:'Figtree',sans-serif;
+  /* other colours used around the page */
+  --focus:#1B5FA8;
+  --skip-bg:#FFFFFF;
+  --dir-banner-bg:#15191F;
+  --dir-banner-ink:#EDEFF2;
+  --dir-banner-a-ink:#F7B6DA;
+  --btn-mag-hover-bg:#861B6C;
+  --menu-li-line:#E3B5CF;
+  --band-ink:#FBEAF4;
+  --credit-line:#4D2546;
+  --swatch-nude:#C98E7F;
+  /* menus, order/booking panels and forms */
+  --panel-bg:#FFFFFF;
+  --panel-ink:#2C0F28;
+  --panel-line:#F2C7DF;
+  --panel-radius:32px;
+  --panel-head-font:var(--font-dm-serif-display);
+  --panel-btn-bg:#A22283;
+  --panel-btn-ink:#FFFFFF;
+  --panel-btn-hover:var(--btn-mag-hover-bg);
+  --panel-btn-radius:999px;
+  --panel-focus:var(--focus);
+  --soon-bg:#FCEAF3;
+  --soon-ink:#7A1863;
+  --field-bg:#FFFFFF;
+  --field-ink:#2C0F28;
+  --field-line:#5E3C57;
+  --menu-bg:#FFF7FB;
+  --menu-ink:#2C0F28;
+  --menu-muted:#5E3C57;
+  --menu-accent:#A22283;
+  --menu-price:#A22283;
+  --menu-rule:#2C0F28;
+  --menu-line:#F2C7DF;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--petal);color:var(--ink);font-family:var(--font-figtree);font-size:18px;line-height:1.6}
+h1,h2,h3{font-family:var(--font-dm-serif-display);font-weight:400;line-height:1.04;margin:0}
+p{margin:0}
+h1,h2,h3,p,dd{overflow-wrap:break-word}
+a{color:var(--magenta)}
+a:hover{color:var(--plum)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:12px;top:-80px;background:var(--skip-bg);color:var(--magenta);padding:12px 18px;font-weight:700;z-index:10;border-radius:10px}
+.skip:focus{top:12px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.script{font-family:var(--font-dancing-script);font-weight:700}
+
+.dir-banner{background:var(--dir-banner-bg);color:var(--dir-banner-ink);font-size:16px;line-height:1.45}
+.dir-banner .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 18px;padding-top:8px;padding-bottom:8px;text-align:center}
+.dir-banner img{height:36px;width:auto;display:block}
+.dir-banner a{color:var(--dir-banner-a-ink);font-weight:700;display:inline-flex;align-items:center;min-height:44px}
+.dir-banner a:hover{color:var(--skip-bg)}
+
+.site-head .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding-top:18px;padding-bottom:18px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--plum);min-height:44px}
+.brand .mono{width:52px;height:52px;flex:none}
+.brand .word{display:flex;flex-direction:column;line-height:1}
+.brand .nails{font-family:var(--font-figtree-plain);font-weight:700;letter-spacing:.24em;font-size:20px}
+.brand .script{font-size:30px;color:var(--magenta)}
+.site-head nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:2px}
+.site-head nav a{color:var(--plum);text-decoration:none;font-weight:600;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center}
+.site-head nav a:hover{color:var(--magenta)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 28px;border-radius:999px;font-weight:700;font-size:18px;text-decoration:none;border:2px solid transparent}
+.btn-mag{background:var(--magenta);color:var(--skip-bg)}
+.btn-mag:hover{background:var(--btn-mag-hover-bg);color:var(--skip-bg)}
+.btn-line{border-color:var(--plum);color:var(--plum);background:transparent}
+.btn-line:hover{background:var(--plum);color:var(--skip-bg)}
+.site-head nav .btn{min-height:46px;padding:8px 22px;margin-left:6px;color:var(--skip-bg)}
+
+/* Hero with polish drip */
+.drip{display:block;width:100%;height:70px}
+.hero{background:var(--blush);padding:24px 0 88px}
+.hero .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:48px}
+.hero-copy{flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:22px}
+.eyebrow{font-size:15px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--magenta)}
+.hero h1{font-size:clamp(50px,7vw,100px);letter-spacing:-.01em}
+.hero h1 em{color:var(--magenta)}
+.lede{font-size:21px;max-width:30em}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.hero-art{flex:1 1 360px;min-width:0;max-width:460px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:16px}
+.bottle{width:100%;max-width:340px;height:auto}
+.bottle .fill{transition:fill .35s ease}
+.swatches{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.swatches button{font:inherit;font-weight:600;font-size:16px;min-height:44px;padding:6px 14px 6px 8px;border-radius:999px;border:2px solid var(--plum);background:var(--skip-bg);color:var(--plum);display:inline-flex;align-items:center;gap:8px;cursor:pointer}
+.swatches button span{width:26px;height:26px;border-radius:50%;display:block;border:2px solid var(--plum)}
+.swatches button[aria-pressed="true"]{background:var(--plum);color:var(--skip-bg)}
+.swatch-label{font-size:16px;color:var(--muted)}
+
+.sec{padding:88px 0}
+.sec-head{max-width:740px;display:flex;flex-direction:column;gap:12px;margin-bottom:40px}
+.sec-head h2{font-size:clamp(40px,5vw,64px)}
+.sec-head p{font-size:20px;color:var(--muted)}
+
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px}
+.menu article{background:var(--skip-bg);border:2px solid var(--line);border-radius:32px 32px 32px 8px;padding:30px}
+.menu h3{font-size:34px;color:var(--magenta);margin-bottom:12px}
+.menu ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:0}
+.menu li{padding:10px 0;border-bottom:1px dashed var(--menu-li-line)}
+.menu li:last-child{border-bottom:0}
+.svc{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.svc-n{font-weight:700}
+.svc-p{font-weight:700;white-space:nowrap;color:var(--magenta)}
+.svc-d{display:block;font-size:17px;color:var(--muted);margin-top:2px}
+.policies{margin-top:28px;background:var(--blush);border-radius:24px;padding:24px 28px}
+.policies h3{font-size:30px;margin-bottom:8px}
+.policies ul{margin:0;padding-left:22px}
+.note{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;font-size:18px}
+
+.band{background:var(--plum);color:var(--band-ink)}
+.band .wrap{display:flex;flex-wrap:wrap;gap:40px;align-items:center}
+.band h2{font-size:clamp(38px,4.6vw,58px);color:var(--skip-bg)}
+.band .copy{flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:14px}
+.band .eyebrow{color:var(--dir-banner-a-ink)}
+.band .frames{flex:1 1 320px;min-width:0;max-width:440px}
+.band a{color:var(--dir-banner-a-ink)}
+
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}
+.gallery figure{margin:0;display:flex;flex-direction:column;gap:10px}
+.gallery .tile{aspect-ratio:4/5;border-radius:40px 40px 40px 10px;overflow:hidden}
+.gallery .tile svg{display:block;width:100%;height:100%}
+.gallery figcaption{font-size:16px;color:var(--muted)}
+
+.visit{background:var(--blush)}
+.visit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:36px;align-items:start}
+.visit dl{margin:0;display:flex;flex-direction:column;gap:18px}
+.visit dt{font-size:15px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--magenta)}
+.visit dd{margin:4px 0 0;font-size:20px}
+.hours{margin:0;padding:0;list-style:none}
+.hours li{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:6px 0;border-bottom:1px solid var(--line)}
+.map{width:100%;aspect-ratio:4/3;border:2px solid var(--plum);border-radius:32px;display:block;background:var(--skip-bg)}
+
+footer{background:var(--plum);color:var(--band-ink);padding:56px 0 40px}
+footer .wrap{display:flex;flex-direction:column;gap:28px}
+footer .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:flex-start}
+footer a{color:var(--dir-banner-a-ink)}
+footer a:hover{color:var(--skip-bg)}
+footer ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 18px}
+footer ul a{display:inline-flex;align-items:center;min-height:44px}
+.credit{border-top:1px solid var(--credit-line);padding-top:24px;font-size:16px}
+.credit a{display:inline-flex;align-items:center;gap:14px;min-height:44px;text-decoration:none}
+.credit img{height:40px;width:auto;display:block;border-radius:4px}
+.credit span{text-decoration:underline}
+
+@media (max-width:640px){
+  .sec{padding:64px 0}
+  .hero{padding-bottom:64px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none!important;animation:none!important}
+}
+
+/* === Menus and action panels (V2). Colours come from the THEME block === */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.wp-sec{padding:72px 0}
+.wp-wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.wp-panel{background:var(--panel-bg);color:var(--panel-ink);border:3px solid var(--panel-line);border-radius:var(--panel-radius);padding:clamp(20px,4vw,40px)}
+.wp-panel h2{font-family:var(--panel-head-font);font-size:clamp(34px,4.4vw,52px);line-height:1.08;margin:0 0 10px;color:var(--panel-ink)}
+.wp-panel h3{font-family:var(--panel-head-font);font-size:26px;margin:0 0 8px;color:var(--panel-ink)}
+.wp-panel p{margin:0}
+.wp-panel .wp-lede{font-size:20px;max-width:40em;color:var(--panel-ink)}
+.wp-soon{display:inline-block;font-weight:700;font-size:17px;letter-spacing:.08em;text-transform:uppercase;background:var(--soon-bg);color:var(--soon-ink);padding:6px 12px;border-radius:6px;margin-bottom:12px}
+.wp-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin-top:22px;align-items:end}
+.wp-field{display:flex;flex-direction:column;gap:6px}
+.wp-field label{font-weight:700;font-size:18px;color:var(--panel-ink)}
+.wp-field input,.wp-field select,.wp-field textarea{font:inherit;font-size:18px;min-height:50px;padding:8px 12px;border:2px solid var(--field-line);border-radius:8px;background:var(--field-bg);color:var(--field-ink);width:100%}
+.wp-field textarea{min-height:110px}
+.wp-wide{grid-column:1/-1}
+.wp-btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border-radius:var(--panel-btn-radius);font:inherit;font-weight:700;font-size:19px;line-height:1.2;cursor:pointer;border:3px solid var(--panel-btn-bg);background:var(--panel-btn-bg);color:var(--panel-btn-ink);text-decoration:none}
+.wp-btn:hover{background:var(--panel-btn-hover);border-color:var(--panel-btn-hover);color:var(--panel-btn-ink)}
+.wp-btn--line{background:transparent;color:var(--panel-ink);border-color:var(--panel-ink)}
+.wp-btn--line:hover{background:var(--field-bg);color:var(--field-ink);border-color:var(--panel-ink)}
+.wp-panel :focus-visible{outline:3px solid var(--panel-focus);outline-offset:3px}
+.wp-msg{margin-top:16px;font-weight:700;font-size:19px}
+.wp-msg:empty{display:none}
+.wp-msg:not(:empty){padding:14px 18px;border-radius:8px;background:var(--soon-bg);color:var(--soon-ink)}
+.wp-list{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
+.wp-list li{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 0;border-bottom:1px solid var(--menu-line)}
+.wp-list button{font:inherit;font-size:17px;font-weight:700;min-height:44px;padding:6px 14px;border-radius:8px;border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+.wp-amounts{display:flex;flex-wrap:wrap;gap:10px;border:0;padding:0;margin:0}
+.wp-amounts legend{font-weight:700;font-size:18px;margin-bottom:8px;padding:0}
+.wp-amounts label{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:6px 16px;border:2px solid var(--field-line);border-radius:999px;background:var(--field-bg);color:var(--field-ink);font-weight:700;cursor:pointer}
+.wp-amounts input{width:20px;height:20px;accent-color:var(--panel-btn-bg)}
+/* menu */
+.mn{background:var(--menu-bg);color:var(--menu-ink)}
+.mn h2{font-family:var(--panel-head-font);font-size:clamp(36px,5vw,60px);line-height:1.06;margin:8px 0 12px;color:var(--menu-ink)}
+.mn .mn-eyebrow{font-size:17px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--menu-accent);margin:0}
+.mn .mn-lede{font-size:20px;max-width:42em;margin:0}
+.mn-tabs{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 6px}
+.mn-tabs button{font:inherit;font-weight:700;font-size:19px;min-height:48px;padding:8px 20px;border-radius:999px;border:2px solid var(--menu-ink);background:transparent;color:var(--menu-ink);cursor:pointer}
+.mn-tabs button[aria-selected="true"]{background:var(--menu-ink);color:var(--menu-bg)}
+.mn-tabs button:focus-visible,.mn a:focus-visible{outline:3px solid var(--menu-accent);outline-offset:3px}
+.mn-panel>h3{font-family:var(--panel-head-font);font-size:32px;margin:18px 0 4px;color:var(--menu-ink)}
+.mn-sec{margin-top:30px}
+.mn-sec h3,.mn-sec h4{font-family:var(--panel-head-font);font-size:26px;font-weight:700;margin:0 0 4px;padding-bottom:8px;border-bottom:2px solid var(--menu-rule);color:var(--menu-ink)}
+.mn-note{font-size:17px;margin:8px 0 0;color:var(--menu-muted)}
+.mn-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));column-gap:44px}
+.mn-list li{padding:14px 0;border-bottom:1px solid var(--menu-line)}
+.mn-row{display:flex;justify-content:space-between;align-items:baseline;gap:14px}
+.mn-n{font-weight:700;font-size:19px}
+.mn-p{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--menu-price)}
+.mn-d{font-size:17px;margin:2px 0 0;color:var(--menu-muted)}
+.mn-src{margin-top:30px;font-size:17px;color:var(--menu-muted)}
+.mn-missing{display:inline-block;margin-top:14px;border:2px dashed var(--menu-rule);border-radius:999px;padding:8px 16px;font-weight:700}
+.mn-faq{margin-top:18px;display:grid;gap:12px}
+.mn-faq div{border-bottom:1px solid var(--menu-line);padding-bottom:12px}
+.mn-faq dt{font-weight:700;font-size:19px}
+.mn-faq dd{margin:4px 0 0}
+@media (prefers-reduced-motion:reduce){.wp-btn,.mn-tabs button{transition:none}}
+
+/* === ENRICH (Dec 12): own photos and videos. Colours come from the THEME block === */
+.own-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px;margin:0 0 44px}
+.own-photos figure{margin:0;display:flex;flex-direction:column;gap:10px}
+.own-photos img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:24px}
+.own-photos figcaption{font-size:17px}
+.own-photos .photo-credit{grid-column:1/-1;margin:0;font-size:17px}
+.video-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px}
+.video-grid figure{margin:0;display:flex;flex-direction:column;gap:10px}
+.video-wrap{position:relative;width:100%;aspect-ratio:16/9;background:var(--plum);border-radius:24px;overflow:hidden}
+.video-wrap iframe,.video-wrap video{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-grid figcaption{font-size:17px}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<!-- SECTION: Art Alive banner -->
+<div class="dir-banner" role="region" aria-label="About this directory page">
+  <div class="wrap">
+    <img src="images/art-alive-logo.png" alt="Art Alive Studios" width="76" height="36">
+    <p>Asbury Park Directory by Art Alive Studios<!-- CLAIM --> <span aria-hidden="true">·</span> Is this your business? <a href="tel:+17329171775">Claim this page: 732-917-1775</a><!-- /CLAIM --></p>
+    <a href="/directory/">See the full directory</a>
+  </div>
+</div>
+
+<!-- SECTION: header -->
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="#main" aria-label="Nails by Ginny, back to top">
+      <svg class="mono" viewBox="0 0 52 52" aria-hidden="true" focusable="false">
+        <path d="M6 8 H46 V30 Q46 34 43 34 Q40 34 40 30 V26 Q40 22 37 22 Q34 22 34 26 V40 Q34 44 30 44 Q26 44 26 40 V32 Q26 28 23 28 Q20 28 20 32 V36 Q20 40 16 40 Q12 40 12 36 V30 Q12 26 9 26 Q6 26 6 30 Z" fill="#A22283"/>
+        <path d="M19 8 H32 V26 Q32 22 29 22 H19 Z" fill="#DC57A0" opacity=".9"/>
+      </svg>
+      <span class="word"><span class="nails">NAILS</span><span class="script">by Ginny</span></span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#art">Local art</a></li>
+        <li><a href="#visit">Visit</a></li>
+        <li><a href="#giftcards" data-wire-btn="giftcards">Gift cards</a></li>
+        <li><a class="btn btn-mag" href="#book" data-wire-btn="book">Book online</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <svg class="drip" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <rect width="1200" height="70" fill="#FCEAF3"/>
+    <path d="M0 0 H1200 V18 Q1180 18 1176 30 Q1172 52 1160 52 Q1148 52 1146 30 Q1142 18 1110 18 H980 Q960 18 958 34 Q954 64 940 64 Q926 64 924 34 Q920 18 900 18 H700 Q684 18 682 28 Q680 44 670 44 Q660 44 658 28 Q656 18 640 18 H420 Q400 18 398 36 Q394 62 380 62 Q366 62 364 36 Q360 18 340 18 H190 Q174 18 172 30 Q170 48 160 48 Q150 48 148 30 Q146 18 130 18 H0 Z" fill="#A22283"/>
+  </svg>
+  <!-- SECTION: hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">A boutique nail salon · Emory Street, Asbury Park</p>
+        <h1 id="hero-title">Life isn't perfect. <em>But your nails can be.</em></h1>
+        <p class="lede">Dazzle Dry manicures, structured gel, extensions and pedicures in a boutique studio hung with local art. We work by appointment only.</p>
+        <div class="actions">
+          <a class="btn btn-mag" href="#book" data-wire-btn="book">Book an appointment</a>
+          <a class="btn btn-line" href="#services">See services</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <svg class="bottle" viewBox="0 0 300 380" role="img" aria-labelledby="bottle-title">
+          <title id="bottle-title">Drawing of a nail polish bottle, shown in the color you pick</title>
+          <rect x="112" y="20" width="76" height="118" rx="10" fill="#2C0F28"/>
+          <rect x="124" y="30" width="10" height="96" rx="5" fill="#5E3C57"/>
+          <rect x="100" y="132" width="100" height="20" rx="6" fill="#2C0F28"/>
+          <path d="M70 176 Q70 152 96 152 H204 Q230 152 230 176 V330 Q230 360 200 360 H100 Q70 360 70 330 Z" fill="#FFFFFF" stroke="#2C0F28" stroke-width="4"/>
+          <path class="fill" id="polish" d="M82 200 H218 V328 Q218 348 198 348 H102 Q82 348 82 328 Z" fill="#A22283"/>
+          <rect x="94" y="208" width="12" height="104" rx="6" fill="#FFFFFF" opacity=".45"/>
+          <text x="150" y="292" text-anchor="middle" font-family="Dancing Script, cursive" font-weight="700" font-size="34" fill="#FFFFFF">Ginny</text>
+        </svg>
+        <div class="swatches" role="group" aria-label="Try a color on the bottle">
+          <button type="button" data-color="#A22283" data-name="Magenta" aria-pressed="true"><span style="background:var(--magenta)"></span>Magenta</button>
+          <button type="button" data-color="#A63E96" data-name="Orchid" aria-pressed="false"><span style="background:var(--orchid)"></span>Orchid</button>
+          <button type="button" data-color="#DC57A0" data-name="Pink" aria-pressed="false"><span style="background:var(--pink)"></span>Pink</button>
+          <button type="button" data-color="#C98E7F" data-name="Nude" aria-pressed="false"><span style="background:var(--swatch-nude)"></span>Nude</button>
+        </div>
+        <p class="swatch-label" id="swatch-status" aria-live="polite">Showing: Magenta</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: services -->
+  <section id="services" class="sec" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Services</p>
+        <h2 id="services-title">Hands, feet and the little extras.</h2>
+        <p>Every service is by appointment. Price list from Nails by Ginny, December 2026. Prices and services may change.</p>
+      </div>
+      <div class="menu">
+        <article>
+          <h3>Nail enhancements</h3>
+          <ul>
+            <li><span class="svc"><span class="svc-n">Structured Gel Manicure or Maintenance</span><span class="svc-p">from $75</span></span><span class="svc-d">60 to 75 minutes. Builder gel for strength and structure, extensive cuticle care and one gel color. Short to medium from $75, longer length from $85.</span></li>
+            <li><span class="svc"><span class="svc-n">Nail Extensions</span><span class="svc-p">$140</span></span><span class="svc-d">90 minutes. A full, customized set for length, strength and style.</span></li>
+            <li><span class="svc"><span class="svc-n">Gel Polish Plus</span><span class="svc-p">$75</span></span><span class="svc-d">60 minutes. Gel removal, extensive cuticle care and one gel color.</span></li>
+            <li><span class="svc"><span class="svc-n">Gel Polish Only</span><span class="svc-p">$60</span></span><span class="svc-d">30 to 45 minutes. Removal of previous in-salon gel and one new gel color.</span></li>
+          </ul>
+        </article>
+        <article>
+          <h3>Natural nail care</h3>
+          <ul>
+            <li><span class="svc"><span class="svc-n">Dazzle Dry</span><span class="svc-p">$50</span></span><span class="svc-d">30 to 45 minutes. Shaping, cuticle care, hand massage, hot towel and one Dazzle Dry color.</span></li>
+            <li><span class="svc"><span class="svc-n">Dazzle Dry Transform</span><span class="svc-p">$60</span></span><span class="svc-d">45 to 60 minutes. Everything in Dazzle Dry plus a treatment layer for damaged nails.</span></li>
+            <li><span class="svc"><span class="svc-n">Spa Manicure</span><span class="svc-p">$75</span></span><span class="svc-d">60 minutes. Exfoliation, moisturizing mask and warm paraffin, finished with Dazzle Dry.</span></li>
+            <li><span class="svc"><span class="svc-n">Basic Manicure (no polish)</span><span class="svc-p">$30</span></span><span class="svc-d">15 to 30 minutes. Trim, shape and gentle cuticle care. Bring your own polish: $5 extra.</span></li>
+          </ul>
+        </article>
+        <article>
+          <h3>Pedicures</h3>
+          <ul>
+            <li><span class="svc"><span class="svc-n">Dazzle Dry Basic Pedicure</span><span class="svc-p">$60</span></span><span class="svc-d">30 to 45 minutes. Light exfoliation, shaping, cuticle care, massage, hot towel wrap and one Dazzle Dry color.</span></li>
+            <li><span class="svc"><span class="svc-n">Basic Pedicure (no polish)</span><span class="svc-p">$50</span></span><span class="svc-d">30 minutes. Soak, shaping, cuticle care, exfoliation and massage. Bring your own polish: $5 extra.</span></li>
+            <li><span class="svc"><span class="svc-n">Spa Pedicure</span><span class="svc-p">$78</span></span><span class="svc-d">60 minutes. Exfoliation, paraffin, callus treatment, detailed cuticle care, foot massage, hot towel wrap and Dazzle Dry.</span></li>
+            <li><span class="svc"><span class="svc-n">Waterless Pedicure</span><span class="svc-p">$78</span></span><span class="svc-d">60 minutes. The Spa Pedicure without the soak, finished with Dazzle Dry.</span></li>
+          </ul>
+        </article>
+        <article>
+          <h3>Add-ons</h3>
+          <p class="svc-d">From $20, priced in 15-minute steps, booked with another service. Price can change with design detail.</p>
+          <ul>
+            <li>Paraffin</li>
+            <li>Chrome</li>
+            <li>Cat eye and magnet colors</li>
+            <li>Nail art</li>
+            <li>Multilayered colors</li>
+            <li>French</li>
+            <li>Callus treatments</li>
+            <li>Embellishments</li>
+            <li>Product removal</li>
+          </ul>
+        </article>
+      </div>
+      <div class="note">
+        <a class="btn btn-mag" href="#book" data-wire-btn="book">Book an appointment</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: book -->
+  <section class="wp-sec" id="book" data-wire="book" aria-labelledby="book-title">
+    <div class="wp-wrap">
+      <div class="wp-panel">
+        <p class="wp-soon">Online booking coming soon</p>
+        <h2 id="book-title">Book an appointment</h2>
+        <p class="wp-lede">Pick a service and a time that suits you. The salon works by appointment only, Thursday to Monday.</p>
+        <form class="wp-form js-hold" novalidate>
+          <div class="wp-field wp-wide"><label for="book-svc">Choose a service</label><select id="book-svc"><optgroup label="Nail enhancements"><option>Structured Gel Manicure or Maintenance</option><option>Nail Extensions</option><option>Gel Polish Plus</option><option>Gel Polish Only</option></optgroup><optgroup label="Natural nail care"><option>Dazzle Dry</option><option>Dazzle Dry Transform</option><option>Spa Manicure</option><option>Basic Manicure (no polish)</option></optgroup><optgroup label="Pedicures"><option>Dazzle Dry Basic Pedicure</option><option>Basic Pedicure (no polish)</option><option>Spa Pedicure</option><option>Waterless Pedicure</option></optgroup></select></div>
+          <div class="wp-field"><label for="book-date">Preferred date</label><input id="book-date" type="date"></div>
+          <div class="wp-field"><label for="book-time">Preferred time</label><input id="book-time" type="time"></div>
+          <div class="wp-field"><label for="book-name">Your name</label><input id="book-name" type="text" autocomplete="name"></div>
+          <div class="wp-field"><label for="book-phone">Phone</label><input id="book-phone" type="tel" autocomplete="tel"></div>
+          <div class="wp-field"><button class="wp-btn" type="submit">Request this appointment</button></div>
+        </form>
+        <p class="wp-msg" role="status" aria-live="polite" data-msg="Online booking isn&#x27;t switched on yet. To book now, please call (732) 361-3850."></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: about -->
+  <section id="about" class="sec" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Who we are</p>
+        <h2 id="about-title">Ginny, and a calm little studio.</h2>
+        <p>Ginny is the owner and lead artist, and Ginny&rsquo;s husband Charles is the business partner. The studio is by appointment only and welcomes clients from all over Monmouth County for Dazzle Dry manicures, structured nails and custom pedicures.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: art -->
+  <section id="art" class="sec band" aria-labelledby="art-title">
+    <div class="wrap">
+      <div class="copy">
+        <p class="eyebrow">On the walls</p>
+        <h2 id="art-title">Local art you can take home.</h2>
+        <p>Handmade wall art by local artists hangs in the salon, and it's available to buy. Ask about a piece at your appointment.</p>
+        <p><a href="#giftcards" data-wire-btn="giftcards">Or give a gift card</a> for the nail lover in your life.</p>
+      </div>
+      <svg class="frames" viewBox="0 0 440 300" aria-hidden="true" focusable="false">
+        <rect x="20" y="30" width="170" height="210" fill="#FCEAF3" stroke="#F7B6DA" stroke-width="10"/>
+        <circle cx="105" cy="110" r="38" fill="#DC57A0"/>
+        <path d="M40 220 Q80 160 120 200 T175 190 V225 H40 Z" fill="#A63E96"/>
+        <rect x="220" y="10" width="200" height="140" fill="#FFF7FB" stroke="#F7B6DA" stroke-width="10"/>
+        <path d="M240 120 L290 60 L330 100 L360 70 L400 120 Z" fill="#A22283"/>
+        <rect x="240" y="170" width="120" height="120" fill="#FFF7FB" stroke="#F7B6DA" stroke-width="10"/>
+        <path d="M260 270 V200 M280 270 V215 M300 270 V190 M320 270 V225 M340 270 V205" stroke="#DC57A0" stroke-width="10" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- SECTION: giftcards -->
+  <section class="wp-sec" id="giftcards" data-wire="giftcards" aria-labelledby="giftcards-title">
+    <div class="wp-wrap">
+      <div class="wp-panel">
+        <p class="wp-soon">Online gift cards coming soon</p>
+        <h2 id="giftcards-title">Gift cards</h2>
+        <p class="wp-lede">Give a manicure, a pedicure or a little of both.</p>
+        <form class="wp-form js-hold" novalidate>
+          <fieldset class="wp-amounts wp-wide"><legend>Pick an amount</legend><label><input type="radio" name="giftcards-amt" value="25">$25</label><label><input type="radio" name="giftcards-amt" value="50">$50</label><label><input type="radio" name="giftcards-amt" value="100">$100</label></fieldset>
+          <div class="wp-field"><label for="giftcards-other">Or another amount in dollars</label><input id="giftcards-other" type="number" min="1" step="1" inputmode="numeric"></div>
+          <div class="wp-field"><label for="giftcards-to">Who it&#x27;s for</label><input id="giftcards-to" type="text"></div>
+          <div class="wp-field"><button class="wp-btn" type="submit">Choose this gift card</button></div>
+        </form>
+        <p class="wp-msg" role="status" aria-live="polite" data-msg="Online gift cards aren&#x27;t switched on yet. To buy one now, please call (732) 361-3850."></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: policies -->
+  <section id="policies" class="sec" aria-labelledby="pol-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Good to know</p>
+        <h2 id="pol-title">Before your appointment.</h2>
+      </div>
+      <div class="policies">
+        <ul>
+          <li>Book at least two weeks ahead, or four weeks if you can only come evenings and weekends.</li>
+          <li>Cancel by phone at <a href="tel:+17323613850">(732) 361-3850</a> with 48 hours&rsquo; notice. Same-day cancellations or reschedules are charged 80%; no-shows 100%.</li>
+          <li>There&rsquo;s a ten-minute grace period for late arrivals.</li>
+          <li>Planning nail art, including wedding or holiday sets? Send your top three ideas at least a week ahead by Instagram message or email.</li>
+          <li>All sales are final.</li>
+          <li>Parking is limited, especially in summer. Street meters run daily from 9 AM to 2 AM, and there&rsquo;s a garage with limited hours on Bangs Avenue.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: look -->
+  <section class="sec" aria-labelledby="look-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">The studio</p>
+        <h2 id="look-title">Color, up close.</h2>
+      </div>
+      <div class="own-photos">
+        <figure><img src="images/01.jpg" alt="A hand with pale pink nails painted in pink and purple swirl nail art, resting on a fluted hot-pink pedestal against a pink backdrop" width="610" height="813" loading="lazy" decoding="async"><figcaption>Swirl nail art in pink and purple</figcaption></figure>
+        <figure><img src="images/02.jpg" alt="A hand laid flat on a bright pink surface showing long nude nails with candy-stripe pink and white French tips, beside small bottles of purple and pink polish" width="538" height="813" loading="lazy" decoding="async"><figcaption>Candy-stripe French tips</figcaption></figure>
+        <figure><img src="images/03.jpg" alt="Fingers holding a gold nail-art brush, showing long coffin nails with hot-pink tips swirled with white lines and purple sparkle stars" width="610" height="813" loading="lazy" decoding="async"><figcaption>Hand-painted coffin nails with sparkle stars</figcaption></figure>
+        <p class="photo-credit">Photos from Nails by Ginny.</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <div class="tile" style="background:var(--blush)">
+            <svg viewBox="0 0 280 350" aria-hidden="true" focusable="false">
+              <path d="M70 350 V200 Q70 170 92 170 Q114 170 114 200 V120 Q114 92 136 92 Q158 92 158 120 V110 Q158 84 180 84 Q202 84 202 112 V130 Q202 104 222 104 Q242 104 242 132 V350 Z" fill="#F4D3C4" stroke="#2C0F28" stroke-width="3"/>
+              <path d="M120 122 Q120 98 136 98 Q152 98 152 122 Z" fill="#A22283"/>
+              <path d="M164 114 Q164 90 180 90 Q196 90 196 114 Z" fill="#DC57A0"/>
+              <path d="M208 134 Q208 110 222 110 Q236 110 236 134 Z" fill="#A63E96"/>
+              <path d="M76 200 Q76 176 92 176 Q108 176 108 200 Z" fill="#DC57A0"/>
+            </svg>
+          </div>
+          <figcaption>Structured gel and nail art, by appointment</figcaption>
+        </figure>
+        <figure>
+          <div class="tile" style="background:var(--magenta)">
+            <svg viewBox="0 0 280 350" aria-hidden="true" focusable="false">
+              <g fill="#FFF7FB">
+                <rect x="40" y="70" width="30" height="40" rx="4"/><rect x="34" y="108" width="42" height="64" rx="12"/>
+                <rect x="125" y="70" width="30" height="40" rx="4"/><rect x="119" y="108" width="42" height="64" rx="12"/>
+                <rect x="210" y="70" width="30" height="40" rx="4"/><rect x="204" y="108" width="42" height="64" rx="12"/>
+                <rect x="82" y="190" width="30" height="40" rx="4"/><rect x="76" y="228" width="42" height="64" rx="12"/>
+                <rect x="168" y="190" width="30" height="40" rx="4"/><rect x="162" y="228" width="42" height="64" rx="12"/>
+              </g>
+              <g fill="#DC57A0"><rect x="40" y="130" width="30" height="36" rx="8"/><rect x="210" y="130" width="30" height="36" rx="8"/><rect x="168" y="250" width="30" height="36" rx="8"/></g>
+              <g fill="#2C0F28"><rect x="125" y="130" width="30" height="36" rx="8"/><rect x="82" y="250" width="30" height="36" rx="8"/></g>
+            </svg>
+          </div>
+          <figcaption>Dazzle Dry and gel polish colors</figcaption>
+        </figure>
+        <figure>
+          <div class="tile" style="background:var(--plum)">
+            <svg viewBox="0 0 280 350" aria-hidden="true" focusable="false">
+              <text x="140" y="190" text-anchor="middle" font-family="DM Serif Display, Georgia, serif" font-size="96" fill="#F7B6DA">NBG</text>
+              <text x="140" y="246" text-anchor="middle" font-family="Dancing Script, cursive" font-weight="700" font-size="36" fill="#FFFFFF">by appointment</text>
+            </svg>
+          </div>
+          <figcaption>Nails by Ginny, 408 Emory Street</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: visit -->
+  <section id="visit" class="sec visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Visit</p>
+        <h2 id="visit-title">Find us on Emory Street.</h2>
+      </div>
+      <div class="visit-grid">
+        <div>
+          <dl>
+            <div><dt>Address</dt><dd>408 Emory Street #2<br>Asbury Park, NJ 07712</dd></div>
+            <div><dt>Hours, by appointment only</dt><dd>
+              <ul class="hours">
+                <li><span>Thursday to Monday</span><span>9:00am to 6:30pm</span></li>
+                <li><span>Tuesday and Wednesday</span><span>Closed</span></li>
+              </ul>
+            </dd></div>
+            <div><dt>Phone</dt><dd><a href="tel:+17323613850">(732) 361-3850</a></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:nailsbyginny1@gmail.com">nailsbyginny1@gmail.com</a></dd></div>
+          </dl>
+          <div class="actions" style="margin-top:28px">
+            <a class="btn btn-mag" href="#book" data-wire-btn="book">Book online</a>
+            <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Nails+by+Ginny+408+Emory+Street+%232+Asbury+Park+NJ+07712">Get directions</a>
+            <a class="btn btn-line" href="tel:+17323613850">Call</a>
+          </div>
+        </div>
+        <iframe class="map" title="Map showing Nails by Ginny at 408 Emory Street, Asbury Park" src="https://www.google.com/maps?q=Nails+by+Ginny+408+Emory+Street+Asbury+Park+NJ+07712&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- SECTION: footer -->
+<footer>
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <p><span style="font-weight:700;letter-spacing:.24em">NAILS</span> <span class="script" style="font-size:30px;color:var(--dir-banner-a-ink)">by Ginny</span></p>
+        <p>408 Emory Street #2, Asbury Park, NJ 07712</p>
+      </div>
+      <ul aria-label="More from Nails by Ginny">
+        <li><a href="https://instagram.com/nailsbyginny">Instagram</a></li>
+        <li><a href="https://www.nailsbyginnyap.com/">Official website</a></li>
+        <li><a href="#giftcards" data-wire-btn="giftcards">Gift cards</a></li>
+      </ul>
+    </div>
+    <div class="credit">
+      <a href="/directory/"><img src="images/art-alive-logo.png" alt="" width="85" height="40"><span>Part of the Asbury Park Directory by Art Alive Studios</span></a>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* === WIRING: set mode to "live" to send these buttons to the owner's own pages === */
+const WIRE = { mode: "placeholder", live: {"book": "https://app.salonrunner.com/customer/login.htm?id=32745", "giftcards": "https://www.nailsbyginnyap.com/gift-cards"} };
+
+(function () {
+  if (WIRE.mode === "live") {
+    Object.keys(WIRE.live).forEach(function (key) {
+      var url = WIRE.live[key];
+      if (!url) return;
+      document.querySelectorAll('[data-wire-btn="' + key + '"]').forEach(function (a) { a.setAttribute("href", url); });
+      document.querySelectorAll('[data-wire="' + key + '"]').forEach(function (p) { p.hidden = true; });
+    });
+  }
+
+  /* menu tabs */
+  document.querySelectorAll('.mn-tabs[role="tablist"]').forEach(function (list) {
+    var tabs = Array.prototype.slice.call(list.querySelectorAll('[role="tab"]'));
+    function show(t) {
+      tabs.forEach(function (x) {
+        var on = x === t;
+        x.setAttribute("aria-selected", on ? "true" : "false");
+        x.tabIndex = on ? 0 : -1;
+        document.getElementById(x.getAttribute("aria-controls")).hidden = !on;
+      });
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener("click", function () { show(t); });
+      t.addEventListener("keydown", function (e) {
+        var n = null;
+        if (e.key === "ArrowRight") n = tabs[(i + 1) % tabs.length];
+        if (e.key === "ArrowLeft") n = tabs[(i - 1 + tabs.length) % tabs.length];
+        if (n) { e.preventDefault(); n.focus(); show(n); }
+      });
+    });
+  });
+
+  /* placeholder forms: never send anything */
+  function say(form) {
+    var msg = form.parentNode.querySelector(".wp-msg");
+    if (msg) msg.textContent = msg.getAttribute("data-msg");
+  }
+  document.querySelectorAll("form.js-hold").forEach(function (f) {
+    f.addEventListener("submit", function (e) { e.preventDefault(); say(f); });
+  });
+
+  /* order list builder (no prices, no payment) */
+  document.querySelectorAll("form.js-order").forEach(function (f) {
+    var list = f.querySelector(".js-list"), empty = f.querySelector(".js-empty");
+    f.querySelector(".js-add").addEventListener("click", function () {
+      var item = f.querySelector("select").value;
+      var qty = Math.max(1, Math.min(20, parseInt(f.querySelector('input[type="number"]').value, 10) || 1));
+      var li = document.createElement("li");
+      var span = document.createElement("span");
+      span.textContent = qty + " \u00d7 " + item;
+      var b = document.createElement("button");
+      b.type = "button";
+      b.textContent = "Remove";
+      b.setAttribute("aria-label", "Remove " + item);
+      b.addEventListener("click", function () { li.remove(); if (!list.querySelector("li:not(.js-empty)")) empty.hidden = false; });
+      li.appendChild(span); li.appendChild(b);
+      list.appendChild(li);
+      empty.hidden = true;
+    });
+    f.addEventListener("submit", function (e) { e.preventDefault(); say(f); });
+  });
+})();
+</script>
+<script>
+(function(){
+  var polish=document.getElementById("polish");
+  var status=document.getElementById("swatch-status");
+  var btns=document.querySelectorAll(".swatches button");
+  btns.forEach(function(b){
+    b.addEventListener("click",function(){
+      btns.forEach(function(x){x.setAttribute("aria-pressed","false");});
+      b.setAttribute("aria-pressed","true");
+      polish.setAttribute("fill",b.getAttribute("data-color"));
+      status.textContent="Showing: "+b.getAttribute("data-name");
+    });
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Sunset Park · Main Street · Asbury Park Directory</title>
+<meta name="description" content="Sunset Park on Main Street, Asbury Park: the shady home of the Asbury Park Jazz Fest. Directions and nearby places.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- FONTS: change the font families here and in the THEME block -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Karla:wght@400;600;700&display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "Park",
+    "TouristAttraction"
+  ],
+  "name": "Sunset Park",
+  "description": "City park on Main Street in Asbury Park, home of the Asbury Park Jazz Fest.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1305 Main St",
+    "addressLocality": "Asbury Park",
+    "addressRegion": "NJ",
+    "postalCode": "07712",
+    "addressCountry": "US"
+  },
+  "isAccessibleForFree": true,
+  "publicAccess": true
+}
+</script>
+<style>
+:root {
+  /* === THEME: colours, fonts, sizes. Edit here === */
+  --font-ui:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --font-head:'Playfair Display',Georgia,serif;
+  --font-body:'Karla',system-ui,sans-serif;
+  --text:18px;
+  --max:1120px;
+  --radius:18px;
+  --space:76px;
+  --bg:#F4F1E6;
+  --surface:#FFFFFF;
+  --ink:#1D2A22;
+  --muted:#46544A;
+  --leaf:#24553A;
+  --leaf-deep:#173A27;
+  --brass:#E2B04A;
+  --on-dark:#F4F1E6;
+  --on-dark-muted:#D5DDD3;
+  --line:#CFD5C4;
+  --aa-bar:#15191F;
+  --aa-ink:#F2F1EE;
+  --aa-link:#FFD27A;
+}
+
+.skip{position:absolute;left:12px;top:-140px;z-index:100;background:var(--aa-ink);color:var(--aa-bar);padding:12px 18px;border-radius:8px;font-weight:700;font-size:18px;text-decoration:none;border:3px solid var(--aa-bar)}
+.skip:focus{top:12px}
+.dirbar{background:var(--aa-bar);color:var(--aa-ink);font-family:var(--font-ui);font-size:16px;line-height:1.45;font-weight:500}
+.dirbar__in{max-width:1200px;margin:0 auto;padding:6px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 18px;text-align:center}
+.dirbar img{height:36px;width:auto;display:block}
+.dirbar p{margin:0;color:var(--aa-ink)}
+.dirbar a{color:var(--aa-link);font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+.dirbar a:hover{color:var(--aa-ink)}
+.dirbar a:focus-visible,.aa-credit:focus-visible{outline:3px solid var(--aa-link);outline-offset:3px}
+.aa-credit{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;min-height:44px;padding:6px 14px 6px 6px;border-radius:10px;background:var(--aa-bar);color:var(--aa-ink);text-decoration:none;font-family:var(--font-ui);font-size:16px;font-weight:600;line-height:1.3}
+.aa-credit img{height:36px;width:auto;display:block;border-radius:6px}
+.aa-credit:hover span{text-decoration:underline}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none !important;transition:none !important;scroll-behavior:auto !important}}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:var(--text);line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:var(--font-head);line-height:1.1;margin:0 0 14px}
+p{margin:0 0 14px}
+a{color:var(--leaf)}
+a:hover{color:var(--leaf-deep)}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+.hero{background:var(--leaf-deep);color:var(--on-dark)}
+.hero .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:36px;align-items:center;padding-top:56px;padding-bottom:56px}
+.kicker{font-family:var(--font-ui);font-size:17px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--brass);margin-bottom:10px}
+.hero h1{font-size:clamp(46px,8vw,92px);color:var(--on-dark)}
+.hero p{font-size:20px;color:var(--on-dark-muted);max-width:34ch}
+.hero a{color:var(--brass)}
+.hero svg{width:100%;height:auto;border-radius:var(--radius)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border-radius:999px;font-weight:700;font-size:18px;text-decoration:none;border:2px solid var(--brass)}
+.btn--fill{background:var(--brass);color:var(--leaf-deep)}
+.btn--fill:hover{background:var(--on-dark);border-color:var(--on-dark);color:var(--leaf-deep)}
+.btn--line{color:var(--on-dark)}
+.hero .btn--line{color:var(--on-dark)}
+.btn--line:hover{background:var(--leaf);color:var(--on-dark)}
+.section{padding:var(--space) 0}
+.section h2{font-size:clamp(32px,5vw,52px)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:30px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.card h3{font-size:26px}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.facts li{border-bottom:1px solid var(--line);padding-bottom:12px}
+.facts b{display:block;font-family:var(--font-head);font-size:22px}
+.jazz{background:var(--surface)}
+.note{font-size:17px;color:var(--muted)}
+.dark{background:var(--leaf-deep);color:var(--on-dark)}
+.dark a{color:var(--brass)}
+.dark .note{color:var(--on-dark-muted)}
+address{font-style:normal;font-size:20px}
+.map{width:100%;aspect-ratio:4/3;border:0;border-radius:var(--radius);background:var(--leaf)}
+.near{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
+.near a{display:flex;flex-direction:column;min-height:44px;padding:16px 18px;border:2px solid var(--leaf);border-radius:14px;text-decoration:none;color:var(--ink);background:var(--surface)}
+.near a span{font-size:17px;color:var(--muted)}
+.near a:hover{background:var(--bg)}
+.near strong{color:var(--leaf)}
+footer{padding:36px 0 44px;text-align:center}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<!-- SECTION: directory banner -->
+<div class="dirbar" role="region" aria-label="About this directory page">
+  <div class="dirbar__in">
+    <img src="images/art-alive-logo.png" alt="Art Alive Studios" width="76" height="36">
+    <p>Asbury Park Directory by Art Alive Studios</p>
+    <a href="/directory/">See the full directory</a>
+  </div>
+</div>
+
+<main id="main">
+<!-- SECTION: hero -->
+  <section class="hero" aria-labelledby="title">
+    <div class="wrap">
+      <div>
+        <p class="kicker">City park · Main Street</p>
+        <h1 id="title">Sunset Park</h1>
+        <p>A shady green on Main Street and the long-time home of the Asbury Park Jazz Fest, which came back here in June 2026 after more than a decade away.</p>
+        <div class="actions">
+          <a class="btn btn--fill" href="https://www.google.com/maps/search/?api=1&amp;query=Sunset%20Park%201305%20Main%20St%20Asbury%20Park%20NJ">Get directions</a>
+          <a class="btn btn--line" href="#jazz">About the Jazz Fest</a>
+        </div>
+      </div>
+      <svg viewBox="0 0 480 340" role="img" aria-labelledby="art-t">
+          <title id="art-t">Drawing: shade trees over a small outdoor stage with jazz notes rising</title>
+          <rect width="480" height="340" fill="#24553A"/>
+          <rect y="250" width="480" height="90" fill="#2E6A48"/>
+          <circle cx="90" cy="120" r="78" fill="#173A27"/><rect x="82" y="170" width="16" height="90" fill="#5A3E22"/>
+          <circle cx="400" cy="110" r="88" fill="#173A27"/><rect x="392" y="170" width="16" height="90" fill="#5A3E22"/>
+          <rect x="170" y="190" width="150" height="62" fill="#E2B04A"/>
+          <path d="M160 190 L245 140 L330 190 Z" fill="#F4F1E6"/>
+          <rect x="190" y="205" width="110" height="34" fill="#173A27"/>
+          <g fill="#F4F1E6"><ellipse cx="220" cy="98" rx="11" ry="8"/><rect x="228" y="56" width="4" height="42"/><ellipse cx="262" cy="74" rx="11" ry="8"/><rect x="270" y="32" width="4" height="42"/><rect x="228" y="56" width="46" height="6" transform="rotate(-27 228 56)"/></g>
+          <g fill="#E2B04A"><circle cx="40" cy="300" r="6"/><circle cx="130" cy="295" r="6"/><circle cx="360" cy="305" r="6"/><circle cx="440" cy="296" r="6"/></g>
+        </svg>
+    </div>
+  </section>
+
+<!-- SECTION: about the park -->
+  <section class="section" aria-labelledby="about-title">
+    <div class="wrap">
+      <h2 id="about-title">About the park</h2>
+      <div class="cols">
+        <ul class="facts">
+          <li><b>On Main Street</b>The city lists the park at 1305 Main Street, near Sunset Avenue. It is part of the green known as Sunset Park and Lake, with Sunset Lake to the east.</li>
+          <li><b>Shade</b>When the city looked at moving the Jazz Fest to Bradley Park in 2012, council kept it here, partly because Sunset Park has shade and Bradley Park does not.</li>
+          <li><b>Free and public</b>A city park, open to everyone.</li>
+        </ul>
+        <div class="card">
+          <h3>Good to know</h3>
+          <p>The city has not published a list of park facilities such as restrooms or benches. If you need step-free paths or seating, please call the City of Asbury Park on <a href="tel:+17325024528">732-502-4528</a> before you visit.</p>
+          <p class="note">Fireman's Park, with the fire department's Memorial Day service, is just across Main Street.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- SECTION: jazz fest -->
+  <section class="section jazz" id="jazz" aria-labelledby="jazz-title">
+    <div class="wrap">
+      <h2 id="jazz-title">The Asbury Park Jazz Fest</h2>
+      <div class="cols">
+        <div>
+          <p>The festival began in 1989 as a gathering of local jazz musicians, and Sunset Park has long been its home. The city says it ran for more than 15 years before a pause of over a decade.</p>
+          <p>It returned on Sunday 28 June 2026, from noon to 8 PM: free, with eight hours of live jazz, food and craft vendors, and a grant from the Asbury Park Urban Enterprise Zone. One returning fan told News 12 that the stage was still in the same spot.</p>
+        </div>
+        <div class="card">
+          <h3>If it returns next summer</h3>
+          <p>In 2026 visitors were asked to bring a lawn chair, and tents were not allowed.</p>
+          <p class="note">No 2027 date has been announced yet. Watch the City of Asbury Park's events pages.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- SECTION: visit -->
+  <section class="section dark" id="visit" aria-labelledby="visit-title">
+    <div class="wrap cols">
+      <div>
+        <h2 id="visit-title">Getting there</h2>
+        <address>Sunset Park<br>1305 Main St<br>Asbury Park, NJ 07712</address>
+        <p class="note">On Main Street at Sunset Avenue, on the west side of town.</p>
+        <div class="actions">
+          <a class="btn btn--fill" href="https://www.google.com/maps/search/?api=1&amp;query=Sunset%20Park%201305%20Main%20St%20Asbury%20Park%20NJ">Directions in Google Maps</a>
+          <a class="btn btn--line" href="https://cityofasburypark.com/532/Asbury-Park-Jazz-Fest">City Jazz Fest page</a>
+        </div>
+      </div>
+      <iframe class="map" title="Map of Sunset Park on Main Street, Asbury Park" src="https://www.google.com/maps?q=Sunset%20Park%2C%201305%20Main%20St%2C%20Asbury%20Park%2C%20NJ&amp;output=embed" loading="lazy"></iframe>
+    </div>
+  </section>
+
+<!-- SECTION: nearby (in-directory links) -->
+  <section class="section" aria-labelledby="near-title">
+    <div class="wrap">
+      <h2 id="near-title">Nearby in the directory</h2>
+      <ul class="near">
+        <li><a href="/firemans-park-memorial/"><strong>Fireman&#x27;s Park</strong><span>Across Main Street</span></a></li>
+        <li><a href="/sunset-lake/"><strong>Sunset Lake</strong><span>The lake and its islands, along Sunset Ave</span></a></li>
+        <li><a href="/catbird/"><strong>Catbird</strong><span>Restaurant, 1215 Sunset Ave</span></a></li>
+        <li><a href="/quick-med-pharmacy/"><strong>Quick Med Pharmacy</strong><span>1221 Main St</span></a></li>
+        <li><a href="/pnc-bank/"><strong>PNC Bank</strong><span>North Asbury Park branch, 810 Sunset Ave</span></a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<!-- SECTION: footer -->
+<footer><div class="wrap"><a class="aa-credit" href="/directory/"><img src="images/art-alive-logo.png" alt="" width="76" height="36"><span>Part of the Asbury Park Directory by Art Alive Studios</span></a></div></footer>
+</body>
+</html>

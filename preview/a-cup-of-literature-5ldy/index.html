@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>A Cup of Literature · Coffee, books and classes on Cookman Ave, Asbury Park</title>
+<meta name="description" content="A Cup of Literature is a lifestyle café at 704 Cookman Ave, Asbury Park: specialty coffee, books to buy and swap, and yoga, barre and Pilates classes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- FONTS: change the font families here and in the THEME block -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;1,600&amp;family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "A Cup of Literature",
+  "description": "Lifestyle café in Asbury Park combining a specialty coffee shop, bookstore and fitness studio.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "704 Cookman Ave",
+    "addressLocality": "Asbury Park",
+    "addressRegion": "NJ",
+    "postalCode": "07712",
+    "addressCountry": "US"
+  },
+  "url": "https://www.acupofliteraturellc.com/"
+}
+</script>
+<style>
+:root {
+  /* === THEME: colours, fonts, sizes. Edit here === */
+  --text:18px;
+  --max:1180px;
+  --gutter:22px;
+  --space:84px;
+  --h1-max:92px;
+  --h2-max:60px;
+  --bg:#F7F2E7;
+  --surface:#FFFDF7;
+  --ink:#1E2A3A;
+  --muted:#4A5462;
+  --link:#2F5D50;
+  --accent:#2F5D50;
+  --accent-deep:#21453B;
+  --accent-ink:#FFFFFF;
+  --accent-text:#2F5D50;
+  --dark:#1E2A3A;
+  --dark-2:#2A3A4F;
+  --dark-line:#4C5F78;
+  --on-dark:#F7F2E7;
+  --on-dark-muted:#CBD3DD;
+  --on-dark-accent:#F2C6B4;
+  --focus:#2F5D50;
+  --ph-bg:#FFF1C9;
+  --ph-ink:#3B2C00;
+  --head-bg:#F7F2E7;
+  --head-ink:#1E2A3A;
+  --head-hover:#EAE2D0;
+  --head-border:2px solid #1E2A3A;
+  --foot-bg:#1E2A3A;
+  --foot-ink:#F7F2E7;
+  --tab-line:#1E2A3A;
+  --tab-ink:#1E2A3A;
+  --tab-on-bg:#1E2A3A;
+  --tab-on-ink:#F7F2E7;
+  --menu-rule:#1E2A3A;
+  --menu-line:#DCD3BF;
+  --press-rule:#2F5D50;
+  --map-line:#1E2A3A;
+  --field-bg:#FFFFFF;
+  --field-ink:#1E2A3A;
+  --field-line:#4A5462;
+  --card-border:2px solid #1E2A3A;
+  --radius:8px;
+  --radius-lg:16px;
+  --font-head:'Fraunces', Georgia, serif;
+  --font-body:'Atkinson Hyperlegible', system-ui, sans-serif;
+  --head-weight:600;
+  --brand-size:32px;
+  --brand-track:.01em;
+  --em-style:italic;
+  --blush:#E9A58F;
+  /* directory banner + Art Alive credit (fixed by spec) */
+  --aa-band:#15191F; --aa-text:#F2F1EE; --aa-gold:#FFD27A; --aa-paper:#FFFFFF; --aa-ink:#111111;
+  /* preview: logo backing and photo corners */
+  --logo-back:#1E2A3A;
+  --logo-h:40px;
+  --logo-pad:10px 16px;
+  --logo-radius:8px;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:var(--text);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--font-head);line-height:1.08;margin:0;font-weight:var(--head-weight)}
+p{margin:0}
+a{color:var(--link)}
+a:hover{color:var(--ink)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+.skip{position:absolute;left:12px;top:-140px;z-index:100;background:var(--aa-paper);color:var(--aa-ink);padding:12px 18px;border-radius:8px;font-weight:700;font-size:18px;text-decoration:none;border:3px solid var(--aa-ink)}
+.skip:focus{top:12px}
+/* directory banner */
+.dirbar{background:var(--aa-band);color:var(--aa-text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.45;font-weight:500}
+.dirbar__in{max-width:1200px;margin:0 auto;padding:6px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 18px;text-align:center}
+.dirbar img{height:36px;width:auto;display:block}
+.dirbar a{color:var(--aa-gold);font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+.dirbar a:hover{color:var(--aa-paper)}
+.dirbar a:focus-visible,.aa-credit:focus-visible{outline:3px solid var(--aa-gold);outline-offset:3px}
+.aa-credit{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;min-height:44px;padding:6px 14px 6px 6px;border-radius:10px;background:var(--aa-band);color:var(--aa-text);text-decoration:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;font-weight:600;line-height:1.3}
+.aa-credit:hover{color:var(--aa-paper)}
+.aa-credit img{height:36px;width:auto;display:block;border-radius:6px}
+/* shared bits */
+.eyebrow{font-size:17px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border-radius:var(--radius);font-weight:700;font-size:19px;text-decoration:none;border:3px solid var(--accent);font-family:var(--font-body);cursor:pointer;line-height:1.2}
+.btn--fill{background:var(--accent);color:var(--accent-ink)}
+.btn--fill:hover{background:var(--accent-deep);border-color:var(--accent-deep);color:var(--accent-ink)}
+.btn--line{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn--line:hover{background:var(--surface);color:var(--ink)}
+.dark .btn--line{color:var(--on-dark);border-color:var(--on-dark)}
+.dark .btn--line:hover{background:var(--dark-2);color:var(--on-dark)}
+.ph{display:inline-block;background:var(--ph-bg);color:var(--ph-ink);border:2px dashed var(--ph-ink);font-weight:700;padding:2px 10px;border-radius:6px;font-style:normal}
+.section{padding:var(--space) 0}
+.section h2{font-size:clamp(36px,5vw,var(--h2-max));margin:10px 0 16px}
+.lede{font-size:21px;max-width:40em}
+.dark{background:var(--dark);color:var(--on-dark)}
+.dark .eyebrow{color:var(--on-dark-accent)}
+.dark h2,.dark h3{color:var(--on-dark)}
+.dark a{color:var(--on-dark)}
+.dark a:hover{color:var(--on-dark-accent)}
+.dark :focus-visible{outline-color:var(--on-dark-accent)}
+.muted{color:var(--muted)}
+.dark .muted{color:var(--on-dark-muted)}
+/* header */
+.head{background:var(--head-bg);color:var(--head-ink);border-bottom:var(--head-border)}
+.head .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:14px;padding-bottom:14px}
+.brand{display:inline-flex;flex-direction:column;text-decoration:none;color:var(--head-ink);min-height:48px;justify-content:center;line-height:1}
+.brand b{font-family:var(--font-head);font-weight:var(--head-weight);font-size:var(--brand-size);letter-spacing:var(--brand-track)}
+.brand small{font-size:15px;font-weight:700;letter-spacing:.18em;margin-top:6px;text-transform:uppercase}
+.head nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.head nav a{color:var(--head-ink);text-decoration:none;font-weight:700;font-size:18px;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:var(--radius)}
+.head nav a:hover{background:var(--head-hover);color:var(--head-ink)}
+.head nav .btn{margin-left:6px;min-height:48px;padding:10px 18px;font-size:18px;color:var(--accent-ink)}
+.head nav .btn:hover{background:var(--accent-deep);color:var(--accent-ink)}
+/* hero */
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:44px;padding:60px 0 80px}
+.hero__text{flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:22px}
+.hero h1{font-size:clamp(46px,7vw,var(--h1-max));line-height:1}
+.hero h1 em{font-style:var(--em-style);color:var(--accent-text)}
+.hero__lede{font-size:22px;line-height:1.5;max-width:32em}
+.actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.hero__art{flex:1 1 340px;max-width:500px;min-width:0}
+.hero__art svg{width:100%;height:auto;display:block}
+/* cards / facts */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.card{background:var(--surface);border:var(--card-border);border-radius:var(--radius-lg);padding:24px;display:flex;flex-direction:column;gap:8px}
+.card h3{font-size:26px}
+.dark .card{background:var(--dark-2);border-color:var(--dark-line)}
+/* menu */
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 8px}
+.tabs button{font:inherit;font-weight:700;font-size:19px;min-height:48px;padding:8px 20px;border-radius:999px;border:2px solid var(--tab-line);background:transparent;color:var(--tab-ink);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--tab-on-bg);color:var(--tab-on-ink);border-color:var(--tab-on-bg)}
+.menu-panel{padding-top:16px}
+.menu-panel>h3{font-size:32px;margin:6px 0 4px}
+.menu-sec{margin-top:30px}
+.menu-sec h4{font-family:var(--font-head);font-weight:var(--head-weight);font-size:26px;margin:0 0 4px;padding-bottom:8px;border-bottom:2px solid var(--menu-rule)}
+.menu-sec .secnote{margin:8px 0 0}
+.menu-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));column-gap:44px}
+.menu-list li{padding:14px 0;border-bottom:1px solid var(--menu-line)}
+.menu-list .row{display:flex;justify-content:space-between;align-items:baseline;gap:14px}
+.menu-list .n{font-weight:700;font-size:19px}
+.menu-list .p{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.menu-list .d{font-size:17px;margin-top:2px}
+.menu-list .t{font-size:17px;font-weight:700;letter-spacing:.06em;color:var(--accent-text);margin-top:2px}
+.dark .menu-list .t{color:var(--on-dark-accent)}
+.menu-src{margin-top:30px;font-size:17px}
+.missing{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:14px 0 0}
+.missing li{border:2px dashed var(--menu-rule);border-radius:999px;padding:8px 16px;font-weight:700}
+/* panels (order, reserve, gift) */
+.panel{background:var(--surface);border:var(--card-border);border-radius:var(--radius-lg);padding:clamp(20px,4vw,40px)}
+.dark .panel{background:var(--dark-2);border-color:var(--dark-line)}
+.soon{display:inline-block;font-weight:700;font-size:17px;letter-spacing:.08em;text-transform:uppercase;background:var(--ph-bg);color:var(--ph-ink);padding:6px 12px;border-radius:6px;margin-bottom:12px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin-top:20px;align-items:end}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-weight:700;font-size:18px}
+.field input,.field select{font:inherit;font-size:18px;min-height:50px;padding:8px 12px;border:2px solid var(--field-line);border-radius:var(--radius);background:var(--field-bg);color:var(--field-ink);width:100%}
+.form .wide{grid-column:1/-1}
+.msg{margin-top:16px;font-weight:700;font-size:19px}
+.msg:empty{display:none}
+.msg:not(:empty){padding:14px 18px;border-radius:var(--radius);background:var(--ph-bg);color:var(--ph-ink)}
+.order-list{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.order-list li{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 0;border-bottom:1px solid var(--menu-line)}
+.order-list button{font:inherit;font-size:17px;font-weight:700;min-height:44px;padding:6px 14px;border-radius:var(--radius);border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+/* gallery panels */
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px}
+.panels figure{margin:0;display:flex;flex-direction:column;gap:10px}
+.panels svg{width:100%;height:auto;display:block;border-radius:var(--radius-lg)}
+.panels figcaption{font-size:17px}
+/* press */
+.press-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px}
+.press-list li{border-top:4px solid var(--press-rule);padding-top:16px;display:flex;flex-direction:column;gap:6px}
+.press-list .src{font-size:17px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-text)}
+.press-list .title{font-family:var(--font-head);font-size:24px;line-height:1.25}
+/* visit */
+.visit__grid{display:flex;flex-wrap:wrap;gap:40px}
+.visit__info{flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:26px}
+.visit h3{font-size:24px;margin-bottom:6px}
+.visit address{font-style:normal;font-size:20px}
+.visit .big{font-weight:700;font-size:21px;display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+.hours{border-collapse:collapse;font-size:19px}
+.hours th{text-align:left;font-weight:700;padding:4px 18px 4px 0;vertical-align:top}
+.hours td{padding:4px 0}
+.map{flex:1 1 420px;min-width:0;min-height:380px;border:3px solid var(--map-line);border-radius:var(--radius-lg);overflow:hidden}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+/* footer */
+.foot{background:var(--foot-bg);color:var(--foot-ink);padding:48px 0 40px}
+.foot__in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:24px}
+.foot__name{font-family:var(--font-head);font-weight:var(--head-weight);font-size:30px}
+.foot a{color:var(--foot-ink)}
+.foot nav{display:flex;flex-wrap:wrap;gap:6px}
+.foot nav a{font-weight:700;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px}
+.foot__credit{margin-top:30px}
+@media (max-width:560px){.head nav{width:100%}.head nav .btn{margin-left:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none !important;transition:none !important}}
+
+/* === Business-specific styling === */
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+.neigh{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
+.neigh a{display:flex;flex-direction:column;gap:2px;min-height:44px;padding:16px 18px;border:2px solid currentColor;border-radius:var(--radius-lg);text-decoration:none;font-weight:700;font-size:19px}
+.neigh a span{font-weight:400;font-size:17px}
+.neigh a:hover{text-decoration:underline}
+.field textarea{font:inherit;font-size:18px;min-height:100px;padding:8px 12px;border:2px solid var(--field-line);border-radius:var(--radius);background:var(--field-bg);color:var(--field-ink);width:100%}
+
+.head nav .btn{color:var(--accent-ink)}
+.chapters{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:22px}
+.chapters li{background:var(--surface);border:var(--card-border);border-radius:var(--radius-lg);padding:26px;display:flex;flex-direction:column;gap:8px}
+.chapters .num{font-family:var(--font-head);font-style:italic;font-size:20px;color:var(--accent-text)}
+.chapters h3{font-size:30px}
+.swap{display:flex;flex-wrap:wrap;gap:30px;align-items:center}
+.swap>div{flex:1 1 360px;min-width:0}
+.swap ol{font-size:20px;padding-left:1.4em;margin:14px 0 0}
+.swap li{margin:6px 0}
+.drinks{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.drinks li{border-bottom:1px solid var(--menu-line);padding:12px 0}
+.drinks b{font-size:20px;display:block}
+
+
+/* preview additions: logo backing, photos, [PHOTO TO ADD] spots */
+.brand--logo{flex-direction:row;align-items:center}
+.logo-back{display:inline-flex;align-items:center;background:var(--logo-back);padding:var(--logo-pad);border-radius:var(--logo-radius)}
+.logo-back img{display:block;height:var(--logo-h);width:auto;max-width:100%}
+.panels{align-items:start}
+.panels img{width:100%;height:auto;display:block;border-radius:var(--logo-radius)}
+.panels img.tall{aspect-ratio:3/4;object-fit:cover}
+.spot{position:relative}
+.spot .ph{position:absolute;left:12px;bottom:12px;width:max-content;max-width:calc(100% - 24px);font-size:17px}
+.photo-note{margin:0 0 18px}
+@media (max-width:520px){.logo-back img{height:calc(var(--logo-h) * .8)}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<!-- SECTION: preview banner -->
+<div class="dirbar" role="region" aria-label="About this page">
+  <div class="dirbar__in">
+    <img src="images/art-alive-logo.png" alt="Art Alive Studios" width="76" height="36">
+    <p>A preview made for A Cup of Literature by Art Alive Studios · Asbury Park Directory</p>
+  </div>
+</div>
+<!-- SECTION: header -->
+<header class="head">
+  <div class="wrap">
+    <a class="brand brand--logo" href="#main"><span class="logo-back"><img src="images/logo.png" alt="A Cup of Literature logo: white handwritten script" width="198" height="43"></span></a>
+    <nav aria-label="Main">
+      <a href="#menu">Menu</a>
+      <a href="#exchange">Book exchange</a>
+      <a href="#book" data-wire-btn="book">Classes</a>
+      <a href="#visit">Visit</a>
+      <a class="btn btn--fill" href="#order" data-wire-btn="order">Order ahead</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<!-- SECTION: hero -->
+  <div class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <p class="eyebrow">A lifestyle café · 704 Cookman Ave</p>
+        <h1 id="hero-title">Coffee, a good book <em>and a good stretch.</em></h1>
+        <p class="hero__lede">A woman-owned café that is three places in one: a specialty coffee bar, a bookshop with a free book exchange, and a studio for yoga, barre and Pilates.</p>
+        <div class="actions">
+          <a class="btn btn--fill" href="#order" data-wire-btn="order">Order ahead</a>
+          <a class="btn btn--line" href="#book" data-wire-btn="book">Book a class</a>
+        </div>
+      </div>
+      <div class="hero__art"><svg viewBox="0 0 460 440" aria-hidden="true" focusable="false">
+  <rect width="460" height="440" rx="24" fill="#1E2A3A"/>
+  <g>
+    <rect x="70" y="300" width="320" height="34" rx="4" fill="#2F5D50"/>
+    <rect x="90" y="266" width="280" height="34" rx="4" fill="#E9A58F"/>
+    <rect x="80" y="232" width="300" height="34" rx="4" fill="#F7F2E7"/>
+    <path d="M100 249 h120" stroke="#1E2A3A" stroke-width="4"/>
+    <path d="M110 283 h90" stroke="#1E2A3A" stroke-width="4"/>
+    <path d="M90 317 h150" stroke="#F7F2E7" stroke-width="4"/>
+  </g>
+  <path d="M170 228 h120 v-70 a60 60 0 0 1 -120 0z" fill="#F7F2E7" transform="translate(0,-2)"/>
+  <path d="M170 156 h120 v14 a60 60 0 0 1 -120 0z" fill="#C9A27A"/>
+  <path d="M290 172 a22 22 0 1 1 0 40" stroke="#F7F2E7" stroke-width="10" fill="none"/>
+  <path d="M206 132 c-10 -16 10 -24 0 -42 M236 132 c-10 -16 10 -24 0 -42 M266 132 c-10 -16 10 -24 0 -42" stroke="#CBD3DD" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M60 380 q170 -30 340 0" stroke="#E9A58F" stroke-width="5" fill="none" stroke-linecap="round"/>
+</svg></div>
+    </section>
+  </div>
+
+<!-- SECTION: three chapters -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <p class="eyebrow">Three chapters</p>
+      <h2 id="about-title">One café, three reasons to stay.</h2>
+      <ol class="chapters">
+        <li><p class="num">Chapter one</p><h3>The coffee bar</h3><p>Espresso, teas, hot and cold drinks, and pastries. Dairy-free options too. Pastries tend to sell out early.</p></li>
+        <li><p class="num">Chapter two</p><h3>The bookshop</h3><p>Two bookcases of books for sale across many genres, and a free book exchange.</p></li>
+        <li><p class="num">Chapter three</p><h3>The studio</h3><p>Yoga, barre and Pilates classes. Classes fill up, so come early.</p></li>
+      </ol>
+    </div>
+  </section>
+
+<!-- SECTION: menu -->
+  <section class="section" id="menu" aria-labelledby="menu-title">
+    <div class="wrap">
+      <p class="eyebrow">The menu</p>
+      <h2 id="menu-title">From the coffee bar.</h2>
+      <div class="menu-panel">
+        <h3>The full menu</h3>
+        <ul class="missing"><li><span class="ph">[MENU TO ADD]</span> Coffee, tea, drinks and pastries with prices</li></ul>
+        <div class="menu-sec"><h4>Drinks named in local coverage</h4><ul class="drinks"><li><b>Green Gables Matcha Latte</b>Vanilla matcha over strawberry purée, with vanilla cold foam</li><li><b>Maple Mockingbird</b></li><li><b>A Study in Salt and Chocolate</b></li><li><b>Cortado</b>Espresso with steamed whole milk</li></ul></div>
+      </div>
+      <p class="menu-src muted">Drink names from News 12 New Jersey and Unearth the Voyage, 2026. The café’s own menu and prices still to add.</p>
+    </div>
+  </section>
+
+<!-- SECTION: order (placeholder) -->
+  <section class="section" id="order" data-wire="order" aria-labelledby="order-title">
+    <div class="wrap">
+      <div class="panel">
+        <p class="soon">Online ordering coming soon</p>
+        <h2 id="order-title">Order ahead</h2>
+        <p class="lede">Tell the café what you would like and when you will pick it up. When online ordering is switched on, this is where it will go.</p>
+        <form class="form js-hold" novalidate>
+          <div class="field wide"><label for="order-what">What you&#x27;d like</label><textarea id="order-what" rows="3"></textarea></div>
+          <div class="field"><label for="order-time">Pick-up time</label><input id="order-time" type="time"></div>
+          <div class="field"><label for="order-name">Your name</label><input id="order-name" type="text" autocomplete="name"></div>
+          <div class="field"><button class="btn btn--fill" type="submit">Send order</button></div>
+        </form>
+        <p class="msg" role="status" aria-live="polite" data-msg="Online ordering isn&#x27;t switched on yet. To order now, please visit the café at 704 Cookman Ave."></p>
+      </div>
+    </div>
+  </section>
+
+<!-- SECTION: book exchange -->
+  <section class="section" id="exchange" aria-labelledby="exchange-title">
+    <div class="wrap swap">
+      <div>
+        <p class="eyebrow">Book exchange</p>
+        <h2 id="exchange-title">Bring one, take one.</h2>
+        <p class="lede">The exchange shelf is free.</p>
+        <ol>
+          <li>Bring a book you have finished.</li>
+          <li>Leave it on the exchange shelf.</li>
+          <li>Take a new one home, at no cost.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+<!-- SECTION: book (placeholder) -->
+  <section class="section dark" id="book" data-wire="book" aria-labelledby="book-title">
+    <div class="wrap">
+      <div class="panel">
+        <p class="soon">Online class booking coming soon</p>
+        <h2 id="book-title">Book a class</h2>
+        <p class="lede">Choose a class and a day. When online booking is switched on, this is where it will go.</p>
+        <form class="form js-hold" novalidate>
+          <div class="field"><label for="book-class">Class</label><select id="book-class"><option>Yoga</option><option>Barre</option><option>Pilates</option></select></div>
+          <div class="field"><label for="book-date">Date</label><input id="book-date" type="date"></div>
+          <div class="field"><label for="book-name">Your name</label><input id="book-name" type="text" autocomplete="name"></div>
+          <div class="field"><label for="book-phone">Phone</label><input id="book-phone" type="tel" autocomplete="tel"></div>
+          <div class="field"><button class="btn btn--fill" type="submit">Request a spot</button></div>
+        </form>
+        <p class="msg" role="status" aria-live="polite" data-msg="Online class booking isn&#x27;t switched on yet. To book now, please visit the café at 704 Cookman Ave."></p>
+      </div>
+    </div>
+  </section>
+
+<!-- SECTION: photos (preview: own photos where we have them; drawn panels marked [PHOTO TO ADD]) -->
+  <section class="section" id="look" aria-labelledby="look-title">
+    <div class="wrap">
+      <p class="eyebrow">A look around</p>
+      <h2 id="look-title">Pages, cups and mats.</h2>
+      <p class="photo-note"><span class="ph">[PHOTO TO ADD]</span> Your own photos go in the marked spots.</p>
+      <div class="panels">
+        <figure><img src="images/03.jpg" alt="The A Cup of Literature storefront: a striped awning, hanging baskets of red flowers and the cafe name on the window" width="449" height="380" loading="lazy"><figcaption>The storefront on Cookman Avenue</figcaption></figure>
+        <figure><img src="images/02.jpg" alt="White bookshelves full of books for sale, with candles, a book-swap sign and trailing flowers" width="477" height="380" loading="lazy"><figcaption>Books to buy, plus the free book exchange</figcaption></figure>
+        <figure><img src="images/01.jpg" alt="The coffee bar: a green counter with a La Marzocco espresso machine, a moss wall sign, wall lamps and bookshelves behind a pink armchair" width="499" height="380" loading="lazy"><figcaption>The coffee bar and a pink reading chair</figcaption></figure>
+        <figure><div class="spot"><svg viewBox="0 0 400 300" aria-hidden="true" focusable="false"><rect width="400" height="300" fill="#1E2A3A"/><ellipse cx="200" cy="240" rx="150" ry="20" fill="#2A3A4F"/><path d="M150 230 c10 -60 30 -100 50 -120 c20 20 40 60 50 120z" fill="#E9A58F"/><circle cx="200" cy="90" r="22" fill="#F7F2E7"/><path d="M110 160 q90 -40 180 0" stroke="#F7F2E7" stroke-width="10" fill="none" stroke-linecap="round"/><text x="200" y="285" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="24" fill="#F7F2E7">yoga · barre · Pilates</text></svg><span class="ph">[PHOTO TO ADD]</span></div><figcaption>Yoga, barre and Pilates classes in the studio</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+<!-- SECTION: press -->
+  <section class="section" id="press" aria-labelledby="press-title">
+    <div class="wrap">
+      <p class="eyebrow">In the press</p>
+      <h2 id="press-title">What others have said.</h2>
+      <ul class="press-list"><li><p class="src">News 12 New Jersey · March 2026</p><p class="title">“Road Trip Close to Home: Asbury Park café blends books, coffee and community”</p></li><li><p class="src">Unearth the Voyage · May 2026</p><p class="title">“There’s a Café in Asbury Park Where Your Morning Routine Can Include Coffee, Reading, and a Workout”</p></li></ul>
+    </div>
+  </section>
+
+<!-- SECTION: visit -->
+  <section class="section dark visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap visit__grid">
+      <div class="visit__info">
+        <h2 id="visit-title">On Cookman, by the cinema.</h2>
+        <div>
+          <h3>Where</h3>
+          <address>704 Cookman Ave<br>Asbury Park, NJ 07712</address>
+          <a class="big" href="https://www.google.com/maps/search/?api=1&amp;query=A%20Cup%20of%20Literature%20704%20Cookman%20Ave%20Asbury%20Park%20NJ">Get directions</a>
+        </div>
+        <div>
+          <h3>When</h3>
+          <table class="hours"><caption class="sr">Opening hours</caption><tbody><tr><th scope="row">Monday to Friday</th><td>7 AM to 6 PM</td></tr><tr><th scope="row">Saturday and Sunday</th><td>8 AM to 6 PM</td></tr></tbody></table><p style="margin-top:10px"><span class="ph">[CONFIRM HOURS]</span></p>
+        </div>
+        <div>
+          <h3>Get in touch</h3>
+          <p><span class="ph">[CONFIRM PHONE]</span></p><p class="muted">Class times are posted by the café.</p>
+        </div>
+        
+        <p><a class="big" href="https://www.acupofliteraturellc.com/">Official website</a></p>
+      </div>
+      <div class="map">
+        <iframe title="Map showing A Cup of Literature, 704 Cookman Ave, Asbury Park, NJ 07712" src="https://www.google.com/maps?q=A%20Cup%20of%20Literature%20704%20Cookman%20Ave%20Asbury%20Park%20NJ&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+<!-- SECTION: neighbours (in-directory links) -->
+  <section class="section" id="nearby" aria-labelledby="nearby-title">
+    <div class="wrap">
+      <p class="eyebrow">Also in the directory</p>
+      <h2 id="nearby-title">More good reads and good company nearby.</h2>
+      <ul class="neigh"><li><a href="/asbury-book-cooperative/">Asbury Book Cooperative<span>Bookshop, 644A Cookman Ave</span></a></li><li><a href="/the-showroom-cinema/">The ShowRoom Cinema<span>Art house cinema, 707 Cookman Ave</span></a></li><li><a href="/the-speakeatery/">The Speakeatery<span>Sandwich shop, 705 Cookman Ave</span></a></li><li><a href="/cookman-creamery/">Cookman Creamery<span>Ice cream, 711 Cookman Ave</span></a></li></ul>
+    </div>
+  </section>
+</main>
+
+<!-- SECTION: footer -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__in">
+      <div>
+        <p class="foot__name">A Cup of Literature</p>
+        <p>Coffee shop, bookstore and fitness studio, 704 Cookman Ave, Asbury Park.</p>
+      </div>
+      <nav aria-label="Social and links"><a href="https://www.acupofliteraturellc.com/">Official website</a></nav>
+    </div>
+    <div class="foot__credit"><a class="aa-credit" href="/directory/"><img src="images/art-alive-logo.png" alt="" width="76" height="36"><span>Part of the Asbury Park Directory by Art Alive Studios</span></a></div>
+  </div>
+</footer>
+<script>
+/* === WIRING: set mode to "live" to send these buttons to the owner's own pages === */
+const WIRE = { mode: "placeholder", live: {"order": "https://www.acupofliteraturellc.com/s/order", "book": ""} };
+
+(function () {
+  if (WIRE.mode === "live") {
+    Object.keys(WIRE.live).forEach(function (key) {
+      var url = WIRE.live[key];
+      if (!url) return;
+      document.querySelectorAll('[data-wire-btn="' + key + '"]').forEach(function (a) { a.setAttribute("href", url); });
+      document.querySelectorAll('[data-wire="' + key + '"]').forEach(function (p) { p.hidden = true; });
+    });
+  }
+
+  /* menu tabs */
+  document.querySelectorAll('[role="tablist"]').forEach(function (list) {
+    var tabs = Array.prototype.slice.call(list.querySelectorAll('[role="tab"]'));
+    function show(t) {
+      tabs.forEach(function (x) {
+        var on = x === t;
+        x.setAttribute("aria-selected", on ? "true" : "false");
+        x.tabIndex = on ? 0 : -1;
+        document.getElementById(x.getAttribute("aria-controls")).hidden = !on;
+      });
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener("click", function () { show(t); });
+      t.addEventListener("keydown", function (e) {
+        var n = null;
+        if (e.key === "ArrowRight") n = tabs[(i + 1) % tabs.length];
+        if (e.key === "ArrowLeft") n = tabs[(i - 1 + tabs.length) % tabs.length];
+        if (n) { e.preventDefault(); n.focus(); show(n); }
+      });
+    });
+    show(tabs[0]);
+  });
+
+  /* placeholder forms: never send anything */
+  function say(form) {
+    var msg = form.parentNode.querySelector(".msg");
+    if (msg) msg.textContent = msg.getAttribute("data-msg");
+  }
+  document.querySelectorAll("form.js-hold").forEach(function (f) {
+    f.addEventListener("submit", function (e) { e.preventDefault(); say(f); });
+  });
+
+  /* order list builder */
+  document.querySelectorAll("form.js-order").forEach(function (f) {
+    var list = f.querySelector(".js-list"), empty = f.querySelector(".js-empty");
+    f.querySelector(".js-add").addEventListener("click", function () {
+      var item = f.querySelector("select").value;
+      var qty = Math.max(1, Math.min(20, parseInt(f.querySelector('input[type="number"]').value, 10) || 1));
+      var li = document.createElement("li");
+      var span = document.createElement("span");
+      span.textContent = qty + " × " + item;
+      var b = document.createElement("button");
+      b.type = "button";
+      b.textContent = "Remove";
+      b.setAttribute("aria-label", "Remove " + item);
+      b.addEventListener("click", function () { li.remove(); if (!list.querySelector("li:not(.js-empty)")) empty.hidden = false; });
+      li.appendChild(span); li.appendChild(b);
+      list.appendChild(li);
+      empty.hidden = true;
+    });
+    f.addEventListener("submit", function (e) { e.preventDefault(); say(f); });
+  });
+
+})();
+</script>
+</body>
+</html>

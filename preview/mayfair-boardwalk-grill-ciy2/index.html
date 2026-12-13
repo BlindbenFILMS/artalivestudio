@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mayfair Boardwalk Grill · Burgers, cheesesteaks and funnel cakes on the Asbury Park boardwalk</title>
+<meta name="description" content="Mayfair Boardwalk Grill, a grill stand at 1000 Ocean Ave N on the Asbury Park boardwalk serving burgers, hot dogs, cheesesteaks, fries, tots and funnel cakes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- FONTS: change the families here and in the THEME block -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&amp;family=Atkinson+Hyperlegible:wght@400;700&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FastFoodRestaurant",
+  "name": "Mayfair Boardwalk Grill",
+  "description": "Boardwalk grill stand serving burgers, hot dogs, cheesesteaks, fries, tots and funnel cakes.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1000 Ocean Ave N #5",
+    "addressLocality": "Asbury Park",
+    "addressRegion": "NJ",
+    "postalCode": "07712",
+    "addressCountry": "US"
+  },
+  "servesCuisine": "American"
+}
+</script>
+<style>
+:root{
+  /* === THEME: colours, fonts, sizes. Edit here === */
+  --boards:#F4E9D4; --plank:#E3D2B0; --card:#FFFDF7; --navy:#1C2A4A; --navy-2:#2A3B61; --ketchup:#B4231B; --ketchup-dark:#8E1A14;
+  --mustard:#F2B705; --ink:#1C1C1C; --muted:#4A443A; --on-navy:#F7F1E3;
+  --font-display:'Alfa Slab One', Rockwell, serif; --font-body:'Atkinson Hyperlegible', system-ui, sans-serif;
+  --radius:10px; --space:84px; --wrap:1140px;
+
+  /* directory banner + placeholders */
+  --dir-bg:#15191F; --dir-ink:#F2F1EE; --dir-link:#FFD27A;
+  --ph-bg:#FFF1C9; --ph-ink:#1B1B1B; --skip-bg:#FFFFFF; --skip-ink:#111111;
+}
+
+/* ---- Directory banner + credit (shared pattern; colours from THEME) ---- */
+.skip{position:absolute;left:12px;top:-140px;z-index:100;background:var(--skip-bg);color:var(--skip-ink);padding:12px 18px;border-radius:8px;font-weight:700;font-size:18px;text-decoration:none;border:3px solid var(--skip-ink)}
+.skip:focus{top:12px}
+.dirbar{background:var(--dir-bg);color:var(--dir-ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.45;font-weight:500}
+.dirbar__in{max-width:1200px;margin:0 auto;padding:6px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 18px;text-align:center}
+.dirbar img{height:36px;width:auto;display:block}
+.dirbar p{margin:0}
+.dirbar a{color:var(--dir-link);font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+.dirbar a:hover{color:var(--dir-ink)}
+.dirbar a:focus-visible,.aa-credit:focus-visible{outline:3px solid var(--dir-link);outline-offset:3px}
+.aa-credit{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;min-height:44px;padding:6px 14px 6px 6px;border-radius:10px;background:var(--dir-bg);color:var(--dir-ink) !important;text-decoration:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;font-weight:600;line-height:1.3}
+.aa-credit img{height:36px;width:auto;display:block;border-radius:6px}
+.aa-credit:hover span{text-decoration:underline}
+.ph{display:inline-block;background:var(--ph-bg);color:var(--ph-ink);border:2px dashed var(--ph-ink);font-weight:700;padding:2px 10px;border-radius:6px;font-size:inherit}
+.soon{display:inline-block;background:var(--ph-bg);color:var(--ph-ink);font-weight:700;font-size:17px;padding:6px 14px;border-radius:999px;border:2px solid var(--ph-ink)}
+.status-msg{min-height:1.6em;font-weight:700;margin-top:12px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+[hidden]{display:none !important}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important;transition:none !important}
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--boards);color:var(--ink);font-family:var(--font-body);font-size:19px;line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:var(--font-display);font-weight:400;line-height:1.05;margin:0}
+p{margin:0}
+a{color:var(--ketchup)}
+a:hover{color:var(--ketchup-dark)}
+:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 22px}
+.eyebrow{font-weight:700;font-size:17px;letter-spacing:.16em;text-transform:uppercase;color:var(--ketchup)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border-radius:var(--radius);font:700 19px var(--font-body);text-decoration:none;border:3px solid var(--ketchup);cursor:pointer}
+.btn--fill{background:var(--ketchup);color:var(--card)}
+.btn--fill:hover{background:var(--ketchup-dark);color:var(--card)}
+.btn--line{background:var(--card);color:var(--navy);border-color:var(--navy)}
+h2.big{font-size:clamp(36px,5.2vw,60px);margin:10px 0 16px}
+.lead{font-size:21px;max-width:38em}
+
+/* awning header */
+.awning{height:22px;background:repeating-linear-gradient(90deg,var(--ketchup) 0 44px,var(--card) 44px 88px)}
+.head{background:var(--navy);color:var(--on-navy)}
+.head .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:14px;padding-bottom:14px}
+.brand{text-decoration:none;color:var(--mustard);min-height:48px;display:inline-flex;flex-direction:column;justify-content:center}
+.brand b{font-family:var(--font-display);font-weight:400;font-size:32px;line-height:1}
+.brand small{font-weight:700;font-size:15px;letter-spacing:.2em;color:var(--on-navy)}
+.head nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.head nav a{color:var(--on-navy);text-decoration:none;font-weight:700;font-size:18px;padding:10px 14px;min-height:44px;display:inline-flex;align-items:center;border-radius:8px}
+.head nav a:hover{background:var(--navy-2);color:var(--mustard)}
+.head nav .btn{margin-left:6px;min-height:48px;color:var(--card)}
+.head :focus-visible{outline-color:var(--mustard)}
+
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:44px;padding:56px 0 var(--space)}
+.hero__text{flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:22px}
+.hero h1{font-size:clamp(44px,7vw,88px);color:var(--navy)}
+.hero h1 span{color:var(--ketchup)}
+.actions{display:flex;flex-wrap:wrap;gap:14px}
+.hero__art{flex:1 1 320px;max-width:440px;min-width:0;margin:0 auto}
+.hero__art svg{width:100%;height:auto;display:block}
+
+.menu{background:var(--navy);color:var(--on-navy);padding:var(--space) 0}
+.menu .eyebrow{color:var(--mustard)}
+.menu :focus-visible{outline-color:var(--mustard)}
+.menu__grid{display:flex;flex-wrap:wrap;gap:34px;margin-top:20px}
+.board{flex:2 1 460px;min-width:0;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.board li{background:var(--navy-2);border:3px solid var(--mustard);border-radius:var(--radius);padding:20px;display:flex;flex-direction:column;gap:10px}
+.board h3{font-size:26px;color:var(--mustard)}
+.board .row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.add{min-height:44px;min-width:44px;padding:6px 16px;border-radius:var(--radius);border:3px solid var(--on-navy);background:transparent;color:var(--on-navy);font:700 17px var(--font-body);cursor:pointer}
+.add:hover{background:var(--mustard);border-color:var(--mustard);color:var(--ink)}
+.menu-note{margin-top:22px;font-size:17px}
+.order{flex:1 1 300px;min-width:0;background:var(--card);color:var(--ink);border-radius:var(--radius);padding:24px;align-self:flex-start;border:4px solid var(--mustard)}
+.order :focus-visible{outline-color:var(--navy)}
+.order h3{font-size:28px;margin:12px 0 6px;color:var(--navy)}
+.order-list{list-style:none;margin:10px 0;padding:0}
+.order-list li{display:flex;align-items:center;gap:8px;padding:6px 0;border-bottom:2px solid var(--plank)}
+.order-name{flex:1;font-weight:700}
+.order-list button{min-width:44px;min-height:44px;border-radius:var(--radius);border:3px solid var(--navy);background:var(--boards);color:var(--ink);font-size:22px;cursor:pointer}
+.order-empty{color:var(--muted)}
+
+.gallery{padding:var(--space) 0}
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:24px}
+.panels figure{margin:0;display:flex;flex-direction:column;gap:10px}
+.panels svg{width:100%;height:auto;display:block;border-radius:var(--radius);border:4px solid var(--navy)}
+.panels figcaption{color:var(--muted);font-size:17px}
+
+.visit{background:var(--card);padding:var(--space) 0;border-top:4px solid var(--navy)}
+.visit__grid{display:flex;flex-wrap:wrap;gap:40px}
+.visit__info{flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:24px}
+.visit h3{font-size:26px;color:var(--navy);margin-bottom:6px}
+.visit address{font-style:normal;font-size:21px}
+.visit a.big{font-weight:700;font-size:21px;display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+.note{color:var(--muted)}
+.map{flex:1 1 420px;min-width:0;min-height:380px;border:4px solid var(--navy);border-radius:var(--radius);overflow:hidden}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+
+.foot{padding:48px 0 40px}
+.foot__in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px}
+.foot__name{font-family:var(--font-display);font-size:28px;color:var(--navy)}
+.foot p{color:var(--muted)}
+.foot__credit{margin-top:30px}
+@media (max-width:560px){ .head nav .btn{margin-left:0} }
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<!-- SECTION: directory banner -->
+<div class="dirbar" role="region" aria-label="About this page">
+  <div class="dirbar__in">
+    <img src="images/art-alive-logo.png" alt="Art Alive Studios" width="76" height="36">
+    <p>A preview made for Mayfair Boardwalk Grill by Art Alive Studios · Asbury Park Directory</p>
+  </div>
+</div>
+
+<!-- SECTION: header -->
+<div class="awning" aria-hidden="true"></div>
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href="#main"><b>Mayfair</b><small>BOARDWALK GRILL</small></a>
+    <nav aria-label="Main">
+      <a href="#menu">Menu</a>
+      <a href="#visit">Visit</a>
+      <a class="btn btn--fill" href="#order" data-wire-btn="order">Start an order</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- SECTION: hero -->
+  <div class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <p class="eyebrow">Boardwalk pop-up · Asbury Park</p>
+        <h1 id="hero-title">Burgers, cheesesteaks <span>and funnel cakes.</span></h1>
+        <p class="lead">A grill stand on the Asbury Park boardwalk for the classics: burgers, hot dogs, cheesesteaks, fries, tots and funnel cakes.</p>
+        <div class="actions">
+          <a class="btn btn--fill" href="#menu">See what's cooking</a>
+          <a class="btn btn--line" href="#visit">Find the stand</a>
+        </div>
+      </div>
+      <div class="hero__art">
+        <svg viewBox="0 0 380 400" aria-hidden="true" focusable="false">
+          <rect x="30" y="60" width="320" height="300" rx="12" fill="#1C2A4A"/>
+          <g fill="#B4231B"><path d="M30 60 h40 v40 a20 20 0 0 1 -40 0z"/><path d="M110 60 h40 v40 a20 20 0 0 1 -40 0z"/><path d="M190 60 h40 v40 a20 20 0 0 1 -40 0z"/><path d="M270 60 h40 v40 a20 20 0 0 1 -40 0z"/></g>
+          <g fill="#FFFDF7"><path d="M70 60 h40 v40 a20 20 0 0 1 -40 0z"/><path d="M150 60 h40 v40 a20 20 0 0 1 -40 0z"/><path d="M230 60 h40 v40 a20 20 0 0 1 -40 0z"/><path d="M310 60 h40 v40 a20 20 0 0 1 -40 0z"/></g>
+          <rect x="30" y="30" width="320" height="34" rx="8" fill="#F2B705"/>
+          <text x="190" y="56" text-anchor="middle" font-family="Alfa Slab One, serif" font-size="24" fill="#1C2A4A">MAYFAIR</text>
+          <ellipse cx="190" cy="250" rx="110" ry="62" fill="#FFFDF7"/>
+          <g fill="none" stroke="#D9A441" stroke-width="12" stroke-linecap="round">
+            <path d="M110 250 C130 210 170 290 190 250 S250 210 270 250"/>
+            <path d="M120 230 C150 200 160 270 200 232 S240 220 260 236"/>
+            <path d="M126 270 C150 250 180 300 210 268 S250 260 262 268"/>
+          </g>
+          <g fill="#FFFFFF"><circle cx="150" cy="232" r="5"/><circle cx="200" cy="252" r="5"/><circle cx="236" cy="236" r="5"/><circle cx="176" cy="270" r="5"/><circle cx="226" cy="268" r="5"/></g>
+          <g fill="#E3D2B0"><rect x="30" y="360" width="320" height="14"/><rect x="30" y="378" width="320" height="14"/></g>
+        </svg>
+      </div>
+    </section>
+  </div>
+
+  <!-- SECTION: menu + order -->
+  <section class="menu" id="menu" aria-labelledby="menu-title">
+    <div class="wrap">
+      <p class="eyebrow">On the grill</p>
+      <h2 id="menu-title" class="big">What's cooking.</h2>
+      <div class="menu__grid">
+        <ul class="board" aria-label="What Mayfair serves">
+          <li><h3>Burgers</h3><div class="row"><span class="ph">[YOUR PRICE]</span><button class="add" type="button" data-add="Burgers" aria-label="Add Burgers to your order list">Add</button></div></li>
+          <li><h3>Hot dogs</h3><div class="row"><span class="ph">[YOUR PRICE]</span><button class="add" type="button" data-add="Hot dogs" aria-label="Add Hot dogs to your order list">Add</button></div></li>
+          <li><h3>Cheesesteaks</h3><div class="row"><span class="ph">[YOUR PRICE]</span><button class="add" type="button" data-add="Cheesesteaks" aria-label="Add Cheesesteaks to your order list">Add</button></div></li>
+          <li><h3>Fries and tots</h3><div class="row"><span class="ph">[YOUR PRICE]</span><button class="add" type="button" data-add="Fries and tots" aria-label="Add Fries and tots to your order list">Add</button></div></li>
+          <li><h3>Funnel cakes</h3><p>The stand&#x27;s specialty.</p><div class="row"><span class="ph">[YOUR PRICE]</span><button class="add" type="button" data-add="Funnel cakes" aria-label="Add Funnel cakes to your order list">Add</button></div></li>
+        </ul>
+        <div class="order" id="order" data-wire="order" data-order>
+          <span class="soon">Online ordering coming soon</span>
+          <h3>Your order</h3>
+          <p class="order-empty">Use the Add buttons to start a list.</p>
+          <ul class="order-list" aria-label="Items in your order"></ul>
+          <p class="sr-only" aria-live="polite" data-order-live></p>
+          <form data-ph="Online ordering isn&#x27;t switched on yet. To order now, please visit the stand on the boardwalk.">
+            <button class="btn btn--fill" type="submit">Send order</button>
+            <p class="status-msg" role="status" data-status></p>
+          </form>
+        </div>
+      </div>
+      <p class="menu-note">The full menu and prices aren't published yet: <span class="ph">[MENU TO ADD]</span></p>
+    </div>
+  </section>
+
+  <!-- SECTION: photo panels (designed panels until the owner says yes) -->
+  <section class="gallery" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <p class="eyebrow">At the stand</p>
+      <h2 id="gallery-title" class="big">Boardwalk classics.</h2>
+      <div class="panels">
+        <figure>
+          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
+            <rect width="400" height="300" fill="#F2B705"/>
+            <path d="M100 150 a100 70 0 0 1 200 0z" fill="#D9A441" stroke="#1C1C1C" stroke-width="5"/>
+            <rect x="94" y="150" width="212" height="22" rx="8" fill="#5B8C3A"/>
+            <rect x="96" y="172" width="208" height="30" rx="10" fill="#7A3B1E"/>
+            <rect x="94" y="202" width="212" height="12" fill="#F2B705" stroke="#1C1C1C" stroke-width="3"/>
+            <path d="M100 214 h200 a10 10 0 0 1 -10 26 h-180 a10 10 0 0 1 -10 -26z" fill="#D9A441" stroke="#1C1C1C" stroke-width="5"/>
+            <g fill="#FFFDF7"><ellipse cx="160" cy="118" rx="6" ry="3"/><ellipse cx="200" cy="106" rx="6" ry="3"/><ellipse cx="240" cy="118" rx="6" ry="3"/></g>
+          </svg>
+          <figcaption>Burgers off the grill</figcaption>
+        </figure>
+        <figure>
+          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
+            <rect width="400" height="300" fill="#B4231B"/>
+            <path d="M120 120 h160 l-20 140 h-120z" fill="#FFFDF7" stroke="#1C1C1C" stroke-width="5"/>
+            <path d="M140 150 h120" stroke="#1C2A4A" stroke-width="10"/>
+            <g fill="#F2B705" stroke="#1C1C1C" stroke-width="3"><rect x="140" y="50" width="16" height="90" rx="3"/><rect x="162" y="40" width="16" height="100" rx="3"/><rect x="186" y="56" width="16" height="84" rx="3"/><rect x="210" y="36" width="16" height="104" rx="3"/><rect x="234" y="52" width="16" height="88" rx="3"/></g>
+          </svg>
+          <figcaption>Fries and tots</figcaption>
+        </figure>
+        <figure>
+          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
+            <rect width="400" height="300" fill="#1C2A4A"/>
+            <rect x="80" y="150" width="240" height="70" rx="35" fill="#E8C27A" stroke="#1C1C1C" stroke-width="5"/>
+            <rect x="100" y="160" width="200" height="34" rx="17" fill="#B4231B"/>
+            <path d="M110 170 c20 -16 40 16 60 0 s40 16 60 0 s40 16 60 0" stroke="#F2B705" stroke-width="7" fill="none" stroke-linecap="round"/>
+          </svg>
+          <figcaption>Hot dogs</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: visit -->
+  <section class="visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap visit__grid">
+      <div class="visit__info">
+        <h2 id="visit-title" class="big">Find the stand.</h2>
+        <div>
+          <h3>Where</h3>
+          <address>1000 Ocean Ave N, stand #5, on the boardwalk<br>Asbury Park, NJ 07712</address>
+          <a class="big" href="https://www.google.com/maps/search/?api=1&amp;query=Mayfair%20Boardwalk%20Grill%201000%20Ocean%20Ave%20N%20Asbury%20Park%20NJ">Get directions</a>
+        </div>
+        <div>
+          <h3>When</h3>
+          <p><span class="ph">[CONFIRM HOURS]</span></p>
+          <p class="note">A seasonal boardwalk stand. Hours change with the season.</p>
+        </div>
+        <div>
+          <h3>Call</h3>
+          <p><span class="ph">[YOUR PHONE]</span></p>
+        </div>
+      </div>
+      <div class="map">
+        <iframe title="Map showing Mayfair Boardwalk Grill at 1000 Ocean Ave N, Asbury Park" src="https://www.google.com/maps?q=Mayfair%20Boardwalk%20Grill%201000%20Ocean%20Ave%20N%20Asbury%20Park%20NJ&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- SECTION: footer -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__in">
+      <div>
+        <p class="foot__name">Mayfair Boardwalk Grill</p>
+        <p>Burgers, cheesesteaks and funnel cakes on the Asbury Park boardwalk.</p>
+      </div>
+    </div>
+    <div class="foot__credit"><a class="aa-credit" href="/directory/"><img src="images/art-alive-logo.png" alt="" width="76" height="36"><span>Part of the Asbury Park Directory by Art Alive Studios</span></a></div>
+  </div>
+</footer>
+<script>
+/* === WIRING: set mode to "live" to send these buttons to the owner's own pages === */
+const WIRE = { mode: "placeholder", live: {"order": ""} };
+
+(function () {
+  /* Live mode: point buttons at the owner's pages and hide the in-page panels */
+  if (WIRE.mode === "live") {
+    Object.keys(WIRE.live).forEach(function (key) {
+      var url = WIRE.live[key];
+      if (!url) return;
+      document.querySelectorAll('[data-wire-btn="' + key + '"]').forEach(function (a) { a.href = url; });
+      document.querySelectorAll('[data-wire="' + key + '"]').forEach(function (p) { p.hidden = true; });
+      if (key === "order") document.querySelectorAll("[data-add]").forEach(function (b) { b.hidden = true; });
+    });
+  }
+
+  /* Placeholder forms never send anything: show a polite message instead */
+  document.querySelectorAll("form[data-ph]").forEach(function (f) {
+    f.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var out = f.querySelector("[data-status]");
+      if (out) out.textContent = f.getAttribute("data-ph");
+    });
+  });
+
+  /* Order list (no prices, no payment) */
+  var panel = document.querySelector("[data-order]");
+  if (panel) {
+    var list = panel.querySelector(".order-list");
+    var empty = panel.querySelector(".order-empty");
+    var live = panel.querySelector("[data-order-live]");
+    var items = [];
+    function find(n) { for (var i = 0; i < items.length; i++) if (items[i].name === n) return items[i]; return null; }
+    function render() {
+      list.innerHTML = "";
+      items.forEach(function (it) {
+        var li = document.createElement("li");
+        var s = document.createElement("span"); s.className = "order-name"; s.textContent = it.name;
+        var q = document.createElement("span"); q.className = "order-qty"; q.textContent = "× " + it.qty;
+        var minus = document.createElement("button"); minus.type = "button"; minus.textContent = "−"; minus.setAttribute("aria-label", "One fewer " + it.name); minus.dataset.dec = it.name;
+        var plus = document.createElement("button"); plus.type = "button"; plus.textContent = "+"; plus.setAttribute("aria-label", "One more " + it.name); plus.dataset.inc = it.name;
+        li.append(s, q, minus, plus); list.appendChild(li);
+      });
+      empty.hidden = items.length > 0;
+    }
+    function count() { return items.reduce(function (a, b) { return a + b.qty; }, 0); }
+    function add(n) { var it = find(n); if (it) it.qty++; else items.push({ name: n, qty: 1 }); render(); live.textContent = "Added " + n + ". " + count() + " in your list."; }
+    document.addEventListener("click", function (e) {
+      var b = e.target.closest("[data-add]");
+      if (b) { add(b.getAttribute("data-add")); return; }
+      var inc = e.target.closest("[data-inc]"), dec = e.target.closest("[data-dec]");
+      if (inc) add(inc.dataset.inc);
+      if (dec) {
+        var it = find(dec.dataset.dec);
+        if (it) { it.qty--; if (it.qty < 1) items.splice(items.indexOf(it), 1); render(); live.textContent = "Removed one " + dec.dataset.dec + ". " + count() + " in your list."; }
+      }
+    });
+    var pick = panel.querySelector("[data-pick]");
+    if (pick) pick.addEventListener("click", function () { var sel = panel.querySelector("select"); if (sel && sel.value) add(sel.value); });
+  }
+
+})();
+</script>
+</body>
+</html>

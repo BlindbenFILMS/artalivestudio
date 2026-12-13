@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Asbury Book Cooperative · Nonprofit bookstore on Cookman Avenue, Asbury Park</title>
+<meta name="description" content="Asbury Book Cooperative is a community-run nonprofit bookstore at 644A Cookman Ave, Asbury Park: new and used books, book clubs, author events, poetry and music.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- FONTS: change the font families here and in the THEME block -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&amp;family=Literata:ital,wght@0,700;1,700&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BookStore",
+  "name": "Asbury Book Cooperative",
+  "description": "Community-run nonprofit bookstore in downtown Asbury Park: new and used books, book clubs, author events and more.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "644A Cookman Ave",
+    "addressLocality": "Asbury Park",
+    "addressRegion": "NJ",
+    "postalCode": "07712",
+    "addressCountry": "US"
+  },
+  "telephone": "+1-732-455-5549",
+  "email": "board@asburybookcoop.org",
+  "url": "https://asburybookcoop.org/",
+  "openingHours": [
+    "Su-Th 11:00-18:00",
+    "Fr-Sa 11:00-21:00"
+  ],
+  "sameAs": [
+    "http://instagram.com/asbury_book_cooperative/",
+    "http://facebook.com/AsburyBookCoop/"
+  ]
+}
+</script>
+<style>
+:root {
+  /* === THEME: colours, fonts, sizes. Edit here === */
+  --text:18px;
+  --max:1180px;
+  --gutter:22px;
+  --space:84px;
+  --h1-max:88px;
+  --h2-max:58px;
+  --bg:#FBF6EC;
+  --surface:#FFFFFF;
+  --ink:#1E2340;
+  --muted:#4B4E5E;
+  --link:#A63C06;
+  --accent:#C2410C;
+  --accent-deep:#9A330A;
+  --accent-ink:#FFFFFF;
+  --accent-text:#A63C06;
+  --dark:#1E2340;
+  --dark-2:#2A3054;
+  --dark-line:#454C78;
+  --on-dark:#FBF6EC;
+  --on-dark-muted:#C9CCDB;
+  --on-dark-accent:#FFB27A;
+  --focus:#C2410C;
+  --ph-bg:#FFF1C9;
+  --ph-ink:#3B2C00;
+  --head-bg:#FBF6EC;
+  --head-ink:#1E2340;
+  --head-hover:#F1E6D2;
+  --foot-bg:#1E2340;
+  --foot-ink:#FBF6EC;
+  --tab-line:#1E2340;
+  --tab-ink:#1E2340;
+  --tab-on-bg:#1E2340;
+  --tab-on-ink:#FBF6EC;
+  --menu-rule:#1E2340;
+  --menu-line:#D9CDB6;
+  --press-rule:#C2410C;
+  --map-line:#FFB27A;
+  --field-bg:#FFFFFF;
+  --field-ink:#1E2340;
+  --field-line:#4B4E5E;
+  --spine-1:#C2410C;
+  --spine-2:#1E2340;
+  --spine-3:#E9A23B;
+  --spine-4:#3F7D6E;
+  --spine-5:#8C3B5E;
+  --card-line:#B9C6E4;
+  --head-border:6px solid #C2410C;
+  --card-border:2px solid #1E2340;
+  --radius:6px;
+  --radius-lg:12px;
+  --font-head:'Literata', Georgia, serif;
+  --font-body:'Atkinson Hyperlegible', system-ui, sans-serif;
+  --head-weight:700;
+  --brand-size:30px;
+  --brand-track:.01em;
+  --em-style:italic;
+  /* directory banner + Art Alive credit (fixed by spec) */
+  --aa-band:#15191F; --aa-text:#F2F1EE; --aa-gold:#FFD27A; --aa-paper:#FFFFFF; --aa-ink:#111111;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:var(--text);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--font-head);line-height:1.08;margin:0;font-weight:var(--head-weight)}
+p{margin:0}
+a{color:var(--link)}
+a:hover{color:var(--ink)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+.skip{position:absolute;left:12px;top:-140px;z-index:100;background:var(--aa-paper);color:var(--aa-ink);padding:12px 18px;border-radius:8px;font-weight:700;font-size:18px;text-decoration:none;border:3px solid var(--aa-ink)}
+.skip:focus{top:12px}
+/* directory banner */
+.dirbar{background:var(--aa-band);color:var(--aa-text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.45;font-weight:500}
+.dirbar__in{max-width:1200px;margin:0 auto;padding:6px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 18px;text-align:center}
+.dirbar img{height:36px;width:auto;display:block}
+.dirbar a{color:var(--aa-gold);font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+.dirbar a:hover{color:var(--aa-paper)}
+.dirbar a:focus-visible,.aa-credit:focus-visible{outline:3px solid var(--aa-gold);outline-offset:3px}
+.aa-credit{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;min-height:44px;padding:6px 14px 6px 6px;border-radius:10px;background:var(--aa-band);color:var(--aa-text);text-decoration:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;font-weight:600;line-height:1.3}
+.aa-credit:hover{color:var(--aa-paper)}
+.aa-credit img{height:36px;width:auto;display:block;border-radius:6px}
+/* shared bits */
+.eyebrow{font-size:17px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border-radius:var(--radius);font-weight:700;font-size:19px;text-decoration:none;border:3px solid var(--accent);font-family:var(--font-body);cursor:pointer;line-height:1.2}
+.btn--fill{background:var(--accent);color:var(--accent-ink)}
+.btn--fill:hover{background:var(--accent-deep);border-color:var(--accent-deep);color:var(--accent-ink)}
+.btn--line{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn--line:hover{background:var(--surface);color:var(--ink)}
+.dark .btn--line{color:var(--on-dark);border-color:var(--on-dark)}
+.dark .btn--line:hover{background:var(--dark-2);color:var(--on-dark)}
+.ph{display:inline-block;background:var(--ph-bg);color:var(--ph-ink);border:2px dashed var(--ph-ink);font-weight:700;padding:2px 10px;border-radius:6px;font-style:normal}
+.section{padding:var(--space) 0}
+.section h2{font-size:clamp(36px,5vw,var(--h2-max));margin:10px 0 16px}
+.lede{font-size:21px;max-width:40em}
+.dark{background:var(--dark);color:var(--on-dark)}
+.dark .eyebrow{color:var(--on-dark-accent)}
+.dark h2,.dark h3{color:var(--on-dark)}
+.dark a{color:var(--on-dark)}
+.dark a:hover{color:var(--on-dark-accent)}
+.dark :focus-visible{outline-color:var(--on-dark-accent)}
+.muted{color:var(--muted)}
+.dark .muted{color:var(--on-dark-muted)}
+/* header */
+.head{background:var(--head-bg);color:var(--head-ink);border-bottom:var(--head-border)}
+.head .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:14px;padding-bottom:14px}
+.brand{display:inline-flex;flex-direction:column;text-decoration:none;color:var(--head-ink);min-height:48px;justify-content:center;line-height:1}
+.brand b{font-family:var(--font-head);font-weight:var(--head-weight);font-size:var(--brand-size);letter-spacing:var(--brand-track)}
+.brand small{font-size:15px;font-weight:700;letter-spacing:.18em;margin-top:6px;text-transform:uppercase}
+.head nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.head nav a{color:var(--head-ink);text-decoration:none;font-weight:700;font-size:18px;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:var(--radius)}
+.head nav a:hover{background:var(--head-hover);color:var(--head-ink)}
+.head nav .btn{margin-left:6px;min-height:48px;padding:10px 18px;font-size:18px;color:var(--accent-ink)}
+.head nav .btn:hover{background:var(--accent-deep);color:var(--accent-ink)}
+/* hero */
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:44px;padding:60px 0 80px}
+.hero__text{flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:22px}
+.hero h1{font-size:clamp(46px,7vw,var(--h1-max));line-height:1}
+.hero h1 em{font-style:var(--em-style);color:var(--accent-text)}
+.hero__lede{font-size:22px;line-height:1.5;max-width:32em}
+.actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.hero__art{flex:1 1 340px;max-width:500px;min-width:0}
+.hero__art svg{width:100%;height:auto;display:block}
+/* cards / facts */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.card{background:var(--surface);border:var(--card-border);border-radius:var(--radius-lg);padding:24px;display:flex;flex-direction:column;gap:8px}
+.card h3{font-size:26px}
+.dark .card{background:var(--dark-2);border-color:var(--dark-line)}
+/* menu */
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 8px}
+.tabs button{font:inherit;font-weight:700;font-size:19px;min-height:48px;padding:8px 20px;border-radius:999px;border:2px solid var(--tab-line);background:transparent;color:var(--tab-ink);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--tab-on-bg);color:var(--tab-on-ink);border-color:var(--tab-on-bg)}
+.menu-panel{padding-top:16px}
+.menu-panel>h3{font-size:32px;margin:6px 0 4px}
+.menu-sec{margin-top:30px}
+.menu-sec h4{font-family:var(--font-head);font-weight:var(--head-weight);font-size:26px;margin:0 0 4px;padding-bottom:8px;border-bottom:2px solid var(--menu-rule)}
+.menu-sec .secnote{margin:8px 0 0}
+.menu-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));column-gap:44px}
+.menu-list li{padding:14px 0;border-bottom:1px solid var(--menu-line)}
+.menu-list .row{display:flex;justify-content:space-between;align-items:baseline;gap:14px}
+.menu-list .n{font-weight:700;font-size:19px}
+.menu-list .p{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.menu-list .d{font-size:17px;margin-top:2px}
+.menu-list .t{font-size:17px;font-weight:700;letter-spacing:.06em;color:var(--accent-text);margin-top:2px}
+.dark .menu-list .t{color:var(--on-dark-accent)}
+.menu-src{margin-top:30px;font-size:17px}
+.missing{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:14px 0 0}
+.missing li{border:2px dashed var(--menu-rule);border-radius:999px;padding:8px 16px;font-weight:700}
+/* panels (order, reserve, gift) */
+.panel{background:var(--surface);border:var(--card-border);border-radius:var(--radius-lg);padding:clamp(20px,4vw,40px)}
+.dark .panel{background:var(--dark-2);border-color:var(--dark-line)}
+.soon{display:inline-block;font-weight:700;font-size:17px;letter-spacing:.08em;text-transform:uppercase;background:var(--ph-bg);color:var(--ph-ink);padding:6px 12px;border-radius:6px;margin-bottom:12px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin-top:20px;align-items:end}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-weight:700;font-size:18px}
+.field input,.field select{font:inherit;font-size:18px;min-height:50px;padding:8px 12px;border:2px solid var(--field-line);border-radius:var(--radius);background:var(--field-bg);color:var(--field-ink);width:100%}
+.form .wide{grid-column:1/-1}
+.msg{margin-top:16px;font-weight:700;font-size:19px}
+.msg:empty{display:none}
+.msg:not(:empty){padding:14px 18px;border-radius:var(--radius);background:var(--ph-bg);color:var(--ph-ink)}
+.order-list{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.order-list li{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 0;border-bottom:1px solid var(--menu-line)}
+.order-list button{font:inherit;font-size:17px;font-weight:700;min-height:44px;padding:6px 14px;border-radius:var(--radius);border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+/* gallery panels */
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px}
+.panels figure{margin:0;display:flex;flex-direction:column;gap:10px}
+.panels svg{width:100%;height:auto;display:block;border-radius:var(--radius-lg)}
+.panels img{width:100%;display:block;border-radius:var(--radius-lg);height:auto;aspect-ratio:4/3;object-fit:cover}
+.panels figcaption{font-size:17px}
+/* press */
+.press-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px}
+.press-list li{border-top:4px solid var(--press-rule);padding-top:16px;display:flex;flex-direction:column;gap:6px}
+.press-list .src{font-size:17px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-text)}
+.press-list .title{font-family:var(--font-head);font-size:24px;line-height:1.25}
+/* visit */
+.visit__grid{display:flex;flex-wrap:wrap;gap:40px}
+.visit__info{flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:26px}
+.visit h3{font-size:24px;margin-bottom:6px}
+.visit address{font-style:normal;font-size:20px}
+.visit .big{font-weight:700;font-size:21px;display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+.hours{border-collapse:collapse;font-size:19px}
+.hours th{text-align:left;font-weight:700;padding:4px 18px 4px 0;vertical-align:top}
+.hours td{padding:4px 0}
+.map{flex:1 1 420px;min-width:0;min-height:380px;border:3px solid var(--map-line);border-radius:var(--radius-lg);overflow:hidden}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+/* footer */
+.foot{background:var(--foot-bg);color:var(--foot-ink);padding:48px 0 40px}
+.foot__in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:24px}
+.foot__name{font-family:var(--font-head);font-weight:var(--head-weight);font-size:30px}
+.foot a{color:var(--foot-ink)}
+.foot nav{display:flex;flex-wrap:wrap;gap:6px}
+.foot nav a{font-weight:700;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px}
+.foot__credit{margin-top:30px}
+@media (max-width:560px){.head nav{width:100%}.head nav .btn{margin-left:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none !important;transition:none !important}}
+
+
+/* === Business-specific styling === */
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.near{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.near a{display:flex;flex-direction:column;gap:4px;min-height:44px;padding:18px 20px;border:var(--card-border);border-radius:var(--radius-lg);background:var(--surface);color:var(--ink);text-decoration:none}
+.near a:hover{border-color:var(--accent)}
+.near b{font-family:var(--font-head);font-weight:var(--head-weight);font-size:23px}
+.near span{color:var(--muted);font-size:17px}
+
+.head{border-bottom:var(--head-border)}
+.brand small{color:var(--accent-text)}
+.hero h1 em{color:var(--accent-text)}
+.shelf{height:18px;background:var(--ink);margin:0;border:0}
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:18px;margin-top:28px}
+.tier{background:var(--surface);border:var(--card-border);border-radius:var(--radius-lg);padding:22px;display:flex;flex-direction:column;gap:6px}
+.tier .amt{font-family:var(--font-head);font-weight:700;font-size:44px;line-height:1;color:var(--accent-text)}
+.tier h3{font-size:24px}
+.tier .off{font-weight:700;font-size:20px}
+.clubs{list-style:none;margin:26px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:12px}
+.clubs li{background:var(--dark-2);border:2px solid var(--dark-line);border-radius:999px;padding:10px 18px;font-weight:700}
+.libcard{background:var(--surface);border:2px solid var(--ink);border-radius:var(--radius);padding:18px 22px;background-image:repeating-linear-gradient(to bottom,transparent 0 37px,var(--card-line) 37px 39px)}
+
+
+/* site additions Dec 12 */
+.abc-quote{margin:34px 0 0;padding:22px 26px;background:var(--surface);border:var(--card-border);border-radius:var(--radius-lg)}
+.abc-quote blockquote{margin:0;font-family:var(--font-head);font-size:clamp(20px,2.4vw,26px);line-height:1.35}
+.abc-quote blockquote p{margin:0}
+.abc-quote figcaption{margin-top:10px;color:var(--muted);font-size:17px}
+.abc-tag{margin-top:22px;font-family:var(--font-head);font-style:var(--em-style);font-size:22px;color:var(--accent-text)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<!-- SECTION: directory banner -->
+<div class="dirbar" role="region" aria-label="About this page">
+  <div class="dirbar__in">
+    <img src="images/art-alive-logo.png" alt="Art Alive Studios" width="76" height="36">
+    <p>Asbury Park Directory by Art Alive Studios<!-- CLAIM --> · Is this your business? <a href="tel:+17329171775">Claim this page: 732-917-1775</a><!-- /CLAIM --></p>
+    <a href="/directory/">See the full directory</a>
+  </div>
+</div>
+<!-- SECTION: header -->
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href="#main"><b>Asbury Book Cooperative</b><small>644A Cookman Ave</small></a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#clubs">Book clubs</a>
+      <a href="#membership" data-wire-btn="membership">Membership</a>
+      <a href="#support">Support</a>
+      <a href="#visit">Visit</a>
+      <a class="btn btn--fill" href="#shop" data-wire-btn="shop">Find a book</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<!-- SECTION: hero -->
+  <div class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <p class="eyebrow">Community-run nonprofit bookstore</p>
+        <h1 id="hero-title">A bookstore that <em>belongs to the town.</em></h1>
+        <p class="hero__lede">An independent nonprofit bookstore and a hub for literature and the arts in the heart of Asbury Park. New and used books, book clubs, author events, poetry, writing and music, run by a dedicated volunteer staff.</p>
+        <div class="actions">
+          <a class="btn btn--fill" href="#shop" data-wire-btn="shop">Find a book</a>
+          <a class="btn btn--line" href="#membership" data-wire-btn="membership">Become a member</a>
+        </div>
+      </div>
+      <div class="hero__art"><svg viewBox="0 0 480 480" aria-hidden="true" focusable="false">
+  <rect width="480" height="480" fill="#FBF6EC"/>
+  <rect x="30" y="392" width="420" height="20" fill="#1E2340"/>
+  <rect x="30" y="232" width="420" height="16" fill="#1E2340"/>
+  <g>
+    <rect x="50" y="110" width="34" height="122" fill="#C2410C"/><rect x="88" y="128" width="28" height="104" fill="#1E2340"/>
+    <rect x="120" y="96" width="40" height="136" fill="#E9A23B"/><rect x="164" y="120" width="26" height="112" fill="#3F7D6E"/>
+    <rect x="194" y="104" width="36" height="128" fill="#8C3B5E"/>
+    <path d="M236 232 L268 112 L296 120 L264 232 Z" fill="#C2410C"/>
+    <rect x="300" y="132" width="30" height="100" fill="#1E2340"/><rect x="334" y="100" width="42" height="132" fill="#3F7D6E"/>
+    <rect x="380" y="118" width="30" height="114" fill="#E9A23B"/><rect x="414" y="140" width="22" height="92" fill="#8C3B5E"/>
+  </g>
+  <g fill="#FBF6EC" opacity=".85"><rect x="58" y="130" width="18" height="4"/><rect x="128" y="120" width="24" height="4"/><rect x="202" y="126" width="20" height="4"/><rect x="342" y="122" width="26" height="4"/></g>
+  <g>
+    <rect x="60" y="282" width="44" height="110" fill="#1E2340"/><rect x="108" y="300" width="30" height="92" fill="#E9A23B"/>
+    <rect x="142" y="270" width="38" height="122" fill="#3F7D6E"/><rect x="184" y="292" width="28" height="100" fill="#C2410C"/>
+  </g>
+  <!-- open book -->
+  <path d="M250 372 C290 352 330 352 352 366 L352 300 C330 286 290 286 250 306 Z" fill="#FFFFFF" stroke="#1E2340" stroke-width="4"/>
+  <path d="M454 372 C414 352 374 352 352 366 L352 300 C374 286 414 286 454 306 Z" fill="#FFFFFF" stroke="#1E2340" stroke-width="4" transform="translate(-6 0)"/>
+  <g stroke="#C2410C" stroke-width="3" stroke-linecap="round"><path d="M270 320 h60 M270 336 h60 M370 320 h60 M370 336 h50"/></g>
+  <text x="240" y="456" text-anchor="middle" font-family="Literata, Georgia, serif" font-weight="700" font-size="26" fill="#1E2340">Asbury Book Cooperative</text>
+</svg></div>
+    </section>
+  </div>
+  <hr class="shelf">
+
+<!-- SECTION: about -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <p class="eyebrow">What we do</p>
+      <h2 id="about-title">Keeping the love of literature alive down the Jersey shore.</h2>
+      <p class="lede">The cooperative's mission is to promote literacy, provide access to books and offer a community space for everyone. It is a registered 501(c)(3) nonprofit, and every dollar spent in the store or donated goes to that mission.</p>
+      <div class="grid" style="margin-top:30px">
+        <div class="card"><h3>New and used books</h3><p>In-demand and independent titles, plus the Used Book Exchange: gently used donations sold at low cost, with many given away through outreach.</p></div>
+        <div class="card"><h3>Events every week</h3><p>Book clubs, author events, poetry and writing courses, music and arts events, and ABC After Dark every weekend.</p></div>
+        <div class="card"><h3>Books for local kids</h3><p>Literacy programs and book donations. The 2026 Holiday Book Drive aims to gift 2,000 new books to local students.</p></div>
+        <div class="card"><h3>For authors</h3><p>A platform for diverse voices: authors can ask about stocking their book at ABC, and shops can order wholesale.</p></div>
+        <div class="card"><h3>Host or partner</h3><p>The cooperative takes event inquiries and works with local groups through community partnerships.</p></div>
+        <div class="card"><h3>How it stays open</h3><p>A self-sustaining mix of store sales, donations, grants, ticketed events, memberships, volunteer hours, used book donations and sponsorships, so it never leans on one source.</p></div>
+      </div>
+      <figure class="abc-quote">
+        <blockquote><p>&ldquo;Places like ABC where diverse people come together to read, learn, and exchange ideas in person&hellip;&rdquo;</p></blockquote>
+        <figcaption>An ABC shopper, as quoted on the cooperative's website</figcaption>
+      </figure>
+      <p class="abc-tag">A Place to Read. A Space to Belong.</p>
+    </div>
+  </section>
+
+<!-- SECTION: book clubs -->
+  <section class="section dark" id="clubs" aria-labelledby="clubs-title">
+    <div class="wrap">
+      <p class="eyebrow">Book clubs and series</p>
+      <h2 id="clubs-title">Find your people.</h2>
+      <p class="lede">These clubs and series appear on the cooperative's events calendar. Most meet in the evening, usually 7 to 8:30 PM, and each club meets about once a month. Dates are on the cooperative's events calendar.</p>
+      <h3 style="margin-top:30px">Book clubs</h3>
+      <ul class="clubs"><li>Queer</li><li>Horror</li><li>Racial &amp; Social Justice</li><li>Doorstops (big books)</li><li>Crime</li><li>Indie</li><li>Romance Readers</li><li>For the Thrill</li><li>Sketch</li><li>Hadal-Zone (fantasy and sci-fi)</li><li>Feminist</li><li>Classically Unread</li><li>Coffee &amp; Conversation (midday new releases)</li><li>Death &amp; Dying</li></ul>
+      <h3 style="margin-top:34px">Writing, poetry, music and more</h3>
+      <ul class="clubs"><li>Lunar Flowers Poetry Club</li><li>Pages &amp; Patches (mending circle)</li><li>The Journal Club</li><li>Writers Café at Goldrush</li><li>Poetry Writing Course</li><li>Write Out Loud with Project Write Now</li><li>Art Responds To Art</li><li>Music In The Bookstore</li><li>Nashbury (songwriters round)</li></ul>
+    </div>
+  </section>
+
+<!-- SECTION: membership -->
+  <section class="section" id="membership" aria-labelledby="mem-title">
+    <div class="wrap">
+      <p class="eyebrow">Membership</p>
+      <h2 id="mem-title">Members keep the shelves full.</h2>
+      <p class="lede">Every member gets a discount on books and merchandise, invitations to members-only sales events, and extra discounts during used book sales.</p>
+      <div class="tiers"><div class="tier"><h3>Youth</h3><p class="amt">$15</p><p class="off">10% off books and merchandise</p><p class="muted">For readers 18 or younger. Special discounts at members-only events.</p></div><div class="tier"><h3>Standard</h3><p class="amt">$50</p><p class="off">10% off books and merchandise</p></div><div class="tier"><h3>Support</h3><p class="amt">$100</p><p class="off">10% off books and merchandise</p></div><div class="tier"><h3>Solidarity</h3><p class="amt">$200</p><p class="off">15% off books and merchandise</p></div><div class="tier"><h3>Champion</h3><p class="amt">$500</p><p class="off">30% off books and merchandise</p></div></div>
+      <p class="muted" style="margin-top:18px">Prices are per membership, as published by the cooperative, December 2026. You can also sign up in the store.</p>
+      <div class="panel" data-wire="membership" style="margin-top:30px">
+        <p class="soon">Online sign-up coming soon</p>
+        <h3>Choose a membership</h3>
+        <form class="form js-hold" novalidate>
+          <div class="field"><label for="mem-tier">Membership</label><select id="mem-tier"><option>Youth, $15</option><option>Standard, $50</option><option>Support, $100</option><option>Solidarity, $200</option><option>Champion, $500</option></select></div>
+          <div class="field"><label for="mem-name">Your name</label><input id="mem-name" type="text" autocomplete="name"></div>
+          <div class="field"><label for="mem-email">Email</label><input id="mem-email" type="email" autocomplete="email"></div>
+          <div class="field"><button class="btn btn--fill" type="submit">Join</button></div>
+        </form>
+        <p class="msg" role="status" aria-live="polite" data-msg="Online sign-up isn't switched on yet. To join now, please call (732) 455-5549 or sign up in the store."></p>
+      </div>
+    </div>
+  </section>
+
+<!-- SECTION: support -->
+  <section class="section" id="support" aria-labelledby="support-title" style="padding-top:0">
+    <div class="wrap">
+      <p class="eyebrow">Support the mission</p>
+      <h2 id="support-title">Give time, books or a donation.</h2>
+      <div class="grid" style="margin-top:26px">
+        <div class="card"><h3>Volunteer</h3><p>The store is run by a dedicated volunteer staff.</p><p><a class="btn btn--line" href="#helpform" data-wire-btn="volunteer">Volunteer with ABC</a></p></div>
+        <div class="card"><h3>Donate</h3><p>Donations support literacy programs and the Holiday Book Drive.</p><p><a class="btn btn--line" href="#helpform" data-wire-btn="donate">Make a donation</a></p></div>
+        <div class="card"><h3>Bring books</h3><p>The Used Book Exchange accepts gently used books. What to bring <span class="ph">[CONFIRM DONATION GUIDELINES]</span></p></div>
+      </div>
+      <div class="panel" id="helpform" data-wire="volunteer" style="margin-top:30px">
+        <p class="soon">Online forms coming soon</p>
+        <h3>Tell the cooperative how you'd like to help</h3>
+        <form class="form js-hold" novalidate>
+          <div class="field"><label for="help-way">I'd like to</label><select id="help-way"><option>Volunteer in the store</option><option>Make a donation</option><option>Ask about a book drive</option></select></div>
+          <div class="field"><label for="help-name">Your name</label><input id="help-name" type="text" autocomplete="name"></div>
+          <div class="field"><label for="help-email">Email</label><input id="help-email" type="email" autocomplete="email"></div>
+          <div class="field"><button class="btn btn--fill" type="submit">Send</button></div>
+        </form>
+        <p class="msg" role="status" aria-live="polite" data-msg="Online forms aren't switched on yet. To help now, please call (732) 455-5549 or email board@asburybookcoop.org."></p>
+      </div>
+    </div>
+  </section>
+
+<!-- SECTION: shop (placeholder) -->
+  <section class="section" id="shop" data-wire="shop" aria-labelledby="shop-title-h">
+    <div class="wrap">
+      <div class="panel">
+        <p class="soon">Online book requests coming soon</p>
+        <h2 id="shop-title-h">Find a book</h2>
+        <p class="lede">Looking for a title? Tell the store what you're after and how to reach you. The cooperative also sells books, audiobooks and merchandise online.</p>
+        <form class="form js-hold" novalidate>
+          <div class="field"><label for="shop-title">Book title</label><input id="shop-title" type="text" ></div>
+          <div class="field"><label for="shop-author">Author</label><input id="shop-author" type="text" ></div>
+          <div class="field"><label for="shop-format">Format</label><select id="shop-format"><option>Book</option><option>Audiobook</option><option>Either</option></select></div>
+          <div class="field"><label for="shop-name">Your name</label><input id="shop-name" type="text" autocomplete="name"></div>
+          <div class="field"><label for="shop-phone">Phone</label><input id="shop-phone" type="tel" autocomplete="tel"></div>
+          <div class="field"><button class="btn btn--fill" type="submit">Ask for this book</button></div>
+        </form>
+        <p class="msg" role="status" aria-live="polite" data-msg="Online book requests aren&#x27;t switched on yet. To ask for a book now, please call (732) 455-5549."></p>
+      </div>
+    </div>
+  </section>
+
+<!-- SECTION: photos (own photos from its website, plus designed panels) -->
+  <section class="section" id="look" aria-labelledby="look-title">
+    <div class="wrap">
+      <p class="eyebrow">A look inside</p>
+      <h2 id="look-title">Shelves, stories and songs.</h2>
+      <div class="panels"><figure><img src="images/02.jpg" alt="Inside the store: wooden shelves of books under woven pendant lamps, with section signs and a colorful Kids Room sign" width="720" height="248" loading="lazy"><figcaption>New and used books, and the Kids Room</figcaption></figure><figure><svg viewBox="0 0 400 300" aria-hidden="true" focusable="false"><rect width="400" height="300" fill="#FBF6EC"/><g fill="#1E2340"><circle cx="120" cy="140" r="26"/><circle cx="200" cy="120" r="26"/><circle cx="280" cy="140" r="26"/></g><path d="M80 230 q40 -60 80 0 M160 210 q40 -60 80 0 M240 230 q40 -60 80 0" fill="#C2410C"/><text x="200" y="280" text-anchor="middle" font-family="Literata, Georgia, serif" font-weight="700" font-size="24" fill="#1E2340">Book clubs</text></svg><figcaption>A book club gathering</figcaption></figure><figure><svg viewBox="0 0 400 300" aria-hidden="true" focusable="false"><rect width="400" height="300" fill="#C2410C"/><rect x="150" y="70" width="100" height="140" rx="8" fill="#FBF6EC"/><path d="M175 105 h50 M175 125 h50 M175 145 h30" stroke="#1E2340" stroke-width="6" stroke-linecap="round"/><path d="M120 230 h160" stroke="#FBF6EC" stroke-width="8" stroke-linecap="round"/><text x="200" y="276" text-anchor="middle" font-family="Literata, Georgia, serif" font-weight="700" font-size="24" fill="#FFFFFF">Readings and music</text></svg><figcaption>Readings, poetry and music in the bookstore</figcaption></figure><figure><img src="images/01.jpg" alt="The storefront: a bright green Asbury Book Cooperative sign over windows marked New Books and Used Books, with a Pride flag at the door" width="542" height="813" loading="lazy"><figcaption>The storefront at 644A Cookman Ave</figcaption></figure></div>
+      <p class="muted" style="margin-top:14px">Photos from the Asbury Book Cooperative's own website.</p>
+    </div>
+  </section>
+
+<!-- SECTION: press -->
+  <section class="section" id="press" aria-labelledby="press-title" style="padding-top:0">
+    <div class="wrap">
+      <p class="eyebrow">In the news</p>
+      <h2 id="press-title">Noticed by the book world.</h2>
+      <ul class="press-list"><li><p class="src">Shelf Awareness · April 2022</p><p class="title">“N.J's Asbury Book Cooperative Reopening at Its New Location on IBD”</p></li><li><p class="src">News 12 New Jersey</p><p class="title">“We're Open: The Asbury Book Cooperative”</p></li></ul>
+    </div>
+  </section>
+
+<!-- SECTION: visit -->
+  <section class="section dark visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap visit__grid">
+      <div class="visit__info">
+        <h2 id="visit-title">On Cookman Avenue, downtown.</h2>
+        <div>
+          <h3>Where</h3>
+          <address>644A Cookman Ave<br>Asbury Park, NJ 07712</address>
+          <a class="big" href="https://www.google.com/maps/search/?api=1&amp;query=Asbury%20Book%20Cooperative%20644A%20Cookman%20Ave%20Asbury%20Park%20NJ">Get directions</a>
+        </div>
+        <div>
+          <h3>When</h3>
+          <table class="hours"><caption class="sr">Opening hours</caption><tbody><tr><th scope="row">Sunday to Thursday</th><td>11 AM to 6 PM</td></tr><tr><th scope="row">Friday and Saturday</th><td>11 AM to 9 PM</td></tr></tbody></table><p class="muted" style="margin-top:8px">Open late on weekends for ABC After Dark.</p>
+        </div>
+        <div>
+          <h3>Get in touch</h3>
+          <p><a class="big" href="tel:+17324555549">(732) 455-5549</a></p><p><a class="big" href="mailto:board@asburybookcoop.org">board@asburybookcoop.org</a></p>
+        </div>
+        <p><a class="big" href="https://asburybookcoop.org/">Official website</a></p>
+      </div>
+      <div class="map">
+        <iframe title="Map showing Asbury Book Cooperative, 644A Cookman Ave, Asbury Park, NJ 07712" src="https://www.google.com/maps?q=Asbury%20Book%20Cooperative%20644A%20Cookman%20Ave%20Asbury%20Park%20NJ&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+<!-- SECTION: neighbours (in-directory links) -->
+  <section class="section" id="nearby" aria-labelledby="near-title">
+    <div class="wrap">
+      <p class="eyebrow">Keep exploring</p>
+      <h2 id="near-title">Nearby in the directory.</h2>
+      <ul class="near"><li><a href="/severedwing/"><b>severedwing</b><span>Vinyl, barware and vintage on the corner, 653 Cookman</span></a></li><li><a href="/antique-emporium-of-asbury-park/"><b>Antique Emporium</b><span>Antiques and vintage next door, 646 Cookman</span></a></li><li><a href="/arm-vibes/"><b>Arm Vibes</b><span>Bracelet bar across the street, 645 Cookman</span></a></li><li><a href="/nostalgia-factory/"><b>Nostalgia Factory</b><span>511 Cookman Ave</span></a></li></ul>
+    </div>
+  </section>
+
+</main>
+
+<!-- SECTION: footer -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__in">
+      <div>
+        <p class="foot__name">Asbury Book Cooperative</p>
+        <p>Community-run nonprofit bookstore and a hub for literature and the arts in Asbury Park.</p>
+      </div>
+      <nav aria-label="Social and links"><a href="http://instagram.com/asbury_book_cooperative/">Instagram</a><a href="http://facebook.com/AsburyBookCoop/">Facebook</a><a href="https://asburybookcoop.org/">Official website</a></nav>
+    </div>
+    <div class="foot__credit"><a class="aa-credit" href="/directory/"><img src="images/art-alive-logo.png" alt="" width="76" height="36"><span>Part of the Asbury Park Directory by Art Alive Studios</span></a></div>
+  </div>
+</footer>
+<script>
+/* === WIRING: set mode to "live" to send these buttons to the owner's own pages === */
+const WIRE = { mode: "placeholder", live: {"shop": "https://asburybookcoop.com/", "membership": "https://asburybookcoop.org/membership", "donate": "https://givebutter.com/asbury-book-cooperative", "volunteer": "https://asburybookcoop.org/support-our-mission/volunteer"} };
+
+(function () {
+  if (WIRE.mode === "live") {
+    Object.keys(WIRE.live).forEach(function (key) {
+      var url = WIRE.live[key];
+      if (!url) return;
+      document.querySelectorAll('[data-wire-btn="' + key + '"]').forEach(function (a) { a.setAttribute("href", url); });
+      document.querySelectorAll('[data-wire="' + key + '"]').forEach(function (p) { p.hidden = true; });
+    });
+  }
+
+  /* placeholder forms: never send anything */
+  function say(form) {
+    var msg = form.parentNode.querySelector(".msg");
+    if (msg) msg.textContent = msg.getAttribute("data-msg");
+  }
+  document.querySelectorAll("form.js-hold").forEach(function (f) {
+    f.addEventListener("submit", function (e) { e.preventDefault(); say(f); });
+  });
+
+  /* list builder (shop / order lists) */
+  document.querySelectorAll("form.js-order").forEach(function (f) {
+    var list = f.querySelector(".js-list"), empty = f.querySelector(".js-empty");
+    f.querySelector(".js-add").addEventListener("click", function () {
+      var item = f.querySelector("select").value;
+      var qty = Math.max(1, Math.min(20, parseInt(f.querySelector('input[type="number"]').value, 10) || 1));
+      var li = document.createElement("li");
+      var span = document.createElement("span");
+      span.textContent = qty + " × " + item;
+      var b = document.createElement("button");
+      b.type = "button";
+      b.textContent = "Remove";
+      b.setAttribute("aria-label", "Remove " + item);
+      b.addEventListener("click", function () { li.remove(); if (!list.querySelector("li:not(.js-empty)")) empty.hidden = false; });
+      li.appendChild(span); li.appendChild(b);
+      list.appendChild(li);
+      empty.hidden = true;
+    });
+    f.addEventListener("submit", function (e) { e.preventDefault(); say(f); });
+  });
+
+
+})();
+</script>
+</body>
+</html>

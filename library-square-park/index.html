@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Library Square Park · Green square by the library, Asbury Park</title>
+<meta name="description" content="Library Square Park at Grand and First avenues, Asbury Park: a small square park with six paths meeting in the middle, across from the 1880s Asbury Park Public Library.">
+<!-- FONTS: one link, edit families here -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;1,9..144,700&amp;family=Mulish:wght@400;700;800&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Park",
+  "name": "Library Square Park",
+  "description": "Square park with six converging paths, across from the Asbury Park Public Library.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Grand Ave at 1st Ave",
+    "addressLocality": "Asbury Park",
+    "addressRegion": "NJ",
+    "postalCode": "07712",
+    "addressCountry": "US"
+  },
+  "isAccessibleForFree": true,
+  "publicAccess": true,
+  "url": "https://www.artalivestudio.com/library-square-park/"
+}
+</script>
+<style>
+:root{
+  /* === THEME: colours, fonts, sizes. Edit here === */
+  --bg:#F7F3EA;
+  --paper:#FFFFFF;
+  --ink:#1F1A17;
+  --muted:#4A423B;
+  --line:#E3D9C6;
+  --link:#7A2E22;
+  --focus:#7A2E22;
+  --accent:#2F5D3A;
+  --accent-ink:#FFFFFF;
+  --accent-text:#7A2E22;
+  --dark:#2A231F;
+  --dark-2:#3A312B;
+  --on-dark:#F7F3EA;
+  --on-dark-soft:#E2D8CB;
+  --hl:#E8C27A;
+  --status-bg:#E8C27A;
+  --status-ink:#1F1A17;
+  --notice-bg:#FFF6DC;
+  --notice-ink:#1F1A17;
+  --notice-line:#7A5A12;
+  --font-display:'Fraunces', Georgia, serif; --font-body:'Mulish', system-ui, sans-serif; --display-weight:700;
+  --text:18px; --radius:16px; --radius-btn:12px; --radius-art:16px; --gutter:22px; --section:84px;
+  --h1-max:86px; --h2-max:58px; --h1-track:-.01em; --em-style:italic;
+  /* Art Alive directory banner + placeholders (keep) */
+  --aa-band:#15191F; --aa-text:#F2F1EE; --aa-link:#FFD27A; --aa-paper:#FFFFFF; --aa-ink:#111111;
+  --ph-bg:#FFF1C9; --ph-ink:#1B1B1B;
+}
+
+/* ---------- base (uses THEME variables only) ---------- */
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:var(--text);line-height:1.6;overflow-x:hidden}
+img,svg{max-width:100%}
+h1,h2,h3{font-family:var(--font-display);line-height:1.1;margin:0;font-weight:var(--display-weight)}
+p{margin:0}
+a{color:var(--link)}
+a:hover{color:var(--ink)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--gutter)}
+.skip{position:absolute;left:12px;top:-140px;z-index:100;background:var(--aa-paper);color:var(--aa-ink);padding:12px 18px;border-radius:8px;font-weight:700;font-size:18px;text-decoration:none;border:3px solid var(--aa-ink)}
+.skip:focus{top:12px}
+/* directory banner (Art Alive) */
+.dirbar{background:var(--aa-band);color:var(--aa-text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.45;font-weight:500}
+.dirbar__in{max-width:1200px;margin:0 auto;padding:6px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 18px;text-align:center}
+.dirbar img{height:36px;width:auto;display:block}
+.dirbar a{color:var(--aa-link);font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+.dirbar a:hover{color:var(--aa-paper)}
+.dirbar a:focus-visible,.aa-credit:focus-visible{outline:3px solid var(--aa-link);outline-offset:3px}
+.aa-credit{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;min-height:44px;padding:6px 14px 6px 6px;border-radius:10px;background:var(--aa-band);color:var(--aa-text);text-decoration:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;font-weight:600;line-height:1.3}
+.aa-credit:hover{color:var(--aa-paper)}
+.aa-credit:hover span{text-decoration:underline}
+.aa-credit img{height:36px;width:auto;display:block;border-radius:6px}
+.ph{display:inline-block;background:var(--ph-bg);color:var(--ph-ink);border:2px dashed var(--ph-ink);font-weight:700;padding:2px 10px;border-radius:6px;font-family:var(--font-body);font-style:normal}
+.visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+section{scroll-margin-top:12px}
+.eyebrow{font-size:17px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent-text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border-radius:var(--radius-btn);font-weight:700;font-size:19px;text-decoration:none;border:3px solid var(--accent);font-family:var(--font-body);line-height:1.2;transition:transform .15s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn--fill{background:var(--accent);color:var(--accent-ink)}
+.btn--fill:hover{background:var(--on-dark);border-color:var(--on-dark);color:var(--dark)}
+.btn--line{background:transparent;color:var(--on-dark);border-color:var(--on-dark)}
+.btn--line:hover{background:var(--dark-2);color:var(--on-dark)}
+/* header */
+.head{background:var(--dark);color:var(--on-dark);border-bottom:4px solid var(--accent)}
+.head .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding-top:12px;padding-bottom:12px}
+.brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:var(--on-dark);min-height:48px}
+.brand svg{width:46px;height:46px;flex:none}
+.brand b{font-family:var(--font-display);font-weight:var(--display-weight);font-size:clamp(24px,3vw,30px);line-height:1.1;display:block}
+.brand small{display:block;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--hl)}
+.head nav{display:flex;flex-wrap:wrap;gap:2px}
+.head nav a{color:var(--on-dark);text-decoration:none;font-weight:600;font-size:18px;padding:10px 13px;min-height:44px;display:inline-flex;align-items:center;border-radius:var(--radius-btn)}
+.head nav a:hover{background:var(--dark-2);color:var(--on-dark)}
+.dark :focus-visible,.head :focus-visible{outline-color:var(--hl)}
+/* hero */
+.hero{background:var(--dark);color:var(--on-dark)}
+.hero .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:44px;padding-top:56px;padding-bottom:72px}
+.hero__text{flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:20px}
+.hero .eyebrow{color:var(--hl)}
+.hero h1{font-size:clamp(44px,7vw,var(--h1-max));letter-spacing:var(--h1-track)}
+.hero h1 em{color:var(--hl);font-style:var(--em-style)}
+.hero__lede{font-size:22px;max-width:32em;color:var(--on-dark-soft)}
+.actions{display:flex;flex-wrap:wrap;gap:14px}
+.facts{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px 28px;font-size:18px;color:var(--on-dark-soft)}
+.facts b{color:var(--hl);font-family:var(--font-display);font-size:28px;margin-right:6px;font-weight:var(--display-weight)}
+.hero__art{flex:1 1 360px;max-width:520px;min-width:0}
+.hero__art svg{display:block;width:100%;height:auto;border-radius:var(--radius-art);border:4px solid var(--hl)}
+.status{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;font-weight:700;font-size:18px;padding:8px 16px;border-radius:999px;background:var(--status-bg);color:var(--status-ink)}
+/* sections */
+.sec{padding:var(--section) 0}
+.sec--paper{background:var(--paper);border-top:2px solid var(--line);border-bottom:2px solid var(--line)}
+.sec-head{max-width:46em;display:flex;flex-direction:column;gap:12px;margin-bottom:36px}
+.sec-head h2,.dark h2{font-size:clamp(36px,5vw,var(--h2-max))}
+.sec-head p{font-size:20px;color:var(--muted)}
+.prose{max-width:44em;display:flex;flex-direction:column;gap:18px;font-size:19px}
+.two{display:flex;flex-wrap:wrap;gap:40px}
+.two > *{flex:1 1 420px;min-width:0}
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px;margin-top:40px}
+.panels figure{margin:0;display:flex;flex-direction:column;gap:10px}
+.panels svg{display:block;width:100%;height:auto;border-radius:var(--radius);border:3px solid var(--dark)}
+.panels figcaption{font-size:17px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.card{background:var(--paper);border:2px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;gap:8px}
+.card h3{font-size:26px}
+.card .who{font-size:17px;font-weight:700;color:var(--accent-text);letter-spacing:.04em}
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:26px}
+.timeline li{display:flex;flex-direction:column;gap:6px;border-top:4px solid var(--accent);padding-top:14px}
+.timeline b{font-family:var(--font-display);font-weight:var(--display-weight);font-size:40px;color:var(--accent-text);line-height:1}
+.src{margin-top:30px;font-size:17px;color:var(--muted);max-width:60em}
+/* notice */
+.notice{background:var(--notice-bg);color:var(--notice-ink);border:3px solid var(--notice-line);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;gap:10px;max-width:52em}
+.notice h3{font-size:26px}
+/* list chips */
+.names{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.names li{padding:8px 14px;border:2px solid var(--ink);border-radius:999px;font-weight:600;background:var(--paper)}
+/* visit */
+.visit{background:var(--dark);color:var(--on-dark);padding:var(--section) 0}
+.visit .wrap{display:flex;flex-wrap:wrap;gap:40px}
+.visit__info{flex:1 1 400px;min-width:0;display:flex;flex-direction:column;gap:24px}
+.visit h3{font-size:25px;color:var(--hl);margin-bottom:6px}
+.visit address{font-style:normal;font-size:20px}
+.visit a{color:var(--on-dark);font-weight:700;font-size:20px;text-underline-offset:4px;display:inline-flex;align-items:center;min-height:44px}
+.visit a:hover{color:var(--hl)}
+.visit ul{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:8px;color:var(--on-dark-soft)}
+.visit p{color:var(--on-dark-soft)}
+.map{flex:1 1 420px;min-width:0;min-height:380px;border:4px solid var(--hl);border-radius:var(--radius);overflow:hidden;background:var(--dark-2)}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+/* nearby */
+.near{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;list-style:none;margin:0;padding:0}
+.near a{display:flex;flex-direction:column;gap:4px;min-height:44px;padding:18px 20px;border:3px solid var(--ink);border-radius:var(--radius);text-decoration:none;color:var(--ink);background:var(--paper);height:100%}
+.near a:hover{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.near b{font-family:var(--font-display);font-weight:var(--display-weight);font-size:24px;line-height:1.15}
+.near span{font-size:17px}
+/* footer */
+.foot{background:var(--bg);padding:46px 0 40px;border-top:4px solid var(--dark)}
+.foot__in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
+.foot__name{font-family:var(--font-display);font-weight:var(--display-weight);font-size:30px}
+.foot p{color:var(--muted)}
+.foot nav{display:flex;flex-wrap:wrap;gap:6px}
+.foot nav a{font-weight:700;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center}
+.foot__credit{margin-top:28px}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .btn:hover{transform:none}
+}
+
+/* ---------- this page ---------- */
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<!-- SECTION: directory banner -->
+<div class="dirbar" role="region" aria-label="About this page">
+  <div class="dirbar__in">
+    <img src="images/art-alive-logo.png" alt="Art Alive Studios" width="76" height="36">
+    <p>Asbury Park Directory by Art Alive Studios</p>
+    <a href="/directory/">See the full directory</a>
+  </div>
+</div>
+
+<!-- SECTION: header -->
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href="#main"><svg viewBox="0 0 46 46" aria-hidden="true" focusable="false"><rect width="46" height="46" rx="10" fill="#E8C27A"/><rect x="5" y="5" width="36" height="36" rx="4" fill="#2F5D3A"/><path d="M23 23 L5 5 M23 23 L41 5 M23 23 L5 41 M23 23 L41 41 M23 23 V5 M23 23 V41" stroke="#F7F3EA" stroke-width="3"/><circle cx="23" cy="23" r="5" fill="#7A2E22"/></svg><span><b>Library Square Park</b><small>Park · Grand Avenue</small></span></a>
+    <nav aria-label="On this page">
+      <a href="#about">About</a>
+      <a href="#visit">Visit</a>
+      <a href="#nearby">Nearby</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- SECTION: hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero__text">
+        <p class="eyebrow">City park · Grand Ave at First Ave</p>
+        <h1 id="hero-title">A green square <em>by the library.</em></h1>
+        <p class="hero__lede">A small square park across from the Asbury Park Public Library, where six paths meet in the middle.</p>
+        <p class="status">Public park · free</p>
+        <div class="actions">
+          <a class="btn btn--fill" href="https://www.google.com/maps/search/?api=1&amp;query=Library%20Square%20Park%2C%20Grand%20Ave%20and%201st%20Ave%2C%20Asbury%20Park%20NJ">Get directions</a>
+          <a class="btn btn--line" href="#visit">Plan your visit</a>
+        </div>
+      </div>
+      <div class="hero__art"><svg viewBox="0 0 440 440" aria-hidden="true" focusable="false">
+  <rect width="440" height="440" fill="#2F5D3A"/>
+  <path d="M220 220 L0 0" stroke="#E8DCC0" stroke-width="18"/><path d="M220 220 L440 0" stroke="#E8DCC0" stroke-width="18"/><path d="M220 220 L0 440" stroke="#E8DCC0" stroke-width="18"/><path d="M220 220 L440 440" stroke="#E8DCC0" stroke-width="18"/><path d="M220 220 L220 0" stroke="#E8DCC0" stroke-width="18"/><path d="M220 220 L220 440" stroke="#E8DCC0" stroke-width="18"/>
+  <g fill="#244A2E"><circle cx="90" cy="220" r="40"/><circle cx="350" cy="220" r="40"/><circle cx="110" cy="90" r="24"/><circle cx="330" cy="350" r="24"/></g>
+  <circle cx="220" cy="220" r="44" fill="#E8DCC0"/>
+  <!-- open book in the middle -->
+  <path d="M190 210 q15 -10 30 0 q15 -10 30 0 v26 q-15 -10 -30 0 q-15 -10 -30 0 z" fill="#7A2E22"/>
+  <path d="M220 210 v26" stroke="#E8C27A" stroke-width="2"/>
+  <rect x="0" y="0" width="440" height="34" fill="#1F1A17"/>
+  <text x="220" y="23" text-anchor="middle" font-family="Mulish, sans-serif" font-weight="800" font-size="15" letter-spacing="5" fill="#F7F3EA">GRAND AVE · FIRST AVE</text>
+</svg></div>
+    </div>
+  </section>
+
+  <!-- SECTION: about -->
+  <section class="sec" id="about" aria-labelledby="about-title">
+    <div class="wrap two">
+      <div class="prose">
+        <p class="eyebrow">What it is</p>
+        <h2 id="about-title">A quiet crossroads of paths.</h2>
+        <p>Library Square Park sits at Grand Avenue and First Avenue, just east of Trinity Church. Its paths run in from the corners and the sides and meet at the centre.</p>
+        <p>Across the street stands the Asbury Park Public Library, at the corner of Grand and First avenues. The library building dates from the 1880s: it was first used in 1885 and is usually dated 1888. Its east window, facing Grand Avenue, honours Ulysses S. Grant, and its west window honours the poet Henry Wadsworth Longfellow. The building was covered in ivy until about the early 1980s.</p>
+      </div>
+      <div class="notice">
+        <h3>Not much is published</h3>
+        <p>We couldn't find official details about this park's benches, plantings, lighting or restrooms. <span class="ph">[CONFIRM PARK FEATURES ON VISIT]</span></p>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="panels">
+        <figure><svg viewBox="0 0 300 220" aria-hidden="true" focusable="false"><rect width="300" height="220" fill="#2F5D3A"/><path d="M150 95 L0 0" stroke="#E8DCC0" stroke-width="10"/><path d="M150 95 L300 0" stroke="#E8DCC0" stroke-width="10"/><path d="M150 95 L0 186" stroke="#E8DCC0" stroke-width="10"/><path d="M150 95 L300 186" stroke="#E8DCC0" stroke-width="10"/><path d="M150 95 L150 0" stroke="#E8DCC0" stroke-width="10"/><path d="M150 95 L150 186" stroke="#E8DCC0" stroke-width="10"/><circle cx="150" cy="95" r="20" fill="#E8C27A"/><rect y="186" width="300" height="34" fill="#1F1A17"/><text x="150" y="209" text-anchor="middle" font-family="Mulish, sans-serif" font-weight="800" font-size="15" letter-spacing="3" fill="#E8C27A">SIX PATHS MEET</text></svg><figcaption>Drawn panel: six paths meeting at the centre.</figcaption></figure>
+        <figure><svg viewBox="0 0 300 220" aria-hidden="true" focusable="false"><rect width="300" height="220" fill="#F7F3EA"/><path d="M60 180 V90 L150 40 L240 90 V180 Z" fill="#7A2E22"/><rect x="132" y="120" width="36" height="60" fill="#2A231F"/><circle cx="100" cy="120" r="16" fill="#E8C27A"/><circle cx="200" cy="120" r="16" fill="#E8C27A"/><g fill="#2F5D3A"><circle cx="70" cy="100" r="10"/><circle cx="80" cy="150" r="12"/><circle cx="226" cy="96" r="10"/><circle cx="232" cy="150" r="12"/></g><rect y="186" width="300" height="34" fill="#2A231F"/><text x="150" y="209" text-anchor="middle" font-family="Mulish, sans-serif" font-weight="800" font-size="15" letter-spacing="3" fill="#E8C27A">THE 1880s LIBRARY</text></svg><figcaption>Drawn panel: the 1880s library across the street.</figcaption></figure>
+      </div>
+      <p class="src">Sources: noweverthen.com (Asbury Park history pages); Blogfinger (July 2025).</p>
+    </div>
+  </section>
+
+<!-- SECTION: visit -->
+  <section class="visit dark" id="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <div class="visit__info">
+        <h2 id="visit-title">Stop by the square.</h2>
+        <div>
+          <h3>Where</h3>
+          <address>Grand Avenue at First Avenue<br>Across from the Asbury Park Public Library<br>Asbury Park, NJ 07712</address>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Library%20Square%20Park%2C%20Grand%20Ave%20and%201st%20Ave%2C%20Asbury%20Park%20NJ">Get directions</a>
+        </div>
+        <div>
+          <h3>When</h3>
+          <p>A public park. Posted park hours: <span class="ph">[CONFIRM PARK HOURS]</span></p>
+        </div>
+        <div>
+          <h3>Getting there and access</h3>
+          <ul><li>The park is flat, with paths crossing the square.</li><li>Restrooms in the park are not published.</li><li>Cross at the corners of Grand and First avenues to reach the library.</li></ul>
+        </div>
+      </div>
+      <div class="map">
+        <iframe title="Map showing Library Square Park at Grand Avenue and First Avenue, Asbury Park" src="https://www.google.com/maps?q=Library%20Square%20Park%2C%20Grand%20Ave%20and%201st%20Ave%2C%20Asbury%20Park%20NJ&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+<!-- SECTION: nearby -->
+  <section class="sec" id="nearby" aria-labelledby="near-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">In the directory</p>
+        <h2 id="near-title">Close by.</h2>
+      </div>
+      <ul class="near"><li><a href="/asbury-park-public-library/"><b>Asbury Park Public Library</b><span>Across the street, 500 First Ave</span></a></li><li><a href="/trinity-church/"><b>Trinity Church</b><span>Just to the west</span></a></li><li><a href="/kennedy-park/"><b>Kennedy Park</b><span>Another square on Grand Avenue, at Cookman</span></a></li><li><a href="/st-james-memorial-episcopal-church/"><b>St. James Memorial Episcopal Church</b><span>309 First Ave</span></a></li><li><a href="/atonement-lutheran-church/"><b>Atonement Lutheran Church</b><span>308 First Ave</span></a></li></ul>
+    </div>
+  </section>
+</main>
+
+<!-- SECTION: footer -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__in">
+      <div>
+        <p class="foot__name">Library Square Park</p>
+        <p>Grand Avenue at First Avenue, across from the Asbury Park Public Library.</p>
+      </div>
+      <nav aria-label="More">
+        <a href="/directory/">Full directory</a>
+      </nav>
+    </div>
+    <div class="foot__credit"><a class="aa-credit" href="/directory/"><img src="images/art-alive-logo.png" alt="" width="76" height="36"><span>Part of the Asbury Park Directory by Art Alive Studios</span></a></div>
+  </div>
+</footer>
+
+</body>
+</html>

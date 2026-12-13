@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Hardware Store of Asbury Park · Hardware, lumber and paint on Main St</title>
+<meta name="description" content="The Hardware Store of Asbury Park, 428 Main St: hardware, lumber, building supplies, Benjamin Moore paint, keys and propane. Open Monday to Saturday.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- FONTS: change the font families here and in the THEME block -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Public+Sans:wght@400;700&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HardwareStore",
+  "name": "The Hardware Store of Asbury Park",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "428 Main St",
+    "addressLocality": "Asbury Park",
+    "addressRegion": "NJ",
+    "postalCode": "07712",
+    "addressCountry": "US"
+  },
+  "telephone": "+1-732-988-3339",
+  "email": "aphardwarestore@yahoo.com",
+  "url": "https://www.aphardwarestore.com/",
+  "openingHours": "Mo-Sa 07:30-18:00",
+  "sameAs": [
+    "https://facebook.com/theHardwareStoreofAsburyPark"
+  ]
+}
+</script>
+<style>
+:root {
+  /* === THEME: colours, fonts, sizes. Edit here === */
+  --text:18px;
+  --max:1180px;
+  --gutter:22px;
+  --space:84px;
+  --h1-max:92px;
+  --h2-max:60px;
+  --head-border:0;
+  --card-border:2px solid #1F2328;
+  --radius:4px;
+  --radius-lg:6px;
+  --brand-size:34px;
+  --brand-track:0;
+  --em-style:normal;
+  --head-weight:400;
+  --bg:#F6F1E7;
+  --surface:#FFFFFF;
+  --ink:#1F2328;
+  --muted:#4A4F57;
+  --link:#9A3A00;
+  --accent:#E8650A;
+  --accent-deep:#F59A52;
+  --accent-ink:#111111;
+  --accent-text:#9A3A00;
+  --dark:#23313F;
+  --dark-2:#2E3F51;
+  --dark-line:#4C6075;
+  --on-dark:#F6F1E7;
+  --on-dark-muted:#D6DCE3;
+  --on-dark-accent:#FFB37A;
+  --focus:#9A3A00;
+  --ph-bg:#FFF1C9;
+  --ph-ink:#3B2C00;
+  --head-bg:#23313F;
+  --head-ink:#F6F1E7;
+  --head-hover:#2E3F51;
+  --foot-bg:#1A242E;
+  --foot-ink:#F6F1E7;
+  --tab-line:#1F2328;
+  --tab-ink:#1F2328;
+  --tab-on-bg:#23313F;
+  --tab-on-ink:#F6F1E7;
+  --menu-rule:#E8650A;
+  --menu-line:#DCCFB8;
+  --press-rule:#E8650A;
+  --map-line:#23313F;
+  --field-bg:#FFFFFF;
+  --field-ink:#1F2328;
+  --field-line:#4A4F57;
+  --font-head:'Archivo Black', 'Arial Black', sans-serif;
+  --font-body:'Public Sans', system-ui, sans-serif;
+  --peg:#C9A574;
+  --peg-hole:#8C6A3E;
+  /* directory banner + Art Alive credit (fixed by spec) */
+  --aa-band:#15191F; --aa-text:#F2F1EE; --aa-gold:#FFD27A; --aa-paper:#FFFFFF; --aa-ink:#111111;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:var(--text);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--font-head);line-height:1.08;margin:0;font-weight:var(--head-weight)}
+p{margin:0}
+a{color:var(--link)}
+a:hover{color:var(--ink)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+.skip{position:absolute;left:12px;top:-140px;z-index:100;background:var(--aa-paper);color:var(--aa-ink);padding:12px 18px;border-radius:8px;font-weight:700;font-size:18px;text-decoration:none;border:3px solid var(--aa-ink)}
+.skip:focus{top:12px}
+/* directory banner */
+.dirbar{background:var(--aa-band);color:var(--aa-text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.45;font-weight:500}
+.dirbar__in{max-width:1200px;margin:0 auto;padding:6px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 18px;text-align:center}
+.dirbar img{height:36px;width:auto;display:block}
+.dirbar a{color:var(--aa-gold);font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+.dirbar a:hover{color:var(--aa-paper)}
+.dirbar a:focus-visible,.aa-credit:focus-visible{outline:3px solid var(--aa-gold);outline-offset:3px}
+.aa-credit{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;min-height:44px;padding:6px 14px 6px 6px;border-radius:10px;background:var(--aa-band);color:var(--aa-text);text-decoration:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;font-weight:600;line-height:1.3}
+.aa-credit:hover{color:var(--aa-paper)}
+.aa-credit img{height:36px;width:auto;display:block;border-radius:6px}
+/* shared bits */
+.eyebrow{font-size:17px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border-radius:var(--radius);font-weight:700;font-size:19px;text-decoration:none;border:3px solid var(--accent);font-family:var(--font-body);cursor:pointer;line-height:1.2}
+.btn--fill{background:var(--accent);color:var(--accent-ink)}
+.btn--fill:hover{background:var(--accent-deep);border-color:var(--accent-deep);color:var(--accent-ink)}
+.btn--line{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn--line:hover{background:var(--surface);color:var(--ink)}
+.dark .btn--line{color:var(--on-dark);border-color:var(--on-dark)}
+.dark .btn--line:hover{background:var(--dark-2);color:var(--on-dark)}
+.ph{display:inline-block;background:var(--ph-bg);color:var(--ph-ink);border:2px dashed var(--ph-ink);font-weight:700;padding:2px 10px;border-radius:6px;font-style:normal}
+.section{padding:var(--space) 0}
+.section h2{font-size:clamp(36px,5vw,var(--h2-max));margin:10px 0 16px}
+.lede{font-size:21px;max-width:40em}
+.dark{background:var(--dark);color:var(--on-dark)}
+.dark .eyebrow{color:var(--on-dark-accent)}
+.dark h2,.dark h3{color:var(--on-dark)}
+.dark a{color:var(--on-dark)}
+.dark a:hover{color:var(--on-dark-accent)}
+.dark :focus-visible{outline-color:var(--on-dark-accent)}
+.muted{color:var(--muted)}
+.dark .muted{color:var(--on-dark-muted)}
+/* header */
+.head{background:var(--head-bg);color:var(--head-ink);border-bottom:var(--head-border)}
+.head .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:14px;padding-bottom:14px}
+.brand{display:inline-flex;flex-direction:column;text-decoration:none;color:var(--head-ink);min-height:48px;justify-content:center;line-height:1}
+.brand b{font-family:var(--font-head);font-weight:var(--head-weight);font-size:var(--brand-size);letter-spacing:var(--brand-track)}
+.brand small{font-size:15px;font-weight:700;letter-spacing:.18em;margin-top:6px;text-transform:uppercase}
+.head nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.head nav a{color:var(--head-ink);text-decoration:none;font-weight:700;font-size:18px;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:var(--radius)}
+.head nav a:hover{background:var(--head-hover);color:var(--head-ink)}
+.head nav .btn{margin-left:6px;min-height:48px;padding:10px 18px;font-size:18px;color:var(--accent-ink)}
+.head nav .btn:hover{background:var(--accent-deep);color:var(--accent-ink)}
+/* hero */
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:44px;padding:60px 0 80px}
+.hero__text{flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:22px}
+.hero h1{font-size:clamp(46px,7vw,var(--h1-max));line-height:1}
+.hero h1 em{font-style:var(--em-style);color:var(--accent-text)}
+.hero__lede{font-size:22px;line-height:1.5;max-width:32em}
+.actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.hero__art{flex:1 1 340px;max-width:500px;min-width:0}
+.hero__art svg{width:100%;height:auto;display:block}
+/* cards / facts */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.card{background:var(--surface);border:var(--card-border);border-radius:var(--radius-lg);padding:24px;display:flex;flex-direction:column;gap:8px}
+.card h3{font-size:26px}
+.dark .card{background:var(--dark-2);border-color:var(--dark-line)}
+/* menu */
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 8px}
+.tabs button{font:inherit;font-weight:700;font-size:19px;min-height:48px;padding:8px 20px;border-radius:999px;border:2px solid var(--tab-line);background:transparent;color:var(--tab-ink);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--tab-on-bg);color:var(--tab-on-ink);border-color:var(--tab-on-bg)}
+.menu-panel{padding-top:16px}
+.menu-panel>h3{font-size:32px;margin:6px 0 4px}
+.menu-sec{margin-top:30px}
+.menu-sec h4{font-family:var(--font-head);font-weight:var(--head-weight);font-size:26px;margin:0 0 4px;padding-bottom:8px;border-bottom:2px solid var(--menu-rule)}
+.menu-sec .secnote{margin:8px 0 0}
+.menu-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));column-gap:44px}
+.menu-list li{padding:14px 0;border-bottom:1px solid var(--menu-line)}
+.menu-list .row{display:flex;justify-content:space-between;align-items:baseline;gap:14px}
+.menu-list .n{font-weight:700;font-size:19px}
+.menu-list .p{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.menu-list .d{font-size:17px;margin-top:2px}
+.menu-list .t{font-size:17px;font-weight:700;letter-spacing:.06em;color:var(--accent-text);margin-top:2px}
+.dark .menu-list .t{color:var(--on-dark-accent)}
+.menu-src{margin-top:30px;font-size:17px}
+.missing{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:14px 0 0}
+.missing li{border:2px dashed var(--menu-rule);border-radius:999px;padding:8px 16px;font-weight:700}
+/* panels (order, reserve, gift) */
+.panel{background:var(--surface);border:var(--card-border);border-radius:var(--radius-lg);padding:clamp(20px,4vw,40px)}
+.dark .panel{background:var(--dark-2);border-color:var(--dark-line)}
+.soon{display:inline-block;font-weight:700;font-size:17px;letter-spacing:.08em;text-transform:uppercase;background:var(--ph-bg);color:var(--ph-ink);padding:6px 12px;border-radius:6px;margin-bottom:12px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin-top:20px;align-items:end}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-weight:700;font-size:18px}
+.field input,.field select{font:inherit;font-size:18px;min-height:50px;padding:8px 12px;border:2px solid var(--field-line);border-radius:var(--radius);background:var(--field-bg);color:var(--field-ink);width:100%}
+.form .wide{grid-column:1/-1}
+.msg{margin-top:16px;font-weight:700;font-size:19px}
+.msg:empty{display:none}
+.msg:not(:empty){padding:14px 18px;border-radius:var(--radius);background:var(--ph-bg);color:var(--ph-ink)}
+.order-list{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.order-list li{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 0;border-bottom:1px solid var(--menu-line)}
+.order-list button{font:inherit;font-size:17px;font-weight:700;min-height:44px;padding:6px 14px;border-radius:var(--radius);border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+/* gallery panels */
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px}
+.panels figure{margin:0;display:flex;flex-direction:column;gap:10px}
+.panels svg{width:100%;height:auto;display:block;border-radius:var(--radius-lg)}
+.panels figcaption{font-size:17px}
+/* video + nearby */
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:22px;margin-top:22px}
+.vid{position:relative;aspect-ratio:16/9;border:3px solid var(--map-line);border-radius:var(--radius-lg);overflow:hidden;background:var(--dark)}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.near{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.near a{display:flex;flex-direction:column;gap:4px;min-height:44px;padding:18px 20px;border:var(--card-border);border-radius:var(--radius-lg);background:var(--surface);color:var(--ink);text-decoration:none}
+.near a b{font-family:var(--font-head);font-weight:var(--head-weight);font-size:24px}
+.near a:hover{border-color:var(--accent)}
+.list-cols{columns:2 260px;column-gap:40px;padding-left:22px;margin:10px 0 0}
+.list-cols li{margin:4px 0;break-inside:avoid}
+.note{font-size:17px}
+/* press */
+.press-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px}
+.press-list li{border-top:4px solid var(--press-rule);padding-top:16px;display:flex;flex-direction:column;gap:6px}
+.press-list .src{font-size:17px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-text)}
+.press-list .title{font-family:var(--font-head);font-size:24px;line-height:1.25}
+/* visit */
+.visit__grid{display:flex;flex-wrap:wrap;gap:40px}
+.visit__info{flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:26px}
+.visit h3{font-size:24px;margin-bottom:6px}
+.visit address{font-style:normal;font-size:20px}
+.visit .big{font-weight:700;font-size:21px;display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+.hours{border-collapse:collapse;font-size:19px}
+.hours th{text-align:left;font-weight:700;padding:4px 18px 4px 0;vertical-align:top}
+.hours td{padding:4px 0}
+.map{flex:1 1 420px;min-width:0;min-height:380px;border:3px solid var(--map-line);border-radius:var(--radius-lg);overflow:hidden}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+/* footer */
+.foot{background:var(--foot-bg);color:var(--foot-ink);padding:48px 0 40px}
+.foot__in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:24px}
+.foot__name{font-family:var(--font-head);font-weight:var(--head-weight);font-size:30px}
+.foot a{color:var(--foot-ink)}
+.foot nav{display:flex;flex-wrap:wrap;gap:6px}
+.foot nav a{font-weight:700;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px}
+.foot__credit{margin-top:30px}
+@media (max-width:560px){.head nav{width:100%}.head nav .btn{margin-left:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none !important;transition:none !important}}
+
+/* === Business-specific styling === */
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+.hero h1{text-transform:uppercase;letter-spacing:-.01em}
+.tag{display:inline-block;background:var(--accent);color:var(--accent-ink);font-weight:700;padding:6px 14px;border-radius:var(--radius);font-size:18px}
+.svc{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
+.svc li{background:var(--dark-2);border:2px solid var(--dark-line);border-radius:var(--radius-lg);padding:18px 20px;font-weight:700;font-size:19px;color:var(--on-dark)}
+.dept ul{columns:2 300px;column-gap:40px;padding-left:22px;margin:16px 0 0}
+.dept li{margin:8px 0;break-inside:avoid}
+.deal{display:flex;flex-wrap:wrap;gap:18px 30px;align-items:center;justify-content:space-between}
+.deal p{font-size:21px}
+blockquote.site{margin:0;font-family:var(--font-head);font-size:clamp(26px,3.4vw,38px);line-height:1.2}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<!-- SECTION: directory banner -->
+<div class="dirbar" role="region" aria-label="About this page">
+  <div class="dirbar__in">
+    <img src="images/art-alive-logo.png" alt="Art Alive Studios" width="76" height="36">
+    <p>Asbury Park Directory by Art Alive Studios<!-- CLAIM --> <span aria-hidden="true">·</span> Is this your business? <a href="tel:+17329171775">Claim this page: 732-917-1775</a><!-- /CLAIM --></p>
+    <a href="/directory/">See the full directory</a>
+  </div>
+</div>
+<!-- SECTION: header -->
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href="#main"><b>The Hardware Store</b><small>of Asbury Park</small></a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#aisles">The aisles</a>
+      <a href="#watch">Watch</a>
+      <a href="#visit">Visit</a>
+      <a class="btn btn--fill" href="tel:+17329883339">Call the store</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<!-- SECTION: hero -->
+  <div class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <p class="eyebrow">Independent hardware · 428 Main St · Se habla español</p>
+        <h1 id="hero-title">This is your Pop's <em>hardware store.</em></h1>
+        <p class="hero__lede">Hardware, lumber, building supplies and Benjamin Moore paint on Main Street, for over 30 years. Whether you need a can of paint or a specific bolt, ask someone on the floor.</p>
+        <div class="actions">
+          <a class="btn btn--fill" href="tel:+17329883339">Call (732) 988-3339</a>
+          <a class="btn btn--line" href="#visit">Hours and directions</a>
+        </div>
+        <p><span class="tag">Mon to Sat 7:30 AM to 6 PM · Closed Sunday</span></p>
+      </div>
+      <div class="hero__art"><svg viewBox="0 0 440 380" aria-hidden="true" focusable="false">
+  <rect width="440" height="380" rx="6" fill="#C9A574"/>
+  <g fill="#8C6A3E"><circle cx="30" cy="30" r="5"/><circle cx="30" cy="70" r="5"/><circle cx="30" cy="110" r="5"/><circle cx="30" cy="150" r="5"/><circle cx="30" cy="190" r="5"/><circle cx="30" cy="230" r="5"/><circle cx="30" cy="270" r="5"/><circle cx="30" cy="310" r="5"/><circle cx="30" cy="350" r="5"/><circle cx="70" cy="30" r="5"/><circle cx="70" cy="70" r="5"/><circle cx="70" cy="110" r="5"/><circle cx="70" cy="150" r="5"/><circle cx="70" cy="190" r="5"/><circle cx="70" cy="230" r="5"/><circle cx="70" cy="270" r="5"/><circle cx="70" cy="310" r="5"/><circle cx="70" cy="350" r="5"/><circle cx="110" cy="30" r="5"/><circle cx="110" cy="70" r="5"/><circle cx="110" cy="110" r="5"/><circle cx="110" cy="150" r="5"/><circle cx="110" cy="190" r="5"/><circle cx="110" cy="230" r="5"/><circle cx="110" cy="270" r="5"/><circle cx="110" cy="310" r="5"/><circle cx="110" cy="350" r="5"/><circle cx="150" cy="30" r="5"/><circle cx="150" cy="70" r="5"/><circle cx="150" cy="110" r="5"/><circle cx="150" cy="150" r="5"/><circle cx="150" cy="190" r="5"/><circle cx="150" cy="230" r="5"/><circle cx="150" cy="270" r="5"/><circle cx="150" cy="310" r="5"/><circle cx="150" cy="350" r="5"/><circle cx="190" cy="30" r="5"/><circle cx="190" cy="70" r="5"/><circle cx="190" cy="110" r="5"/><circle cx="190" cy="150" r="5"/><circle cx="190" cy="190" r="5"/><circle cx="190" cy="230" r="5"/><circle cx="190" cy="270" r="5"/><circle cx="190" cy="310" r="5"/><circle cx="190" cy="350" r="5"/><circle cx="230" cy="30" r="5"/><circle cx="230" cy="70" r="5"/><circle cx="230" cy="110" r="5"/><circle cx="230" cy="150" r="5"/><circle cx="230" cy="190" r="5"/><circle cx="230" cy="230" r="5"/><circle cx="230" cy="270" r="5"/><circle cx="230" cy="310" r="5"/><circle cx="230" cy="350" r="5"/><circle cx="270" cy="30" r="5"/><circle cx="270" cy="70" r="5"/><circle cx="270" cy="110" r="5"/><circle cx="270" cy="150" r="5"/><circle cx="270" cy="190" r="5"/><circle cx="270" cy="230" r="5"/><circle cx="270" cy="270" r="5"/><circle cx="270" cy="310" r="5"/><circle cx="270" cy="350" r="5"/><circle cx="310" cy="30" r="5"/><circle cx="310" cy="70" r="5"/><circle cx="310" cy="110" r="5"/><circle cx="310" cy="150" r="5"/><circle cx="310" cy="190" r="5"/><circle cx="310" cy="230" r="5"/><circle cx="310" cy="270" r="5"/><circle cx="310" cy="310" r="5"/><circle cx="310" cy="350" r="5"/><circle cx="350" cy="30" r="5"/><circle cx="350" cy="70" r="5"/><circle cx="350" cy="110" r="5"/><circle cx="350" cy="150" r="5"/><circle cx="350" cy="190" r="5"/><circle cx="350" cy="230" r="5"/><circle cx="350" cy="270" r="5"/><circle cx="350" cy="310" r="5"/><circle cx="350" cy="350" r="5"/><circle cx="390" cy="30" r="5"/><circle cx="390" cy="70" r="5"/><circle cx="390" cy="110" r="5"/><circle cx="390" cy="150" r="5"/><circle cx="390" cy="190" r="5"/><circle cx="390" cy="230" r="5"/><circle cx="390" cy="270" r="5"/><circle cx="390" cy="310" r="5"/><circle cx="390" cy="350" r="5"/><circle cx="430" cy="30" r="5"/><circle cx="430" cy="70" r="5"/><circle cx="430" cy="110" r="5"/><circle cx="430" cy="150" r="5"/><circle cx="430" cy="190" r="5"/><circle cx="430" cy="230" r="5"/><circle cx="430" cy="270" r="5"/><circle cx="430" cy="310" r="5"/><circle cx="430" cy="350" r="5"/></g>
+  <g stroke="#1F2328" stroke-width="5" stroke-linejoin="round">
+    <path d="M70 60 h26 v120 h-26z" fill="#E8650A"/><rect x="62" y="40" width="42" height="34" rx="4" fill="#4A4F57"/>
+    <path d="M150 50 l40 0 l-6 30 l-10 0 l0 110 l-8 0 l0 -110 l-10 0z" fill="#D6DCE3"/>
+    <rect x="232" y="56" width="120" height="18" rx="4" fill="#E8650A"/><rect x="232" y="74" width="20" height="110" fill="#23313F"/>
+    <path d="M300 230 a46 46 0 1 1 0.1 0" fill="#F6F1E7"/><circle cx="300" cy="276" r="14" fill="#23313F"/>
+    <rect x="60" y="230" width="150" height="110" rx="4" fill="#F6F1E7"/><path d="M60 262 h150" />
+  </g>
+  <text x="135" y="312" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="22" fill="#1F2328">PAINT</text>
+  <rect x="120" y="214" width="30" height="16" fill="#1F2328"/>
+</svg></div>
+    </section>
+  </div>
+
+<!-- SECTION: services -->
+  <section class="section dark" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <p class="eyebrow">At the counter</p>
+      <h2 id="services-title">Cut, matched, filled and fixed.</h2>
+      <p class="lede muted">Services listed on the store's own website.</p>
+      <ul class="svc"><li>Propane exchange</li><li>Key cutting</li><li>Chip key duplication (certified staff, while you wait)</li><li>Screen repair</li><li>Glass and plexiglass cut to size</li><li>Paint colour matching (computerised; quart, gallon or 5-gallon pail)</li><li>Rope and chain cut to size</li><li>Grass seed and mulch</li></ul>
+    </div>
+  </section>
+
+<!-- SECTION: deal -->
+  <section class="section" id="deal" aria-labelledby="deal-title">
+    <div class="wrap">
+      <div class="panel deal">
+        <div>
+          <p class="eyebrow">On the store's website now</p>
+          <h2 id="deal-title">30% off Benjamin Moore exterior paint.</h2>
+          <p>All Benjamin Moore exterior paint, while supplies last. The store also says "Shop here and save 50% on sales tax."</p>
+        </div>
+        <a class="btn btn--fill" href="tel:+17329883339">Ask what's in stock</a>
+      </div>
+    </div>
+  </section>
+  <!-- EXPIRES: paint offer says "while supplies last"; check on visit -->
+
+<!-- SECTION: the aisles -->
+  <section class="section" id="aisles" aria-labelledby="aisles-title">
+    <div class="wrap">
+      <p class="eyebrow">What they carry</p>
+      <h2 id="aisles-title">Walk the aisles.</h2>
+      <p class="lede">Pick a department to see what the store lists on its own website.</p>
+      <div class="tabs" role="tablist" aria-label="Choose a department"><button type="button" role="tab" id="d-0-tab" aria-controls="d-0" aria-selected="true">Paint</button><button type="button" role="tab" id="d-1-tab" aria-controls="d-1" aria-selected="false" tabindex="-1">Building materials</button><button type="button" role="tab" id="d-2-tab" aria-controls="d-2" aria-selected="false" tabindex="-1">Hardware</button><button type="button" role="tab" id="d-3-tab" aria-controls="d-3" aria-selected="false" tabindex="-1">Tools</button><button type="button" role="tab" id="d-4-tab" aria-controls="d-4" aria-selected="false" tabindex="-1">Outdoor living</button><button type="button" role="tab" id="d-5-tab" aria-controls="d-5" aria-selected="false" tabindex="-1">Plumbing and electrical</button><button type="button" role="tab" id="d-6-tab" aria-controls="d-6" aria-selected="false" tabindex="-1">Cleaning</button><button type="button" role="tab" id="d-7-tab" aria-controls="d-7" aria-selected="false" tabindex="-1">Automotive</button></div>
+      <div class="menu-panel dept" id="d-0" role="tabpanel" aria-labelledby="d-0-tab"><h3>Paint</h3><ul class=""><li>Benjamin Moore paints</li><li>Primers: Zinsser, Kilz</li><li>Caulk, grout, tile mortar, joint compound: DRYLOK, QUIKRETE; Norton sandpaper</li><li>Brushes and rollers: Wooster, Purdy</li><li>Spray paint: Krylon, Rust-Oleum; Rust-Oleum brush-on</li><li>Stains and finishes: Minwax stains and polyurethane, Cabot exterior deck and porch stains</li></ul></div>
+<div class="menu-panel dept" id="d-1" role="tabpanel" aria-labelledby="d-1-tab"><h3>Building materials</h3><ul class=""><li>Dimensional lumber: Douglas fir and treated, all standard sizes</li><li>Sheetrock drywall, incl. moisture-resistant and fire-rated</li><li>Plywood 1/4, 1/2 and 3/4 inch</li><li>QUIKRETE concrete products</li></ul></div>
+<div class="menu-panel dept" id="d-2" role="tabpanel" aria-labelledby="d-2-tab"><h3>Hardware</h3><ul class=""><li>Stanley and National Hardware: hinges, slide bolts, mailboxes, storm door hardware, mounting hardware</li><li>Locks: Kwikset and Schlage, residential and commercial</li><li>Fasteners in bulk or by the box: nuts, bolts, deck screws, stainless, galvanized, nails, drywall screws</li></ul></div>
+<div class="menu-panel dept" id="d-3" role="tabpanel" aria-labelledby="d-3-tab"><h3>Tools</h3><ul class=""><li>Hand tools: Irwin, Stanley; Arrow fastener tools; Lennox and Morse hole saws; Freud carbide router bits; tape measures, levels, hammers, screwdrivers, chalk lines</li><li>Power tools (corded and cordless): drills, circular saws, sanders, reciprocating saws, jig saws</li><li>Power tool brands: Dremel, Black &amp; Decker, DeWalt, Makita, Hitachi, Porter-Cable, Milwaukee, Bosch</li></ul></div>
+<div class="menu-panel dept" id="d-4" role="tabpanel" aria-labelledby="d-4-tab"><h3>Outdoor living</h3><ul class=""><li>Seeds, fertilizers, soil treatments, weed killers, mulch</li><li>Jonathan Green (incl. MAG-I-CAL), Weed B Gon</li><li>Weber grills and charcoal</li><li>Husqvarna mowers, trimmers, blowers</li></ul></div>
+<div class="menu-panel dept" id="d-5" role="tabpanel" aria-labelledby="d-5-tab"><h3>Plumbing and electrical</h3><ul class=""><li>Plumbing parts for leaks, sinks, toilets; faucets, water heaters, vanities</li><li>Pipe: ABS, copper, CPVC, PEX; SharkBite fittings</li><li>Light bulbs: LED, fluorescent, tube</li><li>Wire, metal and plastic boxes, receptacles, fuses, alarms, conduit, circuit breakers</li></ul></div>
+<div class="menu-panel dept" id="d-6" role="tabpanel" aria-labelledby="d-6-tab"><h3>Cleaning</h3><ul class=""><li>Zep (gallon), Borax</li><li>Swiffer, mops, brooms, heavy-duty push brooms, paper towels, contractor bags, trash bags</li><li>Bona floor cleaners</li><li>Nevr-Dull metal polish</li></ul></div>
+<div class="menu-panel dept" id="d-7" role="tabpanel" aria-labelledby="d-7-tab"><h3>Automotive</h3><ul class=""><li>Car washes and cleaning products, scent trees</li><li>Motor oil, wiper fluid</li><li>Chip keys made while you wait</li><li>Battery chargers, jumper cables</li><li>Gas cans</li></ul></div>
+      <p class="menu-src muted">From The Hardware Store of Asbury Park's website, December 2026. Stock changes, so call ahead for something specific. No prices are published online.</p>
+    </div>
+  </section>
+
+<!-- SECTION: watch -->
+  <section class="section" id="watch" aria-labelledby="watch-title">
+    <div class="wrap">
+      <p class="eyebrow">Watch</p>
+      <h2 id="watch-title">From the store&#x27;s own website.</h2>
+      
+      <div class="vids"><div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/WOQ4Jd0SNGo" title="Video from The Hardware Store of Asbury Park&#x27;s website" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div></div>
+    </div>
+  </section>
+
+<!-- SECTION: about -->
+  <section class="section dark" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <p class="eyebrow">About the store</p>
+      <h2 id="about-title">Independent, and proud of it.</h2>
+      <blockquote class="site"><p>"As an independent hardware store, we are proud of our reputation for great customer service."</p></blockquote>
+      <p class="muted" style="margin-top:10px">From the store's website.</p>
+      <div class="grid" style="margin-top:30px">
+        <div class="card"><h3>Trained staff</h3><p>Staff get ongoing training from the National Retail Hardware Association, the store says.</p></div>
+        <div class="card"><h3>Members of</h3><p>The National Retail Hardware Association and the Painting and Decorating Contractors of America.</p></div>
+        <div class="card"><h3>Recognised</h3><p>An Orgill award for Outstanding Store Performance, December 2015 (from the store's website).</p></div>
+      </div>
+    </div>
+  </section>
+
+<!-- SECTION: photos (designed panels until the owner says yes) -->
+  <section class="section" id="look" aria-labelledby="look-title">
+    <div class="wrap">
+      <p class="eyebrow">A look around</p>
+      <h2 id="look-title">Paint, keys and lumber.</h2>
+      
+      <div class="panels"><figure><svg viewBox="0 0 400 300" aria-hidden="true" focusable="false"><rect width="100%" height="100%" fill="#C9A574"/><g stroke="#1F2328" stroke-width="5"><rect x="60" y="70" width="80" height="160" rx="4" fill="#E8650A"/><rect x="160" y="100" width="80" height="130" rx="4" fill="#F6F1E7"/><rect x="260" y="130" width="80" height="100" rx="4" fill="#23313F"/></g><rect x="40" y="230" width="320" height="14" fill="#1F2328"/></svg><figcaption>Paint mixed by the quart, gallon or five-gallon pail</figcaption></figure><figure><svg viewBox="0 0 400 300" aria-hidden="true" focusable="false"><rect width="100%" height="100%" fill="#23313F"/><g fill="none" stroke="#F6F1E7" stroke-width="8" stroke-linecap="round"><path d="M80 150 h120"/><circle cx="230" cy="150" r="34"/><path d="M110 150 v22 M140 150 v14 M170 150 v22"/></g><circle cx="230" cy="150" r="10" fill="#FFB37A"/></svg><figcaption>Keys cut, chip keys made while you wait</figcaption></figure><figure><svg viewBox="0 0 400 300" aria-hidden="true" focusable="false"><rect width="100%" height="100%" fill="#F6F1E7"/><g stroke="#1F2328" stroke-width="5"><rect x="40" y="90" width="320" height="26" fill="#DCCFB8"/><rect x="40" y="126" width="320" height="26" fill="#C9A574"/><rect x="40" y="162" width="320" height="26" fill="#DCCFB8"/><rect x="40" y="198" width="320" height="26" fill="#C9A574"/></g></svg><figcaption>Lumber, plywood and Sheetrock</figcaption></figure></div>
+    </div>
+  </section>
+
+<!-- SECTION: nearby in the directory -->
+  <section class="section" id="nearby" aria-labelledby="nearby-title">
+    <div class="wrap">
+      <p class="eyebrow">Nearby in the directory</p>
+      <h2 id="nearby-title">Next door on Main Street.</h2>
+      <ul class="near"><li><a href="/funky-donkey/"><b>Funky Donkey</b><span>Glass gallery, gifts and collectibles · 404 Main St</span></a></li><li><a href="/triple-spiral/"><b>Triple Spiral</b><span>Records, skate and collectibles · 406 Main St</span></a></li><li><a href="/manx-tailoring/"><b>Manx Tailoring</b><span>Tailoring and alterations · 408 Main St</span></a></li><li><a href="/plaza-garibaldi/"><b>Plaza Garibaldi</b><span>Mexican restaurant · 420 Main St</span></a></li><li><a href="/asbury-park-cyclery/"><b>Asbury Park Cyclery</b><span>Bike shop · 1201 Main St</span></a></li></ul>
+    </div>
+  </section>
+
+<!-- SECTION: visit -->
+  <section class="section dark visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap visit__grid">
+      <div class="visit__info">
+        <h2 id="visit-title">Come find the store.</h2>
+        <div>
+          <h3>Where</h3>
+          <address>428 Main St (entrance on Summerfield Ave)<br>Asbury Park, NJ 07712</address>
+          <a class="big" href="https://www.google.com/maps/search/?api=1&amp;query=The%20Hardware%20Store%20of%20Asbury%20Park%20428%20Main%20St%20Asbury%20Park%20NJ">Get directions</a>
+        </div>
+        <div>
+          <h3>When</h3>
+          <table class="hours"><caption class="sr">Opening hours</caption><tbody><tr><th scope="row">Monday to Saturday</th><td>7:30 AM to 6:00 PM</td></tr><tr><th scope="row">Sunday</th><td>Closed</td></tr></tbody></table>
+        </div>
+        <div>
+          <h3>Get in touch</h3>
+          <p><a class="big" href="tel:+17329883339">(732) 988-3339</a></p><p><a class="big" href="mailto:aphardwarestore@yahoo.com">aphardwarestore@yahoo.com</a></p><p class="muted">Se habla español.</p>
+        </div>
+        
+        <p><a class="big" href="https://www.aphardwarestore.com/">Official website</a></p>
+      </div>
+      <div class="map">
+        <iframe title="Map showing The Hardware Store of Asbury Park, 428 Main St (entrance on Summerfield Ave), Asbury Park, NJ 07712" src="https://www.google.com/maps?q=The%20Hardware%20Store%20of%20Asbury%20Park%20428%20Main%20St%20Asbury%20Park%20NJ&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- SECTION: footer -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__in">
+      <div>
+        <p class="foot__name">The Hardware Store of Asbury Park</p>
+        <p>Hardware, lumber, building supplies and paint on Main Street.</p>
+      </div>
+      <nav aria-label="Social and links"><a href="https://facebook.com/theHardwareStoreofAsburyPark">Facebook</a><a href="https://nextdoor.com/pages/the-hardware-store-asbury-park-nj/">Nextdoor</a><a href="https://yelp.com/biz/the-hardware-store-of-asbury-park-asbury-park">Yelp</a></nav>
+    </div>
+    <div class="foot__credit"><a class="aa-credit" href="/directory/"><img src="images/art-alive-logo.png" alt="" width="76" height="36"><span>Part of the Asbury Park Directory by Art Alive Studios</span></a></div>
+  </div>
+</footer>
+<script>
+/* === WIRING: set mode to "live" to send these buttons to the owner's own pages === */
+const WIRE = { mode: "placeholder", live: {"order": "", "reserve": "", "tickets": ""} };
+
+(function () {
+  if (WIRE.mode === "live") {
+    Object.keys(WIRE.live).forEach(function (key) {
+      var url = WIRE.live[key];
+      if (!url) return;
+      document.querySelectorAll('[data-wire-btn="' + key + '"]').forEach(function (a) { a.setAttribute("href", url); });
+      document.querySelectorAll('[data-wire="' + key + '"]').forEach(function (p) { p.hidden = true; });
+    });
+  }
+
+  /* menu tabs */
+  document.querySelectorAll('[role="tablist"]').forEach(function (list) {
+    var tabs = Array.prototype.slice.call(list.querySelectorAll('[role="tab"]'));
+    function show(t) {
+      tabs.forEach(function (x) {
+        var on = x === t;
+        x.setAttribute("aria-selected", on ? "true" : "false");
+        x.tabIndex = on ? 0 : -1;
+        document.getElementById(x.getAttribute("aria-controls")).hidden = !on;
+      });
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener("click", function () { show(t); });
+      t.addEventListener("keydown", function (e) {
+        var n = null;
+        if (e.key === "ArrowRight") n = tabs[(i + 1) % tabs.length];
+        if (e.key === "ArrowLeft") n = tabs[(i - 1 + tabs.length) % tabs.length];
+        if (n) { e.preventDefault(); n.focus(); show(n); }
+      });
+    });
+    show(tabs[0]);
+  });
+
+  /* placeholder forms: never send anything */
+  function say(form) {
+    var msg = form.parentNode.querySelector(".msg");
+    if (msg) msg.textContent = msg.getAttribute("data-msg");
+  }
+  document.querySelectorAll("form.js-hold").forEach(function (f) {
+    f.addEventListener("submit", function (e) { e.preventDefault(); say(f); });
+  });
+
+  /* order list builder */
+  document.querySelectorAll("form.js-order").forEach(function (f) {
+    var list = f.querySelector(".js-list"), empty = f.querySelector(".js-empty");
+    f.querySelector(".js-add").addEventListener("click", function () {
+      var item = f.querySelector("select").value;
+      var qty = Math.max(1, Math.min(20, parseInt(f.querySelector('input[type="number"]').value, 10) || 1));
+      var li = document.createElement("li");
+      var span = document.createElement("span");
+      span.textContent = qty + " × " + item;
+      var b = document.createElement("button");
+      b.type = "button";
+      b.textContent = "Remove";
+      b.setAttribute("aria-label", "Remove " + item);
+      b.addEventListener("click", function () { li.remove(); if (!list.querySelector("li:not(.js-empty)")) empty.hidden = false; });
+      li.appendChild(span); li.appendChild(b);
+      list.appendChild(li);
+      empty.hidden = true;
+    });
+    f.addEventListener("submit", function (e) { e.preventDefault(); say(f); });
+  });
+
+})();
+</script>
+</body>
+</html>

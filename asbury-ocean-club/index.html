@@ -1,0 +1,556 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Asbury Ocean Club Hotel · Oceanfront hotel on the Asbury Park boardwalk</title>
+  <meta name="description" content="Asbury Ocean Club Hotel at 1101 Ocean Avenue, Asbury Park, NJ: 54 oceanfront rooms and suites, the Drawing Room, a seasonal pool and garden terrace, a spa, and One MICHELIN Key.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- FONTS: change the families here and in the THEME block -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Hotel",
+  "name": "Asbury Ocean Club Hotel",
+  "description": "Oceanfront boutique hotel (54 rooms) with suites and lofts, the Drawing Room glass pavilion bar and restaurant, a seasonal pool and garden terrace, a spa and meeting spaces; operated by Sage Hospitality Group.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1101 Ocean Avenue",
+    "addressLocality": "Asbury Park",
+    "addressRegion": "NJ",
+    "postalCode": "07712",
+    "addressCountry": "US"
+  },
+  "telephone": "+1-732-825-6000",
+  "url": "https://asburyoceanclub.com/",
+  "numberOfRooms": 54,
+  "checkinTime": "16:00",
+  "checkoutTime": "11:00",
+  "petsAllowed": false,
+  "sameAs": [
+    "https://www.instagram.com/asburyoceanclubhotel/",
+    "https://www.facebook.com/pg/asburyoceanclubhotel"
+  ]
+}
+  </script>
+  <style>
+:root{
+  /* === THEME: colours, fonts, sizes. Edit here === */
+  --sand: #F4EFE6;
+  --paper: #FFFDF9;
+  --ink: #14232E;
+  --muted: #4A5560;
+  --sea: #1F5E66;
+  --sea-dark: #164850;
+  --glass: #D7E9E7;
+  --wisteria: #6B5B95;
+  --wisteria-soft: #E7E1F2;
+  --line: #C9C2B4;
+  --ph-bg: #FFF1C9;
+  --ph-ink: #14232E;
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Jost', system-ui, sans-serif;
+  --radius: 4px;
+  --gap: 28px;
+  --section-pad: 96px;
+  --aa-dark: #15191F;
+  --aa-light: #F2F1EE;
+  --aa-gold: #FFD27A;
+  --aa-white: #FFFFFF;
+}
+
+/* Directory banner and Art Alive credit (keep) */
+.skip{position:absolute;left:12px;top:-140px;z-index:100;background:var(--aa-white);color:var(--aa-dark);padding:12px 18px;border-radius:8px;font-weight:700;font-size:18px;text-decoration:none;border:3px solid var(--aa-dark)}
+.skip:focus{top:12px}
+.dirbar{background:var(--aa-dark);color:var(--aa-light);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.45;font-weight:500}
+.dirbar__in{max-width:1200px;margin:0 auto;padding:6px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 18px;text-align:center}
+.dirbar img{height:36px;width:auto;display:block}
+.dirbar p{margin:0}
+.dirbar a{color:var(--aa-gold);font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+.dirbar a:hover{color:var(--aa-white)}
+.dirbar a:focus-visible,.aa-credit:focus-visible{outline:3px solid var(--aa-gold);outline-offset:3px}
+.aa-credit{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;min-height:44px;padding:6px 14px 6px 6px;border-radius:10px;background:var(--aa-dark);color:var(--aa-light) !important;text-decoration:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;font-weight:600;line-height:1.3}
+.aa-credit img{height:36px;width:auto;display:block;border-radius:6px}
+.aa-credit:hover span{text-decoration:underline}
+/* Placeholder chips and wired panels */
+.ph{display:inline-block;background:var(--ph-bg);color:var(--ph-ink);border:2px dashed var(--ph-ink);font-weight:700;padding:2px 10px;border-radius:6px}
+.soon{display:inline-block;font-size:17px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:999px;background:var(--ph-bg);color:var(--ph-ink)}
+.wire-msg{margin-top:14px;font-weight:700;min-height:1em}
+.wire-msg:empty{display:none}
+.wire-msg:not(:empty){padding:14px 18px;border-radius:10px;background:var(--ph-bg);color:var(--ph-ink)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sand);color:var(--ink);font-family:var(--font-body);font-size:18px;line-height:1.65;overflow-x:hidden}
+h1,h2,h3{font-family:var(--font-display);font-weight:600;line-height:1.05;margin:0}
+p{margin:0}
+a{color:var(--sea)}
+a:hover{color:var(--sea-dark)}
+:focus-visible{outline:3px solid var(--sea);outline-offset:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:17px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--sea)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 28px;border-radius:var(--radius);font-weight:500;font-size:18px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:2px solid var(--ink);font-family:var(--font-body);cursor:pointer}
+.btn--fill{background:var(--ink);color:var(--paper)}
+.btn--fill:hover{background:var(--sea-dark);border-color:var(--sea-dark);color:var(--paper)}
+.btn--line{background:transparent;color:var(--ink)}
+.btn--line:hover{background:var(--paper);color:var(--ink)}
+.actions{display:flex;flex-wrap:wrap;gap:14px}
+h2.big{font-size:clamp(42px,5.8vw,72px);margin:12px 0 18px}
+.lede{font-size:21px;max-width:40em;color:var(--muted)}
+
+/* header */
+.head{background:var(--paper);border-bottom:1px solid var(--line)}
+.head .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:14px;padding-bottom:14px}
+.brand{display:inline-flex;flex-direction:column;text-decoration:none;color:var(--ink);min-height:48px;justify-content:center;line-height:1}
+.brand b{font-family:var(--font-display);font-size:34px;font-weight:600;letter-spacing:.06em}
+.brand small{font-size:16px;letter-spacing:.32em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+.head nav{display:flex;flex-wrap:wrap;gap:2px;align-items:center}
+.head nav a{color:var(--ink);text-decoration:none;font-weight:500;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center}
+.head nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.head nav .btn{color:var(--paper);margin-left:8px}
+.head nav .btn:hover{text-decoration:none}
+
+/* hero */
+.hero{position:relative;background:var(--glass);border-bottom:1px solid var(--line)}
+.hero .wrap{display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding-top:64px;padding-bottom:72px}
+.hero__text{flex:1 1 460px;min-width:0;display:flex;flex-direction:column;gap:22px}
+.hero h1{font-size:clamp(50px,7.4vw,98px);font-weight:500;letter-spacing:-.01em}
+.hero h1 em{font-style:italic;color:var(--sea)}
+.hero__lede{font-size:22px;max-width:30em}
+.key{display:inline-flex;align-items:center;gap:12px;border:1px solid var(--ink);padding:8px 16px;align-self:flex-start;font-weight:500;background:var(--paper)}
+.key svg{width:28px;height:28px}
+.hero__art{flex:1 1 380px;max-width:520px;min-width:0}
+.hero__art svg{width:100%;height:auto;display:block}
+
+/* rooms */
+.rooms{padding:var(--section-pad) 0}
+.room-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:36px}
+.room{background:var(--paper);border:1px solid var(--line);padding:22px;display:flex;flex-direction:column;gap:4px}
+.room h3{font-size:28px}
+.room p{color:var(--muted)}
+.room .tag{display:inline-block;margin-top:6px;font-size:17px;font-weight:500;color:var(--wisteria)}
+.rooms .note{margin-top:22px;color:var(--muted)}
+
+/* panels in place of photos */
+.views{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:var(--gap);margin-top:44px}
+.views figure{margin:0;display:flex;flex-direction:column;gap:10px}
+.views svg{width:100%;height:auto;display:block;border:1px solid var(--line)}
+.views img{width:100%;display:block;border:1px solid var(--line);height:auto;aspect-ratio:4/3;object-fit:cover}
+.views figcaption{color:var(--muted);font-size:17px}
+
+/* booking forms */
+.book{background:var(--ink);color:var(--paper);padding:var(--section-pad) 0}
+.book .eyebrow{color:var(--glass)}
+.book h2{color:var(--paper)}
+.soon{margin-bottom:8px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin-top:26px;align-items:end}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-weight:500}
+.field input,.field select{font:inherit;font-size:18px;min-height:50px;padding:8px 12px;border:2px solid var(--glass);border-radius:var(--radius);background:var(--paper);color:var(--ink);max-width:100%}
+.book .btn--fill{background:var(--glass);color:var(--ink);border-color:var(--glass)}
+.book .btn--fill:hover{background:var(--paper);border-color:var(--paper)}
+.book :focus-visible{outline-color:var(--glass)}
+.book .call{margin-top:16px;color:var(--glass)}
+.book .call a{color:var(--paper);font-weight:500}
+
+/* dining + terrace */
+.dine{padding:var(--section-pad) 0}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:var(--gap);margin-top:36px}
+.panel{background:var(--paper);border:1px solid var(--line);padding:30px;display:flex;flex-direction:column;gap:14px}
+.panel h3{font-size:34px}
+.panel--lilac{background:var(--wisteria-soft)}
+.times{border-collapse:collapse;width:100%}
+.times td{padding:6px 0;border-bottom:1px solid var(--line)}
+.times td:last-child{text-align:right;font-weight:500}
+.link{font-weight:500;display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+
+/* spa */
+.spa{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:var(--section-pad) 0}
+.spa-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:var(--gap);margin-top:30px}
+.spa-grid h3{font-size:30px;border-bottom:2px solid var(--sea);padding-bottom:6px;margin-bottom:8px}
+.svc{list-style:none;margin:0;padding:0}
+.svc li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px dotted var(--line)}
+.svc span:last-child{color:var(--muted);text-align:right}
+.spa .note{margin-top:22px}
+
+/* good to know */
+.know{padding:var(--section-pad) 0}
+.know dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:0 36px;margin:30px 0 0}
+.know dl div{padding:16px 0;border-top:1px solid var(--line)}
+.know dt{font-family:var(--font-display);font-size:26px;font-weight:600}
+.know dd{margin:4px 0 0;color:var(--muted)}
+
+/* press */
+.press{background:var(--glass);padding:var(--section-pad) 0}
+.press ul{list-style:none;margin:30px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
+.press li{border-top:2px solid var(--ink);padding-top:16px;display:flex;flex-direction:column;gap:6px}
+.press .src{font-size:17px;letter-spacing:.14em;text-transform:uppercase;color:var(--sea-dark);font-weight:500}
+.press .title{font-family:var(--font-display);font-size:26px;line-height:1.2}
+
+/* visit */
+.visit{padding:var(--section-pad) 0}
+.visit__grid{display:flex;flex-wrap:wrap;gap:40px}
+.visit__info{flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:24px}
+.visit h3{font-size:28px;margin-bottom:4px}
+.visit address{font-style:normal;font-size:20px}
+.visit a.big{font-weight:500;font-size:21px;display:inline-flex;align-items:center;min-height:44px}
+.map{flex:1 1 420px;min-width:0;min-height:400px;border:1px solid var(--line)}
+.map iframe{width:100%;height:100%;min-height:400px;border:0;display:block}
+
+/* footer */
+.foot{background:var(--ink);color:var(--paper);padding:48px 0 40px}
+.foot__in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px}
+.foot__name{font-family:var(--font-display);font-size:32px;letter-spacing:.06em}
+.foot p{color:var(--glass)}
+.foot nav{display:flex;flex-wrap:wrap;gap:6px}
+.foot nav a{color:var(--paper);font-weight:500;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center}
+.foot :focus-visible{outline-color:var(--glass)}
+.foot__credit{margin-top:28px}
+@media (max-width:560px){ .head nav{width:100%} .head nav .btn{margin-left:0} .brand b,.foot__name{font-size:26px;letter-spacing:.03em} }
+
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important;transition:none !important}
+}
+
+  </style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<!-- SECTION: directory banner -->
+<div class="dirbar" role="region" aria-label="About this page">
+  <div class="dirbar__in">
+    <img src="images/art-alive-logo.png" alt="Art Alive Studios" width="76" height="36">
+    <p>Asbury Park Directory by Art Alive Studios<!-- CLAIM --> · Is this your business? <a href="tel:+17329171775">Claim this page: 732-917-1775</a><!-- /CLAIM --></p>
+    <a href="/directory/">See the full directory</a>
+  </div>
+</div>
+
+<!-- SECTION: header -->
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href="#main"><b>ASBURY OCEAN CLUB</b><small>Hotel · Asbury Park</small></a>
+    <nav aria-label="Main">
+      <a href="#rooms">Rooms</a>
+      <a href="#dine">Dine</a>
+      <a href="#spa">Spa</a>
+      <a href="#know">Good to know</a>
+      <a href="#visit">Visit</a>
+      <a class="btn btn--fill" href="#book" data-wire-btn="book">Book a stay</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- SECTION: hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero__text">
+        <p class="eyebrow">1101 Ocean Avenue · On the boardwalk</p>
+        <h1 id="hero-title">A private oasis on the <em>Asbury Park coastline.</em></h1>
+        <p class="hero__lede">A 54-room oceanfront hotel with suites and lofts, a glass-walled Drawing Room, a pool and garden terrace, a spa and meeting spaces.</p>
+        <p class="key"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="8" cy="12" r="5" fill="none" stroke="#14232E" stroke-width="2"/><path d="M13 12 h9 M19 12 v4 M16 12 v3" stroke="#14232E" stroke-width="2" fill="none"/></svg>One MICHELIN Key, MICHELIN Guide</p>
+        <div class="actions">
+          <a class="btn btn--fill" href="#book" data-wire-btn="book">Book a stay</a>
+          <a class="btn btn--line" href="tel:+17328256000">Call 732-825-6000</a>
+        </div>
+      </div>
+      <div class="hero__art">
+        <svg viewBox="0 0 480 420" aria-hidden="true" focusable="false">
+          <rect width="480" height="420" fill="#FFFDF9"/>
+          <rect y="250" width="480" height="170" fill="#1F5E66"/>
+          <g stroke="#D7E9E7" stroke-width="3" fill="none" opacity=".8">
+            <path d="M0 290 C60 280 100 300 160 290 S280 280 340 290 S440 300 480 290"/>
+            <path d="M0 330 C60 320 100 340 160 330 S280 320 340 330 S440 340 480 330"/>
+            <path d="M0 370 C60 360 100 380 160 370 S280 360 340 370 S440 380 480 370"/>
+          </g>
+          <circle cx="380" cy="110" r="46" fill="#E7E1F2"/>
+          <rect x="120" y="120" width="230" height="130" fill="#D7E9E7" stroke="#14232E" stroke-width="4"/>
+          <g stroke="#14232E" stroke-width="3"><line x1="166" y1="120" x2="166" y2="250"/><line x1="212" y1="120" x2="212" y2="250"/><line x1="258" y1="120" x2="258" y2="250"/><line x1="304" y1="120" x2="304" y2="250"/></g>
+          <rect x="108" y="108" width="254" height="14" fill="#14232E"/>
+          <rect x="120" y="250" width="230" height="22" fill="#14232E" opacity=".35"/>
+          <g fill="#6B5B95"><circle cx="70" cy="200" r="34"/><circle cx="100" cy="226" r="26"/><circle cx="410" cy="214" r="30"/></g>
+          <g stroke="#14232E" stroke-width="4"><line x1="70" y1="234" x2="70" y2="252"/><line x1="410" y1="244" x2="410" y2="252"/></g>
+          <text x="235" y="70" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="30" letter-spacing="6" fill="#14232E">THE GLASS HOUSE</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: rooms -->
+  <section class="rooms" id="rooms" aria-labelledby="rooms-title">
+    <div class="wrap">
+      <p class="eyebrow">Rooms &amp; suites</p>
+      <h2 class="big" id="rooms-title">Soaring ceilings, private balconies.</h2>
+      <p class="lede">Fifty-four rooms with handpicked furnishings and views of the ocean, the dunes, the city or the pool. Every room has one king bed; select rooms add a daybed or sofa bed.</p>
+      <div class="room-grid">
+        <article class="room"><h3>Standard King</h3><p>City View</p></article>
+        <article class="room"><h3>Standard King</h3><p>City View</p><span class="tag">Accessible room</span></article>
+        <article class="room"><h3>Standard King</h3><p>Dune Terrace</p></article>
+        <article class="room"><h3>Standard King</h3><p>Dune Terrace</p><span class="tag">Accessible room</span></article>
+        <article class="room"><h3>Standard King</h3><p>Partial Ocean View</p></article>
+        <article class="room"><h3>Deluxe King</h3><p>Dune Terrace</p></article>
+        <article class="room"><h3>Deluxe King</h3><p>Partial Ocean View</p></article>
+        <article class="room"><h3>Loft Suite</h3><p>Partial Ocean View</p></article>
+        <article class="room"><h3>Loft Suite</h3><p>Dune Terrace</p></article>
+        <article class="room"><h3>Suite</h3><p>Ocean View</p></article>
+        <article class="room"><h3>Terrace Suite</h3><p>Poolside</p></article>
+        <article class="room"><h3>Penthouse</h3><p>Ocean View</p></article>
+      </div>
+      <p class="note">Room sizes and rates aren't listed here. Accessible rooms must be booked specifically. <span class="ph">[ADD ROOM SIZES AND RATES]</span></p>
+      <div class="views"><figure><img src="images/03.jpg" alt="A guest room with a large white bed, light wood floor, green cushions and floor-to-ceiling windows" width="900" height="674" loading="lazy"><figcaption>A guest room with floor-to-ceiling windows</figcaption></figure><figure><img src="images/01.jpg" alt="The pool with sun loungers and white umbrellas along an open terrace that looks out to the ocean" width="900" height="679" loading="lazy"><figcaption>The pool deck, looking out to the ocean</figcaption></figure><figure>
+        <svg viewBox="0 0 360 260" aria-hidden="true" focusable="false"><rect width="360" height="260" fill="#D7E9E7"/><g fill="#14232E"><ellipse cx="180" cy="200" rx="70" ry="18"/></g><g fill="#FFFDF9" stroke="#14232E" stroke-width="4"><ellipse cx="180" cy="170" rx="54" ry="18"/><ellipse cx="180" cy="140" rx="42" ry="15"/><ellipse cx="180" cy="114" rx="30" ry="12"/></g><path d="M250 60 c20 20 20 50 0 70 c-20 -20 -20 -50 0 -70z" fill="#1F5E66"/><path d="M110 70 c16 16 16 40 0 56 c-16 -16 -16 -40 0 -56z" fill="#6B5B95"/></svg>
+        <figcaption>The spa and wellbeing studio</figcaption>
+      </figure><figure><img src="images/02.jpg" alt="A lounge with colorful armchairs and patterned sofas around a green tiled fireplace, under a wood ceiling" width="900" height="655" loading="lazy"><figcaption>The lounge around the green tile fireplace</figcaption></figure><figure><img src="images/04.jpg" alt="The hotel at dusk: a glass-walled ground floor glowing from inside, with lounge seating on the terrace in front" width="900" height="603" loading="lazy"><figcaption>The terrace at dusk</figcaption></figure></div>
+      <p class="note">Photos from Asbury Ocean Club's own website.</p>
+    </div>
+  </section>
+
+  <!-- SECTION: book a stay (placeholder panel, wired later) -->
+  <section class="book" id="book" data-wire="book" aria-labelledby="book-title">
+    <div class="wrap">
+      <p class="soon">Online booking coming soon</p>
+      <p class="eyebrow">Book a stay</p>
+      <h2 class="big" id="book-title">Plan your dates.</h2>
+      <form class="form" data-wire-form data-msg="Online booking isn't switched on yet. To book a room now, please call 732-825-6000." novalidate>
+        <div class="field"><label for="b-in">Check-in</label><input id="b-in" type="date"></div>
+        <div class="field"><label for="b-out">Check-out</label><input id="b-out" type="date"></div>
+        <div class="field"><label for="b-guests">Guests</label>
+          <select id="b-guests"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></div>
+        <div class="field"><label for="b-room">Room</label>
+          <select id="b-room">
+              <option>Any room</option>
+              <option>Standard King · City View</option>
+              <option>Standard King · City View, accessible</option>
+              <option>Standard King · Dune Terrace</option>
+              <option>Standard King · Dune Terrace, accessible</option>
+              <option>Standard King · Partial Ocean View</option>
+              <option>Deluxe King · Dune Terrace</option>
+              <option>Deluxe King · Partial Ocean View</option>
+              <option>Loft Suite · Partial Ocean View</option>
+              <option>Loft Suite · Dune Terrace</option>
+              <option>Suite · Ocean View</option>
+              <option>Terrace Suite · Poolside</option>
+              <option>Penthouse · Ocean View</option>
+          </select></div>
+        <div class="field"><button class="btn btn--fill" type="submit">Check availability</button></div>
+        <p class="wire-msg" aria-live="polite"></p>
+      </form>
+      <p class="call">Check-in 4 PM, check-out 11 AM. Guests must be 21 or over. To change a reservation, call <a href="tel:+17328256000">732-825-6000</a> or email <a href="mailto:Reservations@stayasburypark.com">Reservations@stayasburypark.com</a>.</p>
+    </div>
+  </section>
+
+  <!-- SECTION: dining and terrace -->
+  <section class="dine" id="dine" aria-labelledby="dine-title">
+    <div class="wrap">
+      <p class="eyebrow">Food &amp; drink</p>
+      <h2 class="big" id="dine-title">The Drawing Room and the terrace.</h2>
+      <div class="split">
+        <article class="panel">
+          <h3>The Drawing Room &amp; Gallery Bar</h3>
+          <p>A glass house that seems to float on a reflection pool beside the pool terrace: a bar, music room and all-day retreat.</p>
+          <table class="times">
+            <caption class="sr-only">Drawing Room hours, daily</caption>
+            <tbody>
+              <tr><td>Breakfast</td><td>7 to 11 AM</td></tr>
+              <tr><td>Lunch</td><td>11 AM to 4 PM</td></tr>
+              <tr><td>Dinner</td><td>4 to 10 PM</td></tr>
+              <tr><td>Happy hour, Monday to Thursday</td><td>4 to 7 PM</td></tr>
+            </tbody>
+          </table>
+          <div class="actions">
+            <a class="btn btn--fill" href="#reserve" data-wire-btn="reserve">Reserve a table</a>
+            <a class="link" href="/the-drawing-room/">See the full Drawing Room menu</a>
+          </div>
+        </article>
+        <article class="panel panel--lilac">
+          <h3>Pool &amp; Garden Terrace</h3>
+          <p>Enter through a wisteria-draped pergola to sun beds, ocean views, oversized picnic blankets under the trees and a bar pouring cocktails and fresh juices.</p>
+          <table class="times">
+            <caption class="sr-only">Pool details</caption>
+            <tbody>
+              <tr><td>Season</td><td>Summer; closed October to April</td></tr>
+              <tr><td>Pool hours</td><td>7 AM to 7 PM daily</td></tr>
+              <tr><td>Who can swim</td><td>Hotel guests and residents</td></tr>
+            </tbody>
+          </table>
+          <p>Room service runs during kitchen hours: 7 AM to 10 PM Sunday to Thursday, and to 11 PM on Friday and Saturday.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: reserve a table (placeholder panel, wired later) -->
+  <section class="book" id="reserve" data-wire="reserve" aria-labelledby="reserve-title">
+    <div class="wrap">
+      <p class="soon">Online reservations coming soon</p>
+      <p class="eyebrow">The Drawing Room</p>
+      <h2 class="big" id="reserve-title">Reserve a table.</h2>
+      <form class="form" data-wire-form data-msg="Online reservations aren't switched on yet. To reserve a table now, please call 732-819-5047." novalidate>
+        <div class="field"><label for="r-date">Date</label><input id="r-date" type="date"></div>
+        <div class="field"><label for="r-time">Time</label><input id="r-time" type="time" min="07:00" max="22:00"></div>
+        <div class="field"><label for="r-party">Party size</label>
+          <select id="r-party"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></div>
+        <div class="field"><label for="r-name">Name</label><input id="r-name" type="text" autocomplete="name"></div>
+        <div class="field"><label for="r-phone">Phone</label><input id="r-phone" type="tel" autocomplete="tel"></div>
+        <div class="field"><button class="btn btn--fill" type="submit">Request table</button></div>
+        <p class="wire-msg" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- SECTION: spa -->
+  <section class="spa" id="spa" aria-labelledby="spa-title">
+    <div class="wrap">
+      <p class="eyebrow">Spa &amp; wellbeing</p>
+      <h2 class="big" id="spa-title">Massage, facials and a quiet hour.</h2>
+      <p class="lede">An in-house spa, a fitness center open around the clock, and complimentary yoga classes in the third-floor studio.</p>
+      <div class="spa-grid">
+        <div>
+          <h3>Massage</h3>
+          <ul class="svc">
+              <li><span>Swedish Massage</span><span>60, 90 or 120 min</span></li>
+              <li><span>Deep Tissue Massage</span><span></span></li>
+              <li><span>Sports Massage</span><span></span></li>
+              <li><span>Prenatal Massage</span><span>60 min</span></li>
+              <li><span>Couple&#x27;s Massage</span><span></span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Facials</h3>
+          <ul class="svc">
+              <li><span>Sea of Life</span><span>60 min</span></li>
+              <li><span>Dynamic Pore Cleansing Facial</span><span>60 min</span></li>
+              <li><span>Beach Boy Facial</span><span>60 min</span></li>
+              <li><span>Coastal Renewal Facial</span><span>75 min</span></li>
+              <li><span>Ocean Oxygen Facial</span><span>90 min</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Upgrades</h3>
+          <ul class="svc">
+              <li><span>OSea Enhancement Upgrade</span><span>$25</span></li>
+              <li><span>Himalayan Hot Stone</span><span></span></li>
+              <li><span>Aromatherapy</span><span></span></li>
+              <li><span>Sun Recovery Mask (Chlorella Hydro Jelly)</span><span></span></li>
+              <li><span>Hydro Jelly Mask</span><span></span></li>
+          </ul>
+        </div>
+      </div>
+      <p class="note">Spa menu from Asbury Ocean Club, December 2026. Treatment prices aren't published: <span class="ph">[ADD SPA PRICES]</span> Ask your doctor before a prenatal massage if you have any pregnancy difficulties.</p>
+    </div>
+  </section>
+
+  <!-- SECTION: good to know -->
+  <section class="know" id="know" aria-labelledby="know-title">
+    <div class="wrap">
+      <p class="eyebrow">Good to know</p>
+      <h2 class="big" id="know-title">Before you arrive.</h2>
+      <dl>
+        <div><dt>Check-in and out</dt><dd>Check-in 4 PM, check-out 11 AM. Early or late can be requested but isn't guaranteed. Guests 21+, with ID and a credit card. A $400 hold is placed per stay.</dd></div>
+        <div><dt>Resort fee</dt><dd>$45 per day plus tax: welcome drink, daily in-room water, 24-hour fitness and studio access, in-room coffee, seasonal pool, lounge and bar access, seasonal beach chairs and towels, bicycle rentals.</dd></div>
+        <div><dt>Parking</dt><dd>Valet parking, $75 per car per night plus tax. For GPS use 100 4th Ave; the entrance is the last set of doors on 4th Ave before Ocean Ave.</dd></div>
+        <div><dt>Accessibility</dt><dd>Accessible rooms are available and must be booked specifically. Service animals are welcome.</dd></div>
+        <div><dt>Pets</dt><dd>No pets. Service animals are welcome.</dd></div>
+        <div><dt>Little ones</dt><dd>Pack 'n Plays free while available; cribs $25 a day. No rollaway beds. All bedding is hypoallergenic and feather-free.</dd></div>
+        <div><dt>Beach</dt><dd>Beach badges are required. Buy them in the Viply app or on the boardwalk.</dd></div>
+        <div><dt>Cancelling</dt><dd>May 1 to October 15: free up to 7 days before arrival, then 50% of the stay. October 15 to April 30: free up to 48 hours before, then one night plus tax.</dd></div>
+        <div><dt>Events and meetings</dt><dd>Private events: <a href="mailto:events@stayasburypark.com">events@stayasburypark.com</a>. Meetings: <a href="mailto:sales@stayasburypark.com">sales@stayasburypark.com</a>.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- SECTION: press -->
+  <section class="press" aria-labelledby="press-title">
+    <div class="wrap">
+      <p class="eyebrow">Recognition</p>
+      <h2 class="big" id="press-title">Noted by the guides.</h2>
+      <ul>
+        <li><p class="src">MICHELIN Guide</p><p class="title">One MICHELIN Key: “A very special stay”</p><a class="link" href="https://guide.michelin.com/us/en/hotels-stays/asbury-park/asbury-ocean-club-hotel-12152">Read the listing</a></li>
+        <li><p class="src">Travel + Leisure · July 2025</p><p class="title">World's Best Awards 2025: the 10 best Mid-Atlantic resorts</p><a class="link" href="https://www.travelandleisure.com/worlds-best-awards-2025-resorts-mid-atlantic-11749147">Read the list</a></li>
+        <li><p class="src">Asbury Park Press · Feb 2025</p><p class="title">Recognized in the Forbes Travel Guide 2025 Star Awards</p><a class="link" href="https://www.app.com/story/news/local/new-jersey/2025/02/15/forbes-travel-guide-2025-asbury-ocean-club/78471382007/">Read the story</a></li>
+        <li><p class="src">Condé Nast Traveler · Feb 2026</p><p class="title">“13 Best US Beach Hotels to Book Before Summer Begins”</p><a class="link" href="https://www.cntraveler.com/story/the-best-us-beach-getaways">Read the story</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SECTION: visit -->
+  <section class="visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap visit__grid">
+      <div class="visit__info">
+        <p class="eyebrow">Visit</p>
+        <h2 class="big" id="visit-title">Fourth Avenue and the sea.</h2>
+        <div>
+          <h3>Where</h3>
+          <address>1101 Ocean Avenue<br>Asbury Park, NJ 07712</address>
+          <a class="big" href="https://www.google.com/maps/search/?api=1&amp;query=Asbury%20Ocean%20Club%20Hotel%2C%201101%20Ocean%20Avenue%2C%20Asbury%20Park%2C%20NJ%2007712">Get directions</a>
+        </div>
+        <div>
+          <h3>Call</h3>
+          <a class="big" href="tel:+17328256000">Hotel: 732-825-6000</a><br>
+          <a class="big" href="tel:+17328195047">Drawing Room: 732-819-5047</a>
+        </div>
+        <div>
+          <h3>Open</h3>
+          <p>The hotel is open all year. The pool is open in summer only.</p>
+        </div>
+      </div>
+      <div class="map">
+        <iframe title="Map showing Asbury Ocean Club Hotel at 1101 Ocean Avenue, Asbury Park" src="https://www.google.com/maps?q=Asbury%20Ocean%20Club%20Hotel%2C%201101%20Ocean%20Avenue%2C%20Asbury%20Park%2C%20NJ%2007712&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- SECTION: footer -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__in">
+      <div>
+        <p class="foot__name">ASBURY OCEAN CLUB</p>
+        <p>Hotel, 1101 Ocean Avenue, Asbury Park.</p>
+      </div>
+      <nav aria-label="Social and website">
+        <a href="https://www.instagram.com/asburyoceanclubhotel/">Instagram</a>
+        <a href="https://www.facebook.com/pg/asburyoceanclubhotel">Facebook</a>
+        <a href="https://www.youtube.com/channel/UCgzKzEg4A5LHEpPP-jM29XQ">YouTube</a>
+        <a href="https://asburyoceanclub.com/">Official website</a>
+      </nav>
+    </div>
+    <div class="foot__credit"><a class="aa-credit" href="/directory/"><img src="images/art-alive-logo.png" alt="" width="76" height="36"><span>Part of the Asbury Park Directory by Art Alive Studios</span></a></div>
+  </div>
+</footer>
+<script>
+/* === WIRING: set mode to "live" to send these buttons to the owner's own pages === */
+const WIRE = { mode: "placeholder", live: { book: "https://be.synxis.com/?Hotel=38152&Chain=6052", reserve: "https://www.exploretock.com/asbury-ocean-club-asbury-park" } };
+
+(function () {
+  // Live mode: point buttons at the owner's own pages and hide the in-page panel.
+  if (WIRE.mode === "live") {
+    Object.keys(WIRE.live).forEach(function (key) {
+      var url = WIRE.live[key];
+      if (!url) return;
+      document.querySelectorAll('[data-wire-btn="' + key + '"]').forEach(function (a) { a.href = url; });
+      document.querySelectorAll('[data-wire="' + key + '"]').forEach(function (s) { s.hidden = true; });
+    });
+  }
+  // Placeholder mode: forms never send anything. They show a polite message instead.
+  document.querySelectorAll("form[data-wire-form]").forEach(function (f) {
+    f.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var out = f.querySelector(".wire-msg");
+      if (out) out.textContent = f.getAttribute("data-msg");
+    });
+  });
+})();
+
+</script>
+</body>
+</html>

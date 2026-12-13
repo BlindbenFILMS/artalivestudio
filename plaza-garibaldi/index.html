@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Plaza Garibaldi · Mexican restaurant on Main St, Asbury Park</title>
+<meta name="description" content="Plaza Garibaldi, 420 Main St, Asbury Park: full Mexican menu with tacos, caldos, mariscos and platters. Open every day 10 AM to 10 PM.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- FONTS: change the font families here and in the THEME block -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bevan&amp;family=Nunito+Sans:wght@400;700&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Plaza Garibaldi",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "420 Main St",
+    "addressLocality": "Asbury Park",
+    "addressRegion": "NJ",
+    "postalCode": "07712",
+    "addressCountry": "US"
+  },
+  "telephone": "+1-732-455-3994",
+  "servesCuisine": "Mexican",
+  "url": "https://plazagaribaldi.currentlvl.com/",
+  "openingHours": "Mo-Su 10:00-22:00",
+  "hasMenu": "https://www.artalivestudio.com/plaza-garibaldi/#menu"
+}
+</script>
+<style>
+:root {
+  /* === THEME: colours, fonts, sizes. Edit here === */
+  --text:18px;
+  --max:1180px;
+  --gutter:22px;
+  --space:84px;
+  --h1-max:92px;
+  --h2-max:60px;
+  --head-border:0;
+  --card-border:2px solid #2A1420;
+  --radius:8px;
+  --radius-lg:16px;
+  --brand-size:34px;
+  --brand-track:0;
+  --em-style:normal;
+  --head-weight:400;
+  --bg:#FFF8EC;
+  --surface:#FFFFFF;
+  --ink:#2A1420;
+  --muted:#5C4650;
+  --link:#A0124E;
+  --accent:#C2185B;
+  --accent-deep:#8E1043;
+  --accent-ink:#FFFFFF;
+  --accent-text:#A0124E;
+  --dark:#0F4D3A;
+  --dark-2:#145C46;
+  --dark-line:#2F7A62;
+  --on-dark:#FFF8EC;
+  --on-dark-muted:#D9EDE4;
+  --on-dark-accent:#FFC94D;
+  --focus:#A0124E;
+  --ph-bg:#FFF1C9;
+  --ph-ink:#3B2C00;
+  --head-bg:#FFF8EC;
+  --head-ink:#2A1420;
+  --head-hover:#FCE4EE;
+  --foot-bg:#2A1420;
+  --foot-ink:#FFF8EC;
+  --tab-line:#2A1420;
+  --tab-ink:#2A1420;
+  --tab-on-bg:#0F4D3A;
+  --tab-on-ink:#FFF8EC;
+  --menu-rule:#C2185B;
+  --menu-line:#F0DCC8;
+  --press-rule:#C2185B;
+  --map-line:#0F4D3A;
+  --field-bg:#FFFFFF;
+  --field-ink:#2A1420;
+  --field-line:#5C4650;
+  --font-head:'Bevan', Georgia, serif;
+  --font-body:'Nunito Sans', system-ui, sans-serif;
+  --picado-1:#C2185B;
+  --picado-2:#FFC94D;
+  --picado-3:#1E88E5;
+  --picado-4:#2E9E6A;
+  /* directory banner + Art Alive credit (fixed by spec) */
+  --aa-band:#15191F; --aa-text:#F2F1EE; --aa-gold:#FFD27A; --aa-paper:#FFFFFF; --aa-ink:#111111;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:var(--text);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--font-head);line-height:1.08;margin:0;font-weight:var(--head-weight)}
+p{margin:0}
+a{color:var(--link)}
+a:hover{color:var(--ink)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+.skip{position:absolute;left:12px;top:-140px;z-index:100;background:var(--aa-paper);color:var(--aa-ink);padding:12px 18px;border-radius:8px;font-weight:700;font-size:18px;text-decoration:none;border:3px solid var(--aa-ink)}
+.skip:focus{top:12px}
+/* directory banner */
+.dirbar{background:var(--aa-band);color:var(--aa-text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.45;font-weight:500}
+.dirbar__in{max-width:1200px;margin:0 auto;padding:6px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 18px;text-align:center}
+.dirbar img{height:36px;width:auto;display:block}
+.dirbar a{color:var(--aa-gold);font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+.dirbar a:hover{color:var(--aa-paper)}
+.dirbar a:focus-visible,.aa-credit:focus-visible{outline:3px solid var(--aa-gold);outline-offset:3px}
+.aa-credit{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;min-height:44px;padding:6px 14px 6px 6px;border-radius:10px;background:var(--aa-band);color:var(--aa-text);text-decoration:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;font-weight:600;line-height:1.3}
+.aa-credit:hover{color:var(--aa-paper)}
+.aa-credit img{height:36px;width:auto;display:block;border-radius:6px}
+/* shared bits */
+.eyebrow{font-size:17px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border-radius:var(--radius);font-weight:700;font-size:19px;text-decoration:none;border:3px solid var(--accent);font-family:var(--font-body);cursor:pointer;line-height:1.2}
+.btn--fill{background:var(--accent);color:var(--accent-ink)}
+.btn--fill:hover{background:var(--accent-deep);border-color:var(--accent-deep);color:var(--accent-ink)}
+.btn--line{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn--line:hover{background:var(--surface);color:var(--ink)}
+.dark .btn--line{color:var(--on-dark);border-color:var(--on-dark)}
+.dark .btn--line:hover{background:var(--dark-2);color:var(--on-dark)}
+.ph{display:inline-block;background:var(--ph-bg);color:var(--ph-ink);border:2px dashed var(--ph-ink);font-weight:700;padding:2px 10px;border-radius:6px;font-style:normal}
+.section{padding:var(--space) 0}
+.section h2{font-size:clamp(36px,5vw,var(--h2-max));margin:10px 0 16px}
+.lede{font-size:21px;max-width:40em}
+.dark{background:var(--dark);color:var(--on-dark)}
+.dark .eyebrow{color:var(--on-dark-accent)}
+.dark h2,.dark h3{color:var(--on-dark)}
+.dark a{color:var(--on-dark)}
+.dark a:hover{color:var(--on-dark-accent)}
+.dark :focus-visible{outline-color:var(--on-dark-accent)}
+.muted{color:var(--muted)}
+.dark .muted{color:var(--on-dark-muted)}
+/* header */
+.head{background:var(--head-bg);color:var(--head-ink);border-bottom:var(--head-border)}
+.head .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:14px;padding-bottom:14px}
+.brand{display:inline-flex;flex-direction:column;text-decoration:none;color:var(--head-ink);min-height:48px;justify-content:center;line-height:1}
+.brand b{font-family:var(--font-head);font-weight:var(--head-weight);font-size:var(--brand-size);letter-spacing:var(--brand-track)}
+.brand small{font-size:15px;font-weight:700;letter-spacing:.18em;margin-top:6px;text-transform:uppercase}
+.head nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.head nav a{color:var(--head-ink);text-decoration:none;font-weight:700;font-size:18px;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:var(--radius)}
+.head nav a:hover{background:var(--head-hover);color:var(--head-ink)}
+.head nav .btn{margin-left:6px;min-height:48px;padding:10px 18px;font-size:18px;color:var(--accent-ink)}
+.head nav .btn:hover{background:var(--accent-deep);color:var(--accent-ink)}
+/* hero */
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:44px;padding:60px 0 80px}
+.hero__text{flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:22px}
+.hero h1{font-size:clamp(46px,7vw,var(--h1-max));line-height:1}
+.hero h1 em{font-style:var(--em-style);color:var(--accent-text)}
+.hero__lede{font-size:22px;line-height:1.5;max-width:32em}
+.actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.hero__art{flex:1 1 340px;max-width:500px;min-width:0}
+.hero__art svg{width:100%;height:auto;display:block}
+/* cards / facts */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.card{background:var(--surface);border:var(--card-border);border-radius:var(--radius-lg);padding:24px;display:flex;flex-direction:column;gap:8px}
+.card h3{font-size:26px}
+.dark .card{background:var(--dark-2);border-color:var(--dark-line)}
+/* menu */
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 8px}
+.tabs button{font:inherit;font-weight:700;font-size:19px;min-height:48px;padding:8px 20px;border-radius:999px;border:2px solid var(--tab-line);background:transparent;color:var(--tab-ink);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--tab-on-bg);color:var(--tab-on-ink);border-color:var(--tab-on-bg)}
+.menu-panel{padding-top:16px}
+.menu-panel>h3{font-size:32px;margin:6px 0 4px}
+.menu-sec{margin-top:30px}
+.menu-sec h4{font-family:var(--font-head);font-weight:var(--head-weight);font-size:26px;margin:0 0 4px;padding-bottom:8px;border-bottom:2px solid var(--menu-rule)}
+.menu-sec .secnote{margin:8px 0 0}
+.menu-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));column-gap:44px}
+.menu-list li{padding:14px 0;border-bottom:1px solid var(--menu-line)}
+.menu-list .row{display:flex;justify-content:space-between;align-items:baseline;gap:14px}
+.menu-list .n{font-weight:700;font-size:19px}
+.menu-list .p{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.menu-list .d{font-size:17px;margin-top:2px}
+.menu-list .t{font-size:17px;font-weight:700;letter-spacing:.06em;color:var(--accent-text);margin-top:2px}
+.dark .menu-list .t{color:var(--on-dark-accent)}
+.menu-src{margin-top:30px;font-size:17px}
+.missing{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:14px 0 0}
+.missing li{border:2px dashed var(--menu-rule);border-radius:999px;padding:8px 16px;font-weight:700}
+/* panels (order, reserve, gift) */
+.panel{background:var(--surface);border:var(--card-border);border-radius:var(--radius-lg);padding:clamp(20px,4vw,40px)}
+.dark .panel{background:var(--dark-2);border-color:var(--dark-line)}
+.soon{display:inline-block;font-weight:700;font-size:17px;letter-spacing:.08em;text-transform:uppercase;background:var(--ph-bg);color:var(--ph-ink);padding:6px 12px;border-radius:6px;margin-bottom:12px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin-top:20px;align-items:end}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-weight:700;font-size:18px}
+.field input,.field select{font:inherit;font-size:18px;min-height:50px;padding:8px 12px;border:2px solid var(--field-line);border-radius:var(--radius);background:var(--field-bg);color:var(--field-ink);width:100%}
+.form .wide{grid-column:1/-1}
+.msg{margin-top:16px;font-weight:700;font-size:19px}
+.msg:empty{display:none}
+.msg:not(:empty){padding:14px 18px;border-radius:var(--radius);background:var(--ph-bg);color:var(--ph-ink)}
+.order-list{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.order-list li{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 0;border-bottom:1px solid var(--menu-line)}
+.order-list button{font:inherit;font-size:17px;font-weight:700;min-height:44px;padding:6px 14px;border-radius:var(--radius);border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+/* gallery panels */
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px}
+.panels figure{margin:0;display:flex;flex-direction:column;gap:10px}
+.panels svg{width:100%;height:auto;display:block;border-radius:var(--radius-lg)}
+.panels img{width:100%;height:auto;display:block;border-radius:var(--radius-lg)}
+.panels figcaption{font-size:17px}
+/* video + nearby */
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:22px;margin-top:22px}
+.vid{position:relative;aspect-ratio:16/9;border:3px solid var(--map-line);border-radius:var(--radius-lg);overflow:hidden;background:var(--dark)}
+.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.near{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.near a{display:flex;flex-direction:column;gap:4px;min-height:44px;padding:18px 20px;border:var(--card-border);border-radius:var(--radius-lg);background:var(--surface);color:var(--ink);text-decoration:none}
+.near a b{font-family:var(--font-head);font-weight:var(--head-weight);font-size:24px}
+.near a:hover{border-color:var(--accent)}
+.list-cols{columns:2 260px;column-gap:40px;padding-left:22px;margin:10px 0 0}
+.list-cols li{margin:4px 0;break-inside:avoid}
+.note{font-size:17px}
+/* press */
+.press-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px}
+.press-list li{border-top:4px solid var(--press-rule);padding-top:16px;display:flex;flex-direction:column;gap:6px}
+.press-list .src{font-size:17px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-text)}
+.press-list .title{font-family:var(--font-head);font-size:24px;line-height:1.25}
+/* visit */
+.visit__grid{display:flex;flex-wrap:wrap;gap:40px}
+.visit__info{flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:26px}
+.visit h3{font-size:24px;margin-bottom:6px}
+.visit address{font-style:normal;font-size:20px}
+.visit .big{font-weight:700;font-size:21px;display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+.hours{border-collapse:collapse;font-size:19px}
+.hours th{text-align:left;font-weight:700;padding:4px 18px 4px 0;vertical-align:top}
+.hours td{padding:4px 0}
+.map{flex:1 1 420px;min-width:0;min-height:380px;border:3px solid var(--map-line);border-radius:var(--radius-lg);overflow:hidden}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+/* footer */
+.foot{background:var(--foot-bg);color:var(--foot-ink);padding:48px 0 40px}
+.foot__in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:24px}
+.foot__name{font-family:var(--font-head);font-weight:var(--head-weight);font-size:30px}
+.foot a{color:var(--foot-ink)}
+.foot nav{display:flex;flex-wrap:wrap;gap:6px}
+.foot nav a{font-weight:700;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px}
+.foot__credit{margin-top:30px}
+@media (max-width:560px){.head nav{width:100%}.head nav .btn{margin-left:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none !important;transition:none !important}}
+
+/* === Business-specific styling === */
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+.picado{display:block;width:100%;height:56px}
+.daily{font-family:var(--font-head);font-size:24px}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<!-- SECTION: directory banner -->
+<div class="dirbar" role="region" aria-label="About this page">
+  <div class="dirbar__in">
+    <img src="images/art-alive-logo.png" alt="Art Alive Studios" width="76" height="36">
+    <p>Asbury Park Directory by Art Alive Studios<!-- CLAIM --> <span aria-hidden="true">·</span> Is this your business? <a href="tel:+17329171775">Claim this page: 732-917-1775</a><!-- /CLAIM --></p>
+    <a href="/directory/">See the full directory</a>
+  </div>
+</div>
+<!-- SECTION: header -->
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href="#main"><b>Plaza Garibaldi</b><small>Mexican restaurant · Main St</small></a>
+    <nav aria-label="Main">
+      <a href="#menu">Menu</a>
+      <a href="#visit">Visit</a>
+      <a class="btn btn--fill" href="#order" data-wire-btn="order">Order</a>
+    </nav>
+  </div>
+</header>
+<svg class="picado" viewBox="0 0 960 56" preserveAspectRatio="xMidYMin slice" aria-hidden="true" focusable="false"><path d="M0 6 H960" stroke="#2A1420" stroke-width="3"/><path d="M4 6 h52 v34 l-6 8 l-7 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 z" fill="#C2185B"/><circle cx="30" cy="22" r="6" fill="#FFF8EC"/><path d="M64 6 h52 v34 l-6 8 l-7 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 z" fill="#FFC94D"/><circle cx="90" cy="22" r="6" fill="#FFF8EC"/><path d="M124 6 h52 v34 l-6 8 l-7 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 z" fill="#1E88E5"/><circle cx="150" cy="22" r="6" fill="#FFF8EC"/><path d="M184 6 h52 v34 l-6 8 l-7 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 z" fill="#2E9E6A"/><circle cx="210" cy="22" r="6" fill="#FFF8EC"/><path d="M244 6 h52 v34 l-6 8 l-7 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 z" fill="#C2185B"/><circle cx="270" cy="22" r="6" fill="#FFF8EC"/><path d="M304 6 h52 v34 l-6 8 l-7 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 z" fill="#FFC94D"/><circle cx="330" cy="22" r="6" fill="#FFF8EC"/><path d="M364 6 h52 v34 l-6 8 l-7 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 z" fill="#1E88E5"/><circle cx="390" cy="22" r="6" fill="#FFF8EC"/><path d="M424 6 h52 v34 l-6 8 l-7 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 z" fill="#2E9E6A"/><circle cx="450" cy="22" r="6" fill="#FFF8EC"/><path d="M484 6 h52 v34 l-6 8 l-7 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 z" fill="#C2185B"/><circle cx="510" cy="22" r="6" fill="#FFF8EC"/><path d="M544 6 h52 v34 l-6 8 l-7 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 z" fill="#FFC94D"/><circle cx="570" cy="22" r="6" fill="#FFF8EC"/><path d="M604 6 h52 v34 l-6 8 l-7 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 z" fill="#1E88E5"/><circle cx="630" cy="22" r="6" fill="#FFF8EC"/><path d="M664 6 h52 v34 l-6 8 l-7 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 z" fill="#2E9E6A"/><circle cx="690" cy="22" r="6" fill="#FFF8EC"/><path d="M724 6 h52 v34 l-6 8 l-7 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 z" fill="#C2185B"/><circle cx="750" cy="22" r="6" fill="#FFF8EC"/><path d="M784 6 h52 v34 l-6 8 l-7 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 z" fill="#FFC94D"/><circle cx="810" cy="22" r="6" fill="#FFF8EC"/><path d="M844 6 h52 v34 l-6 8 l-7 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 z" fill="#1E88E5"/><circle cx="870" cy="22" r="6" fill="#FFF8EC"/><path d="M904 6 h52 v34 l-6 8 l-7 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 l-7 8 l-6 -8 z" fill="#2E9E6A"/><circle cx="930" cy="22" r="6" fill="#FFF8EC"/></svg>
+<main id="main">
+<!-- SECTION: hero -->
+  <div class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <p class="eyebrow">Comida mexicana · 420 Main St</p>
+        <h1 id="hero-title">Tacos, caldos and <em>mariscos</em> on Main.</h1>
+        <p class="hero__lede">Breakfast chilaquiles to late seafood cocktails, with tacos by the plate or one at a time. Open every day.</p>
+        <div class="actions">
+          <a class="btn btn--fill" href="#menu">See the full menu</a>
+          <a class="btn btn--line" href="tel:+17324553994">Call (732) 455-3994</a>
+        </div>
+        <p class="daily">Every day, 10 AM to 10 PM</p>
+      </div>
+      <div class="hero__art"><svg viewBox="0 0 440 380" aria-hidden="true" focusable="false">
+  <rect width="440" height="380" rx="16" fill="#0F4D3A"/>
+  <circle cx="220" cy="210" r="140" fill="#FFF8EC"/>
+  <circle cx="220" cy="210" r="112" fill="#F0DCC8" stroke="#2A1420" stroke-width="4"/>
+  <g stroke="#2A1420" stroke-width="4">
+   <path d="M120 230 q100 -150 200 0 z" fill="#FFC94D"/>
+   <path d="M140 222 q80 -90 160 0" fill="none" stroke="#2E9E6A" stroke-width="10"/>
+   <circle cx="180" cy="200" r="10" fill="#C2185B"/><circle cx="220" cy="186" r="10" fill="#C2185B"/><circle cx="262" cy="200" r="10" fill="#C2185B"/>
+  </g>
+  <g fill="#FFC94D"><circle cx="60" cy="60" r="8"/><circle cx="390" cy="70" r="6"/><circle cx="380" cy="330" r="8"/></g>
+</svg></div>
+    </section>
+  </div>
+
+<!-- SECTION: menu -->
+  <section class="section" id="menu" aria-labelledby="menu-title">
+    <div class="wrap">
+      <p class="eyebrow">El menú</p>
+      <h2 id="menu-title">The full menu.</h2>
+      <p class="lede">Every dish on the restaurant's own online ordering menu, grouped so it's easier to read.</p>
+      <div class="tabs" role="tablist" aria-label="Choose a menu"><button type="button" role="tab" id="m-0-tab" aria-controls="m-0" aria-selected="true">Breakfast and starters</button><button type="button" role="tab" id="m-1-tab" aria-controls="m-1" aria-selected="false" tabindex="-1">Soups and tacos</button><button type="button" role="tab" id="m-2-tab" aria-controls="m-2" aria-selected="false" tabindex="-1">Tortas and platters</button><button type="button" role="tab" id="m-3-tab" aria-controls="m-3" aria-selected="false" tabindex="-1">Mariscos</button><button type="button" role="tab" id="m-4-tab" aria-controls="m-4" aria-selected="false" tabindex="-1">Sides, sweets and drinks</button></div>
+      <div class="menu-panel" id="m-0" role="tabpanel" aria-labelledby="m-0-tab"><h3>Breakfast and starters menu</h3><div class="menu-sec"><h4>Breakfast</h4><ul class="menu-list"><li><div class="row"><span class="n">Chilaquiles</span><span class="p"><span class="ph">[NO PRICE ONLINE]</span></span></div></li><li><div class="row"><span class="n">Chilaquiles Rancheros (con huevo y bistec)</span><span class="p">$15.60</span></div><p class="d muted">Chips in salsa with egg and steak, topped with sour cream and cheese</p></li><li><div class="row"><span class="n">Huevos a la Mexicana</span><span class="p">$13.52</span></div><p class="d muted">Eggs Mexican style</p></li><li><div class="row"><span class="n">Huevos con Chorizo</span><span class="p">$13.52</span></div><p class="d muted">Eggs with Mexican sausage</p></li><li><div class="row"><span class="n">Huevos con Jamón</span><span class="p">$13.52</span></div><p class="d muted">Eggs with ham</p></li><li><div class="row"><span class="n">Huevos Rancheros</span><span class="p">$14.56</span></div><p class="d muted">Three tortillas covered with salsa, topped with eggs, sour cream and cheese</p></li></ul></div>
+<div class="menu-sec"><h4>Antojitos (appetizers)</h4><ul class="menu-list"><li><div class="row"><span class="n">Choriqueso</span><span class="p">$14.56</span></div><p class="d muted">Melted cheese with Mexican sausage, served with rice and beans</p></li><li><div class="row"><span class="n">Gorditas</span><span class="p">$16.64</span></div><p class="d muted">Crispy stuffed tortilla</p></li><li><div class="row"><span class="n">Hamburger</span><span class="p">$10.40</span></div></li><li><div class="row"><span class="n">Guacamole</span><span class="p">$8.32</span></div><p class="d muted">With chips</p></li><li><div class="row"><span class="n">Picaditas</span><span class="p">$15.60</span></div></li><li><div class="row"><span class="n">Huaraches (3)</span><span class="p">$16.64</span></div></li><li><div class="row"><span class="n">Chicharrones (1 lb)</span><span class="p">$20.80</span></div></li><li><div class="row"><span class="n">Nachos con Todo</span><span class="p">$15.60</span></div><p class="d muted">Nachos with chicken, steak or chorizo, topped with tomato, cheese, cream, guacamole, beans and lettuce</p></li><li><div class="row"><span class="n">Nachos Mexicanos Garibaldi</span><span class="p">$12.48</span></div><p class="d muted">Chips topped with cream, pico de gallo, beans, lettuce and guacamole</p></li><li><div class="row"><span class="n">Nachos Mixtos</span><span class="p">$17.68</span></div></li><li><div class="row"><span class="n">Pambazos</span><span class="p">$12.48</span></div><p class="d muted">Special Mexican sandwich with Mexican sausage, potato, lettuce and sour cream</p></li><li><div class="row"><span class="n">Quesadilla (harina)</span><span class="p">$15.60</span></div><p class="d muted">Filled with cheese and meat of your choice</p></li><li><div class="row"><span class="n">Quesadilla Vegetariana</span><span class="p">$15.60</span></div><p class="d muted">Filled with cheese and grilled vegetables</p></li><li><div class="row"><span class="n">Quesadilla de Huitlacoche</span><span class="p">$16.64</span></div></li><li><div class="row"><span class="n">Quesadillas a la Plancha (3, maíz)</span><span class="p">$15.60</span></div><p class="d muted">Grilled corn-tortilla quesadillas with mushrooms or steak, served with rice and beans</p></li><li><div class="row"><span class="n">Quesabirria (3)</span><span class="p">$18.72</span></div></li><li><div class="row"><span class="n">Quesadillas Fritas (3)</span><span class="p">$16.64</span></div><p class="d muted">Fried corn-tortilla quesadillas with squash, huitlacoche (corn smut) or chicken</p></li><li><div class="row"><span class="n">Sopes (1)</span><span class="p">$5.20</span></div><p class="d muted">Handmade tortilla topped with meat, beans, lettuce, cheese and cream</p></li><li><div class="row"><span class="n">Sopes (3)</span><span class="p">$16.64</span></div></li><li><div class="row"><span class="n">Tacos Dorados</span><span class="p">$16.64</span></div><p class="d muted">Rolled, crispy fried tortillas filled with potato, chorizo, chicken or steak, topped with lettuce, cheese and cream</p></li><li><div class="row"><span class="n">Tostadas (3)</span><span class="p">$16.64</span></div></li><li><div class="row"><span class="n">Tostada (1)</span><span class="p">$4.68</span></div><p class="d muted">Crunchy tortilla topped with your choice of meat</p></li><li><div class="row"><span class="n">Tostadas de Ceviche</span><span class="p">$18.72</span></div><p class="d muted">Crunchy tortillas topped with shrimp, octopus, calamari, cilantro and lime</p></li></ul></div>
+<div class="menu-sec"><h4>Ensaladas (salads)</h4><ul class="menu-list"><li><div class="row"><span class="n">Ensalada de Camarón</span><span class="p">$16.64</span></div><p class="d muted">Shrimp salad</p></li><li><div class="row"><span class="n">Ensalada de Pollo</span><span class="p">$13.52</span></div><p class="d muted">Chicken salad</p></li><li><div class="row"><span class="n">Ensalada Garibaldi</span><span class="p">$13.52</span></div><p class="d muted">Ham, cheese, avocado</p></li></ul></div>
+<div class="menu-sec"><h4>Tlayudas</h4><ul class="menu-list"><li><div class="row"><span class="n">Tlayuda</span><span class="p">$16.64</span></div><p class="d muted">Big tortilla topped with black beans, cabbage, tomato, cilantro and cheese</p></li><li><div class="row"><span class="n">Tlayuda Mix</span><span class="p">$17.68</span></div><p class="d muted">Topped with Oaxaca cheese, cabbage, tomato, cilantro, salsa and beef or chicken</p></li></ul></div></div>
+<div class="menu-panel" id="m-1" role="tabpanel" aria-labelledby="m-1-tab"><h3>Soups and tacos menu</h3><div class="menu-sec"><h4>Sopas (soups)</h4><ul class="menu-list"><li><div class="row"><span class="n">Caldo de Camarón</span><span class="p">$19.76</span></div><p class="d muted">Shrimp soup</p></li><li><div class="row"><span class="n">Caldo de Camarón Ranchero</span><span class="p">$22.88</span></div><p class="d muted">Ranch-style shrimp soup</p></li><li><div class="row"><span class="n">Caldo de Pescado</span><span class="p">$17.68</span></div><p class="d muted">Fish soup</p></li><li><div class="row"><span class="n">Caldo de Pollo</span><span class="p">$17.68</span></div><p class="d muted">Chicken soup</p></li><li><div class="row"><span class="n">Caldo de Res</span><span class="p">$17.68</span></div><p class="d muted">Beef soup</p></li><li><div class="row"><span class="n">Caldo Tlalpeño</span><span class="p">$17.68</span></div><p class="d muted">Chicken soup with rice, boiled egg and chipotle</p></li><li><div class="row"><span class="n">Pancita de Res</span><span class="p">$17.68</span></div><p class="d muted">Beef belly soup</p></li><li><div class="row"><span class="n">Pozole</span><span class="p">$17.68</span></div><p class="d muted">White corn soup</p></li><li><div class="row"><span class="n">Sopa de Mariscos</span><span class="p">$21.84</span></div><p class="d muted">Seafood soup</p></li><li><div class="row"><span class="n">Sopa de Tortilla</span><span class="p">$11.44</span></div><p class="d muted">Tortilla soup</p></li></ul></div>
+<div class="menu-sec"><h4>Tacos by the plate</h4><ul class="menu-list"><li><div class="row"><span class="n">Al Pastor Tacos</span><span class="p">$11.44</span></div><p class="d muted">Marinated pork</p></li><li><div class="row"><span class="n">Asada Tacos</span><span class="p">$11.44</span></div><p class="d muted">Grilled steak</p></li><li><div class="row"><span class="n">Bistec Tacos</span><span class="p">$11.44</span></div></li><li><div class="row"><span class="n">Bistec con Chorizo Tacos</span><span class="p">$12.48</span></div></li><li><div class="row"><span class="n">Campechano Tacos</span><span class="p">$11.44</span></div><p class="d muted">Sausage and steak</p></li><li><div class="row"><span class="n">Campesinos Tacos</span><span class="p">$12.48</span></div></li><li><div class="row"><span class="n">Carnitas Tacos</span><span class="p">$11.44</span></div><p class="d muted">Pork</p></li><li><div class="row"><span class="n">Cecina Tacos</span><span class="p">$12.48</span></div></li><li><div class="row"><span class="n">Chorizo Tacos</span><span class="p">$11.44</span></div><p class="d muted">Mexican sausage</p></li><li><div class="row"><span class="n">Cueritos Tacos</span><span class="p">$11.44</span></div></li><li><div class="row"><span class="n">Oreja Tacos</span><span class="p">$11.44</span></div></li><li><div class="row"><span class="n">Pollo Tacos</span><span class="p">$11.44</span></div><p class="d muted">Chicken</p></li><li><div class="row"><span class="n">Suadero Tacos</span><span class="p">$11.44</span></div></li><li><div class="row"><span class="n">Birria Tacos</span><span class="p">$13.52</span></div></li><li><div class="row"><span class="n">Barbacoa Tacos</span><span class="p">$14.56</span></div></li><li><div class="row"><span class="n">Tripa Tacos</span><span class="p">$14.56</span></div></li><li><div class="row"><span class="n">Lengua Tacos (3)</span><span class="p">$14.56</span></div></li><li><div class="row"><span class="n">Lengua Tacos (4)</span><span class="p">$18.72</span></div></li></ul></div>
+<div class="menu-sec"><h4>Single tacos</h4><ul class="menu-list"><li><div class="row"><span class="n">Pollo</span><span class="p">$3.74</span></div></li><li><div class="row"><span class="n">Suadero</span><span class="p">$3.74</span></div></li><li><div class="row"><span class="n">Cueritos</span><span class="p">$3.74</span></div></li><li><div class="row"><span class="n">Chorizo</span><span class="p">$3.74</span></div></li><li><div class="row"><span class="n">Al Pastor</span><span class="p">$3.74</span></div></li><li><div class="row"><span class="n">Carnitas</span><span class="p">$3.74</span></div></li><li><div class="row"><span class="n">Asada</span><span class="p">$3.74</span></div></li><li><div class="row"><span class="n">Oreja</span><span class="p">$3.74</span></div></li><li><div class="row"><span class="n">Campechanos</span><span class="p">$4.16</span></div></li><li><div class="row"><span class="n">Campesinos</span><span class="p">$4.16</span></div></li><li><div class="row"><span class="n">Bistec</span><span class="p">$4.16</span></div></li><li><div class="row"><span class="n">Cecina</span><span class="p">$4.16</span></div></li><li><div class="row"><span class="n">Tripa</span><span class="p">$4.78</span></div></li><li><div class="row"><span class="n">Lengua</span><span class="p">$4.78</span></div></li><li><div class="row"><span class="n">Barbacoa</span><span class="p">$4.78</span></div></li></ul></div></div>
+<div class="menu-panel" id="m-2" role="tabpanel" aria-labelledby="m-2-tab"><h3>Tortas and platters menu</h3><div class="menu-sec"><h4>Tortas (sandwiches)</h4><ul class="menu-list"><li><div class="row"><span class="n">Torta de Bistec</span><span class="p">$10.40</span></div></li><li><div class="row"><span class="n">Carne Enchilada Torta</span><span class="p">$10.40</span></div><p class="d muted">Spicy pork</p></li><li><div class="row"><span class="n">Torta de Pastor</span><span class="p">$10.40</span></div></li><li><div class="row"><span class="n">Torta de Pollo</span><span class="p">$10.40</span></div></li><li><div class="row"><span class="n">Chorizo Torta</span><span class="p">$10.40</span></div></li><li><div class="row"><span class="n">Cubana Torta</span><span class="p">$12.48</span></div></li><li><div class="row"><span class="n">Torta de Jamón</span><span class="p">$10.40</span></div><p class="d muted">Ham, pineapple, jalapeño</p></li><li><div class="row"><span class="n">Milanesa Torta</span><span class="p">$10.40</span></div><p class="d muted">Breaded chicken or steak</p></li></ul></div>
+<div class="menu-sec"><h4>Burritos, chimichangas and enchiladas</h4><ul class="menu-list"><li><div class="row"><span class="n">Burritos</span><span class="p">$16.64</span></div><p class="d muted">Chicken, steak or vegetarian</p></li><li><div class="row"><span class="n">Chimichangas</span><span class="p">$17.68</span></div></li><li><div class="row"><span class="n">Enchiladas</span><span class="p">$17.68</span></div><p class="d muted">Rolled soft tortillas in mole, red or green sauce, stuffed with chicken or steak</p></li><li><div class="row"><span class="n">Enchiladas de Camarón</span><span class="p">$19.76</span></div><p class="d muted">Stuffed with shrimp</p></li><li><div class="row"><span class="n">Enchiladas Suizas</span><span class="p">$17.68</span></div><p class="d muted">Chicken enchiladas in green sauce with melted cheese</p></li></ul></div>
+<div class="menu-sec"><h4>Garibaldi specials</h4><ul class="menu-list"><li><div class="row"><span class="n">Combinación Garibaldi</span><span class="p">$21.84</span></div></li><li><div class="row"><span class="n">Molcajete</span><span class="p">$29.12</span></div><p class="d muted">Mexican sausage, spicy pork, steak, chicken and shrimp</p></li><li><div class="row"><span class="n">Paella Mexicana</span><span class="p">$23.92</span></div><p class="d muted">Rice with seafood (no beans)</p></li><li><div class="row"><span class="n">Pechuga Rellena</span><span class="p">$23.92</span></div></li><li><div class="row"><span class="n">Super Combinación</span><span class="p">$21.84</span></div></li><li><div class="row"><span class="n">Camarón con Mole</span><span class="p">$24.96</span></div></li><li><div class="row"><span class="n">Tercia Ranchera</span><span class="p">$20.80</span></div><p class="d muted">Spicy pork, chicken and steak</p></li><li><div class="row"><span class="n">Chicharrones en Salsa</span><span class="p">$19.76</span></div></li></ul></div>
+<div class="menu-sec"><h4>Parrillada and alambres</h4><ul class="menu-list"><li><div class="row"><span class="n">Parrillada Poblana</span><span class="p">$23.92</span></div><p class="d muted">Chicken, steak, shrimp, Mexican sausage, peppers and onions</p></li><li><div class="row"><span class="n">Pollo Alambre</span><span class="p">$18.72</span></div></li><li><div class="row"><span class="n">Res Alambre</span><span class="p">$18.72</span></div></li><li><div class="row"><span class="n">Camarón Alambre</span><span class="p">$20.80</span></div></li><li><div class="row"><span class="n">Mixto Alambre</span><span class="p">$22.88</span></div></li></ul></div>
+<div class="menu-sec"><h4>Fajitas</h4><ul class="menu-list"><li><div class="row"><span class="n">Fajitas de Pollo</span><span class="p">$20.80</span></div></li><li><div class="row"><span class="n">Fajitas de Res</span><span class="p">$20.80</span></div></li><li><div class="row"><span class="n">Fajitas de Camarón</span><span class="p">$20.80</span></div></li><li><div class="row"><span class="n">Fajitas Vegetarianas</span><span class="p">$20.80</span></div></li><li><div class="row"><span class="n">Fajitas Mixtas</span><span class="p">$22.88</span></div></li></ul></div>
+<div class="menu-sec"><h4>Steak platters</h4><ul class="menu-list"><li><div class="row"><span class="n">Bistec a la Mexicana</span><span class="p">$18.72</span></div><p class="d muted">Mexican sauce, onions, jalapeño peppers</p></li><li><div class="row"><span class="n">Bistec en Chipotle</span><span class="p">$18.72</span></div></li><li><div class="row"><span class="n">Bistec en Salsa</span><span class="p">$18.72</span></div></li><li><div class="row"><span class="n">Bistec Encebollado</span><span class="p">$18.72</span></div></li><li><div class="row"><span class="n">Bistec Ranchero</span><span class="p">$19.76</span></div><p class="d muted">Mexican sauce and nopales</p></li><li><div class="row"><span class="n">Carne Asada</span><span class="p">$18.72</span></div><p class="d muted">Grilled onions, spicy-style steak</p></li><li><div class="row"><span class="n">Cecina Ranchera</span><span class="p">$19.76</span></div><p class="d muted">Spicy marinated dry steak and onions</p></li></ul></div>
+<div class="menu-sec"><h4>Chicken platters</h4><ul class="menu-list"><li><div class="row"><span class="n">Mole</span><span class="p">$18.72</span></div></li><li><div class="row"><span class="n">Pechuga a la Mexicana</span><span class="p">$17.68</span></div><p class="d muted">Mexican sauce</p></li><li><div class="row"><span class="n">Pechuga Asada</span><span class="p">$17.68</span></div><p class="d muted">Grilled chicken breast</p></li><li><div class="row"><span class="n">Pechuga Empanizada</span><span class="p">$17.68</span></div><p class="d muted">Mexican-style breaded chicken breast</p></li><li><div class="row"><span class="n">Pechuga a la Crema con Champiñones</span><span class="p">$17.68</span></div></li><li><div class="row"><span class="n">Pechuga Ranchera</span><span class="p">$18.72</span></div></li><li><div class="row"><span class="n">Pollo a la Brasa</span><span class="p">$18.72</span></div></li><li><div class="row"><span class="n">Pechuga Rellena con Camarones</span><span class="p">$23.92</span></div></li></ul></div>
+<div class="menu-sec"><h4>Pork platters</h4><ul class="menu-list"><li><div class="row"><span class="n">Carne Enchilada Estilo Garibaldi</span><span class="p">$18.72</span></div></li><li><div class="row"><span class="n">Carnitas con Rajas</span><span class="p">$18.72</span></div><p class="d muted">Pork cooked with onion and jalapeño peppers</p></li><li><div class="row"><span class="n">Chuletas</span><span class="p">$18.72</span></div><p class="d muted">Pork chops in mole sauce</p></li><li><div class="row"><span class="n">Chuletas Asadas con Nopal</span><span class="p">$18.72</span></div></li><li><div class="row"><span class="n">Chuletas en Chipotle</span><span class="p">$18.72</span></div><p class="d muted">Pork chops in chipotle sauce</p></li></ul></div>
+<div class="menu-sec"><h4>Meat by the pound</h4><ul class="menu-list"><li><div class="row"><span class="n">Carnitas (1 lb)</span><span class="p">$20.80</span></div></li><li><div class="row"><span class="n">Al Pastor (1 lb)</span><span class="p">$20.80</span></div></li><li><div class="row"><span class="n">Surtida (1 lb)</span><span class="p">$20.80</span></div><p class="d muted">Pork meat, pork skin and pig ear</p></li></ul></div></div>
+<div class="menu-panel" id="m-3" role="tabpanel" aria-labelledby="m-3-tab"><h3>Mariscos menu</h3><div class="menu-sec"><h4>Mariscos (seafood)</h4><ul class="menu-list"><li><div class="row"><span class="n">Arroz con Camarones</span><span class="p">$18.72</span></div><p class="d muted">Rice with shrimp (no beans)</p></li><li><div class="row"><span class="n">Camarones a la Diabla</span><span class="p">$19.76</span></div></li><li><div class="row"><span class="n">Camarones a la Mexicana</span><span class="p">$19.76</span></div></li><li><div class="row"><span class="n">Camarones en Chipotle</span><span class="p">$19.76</span></div></li><li><div class="row"><span class="n">Camarones Rancheros</span><span class="p">$23.92</span></div></li><li><div class="row"><span class="n">Campechana (16 oz)</span><span class="p">$19.76</span></div><p class="d muted">Oyster and shrimp cocktail</p></li><li><div class="row"><span class="n">Cóctel de Camarón (16 oz)</span><span class="p">$18.72</span></div><p class="d muted">Shrimp cocktail</p></li><li><div class="row"><span class="n">Cóctel de Pulpo (16 oz)</span><span class="p">$19.76</span></div><p class="d muted">Octopus cocktail</p></li><li><div class="row"><span class="n">Despertador de Mariscos</span><span class="p">$19.76</span></div><p class="d muted">Cocktail with octopus, shrimp, scallops and mussels</p></li><li><div class="row"><span class="n">Vuelve a la Vida (16 oz)</span><span class="p">$19.76</span></div><p class="d muted">Octopus, oyster and shrimp cocktail</p></li><li><div class="row"><span class="n">Filete a la Parrilla</span><span class="p">$18.72</span></div></li><li><div class="row"><span class="n">Filete Empanizado</span><span class="p">$18.72</span></div></li><li><div class="row"><span class="n">Mole de Camarón</span><span class="p">$24.96</span></div></li><li><div class="row"><span class="n">Molcajete de Mariscos</span><span class="p">$35.36</span></div><p class="d muted">Crab, octopus, shrimp, scallops and green mussels</p></li><li><div class="row"><span class="n">Tumba Puertas</span><span class="p">$24.96</span></div></li><li><div class="row"><span class="n">Ostiones Preparados (6)</span><span class="p">$12.48</span></div></li><li><div class="row"><span class="n">Ostiones Preparados (12)</span><span class="p">$24.96</span></div></li><li><div class="row"><span class="n">Langosta con Camarones a la Mexicana</span><span class="p"><span class="ph">[NO PRICE ONLINE]</span></span></div><p class="d muted">Lobster with shrimp, Mexican style</p></li><li><div class="row"><span class="n">Mojarra a la Diabla</span><span class="p"><span class="ph">[NO PRICE ONLINE]</span></span></div><p class="d muted">Whole fried fish in spicy sauce</p></li><li><div class="row"><span class="n">Mojarra a la Macho</span><span class="p"><span class="ph">[NO PRICE ONLINE]</span></span></div><p class="d muted">Whole fried fish with seafood in red sauce</p></li><li><div class="row"><span class="n">Mojarra Frita</span><span class="p"><span class="ph">[NO PRICE ONLINE]</span></span></div><p class="d muted">Whole fried fish</p></li></ul></div></div>
+<div class="menu-panel" id="m-4" role="tabpanel" aria-labelledby="m-4-tab"><h3>Sides, sweets and drinks menu</h3><div class="menu-sec"><h4>Side orders</h4><ul class="menu-list"><li><div class="row"><span class="n">Aguacate</span><span class="p">$4.16</span></div><p class="d muted">Avocado with chips</p></li><li><div class="row"><span class="n">Guacamole</span><span class="p">$8.32</span></div></li><li><div class="row"><span class="n">Pico de Gallo with chips</span><span class="p">$5.20 / $6.24</span></div><p class="d muted">Listed twice online at two prices</p></li><li><div class="row"><span class="n">Nopales</span><span class="p">$5.20</span></div></li><li><div class="row"><span class="n">Cebollitas</span><span class="p">$4.16</span></div></li><li><div class="row"><span class="n">Papas</span><span class="p">$2.08</span></div></li><li><div class="row"><span class="n">Papas Fritas</span><span class="p">$3.12</span></div><p class="d muted">French fries</p></li><li><div class="row"><span class="n">Chips</span><span class="p">$2.08</span></div></li><li><div class="row"><span class="n">Tortillas</span><span class="p">$3.12</span></div></li><li><div class="row"><span class="n">Orden de Queso</span><span class="p">$5.20</span></div></li><li><div class="row"><span class="n">Orden de Salsa</span><span class="p">$1.04</span></div></li><li><div class="row"><span class="n">Crema</span><span class="p">$1.04</span></div><p class="d muted">Cream</p></li><li><div class="row"><span class="n">Orden de Chiles Toreados</span><span class="p">$4.16</span></div></li><li><div class="row"><span class="n">Orden Camarón</span><span class="p">$1.30</span></div></li><li><div class="row"><span class="n">Orden Camarón Ranch</span><span class="p">$3.12</span></div></li><li><div class="row"><span class="n">Chile Relleno</span><span class="p">$17.68</span></div></li><li><div class="row"><span class="n">Orden de Churros (3)</span><span class="p">$7.80</span></div></li><li><div class="row"><span class="n">Arroz</span><span class="p"><span class="ph">[NO PRICE ONLINE]</span></span></div><p class="d muted">Rice</p></li><li><div class="row"><span class="n">Frijoles</span><span class="p"><span class="ph">[NO PRICE ONLINE]</span></span></div><p class="d muted">Beans</p></li><li><div class="row"><span class="n">Orden de Arroz y Frijoles</span><span class="p"><span class="ph">[NO PRICE ONLINE]</span></span></div></li></ul></div>
+<div class="menu-sec"><h4>Postres (desserts)</h4><ul class="menu-list"><li><div class="row"><span class="n">Flan Napolitano</span><span class="p">$6.24</span></div></li><li><div class="row"><span class="n">Pastel Tres Leches</span><span class="p">$7.28</span></div></li><li><div class="row"><span class="n">Plátanos Fritos</span><span class="p">$6.24</span></div><p class="d muted">Fried plantains</p></li></ul></div>
+<div class="menu-sec"><h4>Bebidas (drinks)</h4><ul class="menu-list"><li><div class="row"><span class="n">Agua Natural</span><span class="p">$2.08</span></div><p class="d muted">Bottled water</p></li><li><div class="row"><span class="n">Café</span><span class="p">$3.12</span></div><p class="d muted">Coffee</p></li><li><div class="row"><span class="n">Soda de Lata</span><span class="p">$2.08</span></div><p class="d muted">Canned soda</p></li><li><div class="row"><span class="n">Soda Grande</span><span class="p">$5.20</span></div></li><li><div class="row"><span class="n">Sodas Mexicanas</span><span class="p">$4.16</span></div><p class="d muted">Mexican sodas</p></li><li><div class="row"><span class="n">Licuados</span><span class="p"><span class="ph">[NO PRICE ONLINE]</span></span></div></li><li><div class="row"><span class="n">Aguas Frescas</span><span class="p"><span class="ph">[NO PRICE ONLINE]</span></span></div></li></ul></div>
+<div class="menu-sec"><h4>Kids</h4><ul class="menu-list"><li><div class="row"><span class="n">Arroz con Bistec Picado</span><span class="p">$8.32</span></div><p class="d muted">Rice with sliced beef</p></li><li><div class="row"><span class="n">Chicken Fingers</span><span class="p">$9.36</span></div></li><li><div class="row"><span class="n">Hamburguesa con Papas</span><span class="p">$11.44</span></div><p class="d muted">Hamburger with French fries</p></li></ul></div></div>
+      <p class="menu-src muted">Menu from Plaza Garibaldi's own online ordering page, December 2026. These are the online ordering prices; prices and items may change. A few dishes show no price online: ask when you order.</p>
+    </div>
+  </section>
+
+<!-- SECTION: order (placeholder) -->
+  <section class="section" id="order" data-wire="order" aria-labelledby="order-title">
+    <div class="wrap">
+      <div class="panel">
+        <p class="soon">Online ordering coming soon</p>
+        <h2 id="order-title">Order ahead</h2>
+        <p class="lede">Pick dishes from the menu and build a list. For now, call the restaurant to place it.</p>
+        <form class="form js-order" novalidate>
+          <div class="field wide"><label for="order-item">Choose an item</label><select id="order-item"><optgroup label="Breakfast and starters · Breakfast"><option>Chilaquiles</option><option>Chilaquiles Rancheros (con huevo y bistec)</option><option>Huevos a la Mexicana</option><option>Huevos con Chorizo</option><option>Huevos con Jamón</option><option>Huevos Rancheros</option></optgroup><optgroup label="Breakfast and starters · Antojitos (appetizers)"><option>Choriqueso</option><option>Gorditas</option><option>Hamburger</option><option>Guacamole</option><option>Picaditas</option><option>Huaraches (3)</option><option>Chicharrones (1 lb)</option><option>Nachos con Todo</option><option>Nachos Mexicanos Garibaldi</option><option>Nachos Mixtos</option><option>Pambazos</option><option>Quesadilla (harina)</option><option>Quesadilla Vegetariana</option><option>Quesadilla de Huitlacoche</option><option>Quesadillas a la Plancha (3, maíz)</option><option>Quesabirria (3)</option><option>Quesadillas Fritas (3)</option><option>Sopes (1)</option><option>Sopes (3)</option><option>Tacos Dorados</option><option>Tostadas (3)</option><option>Tostada (1)</option><option>Tostadas de Ceviche</option></optgroup><optgroup label="Breakfast and starters · Ensaladas (salads)"><option>Ensalada de Camarón</option><option>Ensalada de Pollo</option><option>Ensalada Garibaldi</option></optgroup><optgroup label="Breakfast and starters · Tlayudas"><option>Tlayuda</option><option>Tlayuda Mix</option></optgroup><optgroup label="Soups and tacos · Sopas (soups)"><option>Caldo de Camarón</option><option>Caldo de Camarón Ranchero</option><option>Caldo de Pescado</option><option>Caldo de Pollo</option><option>Caldo de Res</option><option>Caldo Tlalpeño</option><option>Pancita de Res</option><option>Pozole</option><option>Sopa de Mariscos</option><option>Sopa de Tortilla</option></optgroup><optgroup label="Soups and tacos · Tacos by the plate"><option>Al Pastor Tacos</option><option>Asada Tacos</option><option>Bistec Tacos</option><option>Bistec con Chorizo Tacos</option><option>Campechano Tacos</option><option>Campesinos Tacos</option><option>Carnitas Tacos</option><option>Cecina Tacos</option><option>Chorizo Tacos</option><option>Cueritos Tacos</option><option>Oreja Tacos</option><option>Pollo Tacos</option><option>Suadero Tacos</option><option>Birria Tacos</option><option>Barbacoa Tacos</option><option>Tripa Tacos</option><option>Lengua Tacos (3)</option><option>Lengua Tacos (4)</option></optgroup><optgroup label="Soups and tacos · Single tacos"><option>Pollo</option><option>Suadero</option><option>Cueritos</option><option>Chorizo</option><option>Al Pastor</option><option>Carnitas</option><option>Asada</option><option>Oreja</option><option>Campechanos</option><option>Campesinos</option><option>Bistec</option><option>Cecina</option><option>Tripa</option><option>Lengua</option><option>Barbacoa</option></optgroup><optgroup label="Tortas and platters · Tortas (sandwiches)"><option>Torta de Bistec</option><option>Carne Enchilada Torta</option><option>Torta de Pastor</option><option>Torta de Pollo</option><option>Chorizo Torta</option><option>Cubana Torta</option><option>Torta de Jamón</option><option>Milanesa Torta</option></optgroup><optgroup label="Tortas and platters · Burritos, chimichangas and enchiladas"><option>Burritos</option><option>Chimichangas</option><option>Enchiladas</option><option>Enchiladas de Camarón</option><option>Enchiladas Suizas</option></optgroup><optgroup label="Tortas and platters · Garibaldi specials"><option>Combinación Garibaldi</option><option>Molcajete</option><option>Paella Mexicana</option><option>Pechuga Rellena</option><option>Super Combinación</option><option>Camarón con Mole</option><option>Tercia Ranchera</option><option>Chicharrones en Salsa</option></optgroup><optgroup label="Tortas and platters · Parrillada and alambres"><option>Parrillada Poblana</option><option>Pollo Alambre</option><option>Res Alambre</option><option>Camarón Alambre</option><option>Mixto Alambre</option></optgroup><optgroup label="Tortas and platters · Fajitas"><option>Fajitas de Pollo</option><option>Fajitas de Res</option><option>Fajitas de Camarón</option><option>Fajitas Vegetarianas</option><option>Fajitas Mixtas</option></optgroup><optgroup label="Tortas and platters · Steak platters"><option>Bistec a la Mexicana</option><option>Bistec en Chipotle</option><option>Bistec en Salsa</option><option>Bistec Encebollado</option><option>Bistec Ranchero</option><option>Carne Asada</option><option>Cecina Ranchera</option></optgroup><optgroup label="Tortas and platters · Chicken platters"><option>Mole</option><option>Pechuga a la Mexicana</option><option>Pechuga Asada</option><option>Pechuga Empanizada</option><option>Pechuga a la Crema con Champiñones</option><option>Pechuga Ranchera</option><option>Pollo a la Brasa</option><option>Pechuga Rellena con Camarones</option></optgroup><optgroup label="Tortas and platters · Pork platters"><option>Carne Enchilada Estilo Garibaldi</option><option>Carnitas con Rajas</option><option>Chuletas</option><option>Chuletas Asadas con Nopal</option><option>Chuletas en Chipotle</option></optgroup><optgroup label="Tortas and platters · Meat by the pound"><option>Carnitas (1 lb)</option><option>Al Pastor (1 lb)</option><option>Surtida (1 lb)</option></optgroup><optgroup label="Mariscos · Mariscos (seafood)"><option>Arroz con Camarones</option><option>Camarones a la Diabla</option><option>Camarones a la Mexicana</option><option>Camarones en Chipotle</option><option>Camarones Rancheros</option><option>Campechana (16 oz)</option><option>Cóctel de Camarón (16 oz)</option><option>Cóctel de Pulpo (16 oz)</option><option>Despertador de Mariscos</option><option>Vuelve a la Vida (16 oz)</option><option>Filete a la Parrilla</option><option>Filete Empanizado</option><option>Mole de Camarón</option><option>Molcajete de Mariscos</option><option>Tumba Puertas</option><option>Ostiones Preparados (6)</option><option>Ostiones Preparados (12)</option><option>Langosta con Camarones a la Mexicana</option><option>Mojarra a la Diabla</option><option>Mojarra a la Macho</option><option>Mojarra Frita</option></optgroup><optgroup label="Sides, sweets and drinks · Side orders"><option>Aguacate</option><option>Guacamole</option><option>Pico de Gallo with chips</option><option>Nopales</option><option>Cebollitas</option><option>Papas</option><option>Papas Fritas</option><option>Chips</option><option>Tortillas</option><option>Orden de Queso</option><option>Orden de Salsa</option><option>Crema</option><option>Orden de Chiles Toreados</option><option>Orden Camarón</option><option>Orden Camarón Ranch</option><option>Chile Relleno</option><option>Orden de Churros (3)</option><option>Arroz</option><option>Frijoles</option><option>Orden de Arroz y Frijoles</option></optgroup><optgroup label="Sides, sweets and drinks · Postres (desserts)"><option>Flan Napolitano</option><option>Pastel Tres Leches</option><option>Plátanos Fritos</option></optgroup><optgroup label="Sides, sweets and drinks · Bebidas (drinks)"><option>Agua Natural</option><option>Café</option><option>Soda de Lata</option><option>Soda Grande</option><option>Sodas Mexicanas</option><option>Licuados</option><option>Aguas Frescas</option></optgroup><optgroup label="Sides, sweets and drinks · Kids"><option>Arroz con Bistec Picado</option><option>Chicken Fingers</option><option>Hamburguesa con Papas</option></optgroup></select></div>
+          <div class="field"><label for="order-qty">How many</label><input id="order-qty" type="number" min="1" max="20" value="1" inputmode="numeric"></div>
+          <div class="field"><button class="btn btn--line js-add" type="button">Add to my list</button></div>
+          <div class="wide">
+            <h3>Your list</h3>
+            <ul class="order-list js-list" aria-live="polite"><li class="js-empty muted">Nothing added yet.</li></ul>
+          </div>
+          <div class="field wide"><button class="btn btn--fill" type="submit">Send order</button></div>
+        </form>
+        <p class="msg" role="status" aria-live="polite" data-msg="Online ordering isn't switched on yet. To order now, please call (732) 455-3994."></p>
+      </div>
+    </div>
+  </section>
+
+<!-- SECTION: photos (own photos from its website) -->
+  <section class="section" id="look" aria-labelledby="look-title">
+    <div class="wrap">
+      <p class="eyebrow">A taste</p>
+      <h2 id="look-title">Plates from the kitchen.</h2>
+      
+      <div class="panels">
+        <figure><img src="images/01.jpg" alt="The Plaza Garibaldi storefront: a red and yellow sign over red-framed glass doors" width="592" height="619" loading="lazy"><figcaption>The storefront</figcaption></figure>
+        <figure><img src="images/02.jpg" alt="A plate of cheese quesadilla, tacos, rice, refried beans and salad with avocado and sour cream" width="765" height="804" loading="lazy"><figcaption>A combination plate</figcaption></figure>
+        <figure><img src="images/03.jpg" alt="A plate of grilled chicken with peppers and onions, rice and black beans" width="900" height="675" loading="lazy"><figcaption>Grilled chicken with rice and beans</figcaption></figure>
+        <figure><img src="images/04.jpg" alt="A platter of grilled steak over lettuce with tomato and avocado slices" width="574" height="499" loading="lazy"><figcaption>Steak with lettuce, tomato and avocado</figcaption></figure>
+      </div>
+      <p class="muted" style="margin-top:14px">Photos from Plaza Garibaldi's own website.</p>
+    </div>
+  </section>
+
+<!-- SECTION: nearby in the directory -->
+  <section class="section" id="nearby" aria-labelledby="nearby-title">
+    <div class="wrap">
+      <p class="eyebrow">Nearby in the directory</p>
+      <h2 id="nearby-title">Next door on Main Street.</h2>
+      <ul class="near"><li><a href="/funky-donkey/"><b>Funky Donkey</b><span>Glass gallery, gifts and collectibles · 404 Main St</span></a></li><li><a href="/triple-spiral/"><b>Triple Spiral</b><span>Records, skate and collectibles · 406 Main St</span></a></li><li><a href="/manx-tailoring/"><b>Manx Tailoring</b><span>Tailoring and alterations · 408 Main St</span></a></li><li><a href="/the-hardware-store-of-asbury-park/"><b>The Hardware Store of Asbury Park</b><span>Hardware, lumber and paint · 428 Main St</span></a></li><li><a href="/cielito-lindo-3/"><b>Cielito Lindo 3</b><span>Mexican restaurant · 1206 Main St</span></a></li></ul>
+    </div>
+  </section>
+
+<!-- SECTION: visit -->
+  <section class="section dark visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap visit__grid">
+      <div class="visit__info">
+        <h2 id="visit-title">Ven a comer.</h2>
+        <div>
+          <h3>Where</h3>
+          <address>420 Main St<br>Asbury Park, NJ 07712</address>
+          <a class="big" href="https://www.google.com/maps/search/?api=1&amp;query=Plaza%20Garibaldi%20420%20Main%20St%20Asbury%20Park%20NJ">Get directions</a>
+        </div>
+        <div>
+          <h3>When</h3>
+          <table class="hours"><caption class="sr">Opening hours</caption><tbody><tr><th scope="row">Every day</th><td>10:00 AM to 10:00 PM</td></tr></tbody></table><p class="muted note" style="margin-top:8px">Hours from the restaurant's website.</p>
+        </div>
+        <div>
+          <h3>Get in touch</h3>
+          <p><a class="big" href="tel:+17324553994">(732) 455-3994</a></p><p class="muted">Pickup and delivery are offered through the restaurant's own online ordering.</p>
+        </div>
+        
+        <p><a class="big" href="https://plazagaribaldi.currentlvl.com/">Official website</a></p>
+      </div>
+      <div class="map">
+        <iframe title="Map showing Plaza Garibaldi, 420 Main St, Asbury Park, NJ 07712" src="https://www.google.com/maps?q=Plaza%20Garibaldi%20420%20Main%20St%20Asbury%20Park%20NJ&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- SECTION: footer -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__in">
+      <div>
+        <p class="foot__name">Plaza Garibaldi</p>
+        <p>Mexican restaurant at 420 Main St, Asbury Park.</p>
+      </div>
+      <nav aria-label="Social and links"><a href="https://plazagaribaldi.currentlvl.com/">Official website</a></nav>
+    </div>
+    <div class="foot__credit"><a class="aa-credit" href="/directory/"><img src="images/art-alive-logo.png" alt="" width="76" height="36"><span>Part of the Asbury Park Directory by Art Alive Studios</span></a></div>
+  </div>
+</footer>
+<script>
+/* === WIRING: set mode to "live" to send these buttons to the owner's own pages === */
+const WIRE = { mode: "placeholder", live: {"order": "https://order.spoton.com/so-plaza-garibaldi-27892/asbury-park-nj/69d6a2d73589b2cfe56bbfb8", "reserve": "", "tickets": ""} };
+
+(function () {
+  if (WIRE.mode === "live") {
+    Object.keys(WIRE.live).forEach(function (key) {
+      var url = WIRE.live[key];
+      if (!url) return;
+      document.querySelectorAll('[data-wire-btn="' + key + '"]').forEach(function (a) { a.setAttribute("href", url); });
+      document.querySelectorAll('[data-wire="' + key + '"]').forEach(function (p) { p.hidden = true; });
+    });
+  }
+
+  /* menu tabs */
+  document.querySelectorAll('[role="tablist"]').forEach(function (list) {
+    var tabs = Array.prototype.slice.call(list.querySelectorAll('[role="tab"]'));
+    function show(t) {
+      tabs.forEach(function (x) {
+        var on = x === t;
+        x.setAttribute("aria-selected", on ? "true" : "false");
+        x.tabIndex = on ? 0 : -1;
+        document.getElementById(x.getAttribute("aria-controls")).hidden = !on;
+      });
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener("click", function () { show(t); });
+      t.addEventListener("keydown", function (e) {
+        var n = null;
+        if (e.key === "ArrowRight") n = tabs[(i + 1) % tabs.length];
+        if (e.key === "ArrowLeft") n = tabs[(i - 1 + tabs.length) % tabs.length];
+        if (n) { e.preventDefault(); n.focus(); show(n); }
+      });
+    });
+    show(tabs[0]);
+  });
+
+  /* placeholder forms: never send anything */
+  function say(form) {
+    var msg = form.parentNode.querySelector(".msg");
+    if (msg) msg.textContent = msg.getAttribute("data-msg");
+  }
+  document.querySelectorAll("form.js-hold").forEach(function (f) {
+    f.addEventListener("submit", function (e) { e.preventDefault(); say(f); });
+  });
+
+  /* order list builder */
+  document.querySelectorAll("form.js-order").forEach(function (f) {
+    var list = f.querySelector(".js-list"), empty = f.querySelector(".js-empty");
+    f.querySelector(".js-add").addEventListener("click", function () {
+      var item = f.querySelector("select").value;
+      var qty = Math.max(1, Math.min(20, parseInt(f.querySelector('input[type="number"]').value, 10) || 1));
+      var li = document.createElement("li");
+      var span = document.createElement("span");
+      span.textContent = qty + " × " + item;
+      var b = document.createElement("button");
+      b.type = "button";
+      b.textContent = "Remove";
+      b.setAttribute("aria-label", "Remove " + item);
+      b.addEventListener("click", function () { li.remove(); if (!list.querySelector("li:not(.js-empty)")) empty.hidden = false; });
+      li.appendChild(span); li.appendChild(b);
+      list.appendChild(li);
+      empty.hidden = true;
+    });
+    f.addEventListener("submit", function (e) { e.preventDefault(); say(f); });
+  });
+
+})();
+</script>
+</body>
+</html>

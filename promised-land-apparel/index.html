@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Promised Land Apparel · Asbury Park boardwalk apparel</title>
+<meta name="description" content="Promised Land Apparel makes made-to-order clothing with over 100 Asbury Park designs, plus beach-day needs, in the Fifth Avenue Pavilion on the Asbury Park boardwalk. Open every summer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- FONTS: change the font families here and in the THEME block -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Archivo:wght@400;600;700&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ClothingStore",
+  "name": "Promised Land Apparel",
+  "description": "Made-to-order Asbury Park apparel and beach-day needs on the boardwalk, open every summer.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1200 Ocean Ave, Unit 503",
+    "addressLocality": "Asbury Park",
+    "addressRegion": "NJ",
+    "postalCode": "07712",
+    "addressCountry": "US"
+  },
+  "url": "https://www.promisedland.world/"
+}
+</script>
+<style>
+:root {
+  /* === THEME: colours, fonts, sizes. Edit here === */
+  --text:18px;
+  --max:1180px;
+  --gutter:22px;
+  --space:84px;
+  --h1-max:92px;
+  --h2-max:60px;
+  --focus:#B23F17;
+  --ph-bg:#FFF1C9;
+  --ph-ink:#3B2C00;
+  --field-bg:#FFFFFF;
+  --radius:0;
+  --radius-lg:0;
+  --head-weight:400;
+  --brand-size:28px;
+  --brand-track:.04em;
+  --em-style:normal;
+  --bg:#F3EFE6;
+  --surface:#FBF9F4;
+  --ink:#14213D;
+  --muted:#45495A;
+  --accent:#B23F17;
+  --accent-deep:#8A3010;
+  --accent-ink:#FFFFFF;
+  --accent-text:#A63A14;
+  --dark:#14213D;
+  --dark-2:#1F2E52;
+  --dark-line:#3E4F78;
+  --on-dark:#F3EFE6;
+  --on-dark-muted:#CBD0DC;
+  --on-dark-accent:#F4A259;
+  --head-bg:#F3EFE6;
+  --head-ink:#14213D;
+  --head-hover:#E5DFD1;
+  --head-border:4px solid #14213D;
+  --menu-line:#D8D1C1;
+  --press-rule:#B23F17;
+  --map-line:#14213D;
+  --card-border:2px solid #14213D;
+  --font-head:'Archivo Black', 'Arial Black', sans-serif;
+  --font-body:'Archivo', system-ui, sans-serif;
+  --sand:#E9D8B4;
+  --link:#A63A14;
+  --foot-bg:#14213D;
+  --foot-ink:#F3EFE6;
+  --tab-line:#14213D;
+  --tab-ink:#14213D;
+  --tab-on-bg:#14213D;
+  --tab-on-ink:#F3EFE6;
+  --menu-rule:#14213D;
+  --field-ink:#14213D;
+  --field-line:#45495A;
+  /* directory banner + Art Alive credit (fixed by spec) */
+  --aa-band:#15191F; --aa-text:#F2F1EE; --aa-gold:#FFD27A; --aa-paper:#FFFFFF; --aa-ink:#111111;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:var(--text);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--font-head);line-height:1.08;margin:0;font-weight:var(--head-weight)}
+p{margin:0}
+a{color:var(--link)}
+a:hover{color:var(--ink)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+.skip{position:absolute;left:12px;top:-140px;z-index:100;background:var(--aa-paper);color:var(--aa-ink);padding:12px 18px;border-radius:8px;font-weight:700;font-size:18px;text-decoration:none;border:3px solid var(--aa-ink)}
+.skip:focus{top:12px}
+/* directory banner */
+.dirbar{background:var(--aa-band);color:var(--aa-text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.45;font-weight:500}
+.dirbar__in{max-width:1200px;margin:0 auto;padding:6px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 18px;text-align:center}
+.dirbar img{height:36px;width:auto;display:block}
+.dirbar a{color:var(--aa-gold);font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+.dirbar a:hover{color:var(--aa-paper)}
+.dirbar a:focus-visible,.aa-credit:focus-visible{outline:3px solid var(--aa-gold);outline-offset:3px}
+.aa-credit{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;min-height:44px;padding:6px 14px 6px 6px;border-radius:10px;background:var(--aa-band);color:var(--aa-text);text-decoration:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;font-weight:600;line-height:1.3}
+.aa-credit:hover{color:var(--aa-paper)}
+.aa-credit img{height:36px;width:auto;display:block;border-radius:6px}
+/* shared bits */
+.eyebrow{font-size:17px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border-radius:var(--radius);font-weight:700;font-size:19px;text-decoration:none;border:3px solid var(--accent);font-family:var(--font-body);cursor:pointer;line-height:1.2}
+.btn--fill{background:var(--accent);color:var(--accent-ink)}
+.btn--fill:hover{background:var(--accent-deep);border-color:var(--accent-deep);color:var(--accent-ink)}
+.btn--line{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn--line:hover{background:var(--surface);color:var(--ink)}
+.dark .btn--line{color:var(--on-dark);border-color:var(--on-dark)}
+.dark .btn--line:hover{background:var(--dark-2);color:var(--on-dark)}
+.ph{display:inline-block;background:var(--ph-bg);color:var(--ph-ink);border:2px dashed var(--ph-ink);font-weight:700;padding:2px 10px;border-radius:6px;font-style:normal}
+.section{padding:var(--space) 0}
+.section h2{font-size:clamp(36px,5vw,var(--h2-max));margin:10px 0 16px}
+.lede{font-size:21px;max-width:40em}
+.dark{background:var(--dark);color:var(--on-dark)}
+.dark .eyebrow{color:var(--on-dark-accent)}
+.dark h2,.dark h3{color:var(--on-dark)}
+.dark a{color:var(--on-dark)}
+.dark a:hover{color:var(--on-dark-accent)}
+.dark :focus-visible{outline-color:var(--on-dark-accent)}
+.muted{color:var(--muted)}
+.dark .muted{color:var(--on-dark-muted)}
+/* header */
+.head{background:var(--head-bg);color:var(--head-ink);border-bottom:var(--head-border)}
+.head .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:14px;padding-bottom:14px}
+.brand{display:inline-flex;flex-direction:column;text-decoration:none;color:var(--head-ink);min-height:48px;justify-content:center;line-height:1}
+.brand b{font-family:var(--font-head);font-weight:var(--head-weight);font-size:var(--brand-size);letter-spacing:var(--brand-track)}
+.brand small{font-size:15px;font-weight:700;letter-spacing:.18em;margin-top:6px;text-transform:uppercase}
+.head nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.head nav a{color:var(--head-ink);text-decoration:none;font-weight:700;font-size:18px;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:var(--radius)}
+.head nav a:hover{background:var(--head-hover);color:var(--head-ink)}
+.head nav .btn{margin-left:6px;min-height:48px;padding:10px 18px;font-size:18px;color:var(--accent-ink)}
+.head nav .btn:hover{background:var(--accent-deep);color:var(--accent-ink)}
+/* hero */
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:44px;padding:60px 0 80px}
+.hero__text{flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:22px}
+.hero h1{font-size:clamp(46px,7vw,var(--h1-max));line-height:1}
+.hero h1 em{font-style:var(--em-style);color:var(--accent-text)}
+.hero__lede{font-size:22px;line-height:1.5;max-width:32em}
+.actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.hero__art{flex:1 1 340px;max-width:500px;min-width:0}
+.hero__art svg{width:100%;height:auto;display:block}
+/* cards / facts */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.card{background:var(--surface);border:var(--card-border);border-radius:var(--radius-lg);padding:24px;display:flex;flex-direction:column;gap:8px}
+.card h3{font-size:26px}
+.dark .card{background:var(--dark-2);border-color:var(--dark-line)}
+/* menu */
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 8px}
+.tabs button{font:inherit;font-weight:700;font-size:19px;min-height:48px;padding:8px 20px;border-radius:999px;border:2px solid var(--tab-line);background:transparent;color:var(--tab-ink);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--tab-on-bg);color:var(--tab-on-ink);border-color:var(--tab-on-bg)}
+.menu-panel{padding-top:16px}
+.menu-panel>h3{font-size:32px;margin:6px 0 4px}
+.menu-sec{margin-top:30px}
+.menu-sec h4{font-family:var(--font-head);font-weight:var(--head-weight);font-size:26px;margin:0 0 4px;padding-bottom:8px;border-bottom:2px solid var(--menu-rule)}
+.menu-sec .secnote{margin:8px 0 0}
+.menu-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));column-gap:44px}
+.menu-list li{padding:14px 0;border-bottom:1px solid var(--menu-line)}
+.menu-list .row{display:flex;justify-content:space-between;align-items:baseline;gap:14px}
+.menu-list .n{font-weight:700;font-size:19px}
+.menu-list .p{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.menu-list .d{font-size:17px;margin-top:2px}
+.menu-list .t{font-size:17px;font-weight:700;letter-spacing:.06em;color:var(--accent-text);margin-top:2px}
+.dark .menu-list .t{color:var(--on-dark-accent)}
+.menu-src{margin-top:30px;font-size:17px}
+.missing{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:14px 0 0}
+.missing li{border:2px dashed var(--menu-rule);border-radius:999px;padding:8px 16px;font-weight:700}
+/* panels (order, reserve, gift) */
+.panel{background:var(--surface);border:var(--card-border);border-radius:var(--radius-lg);padding:clamp(20px,4vw,40px)}
+.dark .panel{background:var(--dark-2);border-color:var(--dark-line)}
+.soon{display:inline-block;font-weight:700;font-size:17px;letter-spacing:.08em;text-transform:uppercase;background:var(--ph-bg);color:var(--ph-ink);padding:6px 12px;border-radius:6px;margin-bottom:12px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin-top:20px;align-items:end}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-weight:700;font-size:18px}
+.field input,.field select{font:inherit;font-size:18px;min-height:50px;padding:8px 12px;border:2px solid var(--field-line);border-radius:var(--radius);background:var(--field-bg);color:var(--field-ink);width:100%}
+.form .wide{grid-column:1/-1}
+.msg{margin-top:16px;font-weight:700;font-size:19px}
+.msg:empty{display:none}
+.msg:not(:empty){padding:14px 18px;border-radius:var(--radius);background:var(--ph-bg);color:var(--ph-ink)}
+.order-list{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.order-list li{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 0;border-bottom:1px solid var(--menu-line)}
+.order-list button{font:inherit;font-size:17px;font-weight:700;min-height:44px;padding:6px 14px;border-radius:var(--radius);border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+/* gallery panels */
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px}
+.panels figure{margin:0;display:flex;flex-direction:column;gap:10px}
+.panels svg{width:100%;height:auto;display:block;border-radius:var(--radius-lg)}
+.panels figcaption{font-size:17px}
+/* press */
+.press-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px}
+.press-list li{border-top:4px solid var(--press-rule);padding-top:16px;display:flex;flex-direction:column;gap:6px}
+.press-list .src{font-size:17px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-text)}
+.press-list .title{font-family:var(--font-head);font-size:24px;line-height:1.25}
+/* visit */
+.visit__grid{display:flex;flex-wrap:wrap;gap:40px}
+.visit__info{flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:26px}
+.visit h3{font-size:24px;margin-bottom:6px}
+.visit address{font-style:normal;font-size:20px}
+.visit .big{font-weight:700;font-size:21px;display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+.hours{border-collapse:collapse;font-size:19px}
+.hours th{text-align:left;font-weight:700;padding:4px 18px 4px 0;vertical-align:top}
+.hours td{padding:4px 0}
+.map{flex:1 1 420px;min-width:0;min-height:380px;border:3px solid var(--map-line);border-radius:var(--radius-lg);overflow:hidden}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+/* footer */
+.foot{background:var(--foot-bg);color:var(--foot-ink);padding:48px 0 40px}
+.foot__in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:24px}
+.foot__name{font-family:var(--font-head);font-weight:var(--head-weight);font-size:30px}
+.foot a{color:var(--foot-ink)}
+.foot nav{display:flex;flex-wrap:wrap;gap:6px}
+.foot nav a{font-weight:700;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px}
+.foot__credit{margin-top:30px}
+@media (max-width:560px){.head nav{width:100%}.head nav .btn{margin-left:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none !important;transition:none !important}}
+
+/* === Business-specific styling === */
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+.nearby{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.nearby a{display:flex;flex-direction:column;gap:4px;min-height:44px;padding:18px 20px;border:var(--card-border);border-radius:var(--radius-lg);background:var(--surface);color:var(--ink);text-decoration:none}
+.nearby a:hover{background:var(--bg);color:var(--ink)}
+.nearby b{font-family:var(--font-head);font-weight:var(--head-weight);font-size:24px;line-height:1.15;color:var(--accent-text)}
+.nearby span{font-size:17px;color:var(--muted)}
+.field textarea{font:inherit;font-size:18px;padding:8px 12px;border:2px solid var(--field-line);border-radius:var(--radius);background:var(--field-bg);color:var(--field-ink);width:100%}
+.happen{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px}
+.happen li{background:var(--surface);border:var(--card-border);border-radius:var(--radius-lg);padding:20px}
+.happen b{display:block;font-family:var(--font-head);font-weight:var(--head-weight);font-size:24px;margin-bottom:4px;line-height:1.2}
+.happen span{font-weight:700;color:var(--accent-text)}
+.menu-sec h3{font-family:var(--font-head);font-weight:var(--head-weight);font-size:26px;margin:0 0 4px;padding-bottom:8px;border-bottom:2px solid var(--menu-rule)}
+
+.head .brand small{color:var(--accent-text)}
+.hero h1{text-transform:uppercase;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--accent-text);display:block}
+.hero__art svg{border:3px solid var(--ink)}
+.styles{list-style:none;margin:24px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:12px}
+.styles li{border:2px solid var(--on-dark);padding:10px 18px;font-weight:700;font-size:19px}
+.steps{list-style:none;counter-reset:s;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px}
+.steps li{counter-increment:s;background:var(--surface);border:var(--card-border);padding:22px;display:flex;flex-direction:column;gap:6px}
+.steps li::before{content:counter(s,decimal-leading-zero);font-family:var(--font-head);font-size:40px;color:var(--accent-text);line-height:1}
+.steps b{font-family:var(--font-head);font-weight:400;font-size:22px}
+
+
+/* site additions Dec 12 */
+.styles .price{display:block;font-size:17px;opacity:.9;font-weight:400}
+.price-note{margin-top:18px;font-size:17px}
+.extra{margin-top:34px;max-width:760px}
+.extra h3{margin:22px 0 6px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<!-- SECTION: directory banner -->
+<div class="dirbar" role="region" aria-label="About this page">
+  <div class="dirbar__in">
+    <img src="images/art-alive-logo.png" alt="Art Alive Studios" width="76" height="36">
+    <p>Asbury Park Directory by Art Alive Studios<!-- CLAIM --> · Is this your business? <a href="tel:+17329171775">Claim this page: 732-917-1775</a><!-- /CLAIM --></p>
+    <a href="/directory/">See the full directory</a>
+  </div>
+</div>
+<!-- SECTION: header -->
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href="#main"><b>PROMISED LAND</b><small>Apparel · Asbury Park Boardwalk</small></a>
+    <nav aria-label="Main">
+      <a href="#styles">Styles</a>
+      <a href="#how">Made to order</a>
+      <a href="#beach">Beach day</a>
+      <a href="#visit">Visit</a>
+      <a class="btn btn--fill" href="#shop" data-wire-btn="shop">Shop</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<!-- SECTION: hero -->
+  <div class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <p class="eyebrow">Destination apparel since 1984</p>
+        <h1 id="hero-title">Wear the place <em>you love.</em></h1>
+        <p class="hero__lede">A family trade started in 1984, on the Asbury Park boardwalk since 2012. Made-to-order apparel with over 100 Asbury Park designs, in the Fifth Avenue Pavilion, open every summer.</p>
+        <div class="actions">
+          <a class="btn btn--fill" href="#shop" data-wire-btn="shop">Shop the designs</a>
+          <a class="btn btn--line" href="#visit">Find the shop</a>
+        </div>
+      </div>
+      <div class="hero__art"><svg viewBox="0 0 480 480" aria-hidden="true" focusable="false">
+  <rect width="480" height="480" fill="#E9D8B4"/>
+  <!-- sun and sea, screen-print style -->
+  <circle cx="240" cy="210" r="120" fill="#F4A259"/>
+  <g fill="#E9D8B4"><rect x="100" y="200" width="280" height="10"/><rect x="100" y="226" width="280" height="12"/><rect x="100" y="254" width="280" height="14"/><rect x="100" y="284" width="280" height="16"/></g>
+  <rect x="0" y="300" width="480" height="180" fill="#14213D"/>
+  <path d="M0 300 q30 -16 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0" fill="#14213D"/>
+  <!-- a tee on the line -->
+  <path d="M164 330 l40 -26 h72 l40 26 l-18 30 l-18 -10 v100 h-80 v-100 l-18 10z" fill="#F3EFE6" stroke="#B23F17" stroke-width="4"/>
+  <circle cx="240" cy="372" r="22" fill="#F4A259"/>
+  <path d="M220 382 h40 M224 390 h32" stroke="#14213D" stroke-width="4"/>
+  <text x="240" y="92" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="34" letter-spacing="4" fill="#14213D">PROMISED LAND</text>
+</svg></div>
+    </section>
+  </div>
+
+<!-- SECTION: styles -->
+  <section class="section dark" id="styles" aria-labelledby="styles-title">
+    <div class="wrap">
+      <p class="eyebrow">Pick your style</p>
+      <h2 id="styles-title">Hoodies to hats.</h2>
+      <p class="lede">The styles they make, plus a few things to carry home.</p>
+      <ul class="styles"><li>Hoodies <span class="price">$69</span></li><li>Crewnecks <span class="price">$69</span></li><li>Cropped crews <span class="price">$44.99</span></li><li>Longsleeves <span class="price">$34.99</span></li><li>T-shirts <span class="price">$29.99</span></li><li>Cropped tees <span class="price">$29.99</span></li><li>Tank tops <span class="price">$29.99</span></li><li>Trucker hats <span class="price">$34</span></li><li>Mugs <span class="price">$24</span></li><li>Tote bags <span class="price">$28</span></li></ul>
+      <p class="price-note">Online prices from Promised Land's website, December 2026. Sleeve prints are included free. Prices and items may change, and boardwalk prices may differ.</p>
+    </div>
+  </section>
+
+<!-- SECTION: made to order -->
+  <section class="section" id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <p class="eyebrow">Made to order</p>
+      <h2 id="how-title">Your design, your style.</h2>
+      <ol class="steps">
+        <li><b>Choose a design</b><span>Over 100 Asbury Park designs to pick from.</span></li>
+        <li><b>Choose a style</b><span>Hoodie, crewneck, tee, tank and more.</span></li>
+        <li><b>Made for you</b><span>Your piece is made to order.</span></li>
+      </ol>
+      <div class="extra">
+        <h3>Asbury Park designs online now</h3>
+        <p>Hibiscus Red, the Jersey Shore Shark and the Kitten Club line, which comes as tees, hoodies, crewnecks, cropped crews, longsleeves, mugs, trucker hats and totes.</p>
+        <h3>More cities</h3>
+        <p>The brand also makes designs for Austin, Denver, Miami and New York City. Its line: original designs for every city you love.</p>
+        <h3>Ordering online</h3>
+        <p>Free US shipping on orders over $100, and 30-day returns, as listed on the brand's website.</p>
+      </div>
+    </div>
+  </section>
+
+<!-- SECTION: beach day -->
+  <section class="section dark" id="beach" aria-labelledby="beach-title">
+    <div class="wrap">
+      <p class="eyebrow">Heading to the sand?</p>
+      <h2 id="beach-title">Beach-day needs, too.</h2>
+      <div class="grid" style="margin-top:24px">
+        <div class="card"><h3>Chairs</h3><p>Beach chairs for the day.</p></div>
+        <div class="card"><h3>Blankets</h3><p>Beach blankets to spread out.</p></div>
+        <div class="card"><h3>Sun care</h3><p>Sunscreen and sunglasses.</p></div>
+      </div>
+    </div>
+  </section>
+
+<!-- SECTION: shop (placeholder) -->
+  <section class="section" id="shop" data-wire="shop" aria-labelledby="shop-title">
+    <div class="wrap">
+      <div class="panel">
+        <p class="soon">Online shop coming soon</p>
+        <h2 id="shop-title">Shop Promised Land</h2>
+        <p class="lede">Tell us the style, size and design. When the online shop is switched on here, this is where it will go.</p>
+        <form class="form js-hold" novalidate>
+          <div class="field"><label for="s-style">Style</label><select id="s-style"><option>Hoodies</option><option>Crewnecks</option><option>Cropped crews</option><option>Longsleeves</option><option>T-shirts</option><option>Cropped tees</option><option>Tank tops</option><option>Trucker hats</option><option>Mugs</option><option>Tote bags</option></select></div><div class="field"><label for="s-size">Size</label><input id="s-size" type="text"></div><div class="field wide"><label for="s-design">Design you liked</label><input id="s-design" type="text"></div><div class="field"><label for="s-qty">How many</label><input id="s-qty" type="number" min="1" max="20" value="1" inputmode="numeric"></div><div class="field"><label for="s-name">Your name</label><input id="s-name" type="text" autocomplete="name"></div><div class="field"><label for="s-phone">Phone</label><input id="s-phone" type="tel" autocomplete="tel"></div>
+          <div class="field"><button class="btn btn--fill" type="submit">Choose this</button></div>
+        </form>
+        <p class="msg" role="status" aria-live="polite" data-msg="The online shop isn&#x27;t switched on here yet. To buy now, please visit the shop on the boardwalk in summer."></p>
+      </div>
+    </div>
+  </section>
+
+<!-- SECTION: press -->
+  <section class="section" id="press" aria-labelledby="press-title">
+    <div class="wrap">
+      <p class="eyebrow">In the press</p>
+      <h2 id="press-title">What others have said.</h2>
+      <ul class="press-list"><li><p class="src">The Local Girl · May 2025</p><p class="title">“New to the Asbury Park Boardwalk This Summer”</p></li></ul>
+    </div>
+  </section>
+
+<!-- SECTION: photos (designed panels until the owner says yes) -->
+  <section class="section" id="look" aria-labelledby="look-title">
+    <div class="wrap">
+      <p class="eyebrow">A look around</p>
+      <h2 id="look-title">Prints, sun and sand.</h2>
+      
+      <div class="panels"><figure><svg viewBox="0 0 400 300" aria-hidden="true" focusable="false"><rect width="400" height="300" fill="#E9D8B4"/><g transform="translate(70 60)"><path d="M0 34 l46 -34 h76 l46 34 l-22 30 l-18 -10 v126 h-88 v-126 l-18 10z" fill="#14213D"/><text x="84" y="110" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="18" fill="#F4A259">ASBURY</text><text x="84" y="134" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="18" fill="#F3EFE6">PARK</text></g><g transform="translate(250 90)"><rect width="90" height="110" fill="#B23F17"/><path d="M0 0 h90 v18 h-90z" fill="#8A3010"/></g></svg><figcaption>Made-to-order Asbury Park designs</figcaption></figure><figure><svg viewBox="0 0 400 300" aria-hidden="true" focusable="false"><rect width="400" height="300" fill="#F3EFE6"/><path d="M60 240 L120 120 L180 240" fill="none" stroke="#B23F17" stroke-width="8"/><path d="M40 240 h320" stroke="#14213D" stroke-width="6"/><path d="M220 240 c0 -60 120 -60 120 0 z" fill="#2E6F95"/><path d="M280 180 v60" stroke="#14213D" stroke-width="5"/><rect x="200" y="226" width="60" height="14" fill="#F4A259"/><circle cx="330" cy="70" r="30" fill="#F4A259"/></svg><figcaption>Chairs, blankets and beach-day needs</figcaption></figure><figure><svg viewBox="0 0 400 300" aria-hidden="true" focusable="false"><rect width="400" height="300" fill="#F4A259"/><g fill="#F3EFE6" stroke="#14213D" stroke-width="4"><rect x="60" y="90" width="80" height="120"/><rect x="160" y="90" width="80" height="120"/><rect x="260" y="90" width="80" height="120"/></g><g font-family="Archivo Black, sans-serif" font-size="15" text-anchor="middle" fill="#14213D"><text x="100" y="240">HOODIE</text><text x="200" y="240">CREW</text><text x="300" y="240">TEE</text></g><path d="M80 130 h40 M180 130 h40 M280 130 h40" stroke="#B23F17" stroke-width="8"/></svg><figcaption>Hoodies, crews and tees</figcaption></figure></div>
+    </div>
+  </section>
+
+<!-- SECTION: nearby in the directory -->
+  <section class="section" id="nearby" aria-labelledby="nearby-title">
+    <div class="wrap">
+      <p class="eyebrow">Neighbours</p>
+      <h2 id="nearby-title">Also in and around the pavilion</h2>
+      <ul class="nearby"><li><a href="/fun-house-ocean-ave/"><b>Fun House Ocean Ave</b><span>Souvenirs and local-art tees, same pavilion</span></a></li><li><a href="/its-squishy/"><b>It’s Squishy</b><span>Squishy toys, same pavilion</span></a></li><li><a href="/playa-bowls-boardwalk/"><b>Playa Bowls Boardwalk</b><span>Smoothie bowls, same pavilion</span></a></li><li><a href="/asbury-park-beach/"><b>Asbury Park Beach</b><span>Right outside the door</span></a></li><li><a href="/iron-whale/"><b>Iron Whale</b><span>Seafood and tacos in the pavilion</span></a></li></ul>
+    </div>
+  </section>
+
+<!-- SECTION: visit -->
+  <section class="section dark visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap visit__grid">
+      <div class="visit__info">
+        <h2 id="visit-title">In the Fifth Avenue Pavilion.</h2>
+        <div>
+          <h3>Where</h3>
+          <address>Fifth Avenue Pavilion, 1200 Ocean Ave, Unit 503<br>Asbury Park, NJ 07712</address>
+          <a class="big" href="https://www.google.com/maps/search/?api=1&amp;query=Promised%20Land%20Apparel%201200%20Ocean%20Ave%20Asbury%20Park%20NJ">Get directions</a>
+        </div>
+        <div>
+          <h3>When</h3>
+          <p>Open every summer.</p><p style="margin-top:8px"><span class="ph">[CONFIRM HOURS]</span></p>
+        </div>
+        <div>
+          <h3>Get in touch</h3>
+          <p class="muted">No phone number is published. <span class="ph">[CONFIRM PHONE]</span></p>
+        </div>
+        
+        <p><a class="big" href="https://www.promisedland.world/">Official website</a></p>
+      </div>
+      <div class="map">
+        <iframe title="Map showing Promised Land Apparel, Fifth Avenue Pavilion, 1200 Ocean Ave, Unit 503, Asbury Park, NJ 07712" src="https://www.google.com/maps?q=Promised%20Land%20Apparel%201200%20Ocean%20Ave%20Asbury%20Park%20NJ&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- SECTION: footer -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__in">
+      <div>
+        <p class="foot__name">PROMISED LAND</p>
+        <p>Destination apparel on the Asbury Park boardwalk, open every summer.</p>
+      </div>
+      <nav aria-label="Social and links"><a href="https://www.instagram.com/promisedland.world/">Instagram</a><a href="https://www.promisedland.world/">Official website</a></nav>
+    </div>
+    <div class="foot__credit"><a class="aa-credit" href="/directory/"><img src="images/art-alive-logo.png" alt="" width="76" height="36"><span>Part of the Asbury Park Directory by Art Alive Studios</span></a></div>
+  </div>
+</footer>
+<script>
+/* === WIRING: set mode to "live" to send these buttons to the owner's own pages === */
+const WIRE = { mode: "placeholder", live: {"shop": "https://www.promisedland.world/"} };
+
+(function () {
+  if (WIRE.mode === "live") {
+    Object.keys(WIRE.live).forEach(function (key) {
+      var url = WIRE.live[key];
+      if (!url) return;
+      document.querySelectorAll('[data-wire-btn="' + key + '"]').forEach(function (a) { a.setAttribute("href", url); });
+      document.querySelectorAll('[data-wire="' + key + '"]').forEach(function (p) { p.hidden = true; });
+    });
+  }
+
+  /* menu tabs */
+  document.querySelectorAll('[role="tablist"]').forEach(function (list) {
+    var tabs = Array.prototype.slice.call(list.querySelectorAll('[role="tab"]'));
+    function show(t) {
+      tabs.forEach(function (x) {
+        var on = x === t;
+        x.setAttribute("aria-selected", on ? "true" : "false");
+        x.tabIndex = on ? 0 : -1;
+        document.getElementById(x.getAttribute("aria-controls")).hidden = !on;
+      });
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener("click", function () { show(t); });
+      t.addEventListener("keydown", function (e) {
+        var n = null;
+        if (e.key === "ArrowRight") n = tabs[(i + 1) % tabs.length];
+        if (e.key === "ArrowLeft") n = tabs[(i - 1 + tabs.length) % tabs.length];
+        if (n) { e.preventDefault(); n.focus(); show(n); }
+      });
+    });
+    show(tabs[0]);
+  });
+
+  /* placeholder forms: never send anything */
+  function say(form) {
+    var msg = form.parentNode.querySelector(".msg");
+    if (msg) msg.textContent = msg.getAttribute("data-msg");
+  }
+  document.querySelectorAll("form.js-hold").forEach(function (f) {
+    f.addEventListener("submit", function (e) { e.preventDefault(); say(f); });
+  });
+
+  /* order list builder */
+  document.querySelectorAll("form.js-order").forEach(function (f) {
+    var list = f.querySelector(".js-list"), empty = f.querySelector(".js-empty");
+    f.querySelector(".js-add").addEventListener("click", function () {
+      var item = f.querySelector("select").value;
+      var qty = Math.max(1, Math.min(20, parseInt(f.querySelector('input[type="number"]').value, 10) || 1));
+      var li = document.createElement("li");
+      var span = document.createElement("span");
+      span.textContent = qty + " × " + item;
+      var b = document.createElement("button");
+      b.type = "button";
+      b.textContent = "Remove";
+      b.setAttribute("aria-label", "Remove " + item);
+      b.addEventListener("click", function () { li.remove(); if (!list.querySelector("li:not(.js-empty)")) empty.hidden = false; });
+      li.appendChild(span); li.appendChild(b);
+      list.appendChild(li);
+      empty.hidden = true;
+    });
+    f.addEventListener("submit", function (e) { e.preventDefault(); say(f); });
+  });
+
+})();
+</script>
+</body>
+</html>

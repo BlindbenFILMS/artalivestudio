@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Dark City Distro · Clothing on Monroe Ave, Asbury Park</title>
+<meta name="description" content="Dark City Distro is a clothing shop at 810 Monroe Ave, Asbury Park, NJ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- FONTS: change the font families here and in the THEME block -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Archivo:wght@400;700&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ClothingStore",
+  "name": "Dark City Distro",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "810 Monroe Ave",
+    "addressLocality": "Asbury Park",
+    "addressRegion": "NJ",
+    "postalCode": "07712",
+    "addressCountry": "US"
+  }
+}
+</script>
+<style>
+:root {
+  /* === THEME: colours, fonts, sizes. Edit here === */
+  --text:18px;
+  --max:1180px;
+  --gutter:22px;
+  --space:84px;
+  --h1-max:92px;
+  --h2-max:60px;
+  --bg:#F4F1EA;
+  --surface:#FFFFFF;
+  --ink:#121212;
+  --muted:#4A4A4A;
+  --link:#A3102A;
+  --accent:#B3122E;
+  --accent-deep:#8A0E23;
+  --accent-ink:#FFFFFF;
+  --accent-text:#A3102A;
+  --dark:#121212;
+  --dark-2:#1F1F1F;
+  --dark-line:#4A4A4A;
+  --on-dark:#F4F1EA;
+  --on-dark-muted:#CFCFCF;
+  --on-dark-accent:#FF8A9C;
+  --focus:#A3102A;
+  --ph-bg:#FFE9A8;
+  --ph-ink:#3B2C00;
+  --head-bg:#F4F1EA;
+  --head-ink:#121212;
+  --head-hover:#E4DED2;
+  --head-border:3px solid #121212;
+  --foot-bg:#121212;
+  --foot-ink:#F4F1EA;
+  --tab-line:#121212;
+  --tab-ink:#121212;
+  --tab-on-bg:#121212;
+  --tab-on-ink:#F4F1EA;
+  --menu-rule:#A3102A;
+  --menu-line:#4A4A4A;
+  --press-rule:#A3102A;
+  --map-line:#FF8A9C;
+  --field-bg:#FFFFFF;
+  --field-ink:#121212;
+  --field-line:#4A4A4A;
+  --card-border:2px solid #121212;
+  --radius:0;
+  --radius-lg:0;
+  --font-head:'Anton', Impact, sans-serif;
+  --font-body:'Archivo', system-ui, sans-serif;
+  --head-weight:400;
+  --brand-size:34px;
+  --brand-track:.04em;
+  --em-style:normal;
+  /* directory banner + Art Alive credit (fixed by spec) */
+  --aa-band:#15191F; --aa-text:#F2F1EE; --aa-gold:#FFD27A; --aa-paper:#FFFFFF; --aa-ink:#111111;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:var(--text);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--font-head);line-height:1.08;margin:0;font-weight:var(--head-weight)}
+p{margin:0}
+a{color:var(--link)}
+a:hover{color:var(--ink)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+.skip{position:absolute;left:12px;top:-140px;z-index:100;background:var(--aa-paper);color:var(--aa-ink);padding:12px 18px;border-radius:8px;font-weight:700;font-size:18px;text-decoration:none;border:3px solid var(--aa-ink)}
+.skip:focus{top:12px}
+/* directory banner */
+.dirbar{background:var(--aa-band);color:var(--aa-text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.45;font-weight:500}
+.dirbar__in{max-width:1200px;margin:0 auto;padding:6px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 18px;text-align:center}
+.dirbar img{height:36px;width:auto;display:block}
+.dirbar a{color:var(--aa-gold);font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+.dirbar a:hover{color:var(--aa-paper)}
+.dirbar a:focus-visible,.aa-credit:focus-visible{outline:3px solid var(--aa-gold);outline-offset:3px}
+.aa-credit{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;min-height:44px;padding:6px 14px 6px 6px;border-radius:10px;background:var(--aa-band);color:var(--aa-text);text-decoration:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;font-weight:600;line-height:1.3}
+.aa-credit:hover{color:var(--aa-paper)}
+.aa-credit img{height:36px;width:auto;display:block;border-radius:6px}
+/* shared bits */
+.eyebrow{font-size:17px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border-radius:var(--radius);font-weight:700;font-size:19px;text-decoration:none;border:3px solid var(--accent);font-family:var(--font-body);cursor:pointer;line-height:1.2}
+.btn--fill{background:var(--accent);color:var(--accent-ink)}
+.btn--fill:hover{background:var(--accent-deep);border-color:var(--accent-deep);color:var(--accent-ink)}
+.btn--line{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn--line:hover{background:var(--surface);color:var(--ink)}
+.dark .btn--line{color:var(--on-dark);border-color:var(--on-dark)}
+.dark .btn--line:hover{background:var(--dark-2);color:var(--on-dark)}
+.ph{display:inline-block;background:var(--ph-bg);color:var(--ph-ink);border:2px dashed var(--ph-ink);font-weight:700;padding:2px 10px;border-radius:6px;font-style:normal}
+.section{padding:var(--space) 0}
+.section h2{font-size:clamp(36px,5vw,var(--h2-max));margin:10px 0 16px}
+.lede{font-size:21px;max-width:40em}
+.dark{background:var(--dark);color:var(--on-dark)}
+.dark .eyebrow{color:var(--on-dark-accent)}
+.dark h2,.dark h3{color:var(--on-dark)}
+.dark a{color:var(--on-dark)}
+.dark a:hover{color:var(--on-dark-accent)}
+.dark :focus-visible{outline-color:var(--on-dark-accent)}
+.muted{color:var(--muted)}
+.dark .muted{color:var(--on-dark-muted)}
+/* header */
+.head{background:var(--head-bg);color:var(--head-ink);border-bottom:var(--head-border)}
+.head .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:14px;padding-bottom:14px}
+.brand{display:inline-flex;flex-direction:column;text-decoration:none;color:var(--head-ink);min-height:48px;justify-content:center;line-height:1}
+.brand b{font-family:var(--font-head);font-weight:var(--head-weight);font-size:var(--brand-size);letter-spacing:var(--brand-track)}
+.brand small{font-size:15px;font-weight:700;letter-spacing:.18em;margin-top:6px;text-transform:uppercase}
+.head nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.head nav a{color:var(--head-ink);text-decoration:none;font-weight:700;font-size:18px;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;border-radius:var(--radius)}
+.head nav a:hover{background:var(--head-hover);color:var(--head-ink)}
+.head nav .btn{margin-left:6px;min-height:48px;padding:10px 18px;font-size:18px;color:var(--accent-ink)}
+.head nav .btn:hover{background:var(--accent-deep);color:var(--accent-ink)}
+/* hero */
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:44px;padding:60px 0 80px}
+.hero__text{flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:22px}
+.hero h1{font-size:clamp(46px,7vw,var(--h1-max));line-height:1}
+.hero h1 em{font-style:var(--em-style);color:var(--accent-text)}
+.hero__lede{font-size:22px;line-height:1.5;max-width:32em}
+.actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.hero__art{flex:1 1 340px;max-width:500px;min-width:0}
+.hero__art svg{width:100%;height:auto;display:block}
+/* cards / facts */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.card{background:var(--surface);border:var(--card-border);border-radius:var(--radius-lg);padding:24px;display:flex;flex-direction:column;gap:8px}
+.card h3{font-size:26px}
+.dark .card{background:var(--dark-2);border-color:var(--dark-line)}
+/* menu */
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 8px}
+.tabs button{font:inherit;font-weight:700;font-size:19px;min-height:48px;padding:8px 20px;border-radius:999px;border:2px solid var(--tab-line);background:transparent;color:var(--tab-ink);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--tab-on-bg);color:var(--tab-on-ink);border-color:var(--tab-on-bg)}
+.menu-panel{padding-top:16px}
+.menu-panel>h3{font-size:32px;margin:6px 0 4px}
+.menu-sec{margin-top:30px}
+.menu-sec h4{font-family:var(--font-head);font-weight:var(--head-weight);font-size:26px;margin:0 0 4px;padding-bottom:8px;border-bottom:2px solid var(--menu-rule)}
+.menu-sec .secnote{margin:8px 0 0}
+.menu-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));column-gap:44px}
+.menu-list li{padding:14px 0;border-bottom:1px solid var(--menu-line)}
+.menu-list .row{display:flex;justify-content:space-between;align-items:baseline;gap:14px}
+.menu-list .n{font-weight:700;font-size:19px}
+.menu-list .p{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+.menu-list .d{font-size:17px;margin-top:2px}
+.menu-list .t{font-size:17px;font-weight:700;letter-spacing:.06em;color:var(--accent-text);margin-top:2px}
+.dark .menu-list .t{color:var(--on-dark-accent)}
+.menu-src{margin-top:30px;font-size:17px}
+.missing{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:14px 0 0}
+.missing li{border:2px dashed var(--menu-rule);border-radius:999px;padding:8px 16px;font-weight:700}
+/* panels (order, reserve, gift) */
+.panel{background:var(--surface);border:var(--card-border);border-radius:var(--radius-lg);padding:clamp(20px,4vw,40px)}
+.dark .panel{background:var(--dark-2);border-color:var(--dark-line)}
+.soon{display:inline-block;font-weight:700;font-size:17px;letter-spacing:.08em;text-transform:uppercase;background:var(--ph-bg);color:var(--ph-ink);padding:6px 12px;border-radius:6px;margin-bottom:12px}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;margin-top:20px;align-items:end}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-weight:700;font-size:18px}
+.field input,.field select{font:inherit;font-size:18px;min-height:50px;padding:8px 12px;border:2px solid var(--field-line);border-radius:var(--radius);background:var(--field-bg);color:var(--field-ink);width:100%}
+.form .wide{grid-column:1/-1}
+.msg{margin-top:16px;font-weight:700;font-size:19px}
+.msg:empty{display:none}
+.msg:not(:empty){padding:14px 18px;border-radius:var(--radius);background:var(--ph-bg);color:var(--ph-ink)}
+.order-list{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.order-list li{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 0;border-bottom:1px solid var(--menu-line)}
+.order-list button{font:inherit;font-size:17px;font-weight:700;min-height:44px;padding:6px 14px;border-radius:var(--radius);border:2px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+/* gallery panels */
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px}
+.panels figure{margin:0;display:flex;flex-direction:column;gap:10px}
+.panels svg{width:100%;height:auto;display:block;border-radius:var(--radius-lg)}
+.panels figcaption{font-size:17px}
+/* press */
+.press-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px}
+.press-list li{border-top:4px solid var(--press-rule);padding-top:16px;display:flex;flex-direction:column;gap:6px}
+.press-list .src{font-size:17px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-text)}
+.press-list .title{font-family:var(--font-head);font-size:24px;line-height:1.25}
+/* visit */
+.visit__grid{display:flex;flex-wrap:wrap;gap:40px}
+.visit__info{flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:26px}
+.visit h3{font-size:24px;margin-bottom:6px}
+.visit address{font-style:normal;font-size:20px}
+.visit .big{font-weight:700;font-size:21px;display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+.hours{border-collapse:collapse;font-size:19px}
+.hours th{text-align:left;font-weight:700;padding:4px 18px 4px 0;vertical-align:top}
+.hours td{padding:4px 0}
+.map{flex:1 1 420px;min-width:0;min-height:380px;border:3px solid var(--map-line);border-radius:var(--radius-lg);overflow:hidden}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+/* footer */
+.foot{background:var(--foot-bg);color:var(--foot-ink);padding:48px 0 40px}
+.foot__in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:24px}
+.foot__name{font-family:var(--font-head);font-weight:var(--head-weight);font-size:30px}
+.foot a{color:var(--foot-ink)}
+.foot nav{display:flex;flex-wrap:wrap;gap:6px}
+.foot nav a{font-weight:700;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px}
+.foot__credit{margin-top:30px}
+@media (max-width:560px){.head nav{width:100%}.head nav .btn{margin-left:0}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none !important;transition:none !important}}
+
+/* === Business-specific styling === */
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+.svc{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));column-gap:44px}
+.svc li{padding:18px 0;border-bottom:1px solid var(--menu-line);display:flex;flex-direction:column;gap:4px}
+.svc .row{display:flex;justify-content:space-between;gap:14px;align-items:baseline;flex-wrap:wrap}
+.svc b{font-family:var(--font-head);font-weight:var(--head-weight);font-size:24px}
+.dark .svc li{border-color:var(--dark-line)}
+.related .card h3 a{display:inline-flex;min-height:44px;align-items:center}
+.head :focus-visible{outline-color:var(--head-ink)}
+.head nav .btn{color:var(--accent-ink)}
+.hero h1 em{color:var(--accent-text)}
+.field textarea{font:inherit;font-size:18px;min-height:120px;padding:10px 12px;border:2px solid var(--field-line);border-radius:var(--radius);background:var(--field-bg);color:var(--field-ink);width:100%}
+.note-box{margin-top:26px;padding:18px 22px;border:2px dashed var(--menu-rule);border-radius:var(--radius-lg);font-size:18px}
+.hero h1{text-transform:uppercase;letter-spacing:.01em}.section h2{text-transform:uppercase}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<!-- SECTION: directory banner -->
+<div class="dirbar" role="region" aria-label="About this page">
+  <div class="dirbar__in">
+    <img src="images/art-alive-logo.png" alt="Art Alive Studios" width="76" height="36">
+    <p>Asbury Park Directory by Art Alive Studios<!-- CLAIM --> · Is this your business? <a href="tel:+17329171775">Claim this page: 732-917-1775</a><!-- /CLAIM --></p>
+    <a href="/directory/">See the full directory</a>
+  </div>
+</div>
+<!-- SECTION: header -->
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href="#main"><b>Dark City Distro</b><small>Clothing · 810 Monroe Ave</small></a>
+    <nav aria-label="Main"><a href="#wear">What&#x27;s here</a><a href="#visit">Visit</a><a class="btn btn--fill" href="#shop" data-wire-btn="shop">Ask about stock</a></nav>
+  </div>
+</header>
+
+<main id="main">
+<!-- SECTION: hero -->
+  <div class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <p class="eyebrow">Clothing on Monroe Avenue</p>
+        <h1 id="hero-title">Street clothing from the <em>dark side of the city.</em></h1>
+        <p class="hero__lede">A clothing shop at 810 Monroe Avenue, a block off Main Street. The map notes the Smutlife brand at the same address.</p>
+        <div class="actions"><a class="btn btn--fill" href="#visit">Find the shop</a><a class="btn btn--line" href="#shop" data-wire-btn="shop">Ask about stock</a></div>
+      </div>
+      <div class="hero__art"><svg viewBox="0 0 480 440" aria-hidden="true" focusable="false"><rect width="480" height="440" fill="#121212"/>
+<g fill="#2B2B2B"><rect x="20" y="210" width="60" height="230"/><rect x="90" y="150" width="70" height="290"/><rect x="330" y="170" width="60" height="270"/><rect x="400" y="230" width="60" height="210"/></g>
+<g fill="#3A3A3A"><rect x="104" y="170" width="12" height="16"/><rect x="132" y="170" width="12" height="16"/><rect x="104" y="210" width="12" height="16"/><rect x="344" y="190" width="12" height="16"/><rect x="368" y="230" width="12" height="16"/></g>
+<path d="M170 120 l50 -30 h40 l50 30 l-26 44 l-24 -12 v196 h-90 v-196 l-24 12 z" fill="#F4F1EA" stroke="#B3122E" stroke-width="6"/>
+<text x="240" y="236" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="44" fill="#121212">DARK</text>
+<text x="240" y="282" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="44" fill="#B3122E">CITY</text>
+<circle cx="400" cy="70" r="34" fill="#F4F1EA"/><circle cx="414" cy="62" r="30" fill="#121212"/></svg></div>
+    </section>
+  </div>
+
+<!-- SECTION: wear -->
+  <section class="section dark" id="wear" aria-labelledby="wear-title">
+    <div class="wrap">
+      <p class="eyebrow">What&#x27;s here</p>
+      <h2 id="wear-title">On the racks.</h2>
+      <p class="lede">Dark City Distro hasn&#x27;t published a product list or prices online yet. We&#x27;ll add them after a visit.</p>
+      <ul class="svc"><li><div class="row"><b>Clothing</b></div></li><li><div class="row"><b>Brands carried</b><span class="ph">[CONFIRM BRANDS]</span></div><p class="muted">The map lists Smutlife Brand at this address.</p></li><li><div class="row"><b>Prices</b><span class="ph">[YOUR PRICE]</span></div></li></ul>
+    </div>
+  </section>
+
+<!-- SECTION: shop (placeholder) -->
+  <section class="section" id="shop" data-wire="shop" aria-labelledby="shop-title">
+    <div class="wrap">
+      <div class="panel">
+        <p class="soon">Online shop coming soon</p>
+        <h2 id="shop-title">Ask about stock</h2>
+        <p class="lede">Looking for a size, a print or a brand? Ask here.</p>
+        <form class="form js-hold" novalidate>
+          <div class="field wide"><label for="shop-item">What are you looking for?</label><input id="shop-item" type="text"></div><div class="field"><label for="shop-name">Your name</label><input id="shop-name" type="text" autocomplete="name"></div><div class="field"><label for="shop-phone">Phone</label><input id="shop-phone" type="tel" autocomplete="tel"></div>
+          <div class="field"><button class="btn btn--fill" type="submit">Ask the shop</button></div>
+        </form>
+        <p class="msg" role="status" aria-live="polite" data-msg="Online questions aren&#x27;t switched on yet. Please visit Dark City Distro at 810 Monroe Ave, Asbury Park, in person for now."></p>
+      </div>
+    </div>
+  </section>
+
+<!-- SECTION: photos (designed panels until the owner says yes) -->
+  <section class="section" id="look" aria-labelledby="look-title">
+    <div class="wrap">
+      <p class="eyebrow">A look inside</p>
+      <h2 id="look-title">Black, white and red all over.</h2>
+      
+      <div class="panels"><figure><svg viewBox="0 0 400 300" aria-hidden="true" focusable="false"><rect width="400" height="300" fill="#1F1F1F"/><g fill="#F4F1EA"><rect x="60" y="70" width="8" height="170"/><rect x="40" y="62" width="320" height="10"/></g><g stroke="#121212" stroke-width="4"><path d="M90 80 l20 -10 h20 l20 10 l-8 20 l-10 -5 v100 h-44 v-100 l-10 5 z" fill="#B3122E"/><path d="M190 80 l20 -10 h20 l20 10 l-8 20 l-10 -5 v100 h-44 v-100 l-10 5 z" fill="#F4F1EA"/><path d="M290 80 l20 -10 h20 l20 10 l-8 20 l-10 -5 v100 h-44 v-100 l-10 5 z" fill="#4A4A4A"/></g></svg><figcaption>A rail of fresh tees</figcaption></figure><figure><svg viewBox="0 0 400 300" aria-hidden="true" focusable="false"><rect width="400" height="300" fill="#121212"/><text x="200" y="170" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="96" fill="#F4F1EA">DCD</text><rect x="70" y="200" width="260" height="10" fill="#B3122E"/></svg><figcaption>Dark City Distro, Monroe Avenue</figcaption></figure><figure><svg viewBox="0 0 400 300" aria-hidden="true" focusable="false"><rect width="400" height="300" fill="#E4DED2"/><rect x="120" y="60" width="160" height="200" fill="#F4F1EA" stroke="#121212" stroke-width="6"/><rect x="150" y="90" width="100" height="70" fill="#B3122E"/><g fill="#121212"><rect x="150" y="180" width="100" height="10"/><rect x="150" y="204" width="70" height="10"/></g></svg><figcaption>Prints, labels and street style</figcaption></figure></div>
+    </div>
+  </section>
+
+<!-- SECTION: nearby (in-directory links) -->
+  <section class="section related" id="related" aria-labelledby="related-title">
+    <div class="wrap">
+      <p class="eyebrow">Nearby in the directory</p>
+      <h2 id="related-title">Around Monroe Avenue.</h2>
+      <div class="grid"><div class="card"><h3><a href="/moes-discount-furniture/">Moe&#x27;s Discount Furniture</a></h3><p>Furniture, 904 Monroe Ave</p></div><div class="card"><h3><a href="/jf-and-cs-thrift-store/">JF and C&#x27;s Thrift Store</a></h3><p>Thrift, 705 Summerfield Ave</p></div><div class="card"><h3><a href="/home-drug-store/">Home Drug Store</a></h3><p>Pharmacy, 814 Main St</p></div></div>
+    </div>
+  </section>
+
+<!-- SECTION: visit -->
+  <section class="section dark visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap visit__grid">
+      <div class="visit__info">
+        <h2 id="visit-title">Find the shop.</h2>
+        <div>
+          <h3>Where</h3>
+          <address>810 Monroe Ave<br>Asbury Park, NJ 07712</address>
+          <a class="big" href="https://www.google.com/maps/search/?api=1&amp;query=Dark%20City%20Distro%20810%20Monroe%20Ave%20Asbury%20Park%20NJ">Get directions</a>
+        </div>
+        <div>
+          <h3>When</h3>
+          <p><span class="ph">[CONFIRM HOURS]</span></p>
+        </div>
+        <div>
+          <h3>Get in touch</h3>
+          <p><span class="ph">[PHONE TO ADD]</span></p>
+        </div>
+        
+        
+      </div>
+      <div class="map">
+        <iframe title="Map showing Dark City Distro, 810 Monroe Ave, Asbury Park, NJ 07712" src="https://www.google.com/maps?q=Dark%20City%20Distro%20810%20Monroe%20Ave%20Asbury%20Park%20NJ&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- SECTION: footer -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__in">
+      <div>
+        <p class="foot__name">Dark City Distro</p>
+        <p>Clothing at 810 Monroe Ave, Asbury Park.</p>
+      </div>
+      <nav aria-label="Social and links"><a href="/directory/">See the full directory</a></nav>
+    </div>
+    <div class="foot__credit"><a class="aa-credit" href="/directory/"><img src="images/art-alive-logo.png" alt="" width="76" height="36"><span>Part of the Asbury Park Directory by Art Alive Studios</span></a></div>
+  </div>
+</footer>
+<script>
+/* === WIRING: set mode to "live" to send these buttons to the owner's own pages === */
+const WIRE = { mode: "placeholder", live: {"shop": ""} };
+
+(function () {
+  if (WIRE.mode === "live") {
+    Object.keys(WIRE.live).forEach(function (key) {
+      var url = WIRE.live[key];
+      if (!url) return;
+      document.querySelectorAll('[data-wire-btn="' + key + '"]').forEach(function (a) { a.setAttribute("href", url); });
+      document.querySelectorAll('[data-wire="' + key + '"]').forEach(function (p) { p.hidden = true; });
+    });
+  }
+
+  /* menu tabs */
+  document.querySelectorAll('[role="tablist"]').forEach(function (list) {
+    var tabs = Array.prototype.slice.call(list.querySelectorAll('[role="tab"]'));
+    function show(t) {
+      tabs.forEach(function (x) {
+        var on = x === t;
+        x.setAttribute("aria-selected", on ? "true" : "false");
+        x.tabIndex = on ? 0 : -1;
+        document.getElementById(x.getAttribute("aria-controls")).hidden = !on;
+      });
+    }
+    tabs.forEach(function (t, i) {
+      t.addEventListener("click", function () { show(t); });
+      t.addEventListener("keydown", function (e) {
+        var n = null;
+        if (e.key === "ArrowRight") n = tabs[(i + 1) % tabs.length];
+        if (e.key === "ArrowLeft") n = tabs[(i - 1 + tabs.length) % tabs.length];
+        if (n) { e.preventDefault(); n.focus(); show(n); }
+      });
+    });
+    show(tabs[0]);
+  });
+
+  /* placeholder forms: never send anything */
+  function say(form) {
+    var msg = form.parentNode.querySelector(".msg");
+    if (msg) msg.textContent = msg.getAttribute("data-msg");
+  }
+  document.querySelectorAll("form.js-hold").forEach(function (f) {
+    f.addEventListener("submit", function (e) { e.preventDefault(); say(f); });
+  });
+
+  /* order list builder */
+  document.querySelectorAll("form.js-order").forEach(function (f) {
+    var list = f.querySelector(".js-list"), empty = f.querySelector(".js-empty");
+    f.querySelector(".js-add").addEventListener("click", function () {
+      var item = f.querySelector("select").value;
+      var qty = Math.max(1, Math.min(20, parseInt(f.querySelector('input[type="number"]').value, 10) || 1));
+      var li = document.createElement("li");
+      var span = document.createElement("span");
+      span.textContent = qty + " × " + item;
+      var b = document.createElement("button");
+      b.type = "button";
+      b.textContent = "Remove";
+      b.setAttribute("aria-label", "Remove " + item);
+      b.addEventListener("click", function () { li.remove(); if (!list.querySelector("li:not(.js-empty)")) empty.hidden = false; });
+      li.appendChild(span); li.appendChild(b);
+      list.appendChild(li);
+      empty.hidden = true;
+    });
+    f.addEventListener("submit", function (e) { e.preventDefault(); say(f); });
+  });
+
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Asbury Park City Hall · 1 Municipal Plaza · Asbury Park Directory</title>
+<meta name="description" content="Asbury Park City Hall, One Municipal Plaza: office hours Monday to Friday 8:30 AM to 4:30 PM, department hours, main phone 732-775-2100, council meetings and city alerts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- FONTS: change the font families here and in the THEME block -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@700&amp;family=Libre+Franklin:wght@400;600;700&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CityHall",
+  "name": "Asbury Park City Hall",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "One Municipal Plaza",
+    "addressLocality": "Asbury Park",
+    "addressRegion": "NJ",
+    "postalCode": "07712",
+    "addressCountry": "US"
+  },
+  "telephone": "+1-732-775-2100",
+  "openingHours": "Mo-Fr 08:30-16:30",
+  "url": "https://www.cityofasburypark.com/",
+  "sameAs": [
+    "https://www.cityofasburypark.com/facebook",
+    "https://www.cityofasburypark.com/instagram"
+  ]
+}
+</script>
+<style>
+:root {
+  /* === THEME: colours, fonts, sizes. Edit here === */
+  --font-body:'Libre Franklin', system-ui, sans-serif;
+  --font-head:'Libre Baskerville', Georgia, serif;
+  --head-weight:700;
+  --radius:4px;
+  --btn-radius:4px;
+  --card-border:1px solid #D7CCBF;
+  --bg:#EFE9E2;
+  --card:#FFFFFF;
+  --soft:#F6F1EB;
+  --ink:#24201C;
+  --muted:#57504A;
+  --line:#DDD3C8;
+  --accent:#1F3A5F;
+  --accent-dark:#172C48;
+  --accent-ink:#FFFFFF;
+  --link:#172C48;
+  --focus:#172C48;
+  --ph-bg:#FFF0B8;
+  --ph-ink:#3A2E00;
+  --brick:#8A4B32;
+  --brick-light:#B8735A;
+  --text:18px;
+  --gap-m:24px; --gap-l:34px; --gap-xl:48px;
+  /* directory banner + Art Alive credit (fixed by spec) */
+  --aa-bar:#15191F; --aa-ink:#F2F1EE; --aa-link:#FFD27A; --aa-white:#FFFFFF; --aa-black:#111111;
+}
+
+.skip{position:absolute;left:12px;top:-120px;z-index:100;background:var(--aa-white);color:var(--aa-black);padding:12px 18px;border-radius:8px;font-weight:700;font-size:18px;text-decoration:none;border:3px solid var(--aa-black)}
+.skip:focus{top:12px}
+.dirbar{background:var(--aa-bar);color:var(--aa-ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.45;font-weight:500}
+.dirbar__in{max-width:1200px;margin:0 auto;padding:6px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 18px;text-align:center}
+.dirbar img{height:36px;width:auto;display:block}
+.dirbar p{margin:0;color:var(--aa-ink)}
+.dirbar a{color:var(--aa-link);font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+.dirbar a:hover{color:var(--aa-white)}
+.dirbar a:focus-visible,.aa-credit:focus-visible{outline:3px solid var(--aa-link);outline-offset:3px}
+.aa-credit{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;min-height:44px;padding:6px 14px 6px 6px;border-radius:10px;background:var(--aa-bar);color:var(--aa-ink);text-decoration:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;font-weight:600;line-height:1.3}
+.aa-credit img{height:36px;width:auto;display:block;border-radius:6px}
+.aa-credit:hover span{text-decoration:underline}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:var(--text);line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:var(--font-head);font-weight:var(--head-weight);line-height:1.15;margin:0}
+p{margin:0}
+a{color:var(--link)}
+a:hover{color:var(--ink)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+main{padding:var(--gap-xl) 20px}
+.card{max-width:980px;width:100%;margin:0 auto;background:var(--card);border:var(--card-border);border-radius:var(--radius);padding:clamp(22px,5vw,52px);display:flex;flex-direction:column;gap:var(--gap-l)}
+.top{display:flex;flex-wrap:wrap;gap:18px 24px;align-items:center}
+.icon{width:104px;height:104px;flex:none}
+.kind{font-size:17px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-dark)}
+h1{font-size:clamp(34px,6vw,56px);color:var(--ink)}
+.aka{font-size:18px;color:var(--muted);margin-top:6px}
+.intro{font-size:20px;max-width:42em}
+.quote{font-family:var(--font-head);font-size:21px;line-height:1.45;margin:0;padding:18px 22px;background:var(--soft);border-radius:var(--radius);color:var(--ink)}
+.quote cite{display:block;font-family:var(--font-body);font-style:normal;font-size:17px;color:var(--muted);margin-top:8px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:var(--gap-m)}
+section h2{font-size:clamp(25px,3.6vw,32px);margin-bottom:12px;color:var(--ink)}
+h3{font-size:21px;margin-bottom:4px;color:var(--ink)}
+address{font-style:normal;font-size:20px}
+.times{border-collapse:collapse;width:100%;font-size:19px}
+.times caption{text-align:left;font-size:17px;color:var(--muted);padding-bottom:6px}
+.times th,.times td{text-align:left;padding:9px 10px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.times th{font-weight:700;padding-right:18px}
+.list{margin:0;padding-left:1.2em;font-size:19px;display:flex;flex-direction:column;gap:6px}
+.items{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.items li{background:var(--soft);border-radius:var(--radius);padding:16px 18px}
+.items li p{font-size:18px}
+.phone{font-size:21px;font-weight:700;display:inline-flex;align-items:center;min-height:44px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 22px;border-radius:var(--btn-radius);font-weight:700;font-size:18px;text-decoration:none;border:2px solid var(--accent);font-family:var(--font-body);cursor:pointer}
+.btn--fill{background:var(--accent);color:var(--accent-ink)}
+.btn--fill:hover{background:var(--accent-dark);border-color:var(--accent-dark);color:var(--accent-ink)}
+.btn--line{background:var(--card);color:var(--accent-dark)}
+.btn--line:hover{background:var(--soft);color:var(--ink)}
+.ph{display:inline-block;background:var(--ph-bg);color:var(--ph-ink);border:2px dashed var(--ph-ink);font-weight:700;padding:2px 10px;border-radius:6px}
+.small{font-size:17px;color:var(--muted)}
+.panel{background:var(--soft);border-radius:var(--radius);padding:20px 22px;display:flex;flex-direction:column;gap:12px}
+.tag{align-self:flex-start;font-size:17px;font-weight:700;background:var(--card);color:var(--accent-dark);border:2px solid var(--accent-dark);border-radius:999px;padding:2px 14px}
+.msg{font-size:18px;font-weight:700;color:var(--ink)}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
+.form label{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:17px;color:var(--ink)}
+.form input,.form select{font:inherit;font-size:18px;min-height:48px;padding:8px 10px;border:2px solid var(--muted);border-radius:var(--btn-radius);background:var(--card);color:var(--ink)}
+.art{width:100%;height:auto;display:block;border-radius:var(--radius)}
+.near{border-top:1px solid var(--line);padding-top:22px}
+.near ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.near a{font-weight:700;display:inline-flex;align-items:center;min-height:44px}
+.near span{color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;gap:6px 18px}
+.links a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.foot{padding:28px 20px 40px;text-align:center}
+@media (max-width:520px){.times th{padding-right:10px}.icon{width:76px;height:76px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none !important;transition:none !important;scroll-behavior:auto !important}}
+
+/* === Place-specific styling === */
+.card{border-top:12px solid var(--brick)}
+.bricks{height:22px;border-radius:var(--radius);background:repeating-linear-gradient(90deg,var(--brick) 0 38px,var(--brick-light) 38px 40px),var(--brick)}
+.today{font-weight:700;color:var(--accent-dark)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<!-- SECTION: directory banner -->
+<div class="dirbar" role="region" aria-label="About this page">
+  <div class="dirbar__in">
+    <img src="images/art-alive-logo.png" alt="Art Alive Studios" width="76" height="36">
+    <p>Asbury Park Directory by Art Alive Studios</p>
+    <a href="/directory/">See the full directory</a>
+  </div>
+</div>
+
+<main id="main">
+  <article class="card" aria-labelledby="title">
+    <!-- SECTION: header -->
+    <div class="top">
+      <svg class="icon" viewBox="0 0 96 96" aria-hidden="true" focusable="false"><rect width="96" height="96" rx="10" fill="#1F3A5F"/><rect x="14" y="34" width="68" height="46" fill="#8A4B32"/><rect x="10" y="28" width="76" height="8" fill="#B8735A"/><g fill="#F6F1EB"><rect x="20" y="42" width="10" height="12"/><rect x="36" y="42" width="10" height="12"/><rect x="50" y="42" width="10" height="12"/><rect x="66" y="42" width="10" height="12"/><rect x="20" y="60" width="10" height="12"/><rect x="66" y="60" width="10" height="12"/></g><rect x="38" y="58" width="20" height="22" fill="#24201C"/><rect x="46" y="10" width="3" height="18" fill="#F6F1EB"/><path d="M49 10 L64 14 L49 18 Z" fill="#B8735A"/><rect x="6" y="80" width="84" height="4" fill="#DDD3C8"/></svg>
+      <div>
+        <p class="kind">City offices · Council · Municipal court</p>
+        <h1 id="title">Asbury Park City Hall</h1>
+        <p class="aka">The brown-brick Municipal Complex at One Municipal Plaza, behind the Main Street car park.</p>
+      </div>
+    </div>
+    <div class="bricks" aria-hidden="true"></div>
+    <p class="intro">City Hall is home to the City of Asbury Park's offices, the City Council and the municipal court. Pay bills, get permits and forms, and ask questions here, Monday to Friday.</p>
+    <!-- SECTION: hours -->
+    <section aria-labelledby="hrs-h">
+      <h2 id="hrs-h">Office hours</h2>
+      <table class="times">
+        <caption>From the City of Asbury Park's website, December 2026. Closed weekends and holidays.</caption>
+        <tr><th scope="row">City Hall offices</th><td>Monday to Friday, 8:30 AM to 4:30 PM</td></tr>
+        <tr><th scope="row">City Court</th><td>Monday to Friday, 8 AM to 4 PM (Fridays when court is in session, 8 AM to 1 PM)</td></tr>
+        <tr><th scope="row">Code Enforcement</th><td>Monday to Friday, 8 AM to 5 PM</td></tr>
+        <tr><th scope="row">Construction</th><td>Monday to Friday, 7:30 AM to 4 PM</td></tr>
+        <tr><th scope="row">Tax Assessor</th><td>Monday 8:30 AM to 12:30 PM; Tuesday to Friday 8:30 AM to 4:30 PM</td></tr>
+        <tr><th scope="row">Tax and Sewer Collection</th><td>Monday to Friday, 8 AM to 5 PM</td></tr>
+        <tr><th scope="row">Parking Office</th><td>Monday to Friday, 8 AM to 4 PM</td></tr>
+        <tr><th scope="row">Police and Fire</th><td>Open 24 hours, 7 days. See the <a href="/asbury-park-police-department/">Police Department page</a>.</td></tr>
+      </table>
+    </section>
+    <!-- SECTION: services -->
+    <section aria-labelledby="svc-h">
+      <h2 id="svc-h">What you can do at City Hall</h2>
+      <ul class="items">
+        <li><h3>Pay the city</h3><p>Property taxes, sewer bills and city fees, in person or online through the city's website.</p></li>
+        <li><h3>Permits and forms</h3><p>Construction permits, licences, film and photo permits and other forms from city departments.</p></li>
+        <li><h3>Public records</h3><p>Ask the City Clerk for records under New Jersey's Open Public Records Act (OPRA). Requests can also be made online.</p></li>
+        <li><h3>Report a concern</h3><p>Tell the city about a problem in your neighbourhood through its Report a Concern page, or call the main line.</p></li>
+        <li><h3>City Council</h3><p>Council meetings are listed on the city's calendar, with agendas and minutes posted online. Asbury Park TV shows past meetings.</p></li>
+        <li><h3>City alerts</h3><p>Get emergency and city alerts by text: send <b>07712</b> to <b>888777</b> (Nixle).</p></li>
+      </ul>
+    </section>
+    <!-- SECTION: departments -->
+    <section aria-labelledby="dep-h">
+      <h2 id="dep-h">City departments</h2>
+      <p class="small" style="margin-bottom:10px">The city lists these departments. Call the main line and ask for the one you need.</p>
+      <ul class="list" style="columns:2 240px;display:block">
+        <li>Beach and Boardwalk</li><li>Business Development / UEZ</li><li>City Clerk</li><li>City Court</li><li>City Manager's Office</li><li>Communications</li><li>Community and Cultural Affairs / CDBG</li><li>Community Development</li><li>Construction</li><li>Film and Photo Permits</li><li>Finance</li><li>Fire Department</li><li>Health Department</li><li>Human Resources</li><li>Office of Emergency Management</li><li>Planning and Redevelopment</li><li>Parking and Transportation</li><li>Police Department</li><li>Public Works</li><li>Recreation</li><li>Senior Center</li><li>Social Services</li><li>Special Events</li><li>Tax Assessor</li><li>Tax and Sewer Collections</li>
+      </ul>
+    </section>
+    <!-- SECTION: visit -->
+    <section aria-labelledby="visit-h">
+      <h2 id="visit-h">Visit and contact</h2>
+      <div class="cols">
+        <div><h3>Where</h3><address>One Municipal Plaza<br>Asbury Park, NJ 07712</address><p class="small">In the Municipal Complex, behind the Main Street car park.</p></div>
+        <div><h3>Main line</h3><p><a class="phone" href="tel:+17327752100">732-775-2100</a></p><p class="small">Emergencies: call 911.</p></div>
+      </div>
+    </section>
+    <div class="actions">
+      <a class="btn btn--fill" href="https://www.google.com/maps/search/?api=1&amp;query=Asbury%20Park%20City%20Hall%201%20Municipal%20Plaza%20Asbury%20Park%20NJ">Get directions</a>
+      <a class="btn btn--line" href="tel:+17327752100">Call City Hall</a>
+    </div>
+    <nav class="links" aria-label="City links"><a href="https://www.cityofasburypark.com/facebook">Facebook</a><a href="https://www.cityofasburypark.com/instagram">Instagram</a><a href="https://www.cityofasburypark.com/">Official website</a></nav>
+    <!-- SECTION: nearby -->
+    <section class="near" aria-labelledby="near-h">
+      <h2 id="near-h">Nearby in the directory</h2>
+      <ul>
+        <li><a href="/asbury-park-police-department/">Asbury Park Police Department</a> <span>· 1 Municipal Plaza</span></li>
+        <li><a href="/asbury-park-housing-authority/">Asbury Park Housing Authority</a> <span>· 1000 1/2 3rd Ave</span></li>
+        <li><a href="/asbury-park-public-library/">Asbury Park Public Library</a> <span>· 500 1st Ave</span></li>
+        <li><a href="/bangs-avenue-parking-garage/">Bangs Avenue Parking Garage</a> <span>· Bangs Ave</span></li>
+      </ul>
+    </section>
+  </article>
+</main>
+
+<!-- SECTION: footer -->
+<footer class="foot"><a class="aa-credit" href="/directory/"><img src="images/art-alive-logo.png" alt="" width="76" height="36"><span>Part of the Asbury Park Directory by Art Alive Studios</span></a></footer>
+<script>
+
+(function () {
+  if (typeof WIRE !== "undefined" && WIRE.mode === "live") {
+    Object.keys(WIRE.live).forEach(function (key) {
+      var url = WIRE.live[key];
+      if (!url) return;
+      document.querySelectorAll('[data-wire-btn="' + key + '"]').forEach(function (a) { a.setAttribute("href", url); });
+      document.querySelectorAll('[data-wire="' + key + '"]').forEach(function (p) { p.hidden = true; });
+    });
+  }
+  document.querySelectorAll("[data-say]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var out = document.getElementById(b.getAttribute("aria-controls"));
+      if (out) out.textContent = b.getAttribute("data-say");
+    });
+  });
+  document.querySelectorAll("form[data-hold]").forEach(function (f) {
+    f.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var out = document.getElementById(f.getAttribute("data-hold"));
+      if (out) out.textContent = f.getAttribute("data-say-msg");
+    });
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,648 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Palmetto Southern Kitchen + Bar · Lowcountry food on the Asbury Park boardwalk</title>
+<meta name="description" content="Palmetto Southern Kitchen + Bar at 1000 Ocean Ave on the Asbury Park boardwalk: chef James Avery&#x27;s South Carolina-inspired menu, raw bar, cocktails and Sunday brunch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- FONTS: change the families here and in the THEME block -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;family=Karla:wght@400;600;700&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Palmetto Southern Kitchen + Bar",
+  "description": "South Carolina-inspired Lowcountry restaurant and bar on the Asbury Park boardwalk.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1000 Ocean Ave",
+    "addressLocality": "Asbury Park",
+    "addressRegion": "NJ",
+    "postalCode": "07712",
+    "addressCountry": "US"
+  },
+  "telephone": "+1-732-361-3639",
+  "url": "https://www.palmettoasburypark.com/",
+  "servesCuisine": [
+    "Southern",
+    "Lowcountry",
+    "Seafood"
+  ],
+  "acceptsReservations": true,
+  "openingHours": [
+    "Mo-Th 11:00-24:00",
+    "Fr-Sa 11:00-02:00",
+    "Su 10:00-24:00"
+  ]
+}
+</script>
+<style>
+:root{
+  /* === THEME: colours, fonts, sizes. Edit here === */
+  --sand:#F6EFE2; --card:#FFFBF3; --palm:#1F4D3A; --palm-2:#2A5E49; --haint:#BFE3DF;
+  --brick:#9C3D2A; --brick-dark:#7A2E1F; --ink:#1D2621; --muted:#4D5650; --on-dark:#F6EFE2; --on-dark-soft:#DCE8E1; --gold:#E9C46A;
+  --font-display:'DM Serif Display', Georgia, serif; --font-body:'Karla', system-ui, sans-serif;
+  --radius:16px; --radius-btn:8px; --space:92px; --wrap:1180px;
+
+  /* directory banner + placeholders */
+  --dir-bg:#15191F; --dir-ink:#F2F1EE; --dir-link:#FFD27A;
+  --ph-bg:#FFF1C9; --ph-ink:#1B1B1B; --skip-bg:#FFFFFF; --skip-ink:#111111;
+}
+
+/* ---- Directory banner + credit (shared pattern; colours from THEME) ---- */
+.skip{position:absolute;left:12px;top:-140px;z-index:100;background:var(--skip-bg);color:var(--skip-ink);padding:12px 18px;border-radius:8px;font-weight:700;font-size:18px;text-decoration:none;border:3px solid var(--skip-ink)}
+.skip:focus{top:12px}
+.dirbar{background:var(--dir-bg);color:var(--dir-ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.45;font-weight:500}
+.dirbar__in{max-width:1200px;margin:0 auto;padding:6px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 18px;text-align:center}
+.dirbar img{height:36px;width:auto;display:block}
+.dirbar p{margin:0}
+.dirbar a{color:var(--dir-link);font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+.dirbar a:hover{color:var(--dir-ink)}
+.dirbar a:focus-visible,.aa-credit:focus-visible{outline:3px solid var(--dir-link);outline-offset:3px}
+.aa-credit{display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;min-height:44px;padding:6px 14px 6px 6px;border-radius:10px;background:var(--dir-bg);color:var(--dir-ink) !important;text-decoration:none;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;font-weight:600;line-height:1.3}
+.aa-credit img{height:36px;width:auto;display:block;border-radius:6px}
+.aa-credit:hover span{text-decoration:underline}
+.ph{display:inline-block;background:var(--ph-bg);color:var(--ph-ink);border:2px dashed var(--ph-ink);font-weight:700;padding:2px 10px;border-radius:6px;font-size:inherit}
+.soon{display:inline-block;background:var(--ph-bg);color:var(--ph-ink);font-weight:700;font-size:17px;padding:6px 14px;border-radius:999px;border:2px solid var(--ph-ink)}
+.status-msg{min-height:1.6em;font-weight:700;margin-top:12px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+[hidden]{display:none !important}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none !important;transition:none !important}
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sand);color:var(--ink);font-family:var(--font-body);font-size:19px;line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:var(--font-display);font-weight:400;line-height:1.05;margin:0}
+p{margin:0}
+a{color:var(--brick)}
+a:hover{color:var(--brick-dark)}
+:focus-visible{outline:3px solid var(--brick);outline-offset:3px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 22px}
+.eyebrow{font-size:17px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--brick)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 26px;border-radius:var(--radius-btn);font:700 19px var(--font-body);text-decoration:none;border:3px solid var(--brick);cursor:pointer}
+.btn--fill{background:var(--brick);color:var(--card)}
+.btn--fill:hover{background:var(--brick-dark);border-color:var(--brick-dark);color:var(--card)}
+.btn--line{background:transparent;color:var(--palm);border-color:var(--palm)}
+.btn--line:hover{background:var(--card);color:var(--palm)}
+.dark{background:var(--palm);color:var(--on-dark)}
+.dark .eyebrow{color:var(--gold)}
+.dark a{color:var(--on-dark)}
+.dark :focus-visible{outline-color:var(--gold)}
+.dark .btn--line{color:var(--on-dark);border-color:var(--on-dark)}
+.dark .btn--line:hover{background:var(--palm-2)}
+h2.big{font-size:clamp(38px,5.4vw,64px);margin:10px 0 16px}
+.lead{font-size:21px;max-width:40em}
+.muted{color:var(--muted)}
+.dark .muted{color:var(--on-dark-soft)}
+
+/* header */
+.head .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:16px;padding-bottom:16px}
+.brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:var(--palm);min-height:48px}
+.brand svg{width:46px;height:46px}
+.brand b{font-family:var(--font-display);font-weight:400;font-size:34px;line-height:1}
+.brand small{display:block;font-size:15px;font-weight:700;letter-spacing:.18em;color:var(--muted)}
+.head nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.head nav a{color:var(--ink);text-decoration:none;font-weight:700;font-size:18px;padding:10px 14px;min-height:44px;display:inline-flex;align-items:center;border-radius:8px}
+.head nav a:hover{background:var(--card);color:var(--brick)}
+.head nav .btn{margin-left:6px;min-height:48px;padding:10px 20px;color:var(--card)}
+
+/* preview: logo + photos */
+.brand--logo img{height:64px;width:auto;border-radius:8px}
+.hero__art img{width:100%;height:auto;aspect-ratio:400/480;object-fit:cover;display:block;border-radius:220px 220px var(--radius) var(--radius)}
+.panels img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:var(--radius)}
+
+/* hero */
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:44px;padding:56px 0 var(--space)}
+.hero__text{flex:1 1 500px;min-width:0;display:flex;flex-direction:column;gap:24px}
+.hero h1{font-size:clamp(46px,7vw,92px);color:var(--palm)}
+.hero h1 em{color:var(--brick)}
+.hero .lead{font-size:22px}
+.actions{display:flex;flex-wrap:wrap;gap:14px}
+.hero__art{flex:1 1 340px;max-width:460px;min-width:0;margin:0 auto}
+.hero__art svg{width:100%;height:auto;display:block;border-radius:220px 220px var(--radius) var(--radius)}
+
+/* brunch strip */
+.porch{background:var(--haint);padding:56px 0}
+.porch__in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:22px}
+.porch article{background:var(--card);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;gap:8px}
+.porch h3{font-size:30px;color:var(--palm)}
+
+/* menu */
+.menu{padding:var(--space) 0}
+.jump{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 8px}
+.jump a{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border:2px solid var(--palm);border-radius:999px;font-weight:700;color:var(--palm);text-decoration:none}
+.jump a:hover{background:var(--palm);color:var(--on-dark)}
+.menu h3.part{font-size:clamp(32px,4vw,46px);color:var(--palm);margin:48px 0 4px;scroll-margin-top:10px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:12px 48px}
+.msec{margin-top:26px}
+.msec h4{font-family:var(--font-display);font-weight:400;font-size:28px;color:var(--brick);margin:0 0 6px;border-bottom:2px solid var(--palm);padding-bottom:6px}
+.msec .sn{color:var(--muted);font-size:17px;margin-bottom:6px}
+.msec ul{list-style:none;margin:0;padding:0}
+.msec li{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:10px 0;border-bottom:1px dashed var(--muted)}
+.msec .nm{font-weight:700;font-size:19px}
+.msec .pr{font-weight:700;font-size:19px;color:var(--palm)}
+.msec .ds{grid-column:1/-1;color:var(--muted);font-size:17px}
+.menu-note{margin-top:30px;color:var(--muted);font-size:17px}
+
+/* panels (order, reserve, gift) */
+.actions-sec{padding:var(--space) 0}
+.trio{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px;margin-top:30px;align-items:start}
+.panel{background:var(--palm-2);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;gap:10px}
+.panel h3{font-size:32px}
+.soon{align-self:flex-start}
+.form{display:grid;gap:14px}
+.form label{display:flex;flex-direction:column;gap:6px;font-weight:700}
+.form input,.form select{font:inherit;font-size:19px;min-height:48px;padding:8px 12px;border-radius:10px;border:2px solid var(--palm);background:var(--card);color:var(--ink);width:100%;min-width:0}
+.row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr));gap:12px}
+.order-list{list-style:none;margin:6px 0;padding:0}
+.order-list li{display:flex;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid var(--palm)}
+.order-name{flex:1;font-weight:700}
+.order-list button{min-width:44px;min-height:44px;border-radius:10px;border:2px solid var(--on-dark);background:var(--palm);color:var(--on-dark);font-size:22px;cursor:pointer}
+.order-empty{color:var(--on-dark-soft)}
+.dark .btn--fill{border-color:var(--gold);background:var(--gold);color:var(--ink)}
+.dark .btn--fill:hover{background:var(--card);border-color:var(--card);color:var(--ink)}
+
+/* panels art */
+.gallery{padding:var(--space) 0}
+.panels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:28px}
+.panels figure{margin:0;display:flex;flex-direction:column;gap:10px}
+.panels svg{width:100%;height:auto;display:block;border-radius:var(--radius)}
+.panels figcaption{color:var(--muted);font-size:17px}
+
+/* press */
+.press{background:var(--card);padding:72px 0;border-top:3px solid var(--palm);border-bottom:3px solid var(--palm)}
+.press ul{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px}
+.press li{border-top:4px solid var(--brick);padding-top:16px}
+.press .src{font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--brick);font-size:17px}
+.press .title{font-family:var(--font-display);font-size:27px;line-height:1.2;margin-top:6px}
+
+/* visit */
+.visit{padding:var(--space) 0}
+.visit__grid{display:flex;flex-wrap:wrap;gap:40px}
+.visit__info{flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:26px}
+.visit h3{font-size:28px;color:var(--gold);margin-bottom:6px}
+.visit address{font-style:normal;font-size:21px}
+.visit a.big{font-weight:700;font-size:21px;display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+.hours{border-collapse:collapse;font-size:19px}
+.hours th{text-align:left;font-weight:700;padding:4px 18px 4px 0}
+.hours td{padding:4px 0}
+.map{flex:1 1 420px;min-width:0;min-height:380px;border:3px solid var(--gold);border-radius:var(--radius);overflow:hidden}
+.map iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+
+/* footer */
+.foot{padding:48px 0 40px}
+.foot__in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px}
+.foot__name{font-family:var(--font-display);font-size:30px;color:var(--palm)}
+.foot p{color:var(--muted)}
+.foot nav{display:flex;flex-wrap:wrap;gap:6px}
+.foot nav a{font-weight:700;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center}
+.foot__credit{margin-top:30px}
+@media (max-width:560px){ .head nav .btn{margin-left:0} }
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<!-- SECTION: directory banner -->
+<div class="dirbar" role="region" aria-label="About this page">
+  <div class="dirbar__in">
+    <img src="images/art-alive-logo.png" alt="Art Alive Studios" width="76" height="36">
+    <p>A preview made for Palmetto Southern Kitchen + Bar by Art Alive Studios · Asbury Park Directory</p>
+  </div>
+</div>
+
+<!-- SECTION: header -->
+<header class="head">
+  <div class="wrap">
+    <a class="brand brand--logo" href="#main"><img src="images/logo.png" alt="Palmetto Southern Kitchen + Bar, 1000 Ocean Ave North, Asbury Park NJ" width="518" height="186"></a>
+    <nav aria-label="Main">
+      <a href="#menu">Menu</a>
+      <a href="#brunch">Brunch</a>
+      <a href="#order" data-wire-btn="order">Order</a>
+      <a href="#visit">Visit</a>
+      <a class="btn btn--fill" href="#reserve" data-wire-btn="reserve">Reserve a table</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- SECTION: hero -->
+  <div class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <p class="eyebrow">Lowcountry kitchen · On the boardwalk</p>
+        <h1 id="hero-title">Charleston charm, <em>right on the boardwalk.</em></h1>
+        <p class="lead">A South Carolina-inspired restaurant from chef James Avery: raw bar, shrimp and grits, she crab soup, fried chicken and Southern cocktails, steps from the Asbury Park sand.</p>
+        <div class="actions">
+          <a class="btn btn--fill" href="#reserve" data-wire-btn="reserve">Reserve a table</a>
+          <a class="btn btn--line" href="#menu">See the menu</a>
+        </div>
+      </div>
+      <div class="hero__art">
+        <img src="images/03.jpg" alt="A bowl of bright red lobster pieces over rice with lemon and vegetables, on a light wood table at Palmetto" width="693" height="900">
+      </div>
+    </section>
+  </div>
+
+  <!-- SECTION: brunch and tower hour -->
+  <section class="porch" id="brunch" aria-labelledby="brunch-title">
+    <div class="wrap">
+      <h2 id="brunch-title" class="sr-only">Brunch and Tower Hour</h2>
+      <div class="porch__in">
+        <article><p class="eyebrow">Sundays</p><h3>Sunday brunch</h3><p>From 10 AM to 3 PM, when the full menu starts.</p></article>
+        <article><p class="eyebrow">Daily deal</p><h3>Tower Hour</h3><p>A $20 Mimosa Tower, Monday to Friday 3 to 4 PM, Saturday and Sunday 11 AM to noon.</p></article>
+        <article><p class="eyebrow">At the bar</p><h3>Live music</h3><p>Music on the calendar through the week. Call for who's playing.</p></article>
+        <article><p class="eyebrow">This December</p><h3>Holiday happenings</h3><p>Brunch with Santa, Sun Dec 20, 12:30 to 1:30 PM (reservations encouraged). Christmas Buffet, Fri Dec 25: $50, children 4 to 12 $30, reservations required. New Year's Eve, Thu Dec 31: three-course prix fixe, $75 per person plus tax and gratuity, live music from Des + The Swagmatics at 10 PM.</p><p>From Palmetto's website. Schedule subject to change.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: menu -->
+  <section class="menu" id="menu" aria-labelledby="menu-title">
+    <div class="wrap">
+      <p class="eyebrow">The menu</p>
+      <h2 id="menu-title" class="big">Lowcountry plates and Southern sips.</h2>
+      <nav class="jump" aria-label="Menu parts"><a href="#food">Food</a><a href="#drinks">Drinks</a></nav>
+      <h3 class="part" id="food">Food</h3>
+      <div class="cols">
+        <div class="msec">
+          <h4>Lil&#x27; Plates</h4>
+          <ul>
+            <li><span class="nm">Pimento Cheese + Crackers</span><span class="pr">$8</span><span class="ds">Firecrackers</span></li>
+            <li><span class="nm">Deviled Eggs</span><span class="pr">$14</span><span class="ds">Bacon bits, fresh dill, Tabasco buttermilk</span></li>
+            <li><span class="nm">Biscuits</span><span class="pr">$10</span><span class="ds">Made fresh daily</span></li>
+            <li><span class="nm">Corn Bread</span><span class="pr">$12</span><span class="ds">Honey lavender butter</span></li>
+            <li><span class="nm">Oysters Palmetto</span><span class="pr">$20</span><span class="ds">Charbroiled oysters, collard green mornay, Parmesan, lemon zest</span></li>
+            <li><span class="nm">Lowcountry Crab Dip</span><span class="pr">$19</span><span class="ds">Braised greens, artichoke, firecrackers, pork cracklins</span></li>
+            <li><span class="nm">Hush Puppies</span><span class="pr">$16</span><span class="ds">Spiced cornmeal, Cajun remoulade</span></li>
+            <li><span class="nm">Smokey Rubbed Wings</span><span class="pr">$17</span><span class="ds">Pickle juice ranch, Palmetto seasoning</span></li>
+            <li><span class="nm">Fried Green Tomatoes</span><span class="pr">$15</span><span class="ds">Pickle juice ranch, pickled red onion, fresh herbs</span></li>
+            <li><span class="nm">Pimento Mac + Cheese</span><span class="pr">$14</span><span class="ds">Pimento cheese sauce, shells, breadcrumbs</span></li>
+            <li><span class="nm">Hot Honey Brussels Sprouts</span><span class="pr">$12</span><span class="ds">Housemade hot honey, benne seeds, puffed Carolina rice</span></li>
+          </ul>
+        </div>
+        <div class="msec">
+          <h4>Raw Bar</h4>
+          <ul>
+            <li><span class="nm">Oyster of the Day</span><span class="pr">$3</span><span class="ds">Mignonette, cocktail sauce, horseradish, lemon</span></li>
+            <li><span class="nm">Middleneck Clams</span><span class="pr">$2</span><span class="ds">Cocktail sauce, horseradish, lemon</span></li>
+            <li><span class="nm">Shrimp Cocktail</span><span class="pr">$18</span><span class="ds">Tabasco aioli, cocktail sauce, lemon</span></li>
+            <li><span class="nm">Peel + Eat Shrimp</span><span class="pr">$16</span><span class="ds">Chilled half pound of seasoned shrimp, Tabasco aioli, cocktail sauce, lemon</span></li>
+            <li><span class="nm">Seafood Tower</span><span class="pr">$45</span><span class="ds">Half dozen oysters, half dozen clams, 6 shrimp cocktail</span></li>
+          </ul>
+        </div>
+        <div class="msec">
+          <h4>Handhelds</h4>
+          <ul>
+            <li><span class="nm">Lobster Roll</span><span class="pr">$32</span><span class="ds">Lemon aioli, celery, Aleppo pepper, potato roll</span></li>
+            <li><span class="nm">Po&#x27; Boy</span><span class="pr">$20</span><span class="ds">Fried shrimp or oysters, shredded lettuce, tomato, tartar sauce, crispy roll</span></li>
+            <li><span class="nm">Palmetto Burger</span><span class="pr">$18</span><span class="ds">Bacon, cheddar, caramelized Vidalia onion jam, chow chow, kaiser roll</span></li>
+            <li><span class="nm">Mushroom Burger</span><span class="pr">$18</span><span class="ds">Marinated portobello, shredded lettuce, onion jam, pepper jack, brioche</span></li>
+            <li><span class="nm">Cattleman&#x27;s Chicken Sandwich</span><span class="pr">$18</span><span class="ds">Blackened chicken, bacon, cheddar, housemade BBQ, brioche</span></li>
+            <li><span class="nm">Fried Chicken Sammy</span><span class="pr">$18</span><span class="ds">Alabama white sauce, hot + sweet pickles, kaiser roll</span></li>
+            <li><span class="nm">Blackened Flounder</span><span class="pr">$19</span><span class="ds">Lowcountry spices, gem lettuce, green tomato tartar, kaiser roll</span></li>
+            <li><span class="nm">Crab Cake Sandwich</span><span class="pr">$23</span><span class="ds">Green tomato tartar, gem lettuce, kaiser roll</span></li>
+            <li><span class="nm">Grilled Chicken Sandwich</span><span class="pr">$16</span><span class="ds">Grilled chicken breast, lettuce, tomato, Tabasco aioli, brioche</span></li>
+            <li><span class="nm">Cajun Chicken Caesar Wrap</span><span class="pr">$16</span><span class="ds">Seasoned chicken, biscuit croutons, black pepper, aged Parmesan, buttermilk dressing, flour tortilla</span></li>
+          </ul>
+        </div>
+        <div class="msec">
+          <h4>Soups + Salads</h4><p class="sn">Add chicken $8, shrimp $12, salmon $14, lobster $16</p>
+          <ul>
+            <li><span class="nm">She Crab Soup</span><span class="pr">$14</span><span class="ds">Jumbo lump crab, sherry, chives, bottarga</span></li>
+            <li><span class="nm">Cobb Salad</span><span class="pr">$18</span><span class="ds">Country ham, crispy bacon, hard-boiled egg, Gorgonzola, spiced pecans, tomato, red onion, sweet onion vinaigrette</span></li>
+            <li><span class="nm">Kale Salad</span><span class="pr">$14</span><span class="ds">Crispy kale, Parmesan lemon pepper vinaigrette, tomato, onion, croutons</span></li>
+            <li><span class="nm">Caesar Salad</span><span class="pr">$14</span><span class="ds">Croutons, black pepper, aged Parmesan, romaine, buttermilk dressing</span></li>
+            <li><span class="nm">Grilled Chicory Salad</span><span class="pr">$15</span><span class="ds">Deep-fried and raw Brussels, raisins, pumpkin seeds, maple bacon vinaigrette</span></li>
+          </ul>
+        </div>
+        <div class="msec">
+          <h4>Entrees</h4>
+          <ul>
+            <li><span class="nm">Classic Shrimp + Grits</span><span class="pr">$32</span><span class="ds">Blackening spice, Marsh Hen Mill grits, shellfish gravy</span></li>
+            <li><span class="nm">Dry Rubbed Spare Ribs</span><span class="pr">$28</span><span class="ds">Half rack, sweet BBQ, fries</span></li>
+            <li><span class="nm">Seafood Gumbo</span><span class="pr">$30</span><span class="ds">Shrimp, mussels, andouille sausage, okra, tomato, Carolina rice</span></li>
+            <li><span class="nm">Boneless Fried Chicken</span><span class="pr">$26</span><span class="ds">Chicken thighs, mashed potatoes, green beans, country gravy</span></li>
+            <li><span class="nm">Lobster Mac + Cheese</span><span class="pr">$30</span><span class="ds">Fresh lobster, pimento cheese sauce, shells, breadcrumbs</span></li>
+            <li><span class="nm">Fried Seafood Basket</span><span class="pr">$22</span><span class="ds">Crispy fried shrimp or flounder, fries, coleslaw, cherry pepper aioli, tartar sauce</span></li>
+            <li><span class="nm">Citrus Herb Marinated Mushroom</span><span class="pr">$24</span><span class="ds">Portobello, Aleppo pepper and pecan gremolata, quinoa and butternut squash salad</span></li>
+            <li><span class="nm">Sweet Corn Cacio Pepe</span><span class="pr">$28</span><span class="ds">Parmesan, chives, pappardelle pasta</span></li>
+            <li><span class="nm">Pan-Seared Salmon</span><span class="pr">$32</span><span class="ds">Gluten-free Hoppin&#x27; John, pecan gremolata, petite herbs</span></li>
+            <li><span class="nm">Crab Cakes</span><span class="pr">$35</span><span class="ds">Green tomato tartar sauce, fries, coleslaw</span></li>
+            <li><span class="nm">Roasted Chicken</span><span class="pr">$30</span><span class="ds">Confit fingerlings, broccoli, chicken jus</span></li>
+            <li><span class="nm">Steak Frites</span><span class="pr">$34</span><span class="ds">8 oz bavette steak, demi-glace, fries</span></li>
+            <li><span class="nm">Center Cut Pork Chop</span><span class="pr">$34</span><span class="ds">Sweet potato chutney, pork jus</span></li>
+          </ul>
+        </div>
+        <div class="msec">
+          <h4>Sides</h4>
+          <ul>
+            <li><span class="nm">Coleslaw</span><span class="pr">$5</span></li>
+            <li><span class="nm">Fire Crackers</span><span class="pr">$4</span></li>
+            <li><span class="nm">French Fries</span><span class="pr">$8</span></li>
+            <li><span class="nm">Green Beans</span><span class="pr">$8</span></li>
+            <li><span class="nm">Hen Mill Grits</span><span class="pr">$10</span></li>
+            <li><span class="nm">Mashed Potatoes</span><span class="pr">$8</span></li>
+            <li><span class="nm">Sweet Potato Fries</span><span class="pr">$8</span></li>
+            <li><span class="nm">White Rice</span><span class="pr">$6</span></li>
+          </ul>
+        </div>
+        <div class="msec">
+          <h4>Dessert</h4>
+          <ul>
+            <li><span class="nm">Blondie</span><span class="pr">$12</span></li>
+            <li><span class="nm">Bread Pudding</span><span class="pr">$12</span></li>
+            <li><span class="nm">NY Cheesecake</span><span class="pr">$12</span></li>
+            <li><span class="nm">Chocolate Flourless Cake</span><span class="pr">$10</span></li>
+            <li><span class="nm">Vanilla Gelato</span><span class="pr">$6</span></li>
+          </ul>
+        </div>
+        <div class="msec">
+          <h4>Kids</h4>
+          <ul>
+            <li><span class="nm">Kids Grilled Cheese</span><span class="pr">$12</span><span class="ds">With fries</span></li>
+            <li><span class="nm">Kids Mac + Cheese</span><span class="pr">$12</span></li>
+            <li><span class="nm">Kids Hot Dog</span><span class="pr">$12</span><span class="ds">With fries</span></li>
+            <li><span class="nm">Kids Buttered Noodles</span><span class="pr">$12</span></li>
+            <li><span class="nm">Kids Chicken Fingers</span><span class="pr">$12</span><span class="ds">With fries</span></li>
+            <li><span class="nm">Kids Cheeseburger</span><span class="pr">$12</span><span class="ds">With fries</span></li>
+          </ul>
+        </div>
+      </div>
+      <h3 class="part" id="drinks">Drinks</h3>
+      <div class="cols">
+        <div class="msec">
+          <h4>Day Drinkin&#x27;</h4>
+          <ul>
+            <li><span class="nm">Palmetto Bloody Mary</span><span class="pr">$12</span><span class="ds">Tito&#x27;s vodka, Fever Tree Bloody Mary mix, lemon, olive</span></li>
+            <li><span class="nm">Add some fixins</span><span class="pr"></span><span class="ds">3 shrimp $4, deviled egg $4, middleneck clam $2, lobster claw $18</span></li>
+            <li><span class="nm">The Boardwalk Beast</span><span class="pr">$40</span><span class="ds">Palmetto Bloody Mary with all the fixins</span></li>
+            <li><span class="nm">Mimosa Tower</span><span class="pr">$35</span><span class="ds">10 oz Prosecco carafe with two juices: orange, peach, pineapple, guava or strawberry</span></li>
+            <li><span class="nm">Tower Hour</span><span class="pr">$20</span><span class="ds">Mimosa Tower, Mon-Fri 3-4 PM, Sat-Sun 11 AM-12 PM</span></li>
+          </ul>
+        </div>
+        <div class="msec">
+          <h4>Southern Sips</h4>
+          <ul>
+            <li><span class="nm">Southern Sweet Tea</span><span class="pr">$14</span><span class="ds">Ketel One Citrus vodka, iced tea, simple syrup, lemon, mint</span></li>
+            <li><span class="nm">Charleston Light Dragoon&#x27;s Punch</span><span class="pr">$14</span><span class="ds">Rum, brandy, peach brandy, lemon, simple syrup, black tea, club soda</span></li>
+            <li><span class="nm">Cherry Bounce</span><span class="pr">$14</span><span class="ds">Four Roses bourbon, Luxardo maraschino, black cherry brandy, lemon, simple syrup, bitters, Prosecco</span></li>
+            <li><span class="nm">The Palmetto</span><span class="pr">$16</span><span class="ds">Bacardi Reserva Ocho rye cask rum, sweet vermouth, orange, Angostura bitters</span></li>
+          </ul>
+        </div>
+        <div class="msec">
+          <h4>A Little Nutty</h4>
+          <ul>
+            <li><span class="nm">Pistachio Sour</span><span class="pr">$16</span><span class="ds">Asbury Park Distillery bourbon, almond liqueur, pistachio tea syrup, lemon, orgeat</span></li>
+            <li><span class="nm">Chicory Pecan Old Fashioned</span><span class="pr">$16</span><span class="ds">Penelope bourbon, vanilla simple syrup, chicory pecan bitters</span></li>
+            <li><span class="nm">Church Street Cider</span><span class="pr">$16</span><span class="ds">Dos Maderas Gold 5+3 rum, Myers&#x27;s dark rum, apple cider, lemon, orgeat, apple cold foam</span></li>
+          </ul>
+        </div>
+        <div class="msec">
+          <h4>Garden Party</h4>
+          <ul>
+            <li><span class="nm">The Siren</span><span class="pr">$16</span><span class="ds">Espolon tequila, guava, coconut water, pineapple, lime, ginger beer</span></li>
+            <li><span class="nm">The Bradford</span><span class="pr">$16</span><span class="ds">St. George chili vodka, Aperol, lemon, watermelon, rose, agave</span></li>
+            <li><span class="nm">La Tomatina Festival</span><span class="pr">$16</span><span class="ds">Tito&#x27;s vodka, cherry tomato, simple syrup, white balsamic, salt and pepper</span></li>
+            <li><span class="nm">Three Pepper Margarita</span><span class="pr">$16</span><span class="ds">Del Maguey mezcal, Codigo Blanco tequila, roasted red pepper, jalapeno, chipotle, lime, agave, smoked salt</span></li>
+            <li><span class="nm">The Spice Trade</span><span class="pr">$16</span><span class="ds">Espolon tequila, St. George spiced pear liqueur, chai tea, honey syrup, lemon, Prosecco</span></li>
+            <li><span class="nm">Wooden Wallflower</span><span class="pr">$16</span><span class="ds">Amaro, chai tea, apple cider, ginger beer</span></li>
+          </ul>
+        </div>
+        <div class="msec">
+          <h4>Spirit Forward</h4>
+          <ul>
+            <li><span class="nm">Martini Service</span><span class="pr">$18</span><span class="ds">Ketel One vodka or Gray Whale gin, dry vermouth, lemon bitters, oyster garnish</span></li>
+            <li><span class="nm">Terry&#x27;s Negroni</span><span class="pr">$16</span><span class="ds">Drumshanbo California Citrus gin, Campari, sweet vermouth, creme de cacao, chocolate and orange bitters</span></li>
+            <li><span class="nm">Blackberry Biber</span><span class="pr">$16</span><span class="ds">Del Maguey mezcal, limoncello, blackberry liqueur, honey syrup, rosemary</span></li>
+          </ul>
+        </div>
+        <div class="msec">
+          <h4>Free-Spirited (non-alcoholic)</h4>
+          <ul>
+            <li><span class="nm">Fox Den</span><span class="pr">$14</span><span class="ds">Pathfinder Hemp + Root, chai tea, apple cider, ginger beer</span></li>
+            <li><span class="nm">Little Peppy</span><span class="pr">$14</span><span class="ds">CleanCo Clean T Blanco alternative, roasted red pepper, jalapeno, chipotle, lime, agave, smoked salt</span></li>
+            <li><span class="nm">Mermaid Juice</span><span class="pr">$12</span><span class="ds">Guava, coconut water, pineapple, lime, ginger beer</span></li>
+          </ul>
+        </div>
+      </div>
+      <p class="menu-note">Menu from Palmetto Southern Kitchen + Bar, December 2026 (sides, dessert and kids from its online ordering menu). Prices and items may change. A separate brunch menu runs on Sundays until 3 PM: <span class="ph">[BRUNCH MENU TO ADD]</span></p>
+    </div>
+  </section>
+
+  <!-- SECTION: order, reserve, gift cards -->
+  <section class="actions-sec dark" aria-labelledby="act-title">
+    <div class="wrap">
+      <p class="eyebrow">Plan your visit</p>
+      <h2 id="act-title" class="big">Book a table, order ahead, or give a gift.</h2>
+      <div class="trio">
+        <div class="panel" id="reserve" data-wire="reserve">
+          <span class="soon">Online booking coming soon</span>
+          <h3>Reserve a table</h3>
+          <form class="form" data-ph="Online booking isn't switched on yet. To book a table now, please call 732-361-3639.">
+            <div class="row2">
+              <label>Date<input type="date" name="date"></label>
+              <label>Time<input type="time" name="time"></label>
+            </div>
+            <label>Party size<input type="number" name="size" min="1" max="20" inputmode="numeric"></label>
+            <label>Your name<input type="text" name="name" autocomplete="name"></label>
+            <label>Phone<input type="tel" name="phone" autocomplete="tel"></label>
+            <button class="btn btn--fill" type="submit">Request a table</button>
+            <p class="status-msg" role="status" data-status></p>
+          </form>
+        </div>
+        <div class="panel" id="order" data-wire="order" data-order>
+          <span class="soon">Online ordering coming soon</span>
+          <h3>Order pickup</h3>
+          <div class="form">
+            <label>Choose a dish
+              <select>
+                <optgroup label="Lil&#x27; Plates"><option>Pimento Cheese + Crackers</option><option>Deviled Eggs</option><option>Biscuits</option><option>Corn Bread</option><option>Oysters Palmetto</option><option>Lowcountry Crab Dip</option><option>Hush Puppies</option><option>Smokey Rubbed Wings</option><option>Fried Green Tomatoes</option><option>Pimento Mac + Cheese</option><option>Hot Honey Brussels Sprouts</option></optgroup>
+                <optgroup label="Raw Bar"><option>Oyster of the Day</option><option>Middleneck Clams</option><option>Shrimp Cocktail</option><option>Peel + Eat Shrimp</option><option>Seafood Tower</option></optgroup>
+                <optgroup label="Handhelds"><option>Lobster Roll</option><option>Po&#x27; Boy</option><option>Palmetto Burger</option><option>Mushroom Burger</option><option>Cattleman&#x27;s Chicken Sandwich</option><option>Fried Chicken Sammy</option><option>Blackened Flounder</option><option>Crab Cake Sandwich</option><option>Grilled Chicken Sandwich</option><option>Cajun Chicken Caesar Wrap</option></optgroup>
+                <optgroup label="Soups + Salads"><option>She Crab Soup</option><option>Cobb Salad</option><option>Kale Salad</option><option>Caesar Salad</option><option>Grilled Chicory Salad</option></optgroup>
+                <optgroup label="Entrees"><option>Classic Shrimp + Grits</option><option>Dry Rubbed Spare Ribs</option><option>Seafood Gumbo</option><option>Boneless Fried Chicken</option><option>Lobster Mac + Cheese</option><option>Fried Seafood Basket</option><option>Citrus Herb Marinated Mushroom</option><option>Sweet Corn Cacio Pepe</option><option>Pan-Seared Salmon</option><option>Crab Cakes</option><option>Roasted Chicken</option><option>Steak Frites</option><option>Center Cut Pork Chop</option></optgroup>
+              </select>
+            </label>
+            <button class="btn btn--line" type="button" data-pick>Add to list</button>
+          </div>
+          <p class="order-empty">Your list is empty.</p>
+          <ul class="order-list" aria-label="Items in your order"></ul>
+          <p class="sr-only" aria-live="polite" data-order-live></p>
+          <form data-ph="Online ordering isn't switched on yet. To order now, please call 732-361-3639.">
+            <button class="btn btn--fill" type="submit">Send order</button>
+            <p class="status-msg" role="status" data-status></p>
+          </form>
+        </div>
+        <div class="panel" id="giftcards" data-wire="giftcards">
+          <span class="soon">Online gift cards coming soon</span>
+          <h3>Gift cards</h3>
+          <form class="form" data-ph="Online gift cards aren't switched on yet. To buy one now, please call 732-361-3639.">
+            <label>Amount in dollars<input type="number" name="amount" min="5" step="5" inputmode="numeric"></label>
+            <label>Who is it for?<input type="text" name="to"></label>
+            <button class="btn btn--fill" type="submit">Get a gift card</button>
+            <p class="status-msg" role="status" data-status></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: photos (from the business's own site) -->
+  <section class="gallery" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <p class="eyebrow">From the kitchen</p>
+      <h2 id="gallery-title" class="big">Raw bar to grits.</h2>
+      <div class="panels">
+        <figure>
+          <img src="images/04.jpg" alt="Two glass bowls of crushed ice holding raw oysters, one with lemon and one with cocktail sauce, on a dark speckled stone counter" width="634" height="420" loading="lazy">
+          <figcaption>Oysters on the raw bar</figcaption>
+        </figure>
+        <figure>
+          <img src="images/02.jpg" alt="Top-down view of a wooden table spread with Palmetto dishes: shrimp in sauce, fish with vegetables, deviled eggs, salad, fried bites and drinks on red-rimmed plates" width="634" height="420" loading="lazy">
+          <figcaption>A table of Lowcountry plates</figcaption>
+        </figure>
+        <figure>
+          <img src="images/01.jpg" alt="Palmetto's dining room set for service: teal chairs at bare wood tables, wine glasses in the foreground, globe pendant lights, arched shelving and the bar at the back" width="634" height="420" loading="lazy">
+          <figcaption>The dining room and bar</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: press -->
+  <section class="press" aria-labelledby="press-title">
+    <div class="wrap">
+      <p class="eyebrow">In the press</p>
+      <h2 id="press-title" class="big">What they're saying.</h2>
+      <ul>
+        <li><p class="src">New Jersey Monthly</p><p class="title">“‘Hell’s Kitchen’ Alum James Avery Brings Stellar Lowcountry Cuisine to Asbury Park”</p></li>
+        <li><p class="src">WJRZ · March 2025</p><p class="title">“Celebrity Chef James Avery Opens Southern Kitchen on Asbury Park Boardwalk”</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SECTION: visit -->
+  <section class="visit dark" id="visit" aria-labelledby="visit-title">
+    <div class="wrap visit__grid">
+      <div class="visit__info">
+        <h2 id="visit-title" class="big">Come sit a spell.</h2>
+        <div>
+          <h3>Where</h3>
+          <address>1000 Ocean Ave, on the boardwalk<br>Asbury Park, NJ 07712</address>
+          <a class="big" href="https://www.google.com/maps/search/?api=1&amp;query=Palmetto%20Southern%20Kitchen%20%2B%20Bar%201000%20Ocean%20Ave%20Asbury%20Park%20NJ">Get directions</a>
+        </div>
+        <div>
+          <h3>When</h3>
+          <table class="hours">
+            <caption class="sr-only">Opening hours</caption>
+            <tbody>
+              <tr><th scope="row">Monday to Thursday</th><td>11 AM to midnight</td></tr>
+              <tr><th scope="row">Friday and Saturday</th><td>11 AM to 2 AM</td></tr>
+              <tr><th scope="row">Sunday</th><td>10 AM to midnight (brunch until 3 PM)</td></tr>
+            </tbody>
+          </table>
+          <p class="muted">Holiday hours can change. Please call ahead.</p>
+        </div>
+        <div>
+          <h3>Call</h3>
+          <a class="big" href="tel:+17323613639">732-361-3639</a>
+        </div>
+        <div>
+          <h3>Parking</h3>
+          <p>Street parking.</p>
+        </div>
+      </div>
+      <div class="map">
+        <iframe title="Map showing Palmetto at 1000 Ocean Ave, Asbury Park" src="https://www.google.com/maps?q=Palmetto%20Southern%20Kitchen%20%2B%20Bar%201000%20Ocean%20Ave%20Asbury%20Park%20NJ&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- SECTION: footer -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__in">
+      <div>
+        <p class="foot__name">Palmetto</p>
+        <p>Southern Kitchen + Bar on the Asbury Park boardwalk.</p>
+      </div>
+      <nav aria-label="Official website">
+        <a href="https://www.palmettoasburypark.com/">Official website</a>
+      </nav>
+    </div>
+    <div class="foot__credit"><a class="aa-credit" href="/directory/"><img src="images/art-alive-logo.png" alt="" width="76" height="36"><span>Part of the Asbury Park Directory by Art Alive Studios</span></a></div>
+  </div>
+</footer>
+<script>
+/* === WIRING: set mode to "live" to send these buttons to the owner's own pages === */
+const WIRE = { mode: "placeholder", live: {"reserve": "https://www.opentable.com/r/palmetto-asbury-park", "order": "https://order.toasttab.com/online/the-break-low-dive-1000-ocean-ave", "giftcards": "https://www.toasttab.com/the-break-low-dive-1000-ocean-ave/giftcards"} };
+
+(function () {
+  /* Live mode: point buttons at the owner's pages and hide the in-page panels */
+  if (WIRE.mode === "live") {
+    Object.keys(WIRE.live).forEach(function (key) {
+      var url = WIRE.live[key];
+      if (!url) return;
+      document.querySelectorAll('[data-wire-btn="' + key + '"]').forEach(function (a) { a.href = url; });
+      document.querySelectorAll('[data-wire="' + key + '"]').forEach(function (p) { p.hidden = true; });
+      if (key === "order") document.querySelectorAll("[data-add]").forEach(function (b) { b.hidden = true; });
+    });
+  }
+
+  /* Placeholder forms never send anything: show a polite message instead */
+  document.querySelectorAll("form[data-ph]").forEach(function (f) {
+    f.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var out = f.querySelector("[data-status]");
+      if (out) out.textContent = f.getAttribute("data-ph");
+    });
+  });
+
+  /* Order list (no prices, no payment) */
+  var panel = document.querySelector("[data-order]");
+  if (panel) {
+    var list = panel.querySelector(".order-list");
+    var empty = panel.querySelector(".order-empty");
+    var live = panel.querySelector("[data-order-live]");
+    var items = [];
+    function find(n) { for (var i = 0; i < items.length; i++) if (items[i].name === n) return items[i]; return null; }
+    function render() {
+      list.innerHTML = "";
+      items.forEach(function (it) {
+        var li = document.createElement("li");
+        var s = document.createElement("span"); s.className = "order-name"; s.textContent = it.name;
+        var q = document.createElement("span"); q.className = "order-qty"; q.textContent = "× " + it.qty;
+        var minus = document.createElement("button"); minus.type = "button"; minus.textContent = "−"; minus.setAttribute("aria-label", "One fewer " + it.name); minus.dataset.dec = it.name;
+        var plus = document.createElement("button"); plus.type = "button"; plus.textContent = "+"; plus.setAttribute("aria-label", "One more " + it.name); plus.dataset.inc = it.name;
+        li.append(s, q, minus, plus); list.appendChild(li);
+      });
+      empty.hidden = items.length > 0;
+    }
+    function count() { return items.reduce(function (a, b) { return a + b.qty; }, 0); }
+    function add(n) { var it = find(n); if (it) it.qty++; else items.push({ name: n, qty: 1 }); render(); live.textContent = "Added " + n + ". " + count() + " in your list."; }
+    document.addEventListener("click", function (e) {
+      var b = e.target.closest("[data-add]");
+      if (b) { add(b.getAttribute("data-add")); return; }
+      var inc = e.target.closest("[data-inc]"), dec = e.target.closest("[data-dec]");
+      if (inc) add(inc.dataset.inc);
+      if (dec) {
+        var it = find(dec.dataset.dec);
+        if (it) { it.qty--; if (it.qty < 1) items.splice(items.indexOf(it), 1); render(); live.textContent = "Removed one " + dec.dataset.dec + ". " + count() + " in your list."; }
+      }
+    });
+    var pick = panel.querySelector("[data-pick]");
+    if (pick) pick.addEventListener("click", function () { var sel = panel.querySelector("select"); if (sel && sel.value) add(sel.value); });
+  }
+
+})();
+</script>
+</body>
+</html>
